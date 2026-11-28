@@ -1,5 +1,74 @@
 [
   {
+    "id": "auto-b0d9bymnct",
+    "asin": "B0D9BYMNCT",
+    "title": "Smartshake Rockband Reforce Edelstahl Protein Shaker Flasche 900 ml - …",
+    "category": "Lebensmittel & Drinks",
+    "price": 11.94,
+    "checkedAt": "2026-11-28T20:10:43.000Z",
+    "image": "https://static.mydealz.de/threads/raw/HTpxp/2884993_1/re/768x768/qt/55/2884993_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-28T20:26:21.575Z"
+  },
+  {
+    "id": "auto-b09bft7nzj",
+    "asin": "B09BFT7NZJ",
+    "title": "TP-Link Tapo P110 – Smarte WLAN-Steckdose mit Strommessung",
+    "category": "Smart Home",
+    "price": 7.93,
+    "checkedAt": "2026-11-28T20:12:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09BFT7NZJ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-28T20:26:15.421Z"
+  },
+  {
+    "id": "auto-b0c8j9pb5j",
+    "asin": "B0C8J9PB5J",
+    "title": "BOSS Herren Zestart Jersey Jacket",
+    "category": "Mode & Reise",
+    "price": 65.99,
+    "checkedAt": "2026-11-28T20:19:24.000Z",
+    "image": "https://static.mydealz.de/threads/raw/CsPl2/2884994_1/re/768x768/qt/55/2884994_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-28T20:25:54.278Z"
+  },
+  {
+    "id": "auto-b0cs6f5cv6",
+    "asin": "B0CS6F5CV6",
+    "title": "Amazon - Midea Standgefrierschrank/-Kühlschrank 272 L,Energieklasse E, …",
+    "category": "Tech",
+    "price": 446.49,
+    "checkedAt": "2026-11-28T20:19:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CS6F5CV6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-28T20:25:48.293Z"
+  },
+  {
+    "id": "auto-b0cfw1cwhw",
+    "asin": "B0CFW1CWHW",
+    "title": "LEGO Creator 3-in-1 - Retro Kamera (31147)",
+    "category": "Foto & Video",
+    "price": 11.99,
+    "oldPrice": 19.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-11-28T18:49:13.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CFW1CWHW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-28T20:25:43.032Z"
+  },
+  {
+    "id": "queue-b0dm22knq3",
+    "asin": "B0DM22KNQ3",
+    "title": "IGLOO IH45 Kompressor-Kühlbox 43 L, 12 V & 230 V",
+    "subtitle": "Kompressor-Kühlbox fürs Auto und zu Hause, auch als Mini-Kühlschrank",
+    "category": "Werkzeug",
+    "price": 101.94,
+    "checkedAt": "2026-11-28T07:52:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DM22KNQ3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-28T20:25:22.563Z"
+  },
+  {
     "id": "auto-b00xkxng8m",
     "asin": "B00XKXNG8M",
     "title": "Wrangler - Jeans Herren - Regular Straight Fit - Authentics - Dunkel …",
@@ -1249,16 +1318,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DC74WHYV.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-27T20:57:12.199Z"
-  },
-  {
-    "id": "auto-b0fqc8qwm5",
-    "asin": "B0FQC8QWM5",
-    "title": "LISEN Qi2.0 15W Magsafe magn. Powerbank Ultraflach Slim +Kabel 5000mAh …",
-    "category": "Zubehör & Laden",
-    "price": 18.99,
-    "checkedAt": "2026-11-27T20:19:32.000Z",
-    "image": "https://static.mydealz.de/threads/raw/bqpwV/2884308_1/re/768x768/qt/55/2884308_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-27T20:27:54.456Z"
   }
 ]
