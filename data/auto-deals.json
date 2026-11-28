@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b08wlxqtgl",
+    "asin": "B08WLXQTGL",
+    "title": "6 Rollen tesapack 4713 Papierklebeband - 50 m x 50 mm - braun",
+    "category": "Tech",
+    "price": 6.89,
+    "checkedAt": "2026-11-28T22:41:43.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08WLXQTGL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-28T22:53:13.940Z"
+  },
+  {
+    "id": "auto-b0b6jmqn2w",
+    "asin": "B0B6JMQN2W",
+    "title": "Urban Classics Herren 90's Jeans (verschiedene Größen)",
+    "category": "Mode & Reise",
+    "price": 10.55,
+    "checkedAt": "2026-11-28T22:43:31.000Z",
+    "image": "https://static.mydealz.de/threads/raw/iaYr4/2885076_1/re/768x768/qt/55/2885076_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-28T22:53:08.803Z"
+  },
+  {
     "id": "auto-b0hhnr76ls",
     "asin": "B0HHNR76LS",
     "title": "Rollei Pocket Cam Weiß, Schwarz usw. Vlog Kamera 48MP 1080P Tragbare …",
@@ -1170,18 +1192,5 @@
     "image": "https://static.mydealz.de/threads/raw/Bi06T/2884422_1/re/768x768/qt/55/2884422_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-27T23:09:48.522Z"
-  },
-  {
-    "id": "auto-b0fdvhsynx",
-    "asin": "B0FDVHSYNX",
-    "title": "Govee TV Backlight 3 Pro (55-65 Zoll) mit HDR-Dreifachkamera",
-    "category": "TV & Heimkino",
-    "price": 159.99,
-    "oldPrice": 199.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-27T22:43:24.000Z",
-    "image": "https://static.mydealz.de/threads/raw/gSV1r/2884418_1/re/768x768/qt/55/2884418_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-27T22:55:06.637Z"
   }
 ]
