@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b004pvulgi",
+    "asin": "B004PVULGI",
+    "title": "Clatronic Reisehaartrockner kompakt 1200 Watt",
+    "category": "Haushalt",
+    "price": 6.85,
+    "checkedAt": "2026-11-28T23:24:26.000Z",
+    "image": "https://m.media-amazon.com/images/P/B004PVULGI.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-28T23:37:22.791Z"
+  },
+  {
     "id": "auto-b0bl23wjnf",
     "asin": "B0BL23WJNF",
     "title": "Wenger Carry On Koffer Handgepäck",
@@ -1214,16 +1225,5 @@
     "image": "https://static.mydealz.de/threads/raw/EVh8u/2884452_1/re/768x768/qt/55/2884452_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-28T06:42:17.428Z"
-  },
-  {
-    "id": "auto-b0gqvh49mw",
-    "asin": "B0GQVH49MW",
-    "title": "Apple 11\" iPad Air (M4): Liquid Retina Display, 256 GB 2026",
-    "category": "Smartphone & Tablet",
-    "price": 789,
-    "checkedAt": "2026-11-27T23:27:02.000Z",
-    "image": "https://static.mydealz.de/threads/raw/Ujn5c/2884442_1/re/768x768/qt/55/2884442_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-27T23:39:21.052Z"
   }
 ]
