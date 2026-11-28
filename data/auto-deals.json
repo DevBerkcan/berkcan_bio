@@ -1,5 +1,51 @@
 [
   {
+    "id": "auto-b09lmq3zw8",
+    "asin": "B09LMQ3ZW8",
+    "title": "ASUS TUF Gaming B550M-Plus WiFi II - PC Mainboard",
+    "category": "Computer",
+    "price": 106.99,
+    "checkedAt": "2026-11-28T22:12:47.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09LMQ3ZW8.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-28T22:23:47.713Z"
+  },
+  {
+    "id": "auto-b0fjls5vr1",
+    "asin": "B0FJLS5VR1",
+    "title": "ASUS ProArt PA401 Wood",
+    "category": "Tech",
+    "price": 83.99,
+    "checkedAt": "2026-11-28T22:18:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FJLS5VR1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-28T22:23:42.390Z"
+  },
+  {
+    "id": "auto-b07hkggh82",
+    "asin": "B07HKGGH82",
+    "title": "Amazon Essentials Herren Bootcut-Jeans mit gerader Passform - …",
+    "category": "Mode & Reise",
+    "price": 13.26,
+    "checkedAt": "2026-11-28T22:20:09.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07HKGGH82.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-28T22:23:37.012Z"
+  },
+  {
+    "id": "auto-b07ldngm1c",
+    "asin": "B07LDNGM1C",
+    "title": "Der Flug des Phoenix (Das Original) (Blu-ray) IMDb 7,5",
+    "category": "Bücher & Filme",
+    "price": 7.98,
+    "oldPrice": 10.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-11-28T22:17:36.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07LDNGM1C.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-28T22:23:31.506Z"
+  },
+  {
     "id": "auto-b08cbjcq39",
     "asin": "B08CBJCQ39",
     "title": "Philips Kaffeevollautomat LatteGo 5400 Serie, Schwarz, 12 …",
@@ -1126,28 +1172,6 @@
     "telegramPostedAt": "2026-11-27T23:39:21.052Z"
   },
   {
-    "id": "auto-b00uck33hu",
-    "asin": "B00UCK33HU",
-    "title": "Theo Klein 6941 Miele Kinder-Waschmaschine",
-    "category": "Haushalt",
-    "price": 33.99,
-    "checkedAt": "2026-11-27T22:18:43.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00UCK33HU.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-27T23:24:39.157Z"
-  },
-  {
-    "id": "auto-b00007f8q0",
-    "asin": "B00007F8Q0",
-    "title": "Mattel SOS Affenalarm / Tumblin' Monkeys Kinderspiel",
-    "category": "Spielzeug & LEGO",
-    "price": 12.59,
-    "checkedAt": "2026-11-27T22:19:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00007F8Q0.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-27T23:24:33.697Z"
-  },
-  {
     "id": "auto-b0fh1f4c49",
     "asin": "B0FH1F4C49",
     "title": "BOSS Herren T-Shirt 3-Pack XL",
@@ -1181,38 +1205,5 @@
     "image": "https://m.media-amazon.com/images/P/B0002HOS7M.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-27T22:40:28.141Z"
-  },
-  {
-    "id": "auto-b0hm7t8dw4",
-    "asin": "B0HM7T8DW4",
-    "title": "Kesser Weihnachtsbaum künstlich, unglaublich Realistisch - 120cm",
-    "category": "Tech",
-    "price": 51.53,
-    "checkedAt": "2026-11-27T22:18:34.000Z",
-    "image": "https://static.mydealz.de/threads/raw/MALYY/2884401_1/re/768x768/qt/55/2884401_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-27T22:25:43.529Z"
-  },
-  {
-    "id": "auto-b0001ix7my",
-    "asin": "B0001IX7MY",
-    "title": "Bahco 396-HP Astsäge für trockenes/hartes Holz [Prime]",
-    "category": "Tech",
-    "price": 16.99,
-    "checkedAt": "2026-11-27T22:19:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0001IX7MY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-27T22:25:37.447Z"
-  },
-  {
-    "id": "auto-b0069ll0zs",
-    "asin": "B0069LL0ZS",
-    "title": "Dr. Oetker Knusper-Häuschen, Lebkuchenhaus und Dekorierset zum Basteln …",
-    "category": "Tech",
-    "price": 7.41,
-    "checkedAt": "2026-11-27T22:21:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0069LL0ZS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-27T22:25:32.128Z"
   }
 ]
