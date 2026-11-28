@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b08x4lmqj2",
+    "asin": "B08X4LMQJ2",
+    "title": "Hugo Analog Quarzuhr für Herren First-Kollektion - Erhältlich mit …",
+    "category": "Tech",
+    "price": 75.99,
+    "checkedAt": "2026-11-28T21:34:20.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08X4LMQJ2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-28T21:39:42.256Z"
+  },
+  {
     "id": "auto-b0d1xmrc56",
     "asin": "B0D1XMRC56",
     "title": "Anker SOLIX 2 Plus Balkonkraftwerk mit Speicher, 1,6kWh Solarspeicher",
@@ -1238,17 +1249,6 @@
     "telegramPostedAt": "2026-11-27T22:10:52.088Z"
   },
   {
-    "id": "auto-b0h7fddf7s",
-    "asin": "B0H7FDDF7S",
-    "title": "Tangle Teezer The Complete Carebrush – glattes bis welliges Haar",
-    "category": "Tech",
-    "price": 13.17,
-    "checkedAt": "2026-11-27T21:26:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H7FDDF7S.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-27T21:56:15.129Z"
-  },
-  {
     "id": "auto-b0dck4q27x",
     "asin": "B0DCK4Q27X",
     "title": "Paladone Spiderman-LED-Neonlicht, Wandmontage, offizielles …",
@@ -1302,28 +1302,6 @@
     "image": "https://m.media-amazon.com/images/P/B0FPXFZXC2.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-27T21:55:47.677Z"
-  },
-  {
-    "id": "auto-b0hbvsxvll",
-    "asin": "B0HBVSXVLL",
-    "title": "Chernobyl (4K Ultra-HD) - Limited Collector's Mediabook LTD. / Amazon …",
-    "category": "Tech",
-    "price": 53.2,
-    "checkedAt": "2026-11-27T21:32:39.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HBVSXVLL.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-27T21:41:08.023Z"
-  },
-  {
-    "id": "auto-b0fc6n9cfy",
-    "asin": "B0FC6N9CFY",
-    "title": "Amazon Fire TV Stick 4K Max effektiv 33,57€",
-    "category": "Amazon-Geräte",
-    "price": 123.98,
-    "checkedAt": "2026-11-27T21:38:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FC6N9CFY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-27T21:41:02.959Z"
   },
   {
     "id": "auto-b098fb1jlq",
