@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b0gy5v7tz3",
+    "asin": "B0GY5V7TZ3",
+    "title": "OBI ENERGY TRACKER - Smarter Stromzähler Ausleser",
+    "category": "Tech",
+    "price": 14.99,
+    "checkedAt": "2026-11-29T12:20:39.000Z",
+    "image": "https://static.mydealz.de/threads/raw/JKcqk/2885362_1/re/768x768/qt/55/2885362_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T12:34:00.208Z"
+  },
+  {
+    "id": "auto-b09w61nm38",
+    "asin": "B09W61NM38",
+    "title": "KRUSTENZAUBER 26 cm Gusseisen Topf Brot Backen für gelungenes Brot zu …",
+    "subtitle": "🔥 195° bei mydealz",
+    "category": "Tech",
+    "price": 47.99,
+    "checkedAt": "2026-11-29T12:25:05.000Z",
+    "image": "https://static.mydealz.de/threads/raw/K4IqS/2849479_1/re/768x768/qt/55/2849479_1.jpg",
+    "temperature": 195,
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T12:33:54.311Z"
+  },
+  {
+    "id": "auto-b0gr3wvdwm",
+    "asin": "B0GR3WVDWM",
+    "title": "Meross - Matter Rauchmelder mit MSH450 Hub, WLAN Feuermelder",
+    "subtitle": "🔥 394° bei mydealz",
+    "category": "Tech",
+    "price": 112.49,
+    "checkedAt": "2026-11-29T12:19:12.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GR3WVDWM.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 394,
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T12:33:48.089Z"
+  },
+  {
     "id": "auto-b07v3863wc",
     "asin": "B07V3863WC",
     "title": "Klimmzugstange für Türrahmen zum Einhängen ohne Schrauben und kein …",
@@ -1209,42 +1246,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DKJP6JZ9.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-28T12:50:58.470Z"
-  },
-  {
-    "id": "auto-b0grk9kz2p",
-    "asin": "B0GRK9KZ2P",
-    "title": "OURA Ring 5 Smart Ring",
-    "subtitle": "🔥 105° bei mydealz",
-    "category": "Smartphone & Tablet",
-    "price": 399,
-    "checkedAt": "2026-11-28T12:20:26.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GRK9KZ2P.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 105,
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T12:36:13.240Z"
-  },
-  {
-    "id": "auto-b0dsr9y8b8",
-    "asin": "B0DSR9Y8B8",
-    "title": "Tom Tailor Herren TTJOSH Regular Slim Jeans mit Stretch",
-    "category": "Mode & Reise",
-    "price": 29.59,
-    "checkedAt": "2026-11-28T12:19:21.000Z",
-    "image": "https://static.mydealz.de/threads/raw/zYR49/2884771_1/re/768x768/qt/55/2884771_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T12:21:28.001Z"
-  },
-  {
-    "id": "auto-b0h62vsp4r",
-    "asin": "B0H62VSP4R",
-    "title": "Google Pixel 11 Pro XL (256GB / 512GB) – je 2 Farben reduziert: 256GB",
-    "subtitle": "🔥 101° bei mydealz",
-    "category": "Smartphone & Tablet",
-    "price": 965.52,
-    "checkedAt": "2026-11-28T12:20:15.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H62VSP4R.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 101,
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T12:21:21.701Z"
   }
 ]
