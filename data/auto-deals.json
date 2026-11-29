@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b07d2bhvbd",
+    "asin": "B07D2BHVBD",
+    "title": "UGREEN Festplattengehäuse 2,5 Zoll, 6Gbps, USB-C, SATA, werkzeugfrei",
+    "category": "Computer",
+    "price": 8.53,
+    "checkedAt": "2026-11-29T09:20:40.000Z",
+    "image": "https://static.mydealz.de/threads/raw/shq1N/2885235_1/re/768x768/qt/55/2885235_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T09:35:48.149Z"
+  },
+  {
+    "id": "auto-b09zls5l29",
+    "asin": "B09ZLS5L29",
+    "title": "SteelSeries Arctis Nova Pro – Gaming-Headset mit GameDAC Gen 2 für …",
+    "category": "Gaming",
+    "price": 117.99,
+    "checkedAt": "2026-11-29T09:21:24.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09ZLS5L29.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T09:35:41.732Z"
+  },
+  {
     "id": "auto-b0hjb781ty",
     "asin": "B0HJB781TY",
     "title": "Amazon - Apple AirPods 5 129€ Bluetooth Kopfhörer, Aktive …",
@@ -1052,38 +1074,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FXLH93KF.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-28T09:54:31.301Z"
-  },
-  {
-    "id": "auto-b008jcuxnk",
-    "asin": "B008JCUXNK",
-    "title": "Glenfiddich 18 Jahre Single Malt Scotch Whisky 0,7l 40%",
-    "category": "Lebensmittel & Drinks",
-    "price": 64.89,
-    "checkedAt": "2026-11-28T09:33:05.000Z",
-    "image": "https://m.media-amazon.com/images/P/B008JCUXNK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T09:39:52.538Z"
-  },
-  {
-    "id": "auto-b0dg5qlwp6",
-    "asin": "B0DG5QLWP6",
-    "title": "SwitchBot Luftreiniger mit HEPA-Filter, App-Steuerung & Nachtlicht",
-    "category": "Haushalt",
-    "price": 99.99,
-    "checkedAt": "2026-11-28T09:22:27.000Z",
-    "image": "https://static.mydealz.de/threads/raw/9FHVx/2884623_1/re/768x768/qt/55/2884623_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T09:24:47.529Z"
-  },
-  {
-    "id": "auto-b0d9y54jwy",
-    "asin": "B0D9Y54JWY",
-    "title": "MecArmy Titan schlüsselringe Stück für Alltag Schlüsselbund",
-    "category": "Tech",
-    "price": 14.32,
-    "checkedAt": "2026-11-28T09:22:53.000Z",
-    "image": "https://static.mydealz.de/threads/raw/EFgqb/2884624_1/re/768x768/qt/55/2884624_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T09:24:40.743Z"
   }
 ]
