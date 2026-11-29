@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0gbzyh8w2",
+    "asin": "B0GBZYH8W2",
+    "title": "Hot Wheels Premium Fast und Furious 5er-Set Metallautos JMN13",
+    "category": "Spielzeug & LEGO",
+    "price": 32.16,
+    "checkedAt": "2026-11-29T21:47:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GBZYH8W2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T23:20:42.434Z"
+  },
+  {
     "id": "auto-b0fqwpp19t",
     "asin": "B0FQWPP19T",
     "title": "Metroid Prime 4: Beyond – Nintendo Switch 2 Edition ~ 3320€",
@@ -1274,16 +1285,5 @@
     "image": "https://m.media-amazon.com/images/P/B004PVULGI.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-28T23:37:22.791Z"
-  },
-  {
-    "id": "auto-b01a9hc69g",
-    "asin": "B01A9HC69G",
-    "title": "Logitech M171 kabellose Computermaus fürPC Mac, Laptop, 2.4 GHz mit …",
-    "category": "Computer",
-    "price": 7.99,
-    "checkedAt": "2026-11-28T23:17:20.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01A9HC69G.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T23:22:34.292Z"
   }
 ]
