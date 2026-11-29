@@ -1,5 +1,53 @@
 [
   {
+    "id": "auto-b0cspmt47x",
+    "asin": "B0CSPMT47X",
+    "title": "Sky Team Brettspiel",
+    "category": "Spielzeug & LEGO",
+    "price": 14.19,
+    "checkedAt": "2026-11-29T14:11:32.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CSPMT47X.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T15:01:01.141Z"
+  },
+  {
+    "id": "auto-b0cytbs4q1",
+    "asin": "B0CYTBS4Q1",
+    "title": "Adidas Run 70s 2.0 - Sneaker - Herren - in weiß und blau",
+    "category": "Mode & Reise",
+    "price": 34.95,
+    "checkedAt": "2026-11-29T14:59:45.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CYTBS4Q1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T15:00:55.139Z"
+  },
+  {
+    "id": "auto-b00dzlr76q",
+    "asin": "B00DZLR76Q",
+    "title": "Schmidt Spiele DOG Deluxe: Familienspiel mit Holzspielbrett",
+    "category": "Spielzeug & LEGO",
+    "price": 18.99,
+    "oldPrice": 23.23,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-11-29T14:11:28.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00DZLR76Q.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T15:00:49.252Z"
+  },
+  {
+    "id": "auto-b08hdhmgfm",
+    "asin": "B08HDHMGFM",
+    "title": "Victorinox Signature Lite Onyx Black - Schweizer Taschenmesser",
+    "category": "Küche",
+    "price": 54.08,
+    "oldPrice": 70.01,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-11-29T14:47:30.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08HDHMGFM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T15:00:42.886Z"
+  },
+  {
     "id": "auto-b0f18ygvmp",
     "asin": "B0F18YGVMP",
     "title": "LEGO Speed Champions 77243 Oracle Red Bull Racing RB20 F1 Rennauto",
@@ -1285,16 +1333,5 @@
     "image": "https://static.mydealz.de/threads/raw/7bQ2y/2884865_1/re/768x768/qt/55/2884865_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-28T15:31:38.479Z"
-  },
-  {
-    "id": "auto-b071jtq1z6",
-    "asin": "B071JTQ1Z6",
-    "title": "Tefal OptiGrill+ XL Kontaktgrill",
-    "category": "Licht & Garten",
-    "price": 129.99,
-    "checkedAt": "2026-11-28T14:58:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B071JTQ1Z6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T15:02:30.360Z"
   }
 ]
