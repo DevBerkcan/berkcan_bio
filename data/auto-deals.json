@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0dv9gz52x",
+    "asin": "B0DV9GZ52X",
+    "title": "Asterix Maxi Collection - Nintendo Switch",
+    "category": "Gaming",
+    "price": 21.9,
+    "checkedAt": "2026-11-29T07:00:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DV9GZ52X.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T07:08:54.947Z"
+  },
+  {
     "id": "auto-b0c6qr78t3",
     "asin": "B0C6QR78T3",
     "title": "Baileys Espresso Crème, Irish Cream Likör, 17% Vol, 500ml",
@@ -1048,17 +1059,6 @@
     "telegramPostedAt": "2026-11-28T08:25:58.591Z"
   },
   {
-    "id": "auto-b08f2njyrq",
-    "asin": "B08F2NJYRQ",
-    "title": "Play-Doh Zahnarzt Dr. Wackelzahn Knete-Set",
-    "category": "Spielzeug & LEGO",
-    "price": 10.99,
-    "checkedAt": "2026-11-28T07:01:36.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08F2NJYRQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T07:56:51.548Z"
-  },
-  {
     "id": "auto-b0f4qn4mwy",
     "asin": "B0F4QN4MWY",
     "title": "Tommy Jeans Herren 2er Pack Langarmshirts",
@@ -1162,16 +1162,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CKXRMWQF.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-28T07:12:00.205Z"
-  },
-  {
-    "id": "auto-b005g16yzs",
-    "asin": "B005G16YZS",
-    "title": "Fantomas - Trilogie * Louis de Funès (3x Blu-Ray)",
-    "category": "Bücher & Filme",
-    "price": 23.07,
-    "checkedAt": "2026-11-28T06:55:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B005G16YZS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T06:57:06.426Z"
   }
 ]
