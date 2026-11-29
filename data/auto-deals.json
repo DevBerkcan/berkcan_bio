@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0b728yb82",
+    "asin": "B0B728YB82",
+    "title": "Liebeskind Berlin Umhängetasche „Clarice M“ I Schultertasche Leder …",
+    "category": "Tech",
+    "price": 85.99,
+    "checkedAt": "2026-11-29T16:47:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0B728YB82.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T16:58:37.139Z"
+  },
+  {
+    "id": "auto-b01gjqlm2i",
+    "asin": "B01GJQLM2I",
+    "title": "POC Auric Cut Multi-Impact Ski- und Snowboardhelm mit Multi-Impact-EPP …",
+    "category": "Tech",
+    "price": 85.99,
+    "checkedAt": "2026-11-29T16:52:12.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01GJQLM2I.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T16:58:30.976Z"
+  },
+  {
     "id": "auto-b0f9lhq4r1",
     "asin": "B0F9LHQ4R1",
     "title": "Shelly 1PM Gen4 4er-Pack",
@@ -1326,16 +1348,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DZ76ZRJ4.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-28T17:14:29.634Z"
-  },
-  {
-    "id": "auto-b07dyrs1wh",
-    "asin": "B07DYRS1WH",
-    "title": "Elgato Stream Deck Mini * Elgste Software * 6 anpassbare …",
-    "category": "Tech",
-    "price": 47.49,
-    "checkedAt": "2026-11-28T16:53:07.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07DYRS1WH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T16:59:48.277Z"
   }
 ]
