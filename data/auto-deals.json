@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0fqwpp19t",
+    "asin": "B0FQWPP19T",
+    "title": "Metroid Prime 4: Beyond – Nintendo Switch 2 Edition ~ 3320€",
+    "category": "Gaming",
+    "price": 33.2,
+    "checkedAt": "2026-11-29T23:05:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FQWPP19T.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T23:06:06.487Z"
+  },
+  {
     "id": "auto-b08f2k375f",
     "asin": "B08F2K375F",
     "title": "Ledlenser P6R Core - Taschenlampe",
@@ -1274,27 +1285,5 @@
     "image": "https://m.media-amazon.com/images/P/B01A9HC69G.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-28T23:22:34.292Z"
-  },
-  {
-    "id": "auto-b0dxq3g6cl",
-    "asin": "B0DXQ3G6CL",
-    "title": "TCL 98Q6C – 98 Zoll QD-Mini LED 4K Smart TV mit 144 Hz, Dolby Vision & …",
-    "category": "TV & Heimkino",
-    "price": 1399,
-    "checkedAt": "2026-11-28T22:53:18.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DXQ3G6CL.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T23:07:54.423Z"
-  },
-  {
-    "id": "auto-b07xc936p8",
-    "asin": "B07XC936P8",
-    "title": "Razer Kraken X Lite - Kabelgebundenes Ultraleichtes PC Gaming-Headset …",
-    "category": "Gaming",
-    "price": 19,
-    "checkedAt": "2026-11-28T23:02:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07XC936P8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T23:07:48.708Z"
   }
 ]
