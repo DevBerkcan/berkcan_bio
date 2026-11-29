@@ -1,5 +1,57 @@
 [
   {
+    "id": "auto-b08z4cmjyh",
+    "asin": "B08Z4CMJYH",
+    "title": "Philips Senseo Original Plus CSA210/60 Kaffeepadmaschine, 1.450 W, 0,7 …",
+    "category": "Tech",
+    "price": 49.9,
+    "oldPrice": 53.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-11-29T10:18:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08Z4CMJYH.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T10:34:50.719Z"
+  },
+  {
+    "id": "auto-b0gy89x4pj",
+    "asin": "B0GY89X4PJ",
+    "title": "Baseus Bowie MC2 Open Ear Kopfhörer / Clip-On Earbuds",
+    "subtitle": "🔥 100° bei mydealz",
+    "category": "Audio",
+    "price": 47.49,
+    "checkedAt": "2026-11-29T10:28:47.000Z",
+    "image": "https://static.mydealz.de/threads/raw/Dagv0/2849457_1/re/768x768/qt/55/2849457_1.jpg",
+    "temperature": 100,
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T10:34:44.212Z"
+  },
+  {
+    "id": "auto-b0d3j69qbv",
+    "asin": "B0D3J69QBV",
+    "title": "Tommy Jeans Damen Jeans Hose Nora Stretch",
+    "subtitle": "🔥 217° bei mydealz",
+    "category": "Mode & Reise",
+    "price": 7.95,
+    "checkedAt": "2026-11-29T10:22:14.000Z",
+    "image": "https://static.mydealz.de/threads/raw/t1cqe/2885275_1/re/768x768/qt/55/2885275_1.jpg",
+    "temperature": 217,
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T10:34:37.917Z"
+  },
+  {
+    "id": "auto-b084jh49rg",
+    "asin": "B084JH49RG",
+    "title": "Wiltec 61998 Pizzaofen mit Cordieritstein",
+    "category": "Tech",
+    "price": 100.5,
+    "oldPrice": 182.39,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-11-29T10:22:46.000Z",
+    "image": "https://static.mydealz.de/threads/raw/S2Mub/2885282_1/re/768x768/qt/55/2885282_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T10:34:31.961Z"
+  },
+  {
     "id": "auto-b0dmswjl8g",
     "asin": "B0DMSWJL8G",
     "title": "MSI MAG A1000GLS PCIE5 -1000W 80 Plus Gold Netzteil",
