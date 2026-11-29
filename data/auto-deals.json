@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0fxb4l7bj",
+    "asin": "B0FXB4L7BJ",
+    "title": "Ladegerät auch für AGM CTEK NXT 5",
+    "category": "Zubehör & Laden",
+    "price": 83.99,
+    "checkedAt": "2026-11-29T20:55:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FXB4L7BJ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T21:08:44.987Z"
+  },
+  {
+    "id": "auto-b0bk1y38rd",
+    "asin": "B0BK1Y38RD",
+    "title": "Speedo Unisex Biofuse 2.0 Schwimmbrille",
+    "category": "Sport & Outdoor",
+    "price": 12.99,
+    "checkedAt": "2026-11-29T21:07:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BK1Y38RD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T21:08:38.367Z"
+  },
+  {
+    "id": "auto-b008bg1zeu",
+    "asin": "B008BG1ZEU",
+    "title": "Caol Ila Moch Single Malt Scotch Whisky",
+    "subtitle": "🔥 210° bei mydealz",
+    "category": "Lebensmittel & Drinks",
+    "price": 33.72,
+    "checkedAt": "2026-11-29T21:00:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B008BG1ZEU.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 210,
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T21:08:31.475Z"
+  },
+  {
     "id": "auto-b0crsl15wj",
     "asin": "B0CRSL15WJ",
     "title": "OtterBox Clear Case mit MagSafe für iPhone 14 Plus, Tiara",
