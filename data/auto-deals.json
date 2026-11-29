@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0dwdwh5mz",
+    "asin": "B0DWDWH5MZ",
+    "title": "LEGO Star Wars Sicherheitsdroide K-2SO (75434)",
+    "category": "Spielzeug & LEGO",
+    "price": 53.99,
+    "checkedAt": "2026-11-29T10:07:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DWDWH5MZ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T10:49:35.784Z"
+  },
+  {
+    "id": "auto-b0dhcks3vk",
+    "asin": "B0DHCKS3VK",
+    "title": "SIKA - Bodenbeschichtung - Sikafloor-2140 W - Betongrau - 5L",
+    "category": "Tech",
+    "price": 69.99,
+    "checkedAt": "2026-11-29T10:45:55.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DHCKS3VK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T10:49:29.221Z"
+  },
+  {
     "id": "auto-b08z4cmjyh",
     "asin": "B08Z4CMJYH",
     "title": "Philips Senseo Original Plus CSA210/60 Kaffeepadmaschine, 1.450 W, 0,7 …",
@@ -1102,29 +1124,5 @@
     "image": "https://m.media-amazon.com/images/P/B01BNGH0K2.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-28T11:51:46.726Z"
-  },
-  {
-    "id": "auto-b086m4h7l9",
-    "asin": "B086M4H7L9",
-    "title": "Victorinox Grand Maître Wood Tourniermesser 8 cm",
-    "category": "Küche",
-    "price": 30.99,
-    "checkedAt": "2026-11-28T10:40:23.000Z",
-    "image": "https://m.media-amazon.com/images/P/B086M4H7L9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T10:53:30.843Z"
-  },
-  {
-    "id": "auto-b0fft95g5t",
-    "asin": "B0FFT95G5T",
-    "title": "Aqara Rolladenschalter H2 EU – Amazon Black Friday",
-    "category": "Tech",
-    "price": 49.99,
-    "oldPrice": 59.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-28T10:41:16.000Z",
-    "image": "https://static.mydealz.de/threads/raw/LYhsI/2884682_1/re/768x768/qt/55/2884682_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T10:53:24.184Z"
   }
 ]
