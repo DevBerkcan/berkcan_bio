@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0hjb781ty",
+    "asin": "B0HJB781TY",
+    "title": "Amazon - Apple AirPods 5 129€ Bluetooth Kopfhörer, Aktive …",
+    "category": "Audio",
+    "price": 129.99,
+    "checkedAt": "2026-11-29T09:06:09.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HJB781TY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T09:21:00.751Z"
+  },
+  {
+    "id": "auto-b0dd2hyx6l",
+    "asin": "B0DD2HYX6L",
+    "title": "Amazon Ember QLED – 50 Zoll 4K UHD Smart TV mit Fire TV, Dolby Vision …",
+    "category": "Amazon-Geräte",
+    "price": 409.99,
+    "checkedAt": "2026-11-29T09:18:24.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DD2HYX6L.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T09:20:55.520Z"
+  },
+  {
+    "id": "auto-b0h7h2lhng",
+    "asin": "B0H7H2LHNG",
+    "title": "100 watt anker Ladegerät statt 47.49€",
+    "category": "Zubehör & Laden",
+    "price": 42.49,
+    "oldPrice": 47.49,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-11-29T09:11:55.000Z",
+    "image": "https://static.mydealz.de/threads/raw/swSPZ/2885225_1/re/768x768/qt/55/2885225_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T09:20:50.246Z"
+  },
+  {
     "id": "auto-b083r2py41",
     "asin": "B083R2PY41",
     "title": "Erima Ballpumpe, Zwei-Wege-Luftpumpe mit Schlauch und Nadel",
@@ -1028,17 +1063,6 @@
     "image": "https://m.media-amazon.com/images/P/B008JCUXNK.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-28T09:39:52.538Z"
-  },
-  {
-    "id": "auto-b0bw2tlq8s",
-    "asin": "B0BW2TLQ8S",
-    "title": "Ugreen Docking Station Hub Ethernet, 4K HDMI, PD100W, 3*USB A 3.0 …",
-    "category": "Tech",
-    "price": 17.11,
-    "checkedAt": "2026-11-28T09:12:30.000Z",
-    "image": "https://static.mydealz.de/threads/raw/rf6vL/2884615_1/re/768x768/qt/55/2884615_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T09:25:04.244Z"
   },
   {
     "id": "auto-b0dg5qlwp6",
