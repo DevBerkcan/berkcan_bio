@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0czsbsxlc",
+    "asin": "B0CZSBSXLC",
+    "title": "Samsonite Attrix Spinner Check-in-Koffer, Braun (Dune) in L",
+    "category": "Mode & Reise",
+    "price": 185.81,
+    "checkedAt": "2026-11-29T08:40:49.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CZSBSXLC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T08:51:28.266Z"
+  },
+  {
+    "id": "auto-b0095s675u",
+    "asin": "B0095S675U",
+    "title": "Heidsieck & Co Monopole Blue Top Champagner ggf. weniger mit SparAbo",
+    "category": "Tech",
+    "price": 24.99,
+    "checkedAt": "2026-11-29T08:44:20.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0095S675U.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T08:51:23.198Z"
+  },
+  {
+    "id": "auto-b00023pdwa",
+    "asin": "B00023PDWA",
+    "title": "Schmidt Spiele 42188 - Die Sendung mit der Maus, Plüschtier, 25 cm, …",
+    "category": "Computer",
+    "price": 9.87,
+    "checkedAt": "2026-11-29T08:50:37.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00023PDWA.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T08:51:18.154Z"
+  },
+  {
     "id": "auto-b08f2rs1wz",
     "asin": "B08F2RS1WZ",
     "title": "Play-Doh Peppa Wutz Stylingset",
@@ -1017,16 +1050,5 @@
     "image": "https://static.mydealz.de/threads/raw/EFgqb/2884624_1/re/768x768/qt/55/2884624_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-28T09:24:40.743Z"
-  },
-  {
-    "id": "auto-b0g2gf731c",
-    "asin": "B0G2GF731C",
-    "title": "Nightmare on Elm Street - Collection (7 4K Ultra HD)",
-    "category": "Tech",
-    "price": 84.99,
-    "checkedAt": "2026-11-28T08:45:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G2GF731C.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T08:55:23.895Z"
   }
 ]
