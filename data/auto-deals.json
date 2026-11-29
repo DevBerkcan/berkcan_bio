@@ -1250,19 +1250,6 @@
     "telegramPostedAt": "2026-11-28T20:25:48.293Z"
   },
   {
-    "id": "auto-b0cfw1cwhw",
-    "asin": "B0CFW1CWHW",
-    "title": "LEGO Creator 3-in-1 - Retro Kamera (31147)",
-    "category": "Foto & Video",
-    "price": 11.99,
-    "oldPrice": 19.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-28T18:49:13.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CFW1CWHW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T20:25:43.032Z"
-  },
-  {
     "id": "auto-b00xkxng8m",
     "asin": "B00XKXNG8M",
     "title": "Wrangler - Jeans Herren - Regular Straight Fit - Authentics - Dunkel …",
@@ -1317,27 +1304,5 @@
     "image": "https://m.media-amazon.com/images/P/B08C7VJYB4.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-28T19:26:31.482Z"
-  },
-  {
-    "id": "auto-b0dhvwkl3d",
-    "asin": "B0DHVWKL3D",
-    "title": "adidas Men's Terrex Tracefinder 2 Climaproof Trailrunning-Schuh",
-    "category": "Tech",
-    "price": 44.9,
-    "checkedAt": "2026-11-28T18:44:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DHVWKL3D.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T18:57:12.928Z"
-  },
-  {
-    "id": "auto-b0cytgqr74",
-    "asin": "B0CYTGQR74",
-    "title": "Denon DHT-S218 Dolby Atmos Soundbar",
-    "category": "TV & Heimkino",
-    "price": 190,
-    "checkedAt": "2026-11-28T18:45:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CYTGQR74.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T18:57:07.473Z"
   }
 ]
