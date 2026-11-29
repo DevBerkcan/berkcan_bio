@@ -1296,51 +1296,5 @@
     "image": "https://m.media-amazon.com/images/P/B0HHNR76LS.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-28T22:38:32.859Z"
-  },
-  {
-    "id": "auto-b09lmq3zw8",
-    "asin": "B09LMQ3ZW8",
-    "title": "ASUS TUF Gaming B550M-Plus WiFi II - PC Mainboard",
-    "category": "Computer",
-    "price": 106.99,
-    "checkedAt": "2026-11-28T22:12:47.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09LMQ3ZW8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T22:23:47.713Z"
-  },
-  {
-    "id": "auto-b0fjls5vr1",
-    "asin": "B0FJLS5VR1",
-    "title": "ASUS ProArt PA401 Wood",
-    "category": "Tech",
-    "price": 83.99,
-    "checkedAt": "2026-11-28T22:18:15.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FJLS5VR1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T22:23:42.390Z"
-  },
-  {
-    "id": "auto-b07hkggh82",
-    "asin": "B07HKGGH82",
-    "title": "Amazon Essentials Herren Bootcut-Jeans mit gerader Passform - …",
-    "category": "Mode & Reise",
-    "price": 13.26,
-    "checkedAt": "2026-11-28T22:20:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07HKGGH82.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T22:23:37.012Z"
-  },
-  {
-    "id": "auto-b07ldngm1c",
-    "asin": "B07LDNGM1C",
-    "title": "Der Flug des Phoenix (Das Original) (Blu-ray) IMDb 7,5",
-    "category": "Bücher & Filme",
-    "price": 7.98,
-    "oldPrice": 10.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-28T22:17:36.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07LDNGM1C.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T22:23:31.506Z"
   }
 ]
