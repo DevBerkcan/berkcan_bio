@@ -1,5 +1,53 @@
 [
   {
+    "id": "auto-b0crvh5wzw",
+    "asin": "B0CRVH5WZW",
+    "title": "LAVITA Wand-WC Hänge Toilette mit WC-Sitz",
+    "category": "Tech",
+    "price": 270.64,
+    "checkedAt": "2026-11-29T18:27:35.000Z",
+    "image": "https://static.mydealz.de/threads/raw/1EmAW/2885548_1/re/768x768/qt/55/2885548_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T18:41:23.690Z"
+  },
+  {
+    "id": "auto-b0db5kjd43",
+    "asin": "B0DB5KJD43",
+    "title": "Prime: Wolfcraft Japansäge, Ryoba 330mm",
+    "category": "Tech",
+    "price": 31.68,
+    "checkedAt": "2026-11-29T18:28:08.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DB5KJD43.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T18:41:13.487Z"
+  },
+  {
+    "id": "auto-b07yfr5fjf",
+    "asin": "B07YFR5FJF",
+    "title": "PURE LIVING INTERIOR DESIGN künstlicher Weihnachtsbaum 180 cm (PE) – …",
+    "category": "Tech",
+    "price": 199.9,
+    "oldPrice": 299.9,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-11-29T18:27:32.000Z",
+    "image": "https://static.mydealz.de/threads/raw/X5nxO/2885547_1/re/768x768/qt/55/2885547_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T18:40:51.277Z"
+  },
+  {
+    "id": "queue-b0cpfv77w4",
+    "asin": "B0CPFV77W4",
+    "title": "Bose Ultra Open Earbuds – Open-Ear Bluetooth-Kopfhörer",
+    "subtitle": "Clip-on-Design mit Immersive Audio, Multipoint und IPX4 – viele Farben verfügbar.",
+    "category": "Audio",
+    "price": 149,
+    "oldPrice": 179,
+    "checkedAt": "2026-11-29T09:49:45.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CPFV77W4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T18:40:32.630Z"
+  },
+  {
     "id": "auto-b0c56z1vyq",
     "asin": "B0C56Z1VYQ",
     "title": "Arcade1up PAC-MAN Deluxe Arcade Machine",
@@ -1291,16 +1339,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CYTGQR74.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-28T18:57:07.473Z"
-  },
-  {
-    "id": "auto-b000xulu88",
-    "asin": "B000XULU88",
-    "title": "KNIPEX Crimpzange auf SB-Karte schwarz lackiert, 97 21 215 SB",
-    "category": "Werkzeug",
-    "price": 14.66,
-    "checkedAt": "2026-11-28T18:28:26.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000XULU88.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T18:42:27.441Z"
   }
 ]
