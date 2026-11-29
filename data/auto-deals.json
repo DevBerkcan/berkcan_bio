@@ -376,18 +376,6 @@
     "telegramPostedAt": "2026-11-28T20:10:26.985Z"
   },
   {
-    "id": "queue-b0gf7v8pb2",
-    "asin": "B0GF7V8PB2",
-    "title": "Segway-Ninebot F2 Pro D II E-Scooter",
-    "subtitle": "Bis zu 65 km Reichweite und Doppel-Federung vorne",
-    "category": "Tech",
-    "price": 419,
-    "checkedAt": "2026-11-28T01:23:43.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GF7V8PB2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T19:55:44.894Z"
-  },
-  {
     "id": "queue-b0gffk7rsg",
     "asin": "B0GFFK7RSG",
     "title": "WD Red Plus 4 TB NAS-Festplatte (WD49EFZZ)",
@@ -1202,27 +1190,5 @@
     "image": "https://m.media-amazon.com/images/P/B07CWBC7L8.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-28T06:12:17.344Z"
-  },
-  {
-    "id": "auto-b0djd68s85",
-    "asin": "B0DJD68S85",
-    "title": "VARTA Batterien AAA, 20 Stück (16+4), Longlife Power, Alkaline, 1,5 V",
-    "category": "Tech",
-    "price": 6.81,
-    "checkedAt": "2026-11-28T01:26:19.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DJD68S85.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T06:12:26.286Z"
-  },
-  {
-    "id": "auto-b0ckxsh3q1",
-    "asin": "B0CKXSH3Q1",
-    "title": "adidas Men's Terrex Anylander Mid Wanderschuh",
-    "category": "Sport & Outdoor",
-    "price": 45.3,
-    "checkedAt": "2026-11-28T01:33:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CKXSH3Q1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T06:12:21.759Z"
   }
 ]
