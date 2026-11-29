@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0csdv7rqf",
+    "asin": "B0CSDV7RQF",
+    "title": "Superfit Mädchen / Jungen Husky Warm Gefütterte Gore-tex Schneestiefel",
+    "category": "Mode & Reise",
+    "price": 45.45,
+    "checkedAt": "2026-11-29T20:53:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CSDV7RQF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T22:36:51.320Z"
+  },
+  {
+    "id": "auto-b0bf8nhh2p",
+    "asin": "B0BF8NHH2P",
+    "title": "Playstation DualSense Wireless Controller - Grau Camouflage - Prime - …",
+    "category": "Gaming",
+    "price": 60,
+    "checkedAt": "2026-11-29T22:27:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BF8NHH2P.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T22:36:46.103Z"
+  },
+  {
     "id": "auto-b0chynlt4y",
     "asin": "B0CHYNLT4Y",
     "title": "VANS Knu Skool Unisex Trainers, Black, White",
@@ -1285,16 +1307,5 @@
     "image": "https://static.mydealz.de/threads/raw/iaYr4/2885076_1/re/768x768/qt/55/2885076_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-28T22:53:08.803Z"
-  },
-  {
-    "id": "auto-b0hhnr76ls",
-    "asin": "B0HHNR76LS",
-    "title": "Rollei Pocket Cam Weiß, Schwarz usw. Vlog Kamera 48MP 1080P Tragbare …",
-    "category": "Foto & Video",
-    "price": 22,
-    "checkedAt": "2026-11-28T22:28:50.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HHNR76LS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T22:38:32.859Z"
   }
 ]
