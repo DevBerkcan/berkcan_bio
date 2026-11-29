@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0dmswjl8g",
+    "asin": "B0DMSWJL8G",
+    "title": "MSI MAG A1000GLS PCIE5 -1000W 80 Plus Gold Netzteil",
+    "category": "Zubehör & Laden",
+    "price": 99.9,
+    "checkedAt": "2026-11-29T09:52:53.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DMSWJL8G.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T10:05:15.735Z"
+  },
+  {
     "id": "auto-b0h7xkp1x6",
     "asin": "B0H7XKP1X6",
     "title": "WMF Profi Bratpfannen-Set 24+28 cm Induktion, Edelstahlpfanne …",
@@ -1063,27 +1074,5 @@
     "image": "https://static.mydealz.de/threads/raw/LYhsI/2884682_1/re/768x768/qt/55/2884682_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-28T10:53:24.184Z"
-  },
-  {
-    "id": "auto-b000063y8s",
-    "asin": "B000063Y8S",
-    "title": "Rösle Schnee-/Becherbesen 27cm aus Edelstahl",
-    "category": "Tech",
-    "price": 14.35,
-    "checkedAt": "2026-11-28T09:54:23.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000063Y8S.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T10:09:26.994Z"
-  },
-  {
-    "id": "auto-b07312jzbz",
-    "asin": "B07312JZBZ",
-    "title": "Yaheetech Schiebetürsystem 183cm Komplett-Set Laufschiene aus …",
-    "category": "Tech",
-    "price": 23.08,
-    "checkedAt": "2026-11-28T09:59:27.000Z",
-    "image": "https://static.mydealz.de/threads/raw/7ppo0/2884649_1/re/768x768/qt/55/2884649_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T10:09:21.390Z"
   }
 ]
