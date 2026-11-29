@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b0fpxrj74x",
+    "asin": "B0FPXRJ74X",
+    "title": "LEGO Star Wars SMART Play: Jedi-Training an Yodas Hütte 75422",
+    "category": "Spielzeug & LEGO",
+    "price": 34.99,
+    "checkedAt": "2026-11-29T10:49:47.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXRJ74X.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T11:49:29.694Z"
+  },
+  {
+    "id": "auto-b0cxq664bw",
+    "asin": "B0CXQ664BW",
+    "title": "MSI MAG Forge 321R Airflow Mesh-Midi-Tower Glasfenster",
+    "category": "Tech",
+    "price": 60.99,
+    "oldPrice": 70.97,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-11-29T11:41:48.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CXQ664BW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T11:49:22.266Z"
+  },
+  {
+    "id": "auto-b0f3xmtvlv",
+    "asin": "B0F3XMTVLV",
+    "title": "Corsair Frame 5000D RS ARGB – modulares Airflow-Midi-Tower in Weiß",
+    "category": "Tech",
+    "price": 99.9,
+    "oldPrice": 133.21,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-11-29T11:47:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F3XMTVLV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T11:49:11.584Z"
+  },
+  {
     "id": "auto-b0dq6hngj4",
     "asin": "B0DQ6HNGJ4",
     "title": "LLP Little Live Pets Mama Surprise Mini-Spielset Häschen",
@@ -1183,17 +1220,6 @@
     "temperature": 101,
     "source": "auto",
     "telegramPostedAt": "2026-11-28T12:21:21.701Z"
-  },
-  {
-    "id": "auto-b08cxxh8mr",
-    "asin": "B08CXXH8MR",
-    "title": "Lee Herren Jeans Straight Fit Extreme Motion Regular Passform",
-    "category": "Mode & Reise",
-    "price": 31.88,
-    "checkedAt": "2026-11-28T11:40:13.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08CXXH8MR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T11:51:57.728Z"
   },
   {
     "id": "auto-b0fnrvb9vb",
