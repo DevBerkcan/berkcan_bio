@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0h7xkp1x6",
+    "asin": "B0H7XKP1X6",
+    "title": "WMF Profi Bratpfannen-Set 24+28 cm Induktion, Edelstahlpfanne …",
+    "category": "Küche",
+    "price": 59.99,
+    "checkedAt": "2026-11-29T09:36:45.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H7XKP1X6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T09:50:32.975Z"
+  },
+  {
+    "id": "auto-b00s3npm6s",
+    "asin": "B00S3NPM6S",
+    "title": "Philips Haarschneider Series 9000, digitale Touch-Steuerung, …",
+    "category": "Beauty & Pflege",
+    "price": 34.99,
+    "checkedAt": "2026-11-29T09:47:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00S3NPM6S.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T09:50:28.024Z"
+  },
+  {
+    "id": "auto-b0fc6f7zfv",
+    "asin": "B0FC6F7ZFV",
+    "title": "Ori: The Collection",
+    "category": "Gaming",
+    "price": 29.99,
+    "checkedAt": "2026-11-29T09:48:42.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FC6F7ZFV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T09:50:22.817Z"
+  },
+  {
     "id": "auto-b07d2bhvbd",
     "asin": "B07D2BHVBD",
     "title": "UGREEN Festplattengehäuse 2,5 Zoll, 6Gbps, USB-C, SATA, werkzeugfrei",
@@ -1052,27 +1085,5 @@
     "image": "https://static.mydealz.de/threads/raw/7ppo0/2884649_1/re/768x768/qt/55/2884649_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-28T10:09:21.390Z"
-  },
-  {
-    "id": "auto-b08l6mjdx6",
-    "asin": "B08L6MJDX6",
-    "title": "Amazon MEDION P66538 Kassettenrecorder",
-    "category": "Tech",
-    "price": 144.49,
-    "checkedAt": "2026-11-28T09:45:03.000Z",
-    "image": "https://static.mydealz.de/threads/raw/NOTZ1/2884637_1/re/768x768/qt/55/2884637_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T09:54:37.853Z"
-  },
-  {
-    "id": "auto-b0fxlh93kf",
-    "asin": "B0FXLH93KF",
-    "title": "[Amazon Prime} Der rote Korsar - Blu-ray",
-    "category": "Bücher & Filme",
-    "price": 10.99,
-    "checkedAt": "2026-11-28T09:48:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FXLH93KF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T09:54:31.301Z"
   }
 ]
