@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b0cfzxsqkm",
+    "asin": "B0CFZXSQKM",
+    "title": "Levoit Luftbefeuchter Schlafzimmer, 23dB, Top-Fill Humidifier, Weiß",
+    "category": "Tech",
+    "price": 23.92,
+    "checkedAt": "2026-11-29T00:39:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CFZXSQKM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0cyjf4kg7",
     "asin": "B0CYJF4KG7",
     "title": "Logitech G Pro X SE Gaming-Headset mit Mikrofon",
@@ -1214,16 +1224,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CKXSH3Q1.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-28T06:12:21.759Z"
-  },
-  {
-    "id": "auto-b00gzn94xu",
-    "asin": "B00GZN94XU",
-    "title": "Ron Barceló Añejo Rum 0,7 l",
-    "category": "Tech",
-    "price": 13.99,
-    "checkedAt": "2026-11-28T00:39:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00GZN94XU.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T06:27:28.903Z"
   }
 ]
