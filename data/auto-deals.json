@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b08zfkb8zk",
+    "asin": "B08ZFKB8ZK",
+    "title": "Azzaro The Most Wanted Intense EdP 100ml - sogar 40,77 mit SparAbo",
+    "category": "Tech",
+    "price": 47.97,
+    "checkedAt": "2026-11-29T19:54:18.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08ZFKB8ZK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T20:09:39.314Z"
+  },
+  {
     "id": "auto-b0fldpb191",
     "asin": "B0FLDPB191",
     "title": "STANLEY 1913 IceFlow Bottle Twist Flip 0,47 L",
@@ -1333,27 +1344,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CS6F5CV6.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-28T20:25:48.293Z"
-  },
-  {
-    "id": "auto-b00xkxng8m",
-    "asin": "B00XKXNG8M",
-    "title": "Wrangler - Jeans Herren - Regular Straight Fit - Authentics - Dunkel …",
-    "category": "Mode & Reise",
-    "price": 25.34,
-    "checkedAt": "2026-11-28T19:55:49.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00XKXNG8M.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T20:11:00.568Z"
-  },
-  {
-    "id": "auto-b0fcsbpp1f",
-    "asin": "B0FCSBPP1F",
-    "title": "Reebok 5er Pack Boxyershorts, Farbe Schwarz in Größe S & XL |",
-    "category": "Tech",
-    "price": 11.62,
-    "checkedAt": "2026-11-28T20:07:42.000Z",
-    "image": "https://static.mydealz.de/threads/raw/dMD9J/2884991_1/re/768x768/qt/55/2884991_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T20:10:55.571Z"
   }
 ]
