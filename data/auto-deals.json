@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0crsl15wj",
+    "asin": "B0CRSL15WJ",
+    "title": "OtterBox Clear Case mit MagSafe für iPhone 14 Plus, Tiara",
+    "category": "Smartphone & Tablet",
+    "price": 8.8,
+    "checkedAt": "2026-11-29T20:43:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CRSL15WJ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T20:53:50.951Z"
+  },
+  {
     "id": "auto-b06wwhjzf6",
     "asin": "B06WWHJZF6",
     "title": "Tenda WLAN Verstärker Repeater N300 A9 300 Mbit/s – 2 externen …",
@@ -1272,55 +1283,5 @@
     "image": "https://m.media-amazon.com/images/P/B08X4LMQJ2.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-28T21:39:42.256Z"
-  },
-  {
-    "id": "auto-b0d1xmrc56",
-    "asin": "B0D1XMRC56",
-    "title": "Anker SOLIX 2 Plus Balkonkraftwerk mit Speicher, 1,6kWh Solarspeicher",
-    "category": "Tech",
-    "price": 379.04,
-    "checkedAt": "2026-11-28T20:40:39.000Z",
-    "image": "https://static.mydealz.de/threads/raw/c5Z4g/2885012_1/re/768x768/qt/55/2885012_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T20:55:56.859Z"
-  },
-  {
-    "id": "auto-b0b46ptwn4",
-    "asin": "B0B46PTWN4",
-    "title": "PeakTech P 1404 Digital-Speicheroszilloskop",
-    "category": "Tech",
-    "price": 181.18,
-    "oldPrice": 222.89,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-28T20:40:16.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0B46PTWN4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T20:55:50.118Z"
-  },
-  {
-    "id": "auto-b015ekux52",
-    "asin": "B015EKUX52",
-    "title": "Softis 4-lagiges Toilettenpapier, 45 Rollen-Packung, 100 Blatt pro …",
-    "subtitle": "🔥 286° bei mydealz",
-    "category": "Tech",
-    "price": 18.04,
-    "checkedAt": "2026-11-28T20:40:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B015EKUX52.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 286,
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T20:55:44.795Z"
-  },
-  {
-    "id": "auto-b0gwm3l4bg",
-    "asin": "B0GWM3L4BG",
-    "title": "SwitchBot KI Art Frame 7,3\" mit Farb-E-Ink-Display",
-    "subtitle": "🔥 939° bei mydealz",
-    "category": "Tech",
-    "price": 109.99,
-    "checkedAt": "2026-11-28T20:48:44.000Z",
-    "image": "https://static.mydealz.de/threads/raw/Z4jp7/2846558_1/re/768x768/qt/55/2846558_1.jpg",
-    "temperature": 939,
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T20:55:39.247Z"
   }
 ]
