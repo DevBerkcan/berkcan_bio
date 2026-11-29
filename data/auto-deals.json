@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b0g35clxpr",
+    "asin": "B0G35CLXPR",
+    "title": "Levi‘s Herren Jeans 559 Relaxed Strt bequem gerades Bein 99% Baumwolle …",
+    "category": "Mode & Reise",
+    "price": 44.94,
+    "checkedAt": "2026-11-29T19:33:59.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G35CLXPR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T19:40:21.411Z"
+  },
+  {
+    "id": "auto-b004eamaka",
+    "asin": "B004EAMAKA",
+    "title": "Lillet Blanc 0,75 l im Spar-Abo",
+    "subtitle": "🔥 112° bei mydealz",
+    "category": "Tech",
+    "price": 10.47,
+    "checkedAt": "2026-11-29T19:34:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B004EAMAKA.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 112,
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T19:40:16.110Z"
+  },
+  {
+    "id": "auto-b01mr5nny1",
+    "asin": "B01MR5NNY1",
+    "title": "LEGO Icons - SpongeBob Bikini Bottom (11386) / 127,45 Euro bei Müller …",
+    "category": "Spielzeug & LEGO",
+    "price": 143.2,
+    "oldPrice": 209.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-11-29T16:50:12.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01MR5NNY1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T19:40:10.324Z"
+  },
+  {
     "id": "auto-b0ds63xsnj",
     "asin": "B0DS63XSNJ",
     "title": "24x 330ml ORGANICS by Red Bull Fizzy Peach Bio-Erfrischungsgetränk …",
@@ -1317,16 +1354,5 @@
     "image": "https://static.mydealz.de/threads/raw/oHhjj/2884981_1/re/768x768/qt/55/2884981_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-28T20:10:36.840Z"
-  },
-  {
-    "id": "auto-b07p7b2xht",
-    "asin": "B07P7B2XHT",
-    "title": "Stanley 1913 Classic Legendary Thermoskanne 1,9 l",
-    "category": "Tech",
-    "price": 37.5,
-    "checkedAt": "2026-11-28T19:33:42.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07P7B2XHT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T19:41:13.533Z"
   }
 ]
