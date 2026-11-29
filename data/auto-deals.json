@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b06wwhjzf6",
+    "asin": "B06WWHJZF6",
+    "title": "Tenda WLAN Verstärker Repeater N300 A9 300 Mbit/s – 2 externen …",
+    "category": "Tech",
+    "price": 10.99,
+    "checkedAt": "2026-11-29T20:11:39.000Z",
+    "image": "https://m.media-amazon.com/images/P/B06WWHJZF6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T20:24:31.695Z"
+  },
+  {
+    "id": "auto-b01mqxzbj4",
+    "asin": "B01MQXZBJ4",
+    "title": "WAGNER Heißluftpistole FURNO 750",
+    "category": "Küche",
+    "price": 48.44,
+    "checkedAt": "2026-11-29T20:12:55.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01MQXZBJ4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T20:24:24.889Z"
+  },
+  {
+    "id": "auto-b0bx9h2jlb",
+    "asin": "B0BX9H2JLB",
+    "title": "PlayStationVR2 Virtual-Reality-Brille",
+    "category": "Gaming",
+    "price": 329,
+    "checkedAt": "2026-11-29T20:21:24.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BX9H2JLB.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T20:24:18.488Z"
+  },
+  {
     "id": "auto-b08zfkb8zk",
     "asin": "B08ZFKB8ZK",
     "title": "Azzaro The Most Wanted Intense EdP 100ml - sogar 40,77 mit SparAbo",
@@ -1300,49 +1333,5 @@
     "image": "https://static.mydealz.de/threads/raw/2RKTl/2885005_1/re/768x768/qt/55/2885005_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-28T20:40:56.740Z"
-  },
-  {
-    "id": "auto-b0d9bymnct",
-    "asin": "B0D9BYMNCT",
-    "title": "Smartshake Rockband Reforce Edelstahl Protein Shaker Flasche 900 ml - …",
-    "category": "Lebensmittel & Drinks",
-    "price": 11.94,
-    "checkedAt": "2026-11-28T20:10:43.000Z",
-    "image": "https://static.mydealz.de/threads/raw/HTpxp/2884993_1/re/768x768/qt/55/2884993_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T20:26:21.575Z"
-  },
-  {
-    "id": "auto-b09bft7nzj",
-    "asin": "B09BFT7NZJ",
-    "title": "TP-Link Tapo P110 – Smarte WLAN-Steckdose mit Strommessung",
-    "category": "Smart Home",
-    "price": 7.93,
-    "checkedAt": "2026-11-28T20:12:02.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09BFT7NZJ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T20:26:15.421Z"
-  },
-  {
-    "id": "auto-b0c8j9pb5j",
-    "asin": "B0C8J9PB5J",
-    "title": "BOSS Herren Zestart Jersey Jacket",
-    "category": "Mode & Reise",
-    "price": 65.99,
-    "checkedAt": "2026-11-28T20:19:24.000Z",
-    "image": "https://static.mydealz.de/threads/raw/CsPl2/2884994_1/re/768x768/qt/55/2884994_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T20:25:54.278Z"
-  },
-  {
-    "id": "auto-b0cs6f5cv6",
-    "asin": "B0CS6F5CV6",
-    "title": "Amazon - Midea Standgefrierschrank/-Kühlschrank 272 L,Energieklasse E, …",
-    "category": "Tech",
-    "price": 446.49,
-    "checkedAt": "2026-11-28T20:19:25.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CS6F5CV6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T20:25:48.293Z"
   }
 ]
