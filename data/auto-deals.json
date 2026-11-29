@@ -469,30 +469,6 @@
     "telegramPostedAt": "2026-11-28T20:10:36.840Z"
   },
   {
-    "id": "queue-b0cjfyjbt6",
-    "asin": "B0CJFYJBT6",
-    "title": "Brother MFC-3740CDWE Farblaser-Multifunktionsdrucker",
-    "subtitle": "4-in-1-Farblaser: Drucken, Scannen, Kopieren und Faxen",
-    "category": "Computer",
-    "price": 329,
-    "checkedAt": "2026-11-28T07:09:19.000Z",
-    "image": "https://static.mydealz.de/threads/raw/8385a/2884535_1/re/768x768/qt/55/2884535_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T20:10:26.985Z"
-  },
-  {
-    "id": "queue-b0gffk7rsg",
-    "asin": "B0GFFK7RSG",
-    "title": "WD Red Plus 4 TB NAS-Festplatte (WD49EFZZ)",
-    "subtitle": "3,5-Zoll-NAS-Platte mit 5400 U/Min und SATA 6 Gb/s, Modell 2026",
-    "category": "Computer",
-    "price": 150.99,
-    "checkedAt": "2026-11-28T07:22:55.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GFFK7RSG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T19:55:40.105Z"
-  },
-  {
     "id": "auto-b07p7b2xht",
     "asin": "B07P7B2XHT",
     "title": "Stanley 1913 Classic Legendary Thermoskanne 1,9 l",
@@ -1116,51 +1092,5 @@
     "image": "https://m.media-amazon.com/images/P/B0B25PXM6S.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-28T07:41:38.685Z"
-  },
-  {
-    "id": "auto-b0fdfmscf3",
-    "asin": "B0FDFMSCF3",
-    "title": "Tommy Jeans Herren 3er Pack T-Shirts XXL",
-    "category": "Mode & Reise",
-    "price": 14.86,
-    "checkedAt": "2026-11-28T07:10:58.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FDFMSCF3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T07:26:56.781Z"
-  },
-  {
-    "id": "auto-b0cv8n3xbn",
-    "asin": "B0CV8N3XBN",
-    "title": "Shelly Pro Dimmer 1PM – 1-Kanal-Dimmer für Hutschienenmontage mit …",
-    "category": "Tech",
-    "price": 37.81,
-    "checkedAt": "2026-11-28T07:21:59.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CV8N3XBN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T07:26:51.546Z"
-  },
-  {
-    "id": "auto-b0ckxp5xtm",
-    "asin": "B0CKXP5XTM",
-    "title": "Adidas Terrex Anylander Mid Rain.Rdy Gr 39 bis 48",
-    "subtitle": "🔥 539° bei mydealz",
-    "category": "Tech",
-    "price": 42.66,
-    "checkedAt": "2026-11-28T07:12:19.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CKXP5XTM.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 539,
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T07:26:41.486Z"
-  },
-  {
-    "id": "auto-b0ckxrmwqf",
-    "asin": "B0CKXRMWQF",
-    "title": "adidas Wanderschuhe Terrex Anylander Rain.Rdy Gr 40 bis 47 1/3",
-    "category": "Sport & Outdoor",
-    "price": 41.25,
-    "checkedAt": "2026-11-28T07:11:43.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CKXRMWQF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T07:12:00.205Z"
   }
 ]
