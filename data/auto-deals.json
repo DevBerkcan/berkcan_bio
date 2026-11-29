@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0ds63xsnj",
+    "asin": "B0DS63XSNJ",
+    "title": "24x 330ml ORGANICS by Red Bull Fizzy Peach Bio-Erfrischungsgetränk …",
+    "category": "Tech",
+    "price": 22.88,
+    "checkedAt": "2026-11-29T19:11:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DS63XSNJ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T19:25:24.660Z"
+  },
+  {
+    "id": "auto-b0fpxfhx1b",
+    "asin": "B0FPXFHX1B",
+    "title": "LEGO Batman – Batman v Superman Batmobile (76331)",
+    "category": "Spielzeug & LEGO",
+    "price": 18.99,
+    "oldPrice": 29.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-11-29T18:22:54.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXFHX1B.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T19:25:19.208Z"
+  },
+  {
     "id": "auto-b0gddyf7x7",
     "asin": "B0GDDYF7X7",
     "title": "Baseus FC11 Powerbank CCC 45W 20000mAh CCC Flugtauglich 2x USB-C Kabel …",
@@ -1304,16 +1328,5 @@
     "image": "https://m.media-amazon.com/images/P/B07P7B2XHT.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-28T19:41:13.533Z"
-  },
-  {
-    "id": "auto-b08c7vjyb4",
-    "asin": "B08C7VJYB4",
-    "title": "Einhell Akku-Universalbläser GC-CL 18/1 Li E-Solo Power X-Change",
-    "category": "Werkzeug",
-    "price": 30.5,
-    "checkedAt": "2026-11-28T19:16:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08C7VJYB4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T19:26:31.482Z"
   }
 ]
