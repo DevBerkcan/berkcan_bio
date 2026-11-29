@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0b1qsppv6",
+    "asin": "B0B1QSPPV6",
+    "title": "Clarks Desert Boot Evo Herren – dunkelbraunes Wildleder",
+    "category": "Tech",
+    "price": 70.56,
+    "checkedAt": "2026-11-29T08:09:47.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0B1QSPPV6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-29T08:21:56.559Z"
+  },
+  {
     "id": "auto-b007xs5aei",
     "asin": "B007XS5AEI",
     "title": "Sharp R-642 INW Mikrowelle mit Grill",
@@ -995,17 +1006,6 @@
     "telegramPostedAt": "2026-11-28T08:55:23.895Z"
   },
   {
-    "id": "auto-b0c783j9wc",
-    "asin": "B0C783J9WC",
-    "title": "DJI Osmo Action 4 Adventure-Combo, 4K/120fps Action-Kamera",
-    "category": "Foto & Video",
-    "price": 218.99,
-    "checkedAt": "2026-11-28T08:20:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C783J9WC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T08:40:43.823Z"
-  },
-  {
     "id": "auto-b00bwls8eg",
     "asin": "B00BWLS8EG",
     "title": "WMF Nuova Longdrinklöffel 6-teilig, die Nr. 1 in Cocktailrührlöffel",
@@ -1017,18 +1017,5 @@
     "temperature": 103,
     "source": "auto",
     "telegramPostedAt": "2026-11-28T08:40:38.095Z"
-  },
-  {
-    "id": "auto-b0dqttn97k",
-    "asin": "B0DQTTN97K",
-    "title": "Microsoft Surface Pro, 13\"",
-    "subtitle": "🔥 109° bei mydealz",
-    "category": "Tech",
-    "price": 1100,
-    "checkedAt": "2026-11-28T08:16:55.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DQTTN97K.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 109,
-    "source": "auto",
-    "telegramPostedAt": "2026-11-28T08:25:58.591Z"
   }
 ]
