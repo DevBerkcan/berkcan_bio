@@ -1,5 +1,62 @@
 [
   {
+    "id": "auto-b07nj8jc4f",
+    "asin": "B07NJ8JC4F",
+    "title": "JACK & JONES Herren Jeanshose ref: 12159030 verschiedene Grösse …",
+    "category": "Mode & Reise",
+    "price": 12.99,
+    "checkedAt": "2026-11-30T10:55:28.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07NJ8JC4F.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T11:06:01.395Z"
+  },
+  {
+    "id": "auto-b0bvfsf57h",
+    "asin": "B0BVFSF57H",
+    "title": "Flexible KFZ-Smartphone-Halterung für die Lüftungsmontage von Ugreen",
+    "category": "Smartphone & Tablet",
+    "price": 11.98,
+    "checkedAt": "2026-11-30T10:55:57.000Z",
+    "image": "https://static.mydealz.de/threads/raw/yQ9JE/2886004_1/re/768x768/qt/55/2886004_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T11:05:56.122Z"
+  },
+  {
+    "id": "auto-b0gj6dtjvy",
+    "asin": "B0GJ6DTJVY",
+    "title": "GIGABYTE B860M E GEN5 Mainboard für Intel Core Ultra CPUs",
+    "category": "Computer",
+    "price": 80.46,
+    "checkedAt": "2026-11-30T10:58:12.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GJ6DTJVY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T11:05:49.518Z"
+  },
+  {
+    "id": "auto-b09cd4wsr6",
+    "asin": "B09CD4WSR6",
+    "title": "ASUS ROG Strix X870E-H Gaming WIFI7 Mainboard Sockel AM5",
+    "category": "Computer",
+    "price": 264.99,
+    "checkedAt": "2026-11-30T11:00:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09CD4WSR6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T11:05:44.378Z"
+  },
+  {
+    "id": "auto-b0fh257nrl",
+    "asin": "B0FH257NRL",
+    "title": "Prime | Philips Hue Devote Slim Deckenleuchte, S, 291 mm Rund, Weiß",
+    "subtitle": "🔥 1410° bei mydealz",
+    "category": "Smart Home",
+    "price": 59.99,
+    "checkedAt": "2026-11-30T10:54:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FH257NRL.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 1410,
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T11:05:38.751Z"
+  },
+  {
     "id": "auto-b0g6ljjhl2",
     "asin": "B0G6LJJHL2",
     "title": "MSI Gaming Monitor MPG 274URDFWDE E16M 27 Zoll 4K-UHD",
@@ -1507,29 +1564,5 @@
     "image": "https://m.media-amazon.com/images/P/B07YQ7HXBD.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-29T11:19:18.959Z"
-  },
-  {
-    "id": "auto-b009wob7xo",
-    "asin": "B009WOB7XO",
-    "title": "Lee Luke Worn in Cody L719NLLT (verschiedene Größen)",
-    "category": "Tech",
-    "price": 19.8,
-    "checkedAt": "2026-11-29T10:56:55.000Z",
-    "image": "https://m.media-amazon.com/images/P/B009WOB7XO.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T11:04:19.709Z"
-  },
-  {
-    "id": "auto-b0f83rqt6b",
-    "asin": "B0F83RQT6B",
-    "title": "Sid Meier's Civilization VII - Nintendo Switch 2",
-    "category": "Gaming",
-    "price": 19.99,
-    "oldPrice": 23.45,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-29T10:55:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F83RQT6B.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T11:04:10.869Z"
   }
 ]
