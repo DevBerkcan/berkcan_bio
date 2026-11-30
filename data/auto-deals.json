@@ -1,5 +1,84 @@
 [
   {
+    "id": "auto-b00clmpvvi",
+    "asin": "B00CLMPVVI",
+    "title": "tesa tesapack Strong Paketklebeband per Spar-Abo",
+    "category": "Tech",
+    "price": 6.92,
+    "checkedAt": "2026-11-30T07:54:05.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00CLMPVVI.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T08:07:32.554Z"
+  },
+  {
+    "id": "auto-b07b35pcf6",
+    "asin": "B07B35PCF6",
+    "title": "Super Mario Lampe Pilz / Mushroom Icon Light - Figurenlicht Nachtlicht",
+    "category": "Tech",
+    "price": 8.79,
+    "checkedAt": "2026-11-30T07:57:32.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07B35PCF6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T08:07:26.933Z"
+  },
+  {
+    "id": "auto-b0hb5sx3q6",
+    "asin": "B0HB5SX3Q6",
+    "title": "TechniSat AUDIOMASTER RLS 1 Aktivlautsprecher",
+    "category": "Audio",
+    "price": 75.72,
+    "checkedAt": "2026-11-30T07:59:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HB5SX3Q6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T08:07:21.688Z"
+  },
+  {
+    "id": "auto-b004ewgodw",
+    "asin": "B004EWGODW",
+    "title": "Schneider Rhodos Ampelschirm",
+    "category": "Tech",
+    "price": 210.49,
+    "checkedAt": "2026-11-30T07:59:19.000Z",
+    "image": "https://m.media-amazon.com/images/P/B004EWGODW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T08:07:16.439Z"
+  },
+  {
+    "id": "auto-b0dnt8qdtk",
+    "asin": "B0DNT8QDTK",
+    "title": "Hauptstadtkoffer Spree Handgepäck-Trolley",
+    "category": "Mode & Reise",
+    "price": 57.57,
+    "checkedAt": "2026-11-30T08:02:46.000Z",
+    "image": "https://static.mydealz.de/threads/raw/GqJn2/2885854_1/re/768x768/qt/55/2885854_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T08:07:11.204Z"
+  },
+  {
+    "id": "auto-b0gl3fxq5b",
+    "asin": "B0GL3FXQ5B",
+    "title": "JBL Flip Essential 3 SE, Tragbarer Bluetooth‑Lautsprecher, Schwarz",
+    "category": "Audio",
+    "price": 74.99,
+    "checkedAt": "2026-11-30T08:03:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GL3FXQ5B.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T08:07:04.755Z"
+  },
+  {
+    "id": "auto-b0glhvp6g4",
+    "asin": "B0GLHVP6G4",
+    "title": "PS5 Controller 39,99€ inkl. USB Kabel",
+    "subtitle": "🔥 462° bei mydealz",
+    "category": "Gaming",
+    "price": 39.99,
+    "checkedAt": "2026-11-30T07:54:52.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GLHVP6G4.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 462,
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T08:06:59.329Z"
+  },
+  {
     "id": "auto-b07pqhb3wc",
     "asin": "B07PQHB3WC",
     "title": "Hauptstadtkoffer Mitte Hartschalenkoffer",
