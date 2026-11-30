@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b01d1j5q0u",
+    "asin": "B01D1J5Q0U",
+    "title": "AMAZON: Maya Mate",
+    "category": "Tech",
+    "price": 16.86,
+    "checkedAt": "2026-11-30T12:23:32.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01D1J5Q0U.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T12:35:14.620Z"
+  },
+  {
+    "id": "auto-b0h4q8ycnn",
+    "asin": "B0H4Q8YCNN",
+    "title": "UGREEN Zapix 65W kompaktes GaN II USB-C Ladegerät inkl. 100W 1m USB-C …",
+    "category": "Zubehör & Laden",
+    "price": 19.99,
+    "checkedAt": "2026-11-30T12:27:18.000Z",
+    "image": "https://static.mydealz.de/threads/raw/iMrpM/2886097_1/re/768x768/qt/55/2886097_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T12:35:09.088Z"
+  },
+  {
+    "id": "auto-b0gl7q8flx",
+    "asin": "B0GL7Q8FLX",
+    "title": "UGREEN 95521 HDMI 2.1 Switch 3-in-1-out mit Fernbedienung",
+    "subtitle": "🔥 302° bei mydealz",
+    "category": "Tech",
+    "price": 32.99,
+    "checkedAt": "2026-11-30T12:24:53.000Z",
+    "image": "https://static.mydealz.de/threads/raw/5iIwz/2867202_1/re/768x768/qt/55/2867202_1.jpg",
+    "temperature": 302,
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T12:35:02.697Z"
+  },
+  {
     "id": "auto-b08hh7nxqx",
     "asin": "B08HH7NXQX",
     "title": "Funko POP! Disney Zootopia 2 - Winddancer Sammelfigur",
@@ -1561,29 +1596,5 @@
     "image": "https://m.media-amazon.com/images/P/B085GZS7JG.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-29T12:48:43.178Z"
-  },
-  {
-    "id": "auto-b0gy5v7tz3",
-    "asin": "B0GY5V7TZ3",
-    "title": "OBI ENERGY TRACKER - Smarter Stromzähler Ausleser",
-    "category": "Tech",
-    "price": 14.99,
-    "checkedAt": "2026-11-29T12:20:39.000Z",
-    "image": "https://static.mydealz.de/threads/raw/JKcqk/2885362_1/re/768x768/qt/55/2885362_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T12:34:00.208Z"
-  },
-  {
-    "id": "auto-b09w61nm38",
-    "asin": "B09W61NM38",
-    "title": "KRUSTENZAUBER 26 cm Gusseisen Topf Brot Backen für gelungenes Brot zu …",
-    "subtitle": "🔥 195° bei mydealz",
-    "category": "Tech",
-    "price": 47.99,
-    "checkedAt": "2026-11-29T12:25:05.000Z",
-    "image": "https://static.mydealz.de/threads/raw/K4IqS/2849479_1/re/768x768/qt/55/2849479_1.jpg",
-    "temperature": 195,
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T12:33:54.311Z"
   }
 ]
