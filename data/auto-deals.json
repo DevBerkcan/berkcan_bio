@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b074n6823v",
+    "asin": "B074N6823V",
+    "title": "Logitech Z207 Bluetooth-PC-Lautsprecher, Stereo, 10 W, 3,5 mm Eingang, …",
+    "category": "Audio",
+    "price": 34.99,
+    "checkedAt": "2026-11-30T15:05:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B074N6823V.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T15:19:23.619Z"
+  },
+  {
+    "id": "auto-b0gs2wxtrc",
+    "asin": "B0GS2WXTRC",
+    "title": "JBL Live Buds 4 Silber: ANC In-Ear Bluetooth-Kopfhörer mit …",
+    "category": "Audio",
+    "price": 98,
+    "checkedAt": "2026-11-30T15:07:10.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GS2WXTRC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T15:19:18.081Z"
+  },
+  {
+    "id": "auto-b00004wrqi",
+    "asin": "B00004WRQI",
+    "title": "Prime: The Prodigy Music for the Jilted Generation Vinyl 2 LP",
+    "category": "Tech",
+    "price": 22.39,
+    "checkedAt": "2026-11-30T15:11:43.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00004WRQI.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T15:19:11.429Z"
+  },
+  {
     "id": "auto-b0fg83nnqd",
     "asin": "B0FG83NNQD",
     "title": "JAYO Silk PLA 3D Druck Filament 4,4 kg (4 × 1,1 kg) Silber",
@@ -1243,18 +1276,6 @@
     "telegramPostedAt": "2026-11-30T07:23:00.922Z"
   },
   {
-    "id": "queue-b0gjt2nh67",
-    "asin": "B0GJT2NH67",
-    "title": "Cricut Joy 2 Plotter Ultimate-Bundle inkl. EasyPress",
-    "subtitle": "Schneideplotter im Bundle mit EasyPress-Presse für eigene Projekte.",
-    "category": "Tech",
-    "price": 179.99,
-    "checkedAt": "2026-11-29T15:13:02.000Z",
-    "image": "https://static.mydealz.de/threads/raw/urfU8/2885458_1/re/768x768/qt/55/2885458_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T07:22:43.233Z"
-  },
-  {
     "id": "queue-b0hcpcmwxh",
     "asin": "B0HCPCMWXH",
     "title": "Just Dance Decades of Hits (Nintendo Switch 2)",
@@ -1848,40 +1869,5 @@
     "image": "https://static.mydealz.de/threads/raw/6qAAv/2885468_1/re/768x768/qt/55/2885468_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-29T15:45:22.038Z"
-  },
-  {
-    "id": "auto-b07gb8jpl7",
-    "asin": "B07GB8JPL7",
-    "title": "Breville PrimaLatte II Kaffee- & Espressomaschine",
-    "category": "Küche",
-    "price": 109.93,
-    "checkedAt": "2026-11-29T15:09:12.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07GB8JPL7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T15:16:04.111Z"
-  },
-  {
-    "id": "auto-b0dpjb86b9",
-    "asin": "B0DPJB86B9",
-    "title": "Philips HomeRun 5000 Saug- & Wischroboter mit Absaugstation",
-    "category": "Haushalt",
-    "price": 275.99,
-    "checkedAt": "2026-11-29T15:11:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DPJB86B9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T15:15:58.852Z"
-  },
-  {
-    "id": "auto-b0dq6x5bqr",
-    "asin": "B0DQ6X5BQR",
-    "title": "Creative Aurvana Ace Mimi True Wireless In-Ears",
-    "category": "Audio",
-    "price": 51.99,
-    "oldPrice": 100.45,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-29T15:08:41.000Z",
-    "image": "https://static.mydealz.de/threads/raw/T05DZ/2885452_1/re/768x768/qt/55/2885452_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T15:15:46.324Z"
   }
 ]
