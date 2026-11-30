@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0f34q2r59",
+    "asin": "B0F34Q2R59",
+    "title": "Victorinox Swiss Classic Frühstücksmesser / Brötchenmesser Set …",
+    "category": "Küche",
+    "price": 19.28,
+    "checkedAt": "2026-11-30T23:48:21.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F34Q2R59.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T23:56:15.803Z"
+  },
+  {
     "id": "auto-b0dcfyvr1z",
     "asin": "B0DCFYVR1Z",
     "title": "PHILIPS OneBlade 360 Face & Body - elektrischer Rasierer, Trimmer & …",
@@ -2199,18 +2210,6 @@
     "price": 16.76,
     "checkedAt": "2026-11-30T00:09:31.000Z",
     "image": "https://m.media-amazon.com/images/P/B06XFXVDC4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b0d9mc8jyd",
-    "asin": "B0D9MC8JYD",
-    "title": "Turtle Beach Kone II ergonomische RGB-PC-Gaming-Maus mit Kabel",
-    "subtitle": "🔥 101° bei mydealz",
-    "category": "Computer",
-    "price": 33,
-    "checkedAt": "2026-11-29T23:48:58.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D9MC8JYD.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 101,
     "source": "auto"
   }
 ]
