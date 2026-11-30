@@ -1,5 +1,51 @@
 [
   {
+    "id": "auto-b0g6ljjhl2",
+    "asin": "B0G6LJJHL2",
+    "title": "MSI Gaming Monitor MPG 274URDFWDE E16M 27 Zoll 4K-UHD",
+    "category": "Computer",
+    "price": 399,
+    "checkedAt": "2026-11-30T10:44:47.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G6LJJHL2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T10:51:04.140Z"
+  },
+  {
+    "id": "auto-b0hcz4htym",
+    "asin": "B0HCZ4HTYM",
+    "title": "HyperX Pulsefire Haste 3 Pro Wireless Gaming-Maus, 42.000 DPI, 8K …",
+    "category": "Computer",
+    "price": 117.58,
+    "checkedAt": "2026-11-30T10:45:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HCZ4HTYM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T10:50:58.651Z"
+  },
+  {
+    "id": "auto-b0djscgr1z",
+    "asin": "B0DJSCGR1Z",
+    "title": "Best of Wim Wenders Collection mit 10 Filmen (Blu-ray)",
+    "category": "Bücher & Filme",
+    "price": 61.95,
+    "checkedAt": "2026-11-30T10:47:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DJSCGR1Z.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T10:50:53.354Z"
+  },
+  {
+    "id": "auto-b08sbxvryf",
+    "asin": "B08SBXVRYF",
+    "title": "Piatnik Pencil Nose – Partyspiel für 4–8 Spieler ab 8 Jahren",
+    "category": "Spielzeug & LEGO",
+    "price": 11.99,
+    "oldPrice": 17.22,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-11-30T10:50:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08SBXVRYF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T10:50:48.101Z"
+  },
+  {
     "id": "auto-b0gk2dgphp",
     "asin": "B0GK2DGPHP",
     "title": "Kneecap - Fenian Vinyl LP",
@@ -1402,17 +1448,6 @@
     "telegramPostedAt": "2026-11-29T12:04:12.694Z"
   },
   {
-    "id": "auto-b0fpxrj74x",
-    "asin": "B0FPXRJ74X",
-    "title": "LEGO Star Wars SMART Play: Jedi-Training an Yodas Hütte 75422",
-    "category": "Spielzeug & LEGO",
-    "price": 34.99,
-    "checkedAt": "2026-11-29T10:49:47.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPXRJ74X.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T11:49:29.694Z"
-  },
-  {
     "id": "auto-b0cxq664bw",
     "asin": "B0CXQ664BW",
     "title": "MSI MAG Forge 321R Airflow Mesh-Midi-Tower Glasfenster",
@@ -1437,17 +1472,6 @@
     "image": "https://m.media-amazon.com/images/P/B0F3XMTVLV.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-29T11:49:11.584Z"
-  },
-  {
-    "id": "auto-b0dq6hngj4",
-    "asin": "B0DQ6HNGJ4",
-    "title": "LLP Little Live Pets Mama Surprise Mini-Spielset Häschen",
-    "category": "Spielzeug & LEGO",
-    "price": 12.79,
-    "checkedAt": "2026-11-29T10:42:59.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DQ6HNGJ4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T11:34:20.426Z"
   },
   {
     "id": "auto-b08bcs2xch",
@@ -1485,17 +1509,6 @@
     "telegramPostedAt": "2026-11-29T11:19:18.959Z"
   },
   {
-    "id": "auto-b0dpn61qnz",
-    "asin": "B0DPN61QNZ",
-    "title": "Sony Alpha 6400 Systemkamera inkl. 16–50 mm Objektiv",
-    "category": "Foto & Video",
-    "price": 629,
-    "checkedAt": "2026-11-29T10:49:23.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DPN61QNZ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T11:04:24.874Z"
-  },
-  {
     "id": "auto-b009wob7xo",
     "asin": "B009WOB7XO",
     "title": "Lee Luke Worn in Cody L719NLLT (verschiedene Größen)",
@@ -1518,16 +1531,5 @@
     "image": "https://m.media-amazon.com/images/P/B0F83RQT6B.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-29T11:04:10.869Z"
-  },
-  {
-    "id": "auto-b0dhcks3vk",
-    "asin": "B0DHCKS3VK",
-    "title": "SIKA - Bodenbeschichtung - Sikafloor-2140 W - Betongrau - 5L",
-    "category": "Tech",
-    "price": 69.99,
-    "checkedAt": "2026-11-29T10:45:55.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DHCKS3VK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T10:49:29.221Z"
   }
 ]
