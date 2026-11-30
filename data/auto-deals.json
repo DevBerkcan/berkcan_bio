@@ -1,5 +1,77 @@
 [
   {
+    "id": "auto-b0ddjyx1x6",
+    "asin": "B0DDJYX1X6",
+    "title": "Netgear GS305P PoE Switch, 5 Port Gigabit, unmanaged, 4x PoE",
+    "category": "Tech",
+    "price": 43.19,
+    "checkedAt": "2026-11-30T16:34:19.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DDJYX1X6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T16:49:18.107Z"
+  },
+  {
+    "id": "auto-b08b6b6kh6",
+    "asin": "B08B6B6KH6",
+    "title": "Einhell Professional Akku-Winkelschleifer AXXIO 18/115 Q Li-Solo",
+    "category": "Werkzeug",
+    "price": 62.99,
+    "checkedAt": "2026-11-30T16:34:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08B6B6KH6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T16:49:12.290Z"
+  },
+  {
+    "id": "auto-b0bwrtq6sf",
+    "asin": "B0BWRTQ6SF",
+    "title": "MSI Strike Pro Wireless Gaming-Tastatur, QWERTZ DE, leise mechanisch, …",
+    "category": "Computer",
+    "price": 99.99,
+    "checkedAt": "2026-11-30T16:44:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BWRTQ6SF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T16:49:06.765Z"
+  },
+  {
+    "id": "auto-b077y83t4s",
+    "asin": "B077Y83T4S",
+    "title": "Ravensburger Die Lese-Ratte",
+    "category": "Spielzeug & LEGO",
+    "price": 9.85,
+    "oldPrice": 12.65,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-11-30T16:01:11.000Z",
+    "image": "https://m.media-amazon.com/images/P/B077Y83T4S.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T16:48:59.692Z"
+  },
+  {
+    "id": "auto-b077y84zjk",
+    "asin": "B077Y84ZJK",
+    "title": "Ravensburger Wort für Wort – Lernspiel zum Lesen & Schreiben",
+    "category": "Spielzeug & LEGO",
+    "price": 12.99,
+    "oldPrice": 17.55,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-11-30T15:58:12.000Z",
+    "image": "https://m.media-amazon.com/images/P/B077Y84ZJK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T16:48:49.944Z"
+  },
+  {
+    "id": "auto-b0f4fff7l4",
+    "asin": "B0F4FFF7L4",
+    "title": "Rory’s Story Cubes Classic (Refresh) von Asmodee – kreatives …",
+    "category": "Spielzeug & LEGO",
+    "price": 9.99,
+    "oldPrice": 14.4,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-11-30T16:06:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F4FFF7L4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T16:48:43.400Z"
+  },
+  {
     "id": "auto-b0dcc1zs2z",
     "asin": "B0DCC1ZS2Z",
     "title": "Plüschtier-Drache Ohnezahn mit Griff- und Gleitfunktion, 30 cm lang - …",
@@ -2010,17 +2082,6 @@
     "image": "https://static.mydealz.de/threads/raw/6mZ7J/2885513_1/re/768x768/qt/55/2885513_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-29T17:27:59.305Z"
-  },
-  {
-    "id": "auto-b0b728yb82",
-    "asin": "B0B728YB82",
-    "title": "Liebeskind Berlin Umhängetasche „Clarice M“ I Schultertasche Leder …",
-    "category": "Tech",
-    "price": 85.99,
-    "checkedAt": "2026-11-29T16:47:31.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0B728YB82.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T16:58:37.139Z"
   },
   {
     "id": "auto-b01gjqlm2i",
