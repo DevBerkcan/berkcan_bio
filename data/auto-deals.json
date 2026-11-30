@@ -1,5 +1,31 @@
 [
   {
+    "id": "auto-b07rz8gv84",
+    "asin": "B07RZ8GV84",
+    "title": "Levi's Damen The Perfect V-Neck T-Shirt Gr XXS-XL 6,95€ /Herren …",
+    "subtitle": "🔥 114° bei mydealz",
+    "category": "Mode & Reise",
+    "price": 6.95,
+    "checkedAt": "2026-11-30T09:58:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07RZ8GV84.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 114,
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T10:06:07.312Z"
+  },
+  {
+    "id": "auto-b0frlzrq7z",
+    "asin": "B0FRLZRQ7Z",
+    "title": "UGREEN kabellose Bluetooth-Maus - BT 5.4 + 2,4 GHz Dual-Mode, 4000 …",
+    "subtitle": "🔥 698° bei mydealz",
+    "category": "Computer",
+    "price": 12.34,
+    "checkedAt": "2026-11-30T09:53:44.000Z",
+    "image": "https://static.mydealz.de/threads/raw/Avu3Q/2845964_1/re/768x768/qt/55/2845964_1.jpg",
+    "temperature": 698,
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T10:06:02.722Z"
+  },
+  {
     "id": "auto-b0bs1t9j4y",
     "asin": "B0BS1T9J4Y",
     "title": "Garmin Forerunner 265 46 mm mit AMOLED Display und 13 Tage + …",
@@ -1454,16 +1480,5 @@
     "image": "https://static.mydealz.de/threads/raw/S2Mub/2885282_1/re/768x768/qt/55/2885282_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-29T10:34:31.961Z"
-  },
-  {
-    "id": "auto-b0dmswjl8g",
-    "asin": "B0DMSWJL8G",
-    "title": "MSI MAG A1000GLS PCIE5 -1000W 80 Plus Gold Netzteil",
-    "category": "Zubehör & Laden",
-    "price": 99.9,
-    "checkedAt": "2026-11-29T09:52:53.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DMSWJL8G.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T10:05:15.735Z"
   }
 ]
