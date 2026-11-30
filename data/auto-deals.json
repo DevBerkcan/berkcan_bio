@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b09n3zdpp4",
+    "asin": "B09N3ZDPP4",
+    "title": "RÖSLE Universal BBQ LED-Griffleuchte / Grilllampe / Grillleuchte",
+    "category": "Tech",
+    "price": 13.77,
+    "checkedAt": "2026-11-30T17:17:30.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09N3ZDPP4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T17:33:45.472Z"
+  },
+  {
     "id": "auto-b0g1zgk7mv",
     "asin": "B0G1ZGK7MV",
     "title": "Amazfit Active Max Smartwatch 48 mm",
@@ -2108,27 +2119,5 @@
     "image": "https://static.mydealz.de/threads/raw/X5nxO/2885547_1/re/768x768/qt/55/2885547_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-29T18:40:51.277Z"
-  },
-  {
-    "id": "auto-b0c56z1vyq",
-    "asin": "B0C56Z1VYQ",
-    "title": "Arcade1up PAC-MAN Deluxe Arcade Machine",
-    "category": "Tech",
-    "price": 478.79,
-    "checkedAt": "2026-11-29T17:29:18.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C56Z1VYQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T17:42:41.263Z"
-  },
-  {
-    "id": "auto-b0chydjw36",
-    "asin": "B0CHYDJW36",
-    "title": "LISEN USB-C-Kabel 4er-Pack – 60W PD/QC, 480 Mbit/s, Baumwoll-Geflecht, …",
-    "category": "Tech",
-    "price": 5.97,
-    "checkedAt": "2026-11-29T17:21:09.000Z",
-    "image": "https://static.mydealz.de/threads/raw/6mZ7J/2885513_1/re/768x768/qt/55/2885513_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T17:27:59.305Z"
   }
 ]
