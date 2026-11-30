@@ -1,5 +1,55 @@
 [
   {
+    "id": "auto-b0dhcj8nx5",
+    "asin": "B0DHCJ8NX5",
+    "title": "SIKA - Bodenbeschichtung - Sikafloor-2140 W - Kieselgrau - 5L",
+    "category": "Tech",
+    "price": 74.69,
+    "checkedAt": "2026-11-30T18:22:52.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DHCJ8NX5.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T18:33:00.693Z"
+  },
+  {
+    "id": "auto-b0c8hv79n7",
+    "asin": "B0C8HV79N7",
+    "title": "Phoscon ConBee III - Zigbee Gateway",
+    "subtitle": "🔥 104° bei mydealz",
+    "category": "Tech",
+    "price": 24.95,
+    "checkedAt": "2026-11-30T18:15:54.000Z",
+    "image": "https://static.mydealz.de/threads/raw/SDdZM/2875400_1/re/768x768/qt/55/2875400_1.jpg",
+    "temperature": 104,
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T18:32:55.281Z"
+  },
+  {
+    "id": "auto-b076wwq4wt",
+    "asin": "B076WWQ4WT",
+    "title": "Sennheiser XS 1 dynamisches Gesangsmikrofon mit Schalter, Niere, XLR",
+    "subtitle": "🔥 104° bei mydealz",
+    "category": "Audio",
+    "price": 38.89,
+    "checkedAt": "2026-11-30T18:15:58.000Z",
+    "image": "https://m.media-amazon.com/images/P/B076WWQ4WT.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 104,
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T18:32:44.936Z"
+  },
+  {
+    "id": "auto-b0fxx2ldv6",
+    "asin": "B0FXX2LDV6",
+    "title": "UGREEN HDMI 2.1 KVM Switch für 2 PCs und 2 Monitore, 8K",
+    "subtitle": "🔥 106° bei mydealz",
+    "category": "Computer",
+    "price": 81.19,
+    "checkedAt": "2026-11-30T18:16:54.000Z",
+    "image": "https://static.mydealz.de/threads/raw/wdSAp/2875202_1/re/768x768/qt/55/2875202_1.jpg",
+    "temperature": 106,
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T18:32:39.423Z"
+  },
+  {
     "id": "auto-b0gxksvdw9",
     "asin": "B0GXKSVDW9",
     "title": "TCL 85Q7D Pro SQD-Mini LED 85 Zoll Fernseher, 4K Smart TV, Google TV",
@@ -2119,19 +2169,6 @@
     "telegramPostedAt": "2026-11-29T19:25:24.660Z"
   },
   {
-    "id": "auto-b0fpxfhx1b",
-    "asin": "B0FPXFHX1B",
-    "title": "LEGO Batman – Batman v Superman Batmobile (76331)",
-    "category": "Spielzeug & LEGO",
-    "price": 18.99,
-    "oldPrice": 29.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-29T18:22:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPXFHX1B.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T19:25:19.208Z"
-  },
-  {
     "id": "auto-b0gddyf7x7",
     "asin": "B0GDDYF7X7",
     "title": "Baseus FC11 Powerbank CCC 45W 20000mAh CCC Flugtauglich 2x USB-C Kabel …",
@@ -2141,40 +2178,5 @@
     "image": "https://static.mydealz.de/threads/raw/cLt5p/2885571_1/re/768x768/qt/55/2885571_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-29T19:10:44.542Z"
-  },
-  {
-    "id": "auto-b0crvh5wzw",
-    "asin": "B0CRVH5WZW",
-    "title": "LAVITA Wand-WC Hänge Toilette mit WC-Sitz",
-    "category": "Tech",
-    "price": 270.64,
-    "checkedAt": "2026-11-29T18:27:35.000Z",
-    "image": "https://static.mydealz.de/threads/raw/1EmAW/2885548_1/re/768x768/qt/55/2885548_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T18:41:23.690Z"
-  },
-  {
-    "id": "auto-b0db5kjd43",
-    "asin": "B0DB5KJD43",
-    "title": "Prime: Wolfcraft Japansäge, Ryoba 330mm",
-    "category": "Tech",
-    "price": 31.68,
-    "checkedAt": "2026-11-29T18:28:08.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DB5KJD43.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T18:41:13.487Z"
-  },
-  {
-    "id": "auto-b07yfr5fjf",
-    "asin": "B07YFR5FJF",
-    "title": "PURE LIVING INTERIOR DESIGN künstlicher Weihnachtsbaum 180 cm (PE) – …",
-    "category": "Tech",
-    "price": 199.9,
-    "oldPrice": 299.9,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-29T18:27:32.000Z",
-    "image": "https://static.mydealz.de/threads/raw/X5nxO/2885547_1/re/768x768/qt/55/2885547_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T18:40:51.277Z"
   }
 ]
