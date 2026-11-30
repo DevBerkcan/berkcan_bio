@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b082dm1k1w",
+    "asin": "B082DM1K1W",
+    "title": "Amazon Prime 4er FILA Herren Boxershorts nur Gr.S",
+    "category": "Tech",
+    "price": 12.3,
+    "checkedAt": "2026-11-30T02:20:12.000Z",
+    "image": "https://static.mydealz.de/threads/raw/rhh3B/2885750_1/re/768x768/qt/55/2885750_1.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0hjzjp1l3",
     "asin": "B0HJZJP1L3",
     "title": "40Gbps CAT 8 Lan Kabel 0.5m x10 Stück,RJ45 Netzwerkkabel Patchkabel",
@@ -1274,15 +1284,5 @@
     "image": "https://m.media-amazon.com/images/P/B0BR3L78XN.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-29T06:25:17.051Z"
-  },
-  {
-    "id": "auto-b0dj2pczkh",
-    "asin": "B0DJ2PCZKH",
-    "title": "Beurer TS 17 Wärmeunterbett, weiches Vliesmaterial, rutschfest Dank …",
-    "category": "Tech",
-    "price": 21,
-    "checkedAt": "2026-11-29T02:15:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DJ2PCZKH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
   }
 ]
