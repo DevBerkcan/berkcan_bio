@@ -1,5 +1,75 @@
 [
   {
+    "id": "auto-b0g4s3cwk1",
+    "asin": "B0G4S3CWK1",
+    "title": "SIGMA RECO 80 Link Radar mit StVZO Rücklicht",
+    "category": "Tech",
+    "price": 89.99,
+    "checkedAt": "2026-11-30T12:50:15.000Z",
+    "image": "https://static.mydealz.de/threads/raw/7K9xh/2886124_1/re/768x768/qt/55/2886124_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T13:05:07.099Z"
+  },
+  {
+    "id": "auto-b0cd5xwv2y",
+    "asin": "B0CD5XWV2Y",
+    "title": "Turtles-Trilogie - 3-Disc Mediabook (4K UHD-Blu-ray) Amazon Prime",
+    "category": "Bücher & Filme",
+    "price": 56.95,
+    "checkedAt": "2026-11-30T12:50:23.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CD5XWV2Y.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T13:05:00.709Z"
+  },
+  {
+    "id": "auto-b08drdvl2w",
+    "asin": "B08DRDVL2W",
+    "title": "Hisense Gefrierschrank mit 155 L, TotalNoFrost, SuperFreeze, 41 dB, …",
+    "category": "Tech",
+    "price": 331.9,
+    "checkedAt": "2026-11-30T12:55:56.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08DRDVL2W.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T13:04:55.546Z"
+  },
+  {
+    "id": "auto-b01idjm8oa",
+    "asin": "B01IDJM8OA",
+    "title": "MYCARBON Digitale Kofferwaage – 50 kg, LCD-Hintergrundbeleuchtung, …",
+    "category": "Mode & Reise",
+    "price": 7.64,
+    "checkedAt": "2026-11-30T13:02:31.000Z",
+    "image": "https://static.mydealz.de/threads/raw/9Vuky/2886136_1/re/768x768/qt/55/2886136_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T13:04:50.367Z"
+  },
+  {
+    "id": "auto-b004o0tou4",
+    "asin": "B004O0TOU4",
+    "title": "Ravensburger Schnappt Hubi! – Kinderspiel des Jahres",
+    "category": "Spielzeug & LEGO",
+    "price": 24.63,
+    "oldPrice": 28.94,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-11-30T12:20:06.000Z",
+    "image": "https://m.media-amazon.com/images/P/B004O0TOU4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T13:04:43.711Z"
+  },
+  {
+    "id": "auto-b0dhl6rj7h",
+    "asin": "B0DHL6RJ7H",
+    "title": "JBL Wave Flex 2 Bluetooth-In-Ear-Kopfhörer",
+    "category": "Audio",
+    "price": 39.99,
+    "oldPrice": 79.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-11-30T12:56:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DHL6RJ7H.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T13:04:38.155Z"
+  },
+  {
     "id": "auto-b0d87sq454",
     "asin": "B0D87SQ454",
     "title": "Hasbro Doktor Bibber elektronisches Brettspiel in Tragebox",
@@ -1589,27 +1659,5 @@
     "image": "https://m.media-amazon.com/images/P/B07W8P53H7.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-29T13:32:45.916Z"
-  },
-  {
-    "id": "auto-b00sp2zkw8",
-    "asin": "B00SP2ZKW8",
-    "title": "Bulk Creatin Monohydrat Pulver Geschmacksneutral 500g",
-    "category": "Tech",
-    "price": 9.99,
-    "checkedAt": "2026-11-29T12:54:58.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00SP2ZKW8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T13:03:30.694Z"
-  },
-  {
-    "id": "auto-b07s3xkj3n",
-    "asin": "B07S3XKJ3N",
-    "title": "Bugatti Herren Sneaker",
-    "category": "Mode & Reise",
-    "price": 38,
-    "checkedAt": "2026-11-29T12:58:26.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07S3XKJ3N.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T13:03:25.027Z"
   }
 ]
