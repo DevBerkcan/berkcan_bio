@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b0gr6lvhl1",
+    "asin": "B0GR6LVHL1",
+    "title": "Apple 13\" MacBook Neo Laptop mit A18 Pro Chip: 512 GB SSD Speicher, …",
+    "category": "Computer",
+    "price": 779,
+    "checkedAt": "2026-11-30T16:52:19.000Z",
+    "image": "https://static.mydealz.de/threads/raw/Op2n2/2886322_1/re/768x768/qt/55/2886322_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T17:04:12.892Z"
+  },
+  {
+    "id": "auto-b000i1tda4",
+    "asin": "B000I1TDA4",
+    "title": "Hasbro Tabu XXL – Party-Brettspiel mit 4 Spielvarianten inkl. …",
+    "category": "Spielzeug & LEGO",
+    "price": 30.49,
+    "oldPrice": 47.18,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-11-30T16:03:18.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000I1TDA4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T17:04:06.702Z"
+  },
+  {
+    "id": "auto-b0fnnc1r99",
+    "asin": "B0FNNC1R99",
+    "title": "Ravensburger Las Vegas – spannendes Casino-Würfelspiel für 2–6 Spieler",
+    "category": "Spielzeug & LEGO",
+    "price": 9.48,
+    "oldPrice": 16.97,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-11-30T16:15:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FNNC1R99.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T17:03:59.887Z"
+  },
+  {
     "id": "auto-b0ddjyx1x6",
     "asin": "B0DDJYX1X6",
     "title": "Netgear GS305P PoE Switch, 5 Port Gigabit, unmanaged, 4x PoE",
@@ -1979,19 +2016,6 @@
     "telegramPostedAt": "2026-11-29T19:40:16.110Z"
   },
   {
-    "id": "auto-b01mr5nny1",
-    "asin": "B01MR5NNY1",
-    "title": "LEGO Icons - SpongeBob Bikini Bottom (11386) / 127,45 Euro bei Müller …",
-    "category": "Spielzeug & LEGO",
-    "price": 143.2,
-    "oldPrice": 209.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-29T16:50:12.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01MR5NNY1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T19:40:10.324Z"
-  },
-  {
     "id": "auto-b0ds63xsnj",
     "asin": "B0DS63XSNJ",
     "title": "24x 330ml ORGANICS by Red Bull Fizzy Peach Bio-Erfrischungsgetränk …",
@@ -2082,16 +2106,5 @@
     "image": "https://static.mydealz.de/threads/raw/6mZ7J/2885513_1/re/768x768/qt/55/2885513_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-29T17:27:59.305Z"
-  },
-  {
-    "id": "auto-b01gjqlm2i",
-    "asin": "B01GJQLM2I",
-    "title": "POC Auric Cut Multi-Impact Ski- und Snowboardhelm mit Multi-Impact-EPP …",
-    "category": "Tech",
-    "price": 85.99,
-    "checkedAt": "2026-11-29T16:52:12.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01GJQLM2I.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T16:58:30.976Z"
   }
 ]
