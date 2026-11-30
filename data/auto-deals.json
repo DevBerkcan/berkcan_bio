@@ -1,5 +1,68 @@
 [
   {
+    "id": "auto-b06xctdys6",
+    "asin": "B06XCTDYS6",
+    "title": "Kryptonite Evolution Mini-5 Bügelschloss",
+    "category": "Tech",
+    "price": 35.09,
+    "checkedAt": "2026-11-30T13:50:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B06XCTDYS6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T14:05:15.349Z"
+  },
+  {
+    "id": "auto-b08kdrj2qt",
+    "asin": "B08KDRJ2QT",
+    "title": "Midea Edelstahl-Wasserkocher 1,5 L mit Temperaturwahl",
+    "category": "Küche",
+    "price": 27.99,
+    "oldPrice": 31.98,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-11-30T13:50:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08KDRJ2QT.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T14:05:09.978Z"
+  },
+  {
+    "id": "auto-b0h2mb6lby",
+    "asin": "B0H2MB6LBY",
+    "title": "Yankee Candle Weihnachtsduftkerzen Adventskalender",
+    "subtitle": "🔥 276° bei mydealz",
+    "category": "Tech",
+    "price": 23.99,
+    "checkedAt": "2026-11-30T13:55:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H2MB6LBY.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 276,
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T14:05:04.643Z"
+  },
+  {
+    "id": "auto-b00swwwmm2",
+    "asin": "B00SWWWMM2",
+    "title": "Bauknecht ExtraSpace Crisp MW 427 SL inkl. Crisp‑Platte + …",
+    "category": "Tech",
+    "price": 159,
+    "oldPrice": 202.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-11-30T13:58:55.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00SWWWMM2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T14:04:58.879Z"
+  },
+  {
+    "id": "auto-b0ccqtlwt1",
+    "asin": "B0CCQTLWT1",
+    "title": "Kandahar (Blu-ray)",
+    "category": "Bücher & Filme",
+    "price": 5.07,
+    "oldPrice": 22.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-11-30T13:59:18.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CCQTLWT1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T14:04:53.427Z"
+  },
+  {
     "id": "auto-b01ldzyn6c",
     "asin": "B01LDZYN6C",
     "title": "Bosch Professional GBH 2-28 F Bohrhammer, 880 W, 3,2 J, …",
@@ -1798,19 +1861,6 @@
     "image": "https://m.media-amazon.com/images/P/B0F1C2P82S.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-29T14:45:47.447Z"
-  },
-  {
-    "id": "auto-b079mn98tw",
-    "asin": "B079MN98TW",
-    "title": "Die Quacksalber von Quedlinburg – Kennerspiel des Jahres 2018",
-    "category": "Spielzeug & LEGO",
-    "price": 21.49,
-    "oldPrice": 26.55,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-29T14:04:19.000Z",
-    "image": "https://m.media-amazon.com/images/P/B079MN98TW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T14:45:38.375Z"
   },
   {
     "id": "auto-b09ncgj6hx",
