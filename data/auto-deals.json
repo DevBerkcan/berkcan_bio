@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0fr9bq3zc",
+    "asin": "B0FR9BQ3ZC",
+    "title": "Blink Arc inkl. 2x Blink Mini 2K+ Überwachungskameras und …",
+    "category": "Amazon-Geräte",
+    "price": 40.99,
+    "checkedAt": "2026-11-30T19:55:18.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FR9BQ3ZC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T20:01:19.932Z"
+  },
+  {
     "id": "auto-b07jz2mw8l",
     "asin": "B07JZ2MW8L",
     "title": "Schneider Electric SC5ST933U1B Steckdosenleiste, 3 Steckdosen, 2P+T, 2 …",
@@ -2220,29 +2231,5 @@
     "image": "https://m.media-amazon.com/images/P/B0BX9H2JLB.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-29T20:24:18.488Z"
-  },
-  {
-    "id": "auto-b08zfkb8zk",
-    "asin": "B08ZFKB8ZK",
-    "title": "Azzaro The Most Wanted Intense EdP 100ml - sogar 40,77 mit SparAbo",
-    "category": "Tech",
-    "price": 47.97,
-    "checkedAt": "2026-11-29T19:54:18.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08ZFKB8ZK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T20:09:39.314Z"
-  },
-  {
-    "id": "auto-b0fldpb191",
-    "asin": "B0FLDPB191",
-    "title": "STANLEY 1913 IceFlow Bottle Twist Flip 0,47 L",
-    "category": "Tech",
-    "price": 20,
-    "oldPrice": 27.83,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-29T19:49:56.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FLDPB191.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T19:55:00.444Z"
   }
 ]
