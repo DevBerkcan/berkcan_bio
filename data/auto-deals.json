@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0dwf3cthv",
+    "asin": "B0DWF3CTHV",
+    "title": "LEGO Speed Champions Bugatti Centodieci Hypersportwagen 77240",
+    "category": "Spielzeug & LEGO",
+    "price": 16.9,
+    "checkedAt": "2026-11-30T11:21:11.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DWF3CTHV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T11:50:35.123Z"
+  },
+  {
+    "id": "auto-b0gf9wjfy6",
+    "asin": "B0GF9WJFY6",
+    "title": "Tommy Hilfiger Herren T-Shirt Light Interlock – Größen XS–XXL,",
+    "category": "Mode & Reise",
+    "price": 17.95,
+    "checkedAt": "2026-11-30T11:36:24.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GF9WJFY6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T11:50:11.964Z"
+  },
+  {
+    "id": "auto-b09qkzn1cy",
+    "asin": "B09QKZN1CY",
+    "title": "Schmidt Spiele Paletti Spaghetti – Aktions-Gesellschaftsspiel für …",
+    "category": "Spielzeug & LEGO",
+    "price": 10.99,
+    "checkedAt": "2026-11-30T11:49:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09QKZN1CY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T11:50:06.827Z"
+  },
+  {
     "id": "auto-b01j5lkmbg",
     "asin": "B01J5LKMBG",
     "title": "Fischer Gepäckträgertasche Kurier weiß oder schwarz",
@@ -1528,31 +1561,5 @@
     "temperature": 631,
     "source": "auto",
     "telegramPostedAt": "2026-11-29T12:04:12.694Z"
-  },
-  {
-    "id": "auto-b0cxq664bw",
-    "asin": "B0CXQ664BW",
-    "title": "MSI MAG Forge 321R Airflow Mesh-Midi-Tower Glasfenster",
-    "category": "Tech",
-    "price": 60.99,
-    "oldPrice": 70.97,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-29T11:41:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CXQ664BW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T11:49:22.266Z"
-  },
-  {
-    "id": "auto-b0f3xmtvlv",
-    "asin": "B0F3XMTVLV",
-    "title": "Corsair Frame 5000D RS ARGB – modulares Airflow-Midi-Tower in Weiß",
-    "category": "Tech",
-    "price": 99.9,
-    "oldPrice": 133.21,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-29T11:47:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F3XMTVLV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T11:49:11.584Z"
   }
 ]
