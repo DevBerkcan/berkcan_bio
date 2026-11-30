@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b01n9xjf5b",
+    "asin": "B01N9XJF5B",
+    "title": "Remington Lockenwickler, 20 Stück, 2 Größen, Elektrisch Aufheizbar",
+    "category": "Tech",
+    "price": 35.99,
+    "checkedAt": "2026-11-30T20:50:40.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01N9XJF5B.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T21:00:34.224Z"
+  },
+  {
+    "id": "auto-b0f255hmfv",
+    "asin": "B0F255HMFV",
+    "title": "Hama TV Lautsprecher kabellos, 2,4 GHz + Bluetooth, 18h Spielzeit, 2x …",
+    "category": "TV & Heimkino",
+    "price": 86.99,
+    "checkedAt": "2026-11-30T20:55:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F255HMFV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T21:00:28.531Z"
+  },
+  {
+    "id": "auto-b0ghz7ywpw",
+    "asin": "B0GHZ7YWPW",
+    "title": "4x Shelly Plug M Gen3 Smarte Steckdose weiß 3000W WLAN Bluetooth …",
+    "subtitle": "🔥 995° bei mydealz",
+    "category": "Smart Home",
+    "price": 34.89,
+    "checkedAt": "2026-11-30T20:49:32.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GHZ7YWPW.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 995,
+    "source": "auto",
+    "telegramPostedAt": "2026-11-30T21:00:22.501Z"
+  },
+  {
     "id": "auto-b09twbrbq2",
     "asin": "B09TWBRBQ2",
     "title": "Brennenstuhl Garant V2 Kabeltrommel 25m Kabel, Kabel: H05VV-F 3G1,5",
@@ -2154,17 +2189,6 @@
     "telegramPostedAt": "2026-11-29T22:51:27.522Z"
   },
   {
-    "id": "auto-b0csdv7rqf",
-    "asin": "B0CSDV7RQF",
-    "title": "Superfit Mädchen / Jungen Husky Warm Gefütterte Gore-tex Schneestiefel",
-    "category": "Mode & Reise",
-    "price": 45.45,
-    "checkedAt": "2026-11-29T20:53:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CSDV7RQF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T22:36:51.320Z"
-  },
-  {
     "id": "auto-b0bf8nhh2p",
     "asin": "B0BF8NHH2P",
     "title": "Playstation DualSense Wireless Controller - Grau Camouflage - Prime - …",
@@ -2231,17 +2255,6 @@
     "image": "https://m.media-amazon.com/images/P/B0DHL1ZQK2.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-29T21:23:27.160Z"
-  },
-  {
-    "id": "auto-b0fxb4l7bj",
-    "asin": "B0FXB4L7BJ",
-    "title": "Ladegerät auch für AGM CTEK NXT 5",
-    "category": "Zubehör & Laden",
-    "price": 83.99,
-    "checkedAt": "2026-11-29T20:55:31.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FXB4L7BJ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-29T21:08:44.987Z"
   },
   {
     "id": "auto-b0bk1y38rd",
