@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b08n93zc7y",
+    "asin": "B08N93ZC7Y",
+    "title": "Zurück in die Zukunft - Trilogie (4K Ultra-HD) [Blu-ray]",
+    "category": "Bücher & Filme",
+    "price": 34.99,
+    "checkedAt": "2026-12-01T16:26:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08N93ZC7Y.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T16:33:21.266Z"
+  },
+  {
     "id": "auto-b0h6wbxrdp",
     "asin": "B0H6WBXRDP",
     "title": "SONGMICS Reise-Schmuckkästchen in Pastellrosa",
@@ -1334,19 +1345,6 @@
     "telegramPostedAt": "2026-11-30T17:18:59.646Z"
   },
   {
-    "id": "auto-b08gxys9qs",
-    "asin": "B08GXYS9QS",
-    "title": "Clever hoch DREI – kompaktes Würfelspiel von Schmidt Spiele",
-    "category": "Spielzeug & LEGO",
-    "price": 7.99,
-    "oldPrice": 11.08,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-30T16:19:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08GXYS9QS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T17:18:53.633Z"
-  },
-  {
     "id": "auto-b0gr6lvhl1",
     "asin": "B0GR6LVHL1",
     "title": "Apple 13\" MacBook Neo Laptop mit A18 Pro Chip: 512 GB SSD Speicher, …",
@@ -1389,49 +1387,5 @@
     "image": "https://m.media-amazon.com/images/P/B0BWRTQ6SF.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T16:49:06.765Z"
-  },
-  {
-    "id": "auto-b0fdqj1v7j",
-    "asin": "B0FDQJ1V7J",
-    "title": "IP basierter kvm gl.inet comet",
-    "category": "Tech",
-    "price": 95.99,
-    "checkedAt": "2026-11-30T16:18:48.000Z",
-    "image": "https://static.mydealz.de/threads/raw/o1dXL/2886299_1/re/768x768/qt/55/2886299_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T16:33:56.810Z"
-  },
-  {
-    "id": "auto-b0c5zzk2x8",
-    "asin": "B0C5ZZK2X8",
-    "title": "Olight iMini 2 Mini LED Taschenlampe, Schlüsselanhänger, 50 lm, 21 m …",
-    "category": "Tech",
-    "price": 16.77,
-    "checkedAt": "2026-11-30T16:18:57.000Z",
-    "image": "https://static.mydealz.de/threads/raw/foBRq/2886300_1/re/768x768/qt/55/2886300_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T16:33:50.183Z"
-  },
-  {
-    "id": "auto-b07mxsf26d",
-    "asin": "B07MXSF26D",
-    "title": "WMF Profi Select Messerblock mit Messerset, 7-teilig, 6 Messer aus …",
-    "category": "Küche",
-    "price": 63.79,
-    "checkedAt": "2026-11-30T16:25:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07MXSF26D.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T16:33:43.898Z"
-  },
-  {
-    "id": "auto-b0dwmctqs3",
-    "asin": "B0DWMCTQS3",
-    "title": "DJI Osmo 360 Akku Verlängerungsstab",
-    "category": "Foto & Video",
-    "price": 54.44,
-    "checkedAt": "2026-11-30T16:29:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DWMCTQS3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T16:33:38.588Z"
   }
 ]
