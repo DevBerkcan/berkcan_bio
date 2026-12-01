@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b0fb3yqkvj",
+    "asin": "B0FB3YQKVJ",
+    "title": "Brother DCP-J1360DW, 3-in-1 Tintendrucker, Duplex, ADF, 16 Seiten/Min.",
+    "category": "Computer",
+    "price": 112,
+    "checkedAt": "2026-12-01T03:13:11.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FB3YQKVJ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b07jh148df",
     "asin": "B07JH148DF",
     "title": "Hercules DJMonitor 32 - Aktive Monitorlautsprecher 2 x 15 W RMS",
@@ -2252,15 +2262,5 @@
     "image": "https://m.media-amazon.com/images/P/B00GUI0IDK.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T06:09:32.673Z"
-  },
-  {
-    "id": "auto-b07j3278kh",
-    "asin": "B07J3278KH",
-    "title": "Under Armour Herren Herren Ua Tech ½ Zip Long Sleeve Sweatshirt",
-    "category": "Mode & Reise",
-    "price": 18.91,
-    "checkedAt": "2026-11-30T03:33:30.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07J3278KH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
   }
 ]
