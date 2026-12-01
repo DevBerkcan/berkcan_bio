@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0bxdspspw",
+    "asin": "B0BXDSPSPW",
+    "title": "UGREEN Revodok Pro 109 USB-C Hub 9-in-1 (HDMI 4K",
+    "category": "Computer",
+    "price": 26.99,
+    "checkedAt": "2026-12-01T16:54:09.000Z",
+    "image": "https://static.mydealz.de/threads/raw/26TRZ/2887089_1/re/768x768/qt/55/2887089_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T17:03:00.441Z"
+  },
+  {
+    "id": "auto-b0cq1m1yxm",
+    "asin": "B0CQ1M1YXM",
+    "title": "Intel Core i5-14400, 6P+4E/16T, 2.50-4.70GHz, boxed, LGA1700 Sockel, …",
+    "category": "Computer",
+    "price": 164.7,
+    "checkedAt": "2026-12-01T16:56:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CQ1M1YXM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T17:02:50.303Z"
+  },
+  {
     "id": "auto-0593438531",
     "asin": "0593438531",
     "title": "Carley Fortune Every Summer After Englische Ausgabe Taschenbuch",
@@ -1342,16 +1364,5 @@
     "image": "https://m.media-amazon.com/images/P/B0G1ZGK7MV.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T17:18:59.646Z"
-  },
-  {
-    "id": "auto-b0gr6lvhl1",
-    "asin": "B0GR6LVHL1",
-    "title": "Apple 13\" MacBook Neo Laptop mit A18 Pro Chip: 512 GB SSD Speicher, …",
-    "category": "Computer",
-    "price": 779,
-    "checkedAt": "2026-11-30T16:52:19.000Z",
-    "image": "https://static.mydealz.de/threads/raw/Op2n2/2886322_1/re/768x768/qt/55/2886322_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T17:04:12.892Z"
   }
 ]
