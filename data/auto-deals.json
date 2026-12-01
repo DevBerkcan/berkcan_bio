@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b076kqp5lt",
+    "asin": "B076KQP5LT",
+    "title": "VAUDE Silkroad (M) Gepäckträgertasche inkl. Regenhülle",
+    "category": "Tech",
+    "price": 19.99,
+    "checkedAt": "2026-12-01T07:45:45.000Z",
+    "image": "https://m.media-amazon.com/images/P/B076KQP5LT.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T07:57:14.492Z"
+  },
+  {
+    "id": "auto-b0hj2yk493",
+    "asin": "B0HJ2YK493",
+    "title": "Oral-B Pro-Expert Professioneller Schutz Zahnpasta, 6 X 75ml",
+    "subtitle": "🔥 102° bei mydealz",
+    "category": "Beauty & Pflege",
+    "price": 15.98,
+    "checkedAt": "2026-12-01T07:54:20.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HJ2YK493.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 102,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T07:57:09.148Z"
+  },
+  {
     "id": "queue-b0fv3rwwwf",
     "asin": "B0FV3RWWWF",
     "title": "JBL Tune 680NC On-Ear-Kopfhörer mit Noise-Cancelling",
@@ -2167,17 +2191,6 @@
     "telegramPostedAt": "2026-11-30T08:22:11.538Z"
   },
   {
-    "id": "auto-b00clmpvvi",
-    "asin": "B00CLMPVVI",
-    "title": "tesa tesapack Strong Paketklebeband per Spar-Abo",
-    "category": "Tech",
-    "price": 6.92,
-    "checkedAt": "2026-11-30T07:54:05.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00CLMPVVI.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T08:07:32.554Z"
-  },
-  {
     "id": "auto-b07b35pcf6",
     "asin": "B07B35PCF6",
     "title": "Super Mario Lampe Pilz / Mushroom Icon Light - Figurenlicht Nachtlicht",
@@ -2231,42 +2244,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GL3FXQ5B.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T08:07:04.755Z"
-  },
-  {
-    "id": "auto-b0glhvp6g4",
-    "asin": "B0GLHVP6G4",
-    "title": "PS5 Controller 39,99€ inkl. USB Kabel",
-    "subtitle": "🔥 462° bei mydealz",
-    "category": "Gaming",
-    "price": 39.99,
-    "checkedAt": "2026-11-30T07:54:52.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GLHVP6G4.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 462,
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T08:06:59.329Z"
-  },
-  {
-    "id": "auto-b07pqhb3wc",
-    "asin": "B07PQHB3WC",
-    "title": "Hauptstadtkoffer Mitte Hartschalenkoffer",
-    "category": "Mode & Reise",
-    "price": 70.59,
-    "checkedAt": "2026-11-30T07:51:27.000Z",
-    "image": "https://static.mydealz.de/threads/raw/yyHf9/2885841_1/re/768x768/qt/55/2885841_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T07:52:18.353Z"
-  },
-  {
-    "id": "auto-b0cqkdkps6",
-    "asin": "B0CQKDKPS6",
-    "title": "Sennheiser ACCENTUM Plus Wireless Noise Cancelling Headphones - …",
-    "subtitle": "🔥 121° bei mydealz",
-    "category": "Audio",
-    "price": 89.09,
-    "checkedAt": "2026-11-30T07:45:23.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CQKDKPS6.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 121,
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T07:52:12.422Z"
   }
 ]
