@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0d1y9yvvf",
+    "asin": "B0D1Y9YVVF",
+    "title": "Sony BRAVIA Theatre Quad - 360 Spatial Sound Mapping, …",
+    "category": "Audio",
+    "price": 1499,
+    "checkedAt": "2026-12-01T12:36:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D1Y9YVVF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T12:37:57.574Z"
+  },
+  {
+    "id": "auto-b0dhsdwg2r",
+    "asin": "B0DHSDWG2R",
+    "title": "LEGO Art LOVE (31214) Deko-Bausatz für Erwachsene",
+    "category": "Spielzeug & LEGO",
+    "price": 46.99,
+    "oldPrice": 59,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-01T11:36:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DHSDWG2R.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T12:37:52.157Z"
+  },
+  {
     "id": "auto-b0hc6f8glv",
     "asin": "B0HC6F8GLV",
     "title": "Braun All-in-One Series 3 Multigroom 8in1 Trimmer",
@@ -1802,30 +1826,6 @@
     "telegramPostedAt": "2026-11-30T13:34:45.402Z"
   },
   {
-    "id": "auto-b0894rr84c",
-    "asin": "B0894RR84C",
-    "title": "Buki - 5426 - Professional Studio Töpferwerkstatt, Weiß, Braun - für …",
-    "category": "Spielzeug & LEGO",
-    "price": 29.99,
-    "checkedAt": "2026-11-30T12:35:23.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0894RR84C.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T13:20:08.691Z"
-  },
-  {
-    "id": "auto-3473670820",
-    "asin": "3473670820",
-    "title": "Ravensburger Sagaland – Zauberhaftes Merk- und Suchspiel",
-    "category": "Spielzeug & LEGO",
-    "price": 16.49,
-    "oldPrice": 19.08,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-30T12:37:02.000Z",
-    "image": "https://m.media-amazon.com/images/P/3473670820.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T13:20:03.253Z"
-  },
-  {
     "id": "auto-b0cdbyqly9",
     "asin": "B0CDBYQLY9",
     "title": "Razer Huntsman V3 Pro Mini Gaming-Tastatur – 60% Format, mit Analog …",
@@ -1920,40 +1920,5 @@
     "image": "https://m.media-amazon.com/images/P/B01EV8HHVQ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T12:49:52.441Z"
-  },
-  {
-    "id": "auto-b01d1j5q0u",
-    "asin": "B01D1J5Q0U",
-    "title": "AMAZON: Maya Mate",
-    "category": "Tech",
-    "price": 16.86,
-    "checkedAt": "2026-11-30T12:23:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01D1J5Q0U.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T12:35:14.620Z"
-  },
-  {
-    "id": "auto-b0h4q8ycnn",
-    "asin": "B0H4Q8YCNN",
-    "title": "UGREEN Zapix 65W kompaktes GaN II USB-C Ladegerät inkl. 100W 1m USB-C …",
-    "category": "Zubehör & Laden",
-    "price": 19.99,
-    "checkedAt": "2026-11-30T12:27:18.000Z",
-    "image": "https://static.mydealz.de/threads/raw/iMrpM/2886097_1/re/768x768/qt/55/2886097_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T12:35:09.088Z"
-  },
-  {
-    "id": "auto-b0gl7q8flx",
-    "asin": "B0GL7Q8FLX",
-    "title": "UGREEN 95521 HDMI 2.1 Switch 3-in-1-out mit Fernbedienung",
-    "subtitle": "🔥 302° bei mydealz",
-    "category": "Tech",
-    "price": 32.99,
-    "checkedAt": "2026-11-30T12:24:53.000Z",
-    "image": "https://static.mydealz.de/threads/raw/5iIwz/2867202_1/re/768x768/qt/55/2867202_1.jpg",
-    "temperature": 302,
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T12:35:02.697Z"
   }
 ]
