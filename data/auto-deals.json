@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0f6lgnvb9",
+    "asin": "B0F6LGNVB9",
+    "title": "UGREEN MagSafe Handyhalterung Auto mit Vakuum-Saugnapf und …",
+    "category": "Zubehör & Laden",
+    "price": 14.43,
+    "checkedAt": "2026-12-01T12:38:43.000Z",
+    "image": "https://static.mydealz.de/threads/raw/HZ8Bl/2886936_1/re/768x768/qt/55/2886936_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T12:52:38.632Z"
+  },
+  {
     "id": "auto-b0d1y9yvvf",
     "asin": "B0D1Y9YVVF",
     "title": "Sony BRAVIA Theatre Quad - 360 Spatial Sound Mapping, …",
@@ -1739,19 +1750,6 @@
     "telegramPostedAt": "2026-11-30T13:49:59.674Z"
   },
   {
-    "id": "auto-b09ddcgk18",
-    "asin": "B09DDCGK18",
-    "title": "Ravensburger 1x1 Drachen – Lernspiel zum Einmaleins",
-    "category": "Spielzeug & LEGO",
-    "price": 8.99,
-    "oldPrice": 12.65,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-30T12:51:26.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09DDCGK18.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T13:49:54.359Z"
-  },
-  {
     "id": "auto-b0cdxd7vbs",
     "asin": "B0CDXD7VBS",
     "title": "Sharkoon SKILLER SGK20 Gaming-Tastatur (Huano Red)",
@@ -1852,28 +1850,6 @@
     "telegramPostedAt": "2026-11-30T13:19:52.823Z"
   },
   {
-    "id": "auto-b0g4s3cwk1",
-    "asin": "B0G4S3CWK1",
-    "title": "SIGMA RECO 80 Link Radar mit StVZO Rücklicht",
-    "category": "Tech",
-    "price": 89.99,
-    "checkedAt": "2026-11-30T12:50:15.000Z",
-    "image": "https://static.mydealz.de/threads/raw/7K9xh/2886124_1/re/768x768/qt/55/2886124_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T13:05:07.099Z"
-  },
-  {
-    "id": "auto-b0cd5xwv2y",
-    "asin": "B0CD5XWV2Y",
-    "title": "Turtles-Trilogie - 3-Disc Mediabook (4K UHD-Blu-ray) Amazon Prime",
-    "category": "Bücher & Filme",
-    "price": 56.95,
-    "checkedAt": "2026-11-30T12:50:23.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CD5XWV2Y.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T13:05:00.709Z"
-  },
-  {
     "id": "auto-b08drdvl2w",
     "asin": "B08DRDVL2W",
     "title": "Hisense Gefrierschrank mit 155 L, TotalNoFrost, SuperFreeze, 41 dB, …",
@@ -1907,18 +1883,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DHL6RJ7H.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T13:04:38.155Z"
-  },
-  {
-    "id": "auto-b01ev8hhvq",
-    "asin": "B01EV8HHVQ",
-    "title": "FISCHER Mini-Luftpumpe",
-    "category": "Tech",
-    "price": 6,
-    "oldPrice": 14.02,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-30T12:38:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01EV8HHVQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T12:49:52.441Z"
   }
 ]
