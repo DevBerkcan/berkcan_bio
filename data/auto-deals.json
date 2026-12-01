@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b0g6z25yqj",
+    "asin": "B0G6Z25YQJ",
+    "title": "SONGMICS - Hartschalenkoffer",
+    "category": "Mode & Reise",
+    "price": 22.99,
+    "checkedAt": "2026-12-01T10:25:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G6Z25YQJ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T10:39:10.023Z"
+  },
+  {
+    "id": "auto-b0c3bv19q3",
+    "asin": "B0C3BV19Q3",
+    "title": "HP HyperX Cloud III Kopfhörer Headset",
+    "subtitle": "🔥 103° bei mydealz",
+    "category": "Audio",
+    "price": 49.99,
+    "checkedAt": "2026-12-01T10:32:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C3BV19Q3.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 103,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T10:39:04.678Z"
+  },
+  {
+    "id": "auto-b0drp1f6r7",
+    "asin": "B0DRP1F6R7",
+    "title": "UGREEN Revodok Pro 3121 USB-C-Dock 12-in-1 -2x HDMI 4K",
+    "subtitle": "🔥 436° bei mydealz",
+    "category": "Tech",
+    "price": 42.99,
+    "checkedAt": "2026-12-01T10:33:47.000Z",
+    "image": "https://static.mydealz.de/threads/raw/5Argo/2836094_1/re/768x768/qt/55/2836094_1.jpg",
+    "temperature": 436,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T10:38:59.194Z"
+  },
+  {
     "id": "auto-b0dcjt1tpg",
     "asin": "B0DCJT1TPG",
     "title": "INIU 45W Power Bank, Ultra Klein 10000mAh mit Integriertem USB-C Kabel",
@@ -1971,60 +2008,5 @@
     "image": "https://m.media-amazon.com/images/P/B08SBXVRYF.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T10:50:48.101Z"
-  },
-  {
-    "id": "auto-b0h2s7t2k7",
-    "asin": "B0H2S7T2K7",
-    "title": "Braun Series 9 Sport, wasserdichter Elektrorasierer in Schwarz",
-    "category": "Beauty & Pflege",
-    "price": 192.99,
-    "checkedAt": "2026-11-30T10:24:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H2S7T2K7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T10:36:01.520Z"
-  },
-  {
-    "id": "auto-b0c3j6fshx",
-    "asin": "B0C3J6FSHX",
-    "title": "LISTERINE Cool Mint Mild Mundspülung, 6 x 500 ml,",
-    "category": "Tech",
-    "price": 14.34,
-    "checkedAt": "2026-11-30T10:26:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C3J6FSHX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T10:35:56.452Z"
-  },
-  {
-    "id": "auto-b0fbry5kkv",
-    "asin": "B0FBRY5KKV",
-    "title": "X-Sense Smart WLAN-Rauchmelder XS0E-iR |",
-    "category": "Tech",
-    "price": 28.39,
-    "checkedAt": "2026-11-30T10:28:37.000Z",
-    "image": "https://static.mydealz.de/threads/raw/7oItO/2885968_1/re/768x768/qt/55/2885968_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T10:35:50.599Z"
-  },
-  {
-    "id": "auto-b09vltm2k2",
-    "asin": "B09VLTM2K2",
-    "title": "Colgate Mundspülung All In one 6x500 ml [prime&SparAbo] 9.56€",
-    "category": "Tech",
-    "price": 11.24,
-    "checkedAt": "2026-11-30T10:30:08.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09VLTM2K2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T10:35:43.798Z"
-  },
-  {
-    "id": "auto-b0f8hszfqf",
-    "asin": "B0F8HSZFQF",
-    "title": "Sharkoon Skiller SGK50 S4 Gen2 Gaming-Tastatur, 60%, Gateron Yellow, …",
-    "category": "Computer",
-    "price": 34.99,
-    "checkedAt": "2026-11-30T10:30:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F8HSZFQF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T10:35:38.556Z"
   }
 ]
