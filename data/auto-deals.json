@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0fpxk52k8",
+    "asin": "B0FPXK52K8",
+    "title": "LEGO Speed Champions Ferrari SF90 XX Stradale Sportwagen 77254",
+    "category": "Spielzeug & LEGO",
+    "price": 19.99,
+    "checkedAt": "2026-12-01T10:59:42.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXK52K8.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T11:38:31.797Z"
+  },
+  {
+    "id": "auto-b0dd4g5xq3",
+    "asin": "B0DD4G5XQ3",
+    "title": "Schmidt Spiele „Mensch ärgere Dich nicht“ Deluxe",
+    "category": "Spielzeug & LEGO",
+    "price": 19.99,
+    "oldPrice": 31.46,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-01T10:50:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DD4G5XQ3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T11:38:26.187Z"
+  },
+  {
     "id": "auto-b000ln3pwq",
     "asin": "B000LN3PWQ",
     "title": "Schmidt Spiele: Mensch ärgere Dich Nicht mit extra großen Holzfiguren",
@@ -1734,19 +1758,6 @@
     "telegramPostedAt": "2026-11-30T13:19:52.823Z"
   },
   {
-    "id": "auto-b07z457v4g",
-    "asin": "B07Z457V4G",
-    "title": "Hasbro Twister Spiel - Deutsche Version",
-    "category": "Spielzeug & LEGO",
-    "price": 12.99,
-    "oldPrice": 20.94,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-30T11:36:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07Z457V4G.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T13:19:47.482Z"
-  },
-  {
     "id": "auto-b0g4s3cwk1",
     "asin": "B0G4S3CWK1",
     "title": "SIGMA RECO 80 Link Radar mit StVZO Rücklicht",
@@ -1878,17 +1889,6 @@
     "telegramPostedAt": "2026-11-30T12:35:02.697Z"
   },
   {
-    "id": "auto-b08hh7nxqx",
-    "asin": "B08HH7NXQX",
-    "title": "Funko POP! Disney Zootopia 2 - Winddancer Sammelfigur",
-    "category": "Spielzeug & LEGO",
-    "price": 5,
-    "checkedAt": "2026-11-30T11:34:59.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08HH7NXQX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T12:20:23.776Z"
-  },
-  {
     "id": "auto-b0bsntgj77",
     "asin": "B0BSNTGJ77",
     "title": "Hugo Boss Socken im 6er Pack gerippt",
@@ -1963,17 +1963,6 @@
     "telegramPostedAt": "2026-11-30T12:05:11.712Z"
   },
   {
-    "id": "auto-b0gf9wjfy6",
-    "asin": "B0GF9WJFY6",
-    "title": "Tommy Hilfiger Herren T-Shirt Light Interlock – Größen XS–XXL,",
-    "category": "Mode & Reise",
-    "price": 17.95,
-    "checkedAt": "2026-11-30T11:36:24.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GF9WJFY6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T11:50:11.964Z"
-  },
-  {
     "id": "auto-b09qkzn1cy",
     "asin": "B09QKZN1CY",
     "title": "Schmidt Spiele Paletti Spaghetti – Aktions-Gesellschaftsspiel für …",
@@ -1983,18 +1972,5 @@
     "image": "https://m.media-amazon.com/images/P/B09QKZN1CY.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T11:50:06.827Z"
-  },
-  {
-    "id": "auto-b01j5lkmbg",
-    "asin": "B01J5LKMBG",
-    "title": "Fischer Gepäckträgertasche Kurier weiß oder schwarz",
-    "subtitle": "🔥 370° bei mydealz",
-    "category": "Tech",
-    "price": 10,
-    "checkedAt": "2026-11-30T11:28:28.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01J5LKMBG.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 370,
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T11:35:20.303Z"
   }
 ]
