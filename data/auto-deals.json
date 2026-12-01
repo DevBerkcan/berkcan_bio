@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0f487wtb3",
+    "asin": "B0F487WTB3",
+    "title": "HABA Spiel Geheimcode 13+4 - Rechenspiel & Mathe Lernspiel ab 8",
+    "category": "Spielzeug & LEGO",
+    "price": 17.84,
+    "checkedAt": "2026-12-01T20:48:06.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F487WTB3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T22:10:24.260Z"
+  },
+  {
+    "id": "auto-b0gcp9mgbn",
+    "asin": "B0GCP9MGBN",
+    "title": "Schleich HORSE CLUB Knabstrupper Wallach 14916 Pferdefigur",
+    "category": "Spielzeug & LEGO",
+    "price": 6.49,
+    "oldPrice": 8.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-01T20:48:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GCP9MGBN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T22:10:18.978Z"
+  },
+  {
     "id": "auto-b01h4xe1zu",
     "asin": "B01H4XE1ZU",
     "title": "Keen Kinder Sandalen",
@@ -1138,40 +1162,5 @@
     "image": "https://m.media-amazon.com/images/P/B0BS47D4DV.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T22:43:02.749Z"
-  },
-  {
-    "id": "auto-b0c2gwdx8l",
-    "asin": "B0C2GWDX8L",
-    "title": "Jack & Jones Herren Jeanshose Jack & Jones Male Locker Geschnitten …",
-    "category": "Mode & Reise",
-    "price": 10.7,
-    "checkedAt": "2026-11-30T21:58:19.000Z",
-    "image": "https://static.mydealz.de/threads/raw/ke9Qu/2886468_1/re/768x768/qt/55/2886468_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T22:13:53.745Z"
-  },
-  {
-    "id": "auto-b0dsq4l7vk",
-    "asin": "B0DSQ4L7VK",
-    "title": "HyperX Pulsefire Saga Pro Wireless - Gaming Maus",
-    "category": "Computer",
-    "price": 49.99,
-    "oldPrice": 64.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-30T22:09:53.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DSQ4L7VK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T22:13:44.224Z"
-  },
-  {
-    "id": "auto-b0ftvcpggk",
-    "asin": "B0FTVCPGGK",
-    "title": "Tribute vom Panem 4-Film-Bundle (UHD) Prime Video",
-    "category": "Tech",
-    "price": 16.99,
-    "checkedAt": "2026-11-30T21:55:27.000Z",
-    "image": "https://static.mydealz.de/threads/raw/wvAD8/2886467_1/re/768x768/qt/55/2886467_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T21:59:07.287Z"
   }
 ]
