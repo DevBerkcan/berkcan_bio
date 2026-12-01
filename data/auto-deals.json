@@ -1,5 +1,17 @@
 [
   {
+    "id": "auto-b074m1slql",
+    "asin": "B074M1SLQL",
+    "title": "Titel: SALCAR 26 m 360 LED-Weihnachtsbaumbeleuchtung, warmweiß, mit …",
+    "category": "Tech",
+    "price": 17.99,
+    "oldPrice": 24.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-01T05:04:58.000Z",
+    "image": "https://static.mydealz.de/threads/raw/nn1Hl/2886591_1/re/768x768/qt/55/2886591_1.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0drblr4tj",
     "asin": "B0DRBLR4TJ",
     "title": "FUJIFILM instax Wide Evo Hybrid-Sofortbildkamera mit Display für Große …",
@@ -2250,16 +2262,5 @@
     "image": "https://static.mydealz.de/threads/raw/UdDYn/2885773_1/re/768x768/qt/55/2885773_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T06:09:28.154Z"
-  },
-  {
-    "id": "auto-b00gui0idk",
-    "asin": "B00GUI0IDK",
-    "title": "Kampfstern Galactica - Die komplette Serie (+DVD) [9 Blu-rays]",
-    "category": "Bücher & Filme",
-    "price": 31.28,
-    "checkedAt": "2026-11-30T05:03:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00GUI0IDK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T06:09:32.673Z"
   }
 ]
