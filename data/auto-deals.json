@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b000m002a6",
+    "asin": "B000M002A6",
+    "title": "JOOP! Homme Shower Gel – klassischer Duft als Geschenkidee |",
+    "category": "Tech",
+    "price": 6.3,
+    "checkedAt": "2026-12-01T11:54:18.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000M002A6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T12:08:10.832Z"
+  },
+  {
+    "id": "auto-b081q7vjgt",
+    "asin": "B081Q7VJGT",
+    "title": "eSUN PLA und PLA+ Filament",
+    "category": "Tech",
+    "price": 13.59,
+    "oldPrice": 19.56,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-01T11:52:43.000Z",
+    "image": "https://static.mydealz.de/threads/raw/tM8U4/2886896_1/re/768x768/qt/55/2886896_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T12:08:05.035Z"
+  },
+  {
     "id": "auto-b0fm85v167",
     "asin": "B0FM85V167",
     "title": "Teufel Rockster Neo",
@@ -1865,19 +1889,6 @@
     "telegramPostedAt": "2026-11-30T13:04:38.155Z"
   },
   {
-    "id": "auto-b0d87sq454",
-    "asin": "B0D87SQ454",
-    "title": "Hasbro Doktor Bibber elektronisches Brettspiel in Tragebox",
-    "category": "Spielzeug & LEGO",
-    "price": 17.99,
-    "oldPrice": 24.06,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-30T11:54:19.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D87SQ454.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T12:49:57.742Z"
-  },
-  {
     "id": "auto-b01ev8hhvq",
     "asin": "B01EV8HHVQ",
     "title": "FISCHER Mini-Luftpumpe",
@@ -1926,30 +1937,6 @@
     "telegramPostedAt": "2026-11-30T12:35:02.697Z"
   },
   {
-    "id": "auto-b0bsntgj77",
-    "asin": "B0BSNTGJ77",
-    "title": "Hugo Boss Socken im 6er Pack gerippt",
-    "category": "Tech",
-    "price": 18.22,
-    "checkedAt": "2026-11-30T12:06:41.000Z",
-    "image": "https://static.mydealz.de/threads/raw/yP0gI/2886079_1/re/768x768/qt/55/2886079_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T12:20:18.143Z"
-  },
-  {
-    "id": "auto-b0ccrzpkr1",
-    "asin": "B0CCRZPKR1",
-    "title": "Sennheiser Momentum 4 Wireless Bluetooth ANC Over-Ear Kopfhörer",
-    "category": "Audio",
-    "price": 168.99,
-    "oldPrice": 199,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-30T12:05:55.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CCRZPKR1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T12:20:10.979Z"
-  },
-  {
     "id": "auto-b0fh7fs9nr",
     "asin": "B0FH7FS9NR",
     "title": "Lorenzos Öl – Basierend auf einer wahren Begebenheit, Highlight des …",
@@ -1961,18 +1948,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FH7FS9NR.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T12:19:58.779Z"
-  },
-  {
-    "id": "auto-b07mc4t3gj",
-    "asin": "B07MC4T3GJ",
-    "title": "Monsterjäger von Schmidt Spiele – schnelles Aktionsspiel mit …",
-    "category": "Tech",
-    "price": 9.99,
-    "oldPrice": 15.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-30T11:59:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07MC4T3GJ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T12:05:11.712Z"
   }
 ]
