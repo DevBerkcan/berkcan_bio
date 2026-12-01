@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0fnrz4hpc",
+    "asin": "B0FNRZ4HPC",
+    "title": "CORSAIR VANGUARD PRO 96 mit Hall Effect Switches – kabelgebundene …",
+    "category": "Tech",
+    "price": 169.99,
+    "checkedAt": "2026-12-01T10:40:30.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FNRZ4HPC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T10:53:56.047Z"
+  },
+  {
+    "id": "auto-b0d6d1qrsh",
+    "asin": "B0D6D1QRSH",
+    "title": "Hama Ball Shape tragbarer Bluetooth Lautsprecher, 5,3 Zoll, 5 …",
+    "category": "Audio",
+    "price": 6.99,
+    "checkedAt": "2026-12-01T10:53:23.000Z",
+    "image": "https://static.mydealz.de/threads/raw/Azlis/2886849_1/re/768x768/qt/55/2886849_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T10:53:50.723Z"
+  },
+  {
     "id": "auto-b0g6z25yqj",
     "asin": "B0G6Z25YQJ",
     "title": "SONGMICS - Hartschalenkoffer",
@@ -1962,51 +1984,5 @@
     "temperature": 1410,
     "source": "auto",
     "telegramPostedAt": "2026-11-30T11:05:38.751Z"
-  },
-  {
-    "id": "auto-b0g6ljjhl2",
-    "asin": "B0G6LJJHL2",
-    "title": "MSI Gaming Monitor MPG 274URDFWDE E16M 27 Zoll 4K-UHD",
-    "category": "Computer",
-    "price": 399,
-    "checkedAt": "2026-11-30T10:44:47.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G6LJJHL2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T10:51:04.140Z"
-  },
-  {
-    "id": "auto-b0hcz4htym",
-    "asin": "B0HCZ4HTYM",
-    "title": "HyperX Pulsefire Haste 3 Pro Wireless Gaming-Maus, 42.000 DPI, 8K …",
-    "category": "Computer",
-    "price": 117.58,
-    "checkedAt": "2026-11-30T10:45:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HCZ4HTYM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T10:50:58.651Z"
-  },
-  {
-    "id": "auto-b0djscgr1z",
-    "asin": "B0DJSCGR1Z",
-    "title": "Best of Wim Wenders Collection mit 10 Filmen (Blu-ray)",
-    "category": "Bücher & Filme",
-    "price": 61.95,
-    "checkedAt": "2026-11-30T10:47:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DJSCGR1Z.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T10:50:53.354Z"
-  },
-  {
-    "id": "auto-b08sbxvryf",
-    "asin": "B08SBXVRYF",
-    "title": "Piatnik Pencil Nose – Partyspiel für 4–8 Spieler ab 8 Jahren",
-    "category": "Spielzeug & LEGO",
-    "price": 11.99,
-    "oldPrice": 17.22,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-30T10:50:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08SBXVRYF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T10:50:48.101Z"
   }
 ]
