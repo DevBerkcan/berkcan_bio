@@ -1,5 +1,44 @@
 [
   {
+    "id": "auto-b0dtkjjjht",
+    "asin": "B0DTKJJJHT",
+    "title": "CHERRY KW 300 MX, Compact Hot-Swap Keyboard, QWERTZ, MX2A Silent Red, …",
+    "subtitle": "🔥 103° bei mydealz",
+    "category": "Computer",
+    "price": 89.99,
+    "checkedAt": "2026-12-01T08:24:52.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DTKJJJHT.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 103,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T08:41:16.708Z"
+  },
+  {
+    "id": "auto-b07ftpx71f",
+    "asin": "B07FTPX71F",
+    "title": "DJI Neo Minidrohne",
+    "subtitle": "🔥 108° bei mydealz",
+    "category": "Foto & Video",
+    "price": 108,
+    "checkedAt": "2026-12-01T08:24:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07FTPX71F.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 108,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T08:41:11.563Z"
+  },
+  {
+    "id": "auto-b093cbbkg8",
+    "asin": "B093CBBKG8",
+    "title": "DURACELL Optimum AA Alkaline-Batterien",
+    "category": "Tech",
+    "price": 9.49,
+    "oldPrice": 14.49,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-01T08:36:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B093CBBKG8.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T08:41:06.907Z"
+  },
+  {
     "id": "auto-b018k9lfhy",
     "asin": "B018K9LFHY",
     "title": "Falke RU4 Short Damen Laufsocken (37-38 und 39-40)",
@@ -2110,17 +2149,6 @@
     "image": "https://m.media-amazon.com/images/P/B0C823V4C4.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T09:06:43.351Z"
-  },
-  {
-    "id": "auto-b09rqsgtnd",
-    "asin": "B09RQSGTND",
-    "title": "Keter Gerätehaus Darwin 6x6, Braun, Außenmaße 190x183x221cm, …",
-    "category": "Tech",
-    "price": 401.56,
-    "checkedAt": "2026-11-30T08:38:28.000Z",
-    "image": "https://static.mydealz.de/threads/raw/LcDqN/2885869_1/re/768x768/qt/55/2885869_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T08:52:04.709Z"
   },
   {
     "id": "auto-b0000088dc",
