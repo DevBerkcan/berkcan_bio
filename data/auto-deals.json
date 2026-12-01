@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b000ndb94a",
+    "asin": "B000NDB94A",
+    "title": "Proxxon 1/4\" Ratschenkasten",
+    "category": "Tech",
+    "price": 29.99,
+    "checkedAt": "2026-12-01T19:17:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000NDB94A.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T19:29:44.136Z"
+  },
+  {
     "id": "auto-b0dxqd25tv",
     "asin": "B0DXQD25TV",
     "title": "Fjällräven Bergtagen Touring 30 M/L Rucksack",
@@ -1241,27 +1252,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FR9BQ3ZC.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T20:01:19.932Z"
-  },
-  {
-    "id": "auto-b07jz2mw8l",
-    "asin": "B07JZ2MW8L",
-    "title": "Schneider Electric SC5ST933U1B Steckdosenleiste, 3 Steckdosen, 2P+T, 2 …",
-    "category": "Smart Home",
-    "price": 9.98,
-    "checkedAt": "2026-11-30T19:17:06.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07JZ2MW8L.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T19:32:13.870Z"
-  },
-  {
-    "id": "auto-b01b1m4tf2",
-    "asin": "B01B1M4TF2",
-    "title": "WMF Habitum Besteck Set 12 Personen, Essbesteck 60 teilig, …",
-    "category": "Tech",
-    "price": 109.99,
-    "checkedAt": "2026-11-30T19:25:45.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01B1M4TF2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T19:32:07.251Z"
   }
 ]
