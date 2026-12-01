@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b07pbhtvf3",
+    "asin": "B07PBHTVF3",
+    "title": "STANLEY 1913 Classic Legendary Thermobehälter 0,94L Für Essen - Hält …",
+    "category": "Tech",
+    "price": 30.5,
+    "checkedAt": "2026-12-01T20:43:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07PBHTVF3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T20:57:27.861Z"
+  },
+  {
     "id": "auto-b0ftwyvhv9",
     "asin": "B0FTWYVHV9",
     "title": "LEGO Weihnachtliches Lebkuchenhaus (40809)",
@@ -1164,40 +1175,5 @@
     "image": "https://m.media-amazon.com/images/P/B06X3V34PV.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T21:15:25.099Z"
-  },
-  {
-    "id": "auto-b01n9xjf5b",
-    "asin": "B01N9XJF5B",
-    "title": "Remington Lockenwickler, 20 Stück, 2 Größen, Elektrisch Aufheizbar",
-    "category": "Tech",
-    "price": 35.99,
-    "checkedAt": "2026-11-30T20:50:40.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01N9XJF5B.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T21:00:34.224Z"
-  },
-  {
-    "id": "auto-b0f255hmfv",
-    "asin": "B0F255HMFV",
-    "title": "Hama TV Lautsprecher kabellos, 2,4 GHz + Bluetooth, 18h Spielzeit, 2x …",
-    "category": "TV & Heimkino",
-    "price": 86.99,
-    "checkedAt": "2026-11-30T20:55:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F255HMFV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T21:00:28.531Z"
-  },
-  {
-    "id": "auto-b0ghz7ywpw",
-    "asin": "B0GHZ7YWPW",
-    "title": "4x Shelly Plug M Gen3 Smarte Steckdose weiß 3000W WLAN Bluetooth …",
-    "subtitle": "🔥 995° bei mydealz",
-    "category": "Smart Home",
-    "price": 34.89,
-    "checkedAt": "2026-11-30T20:49:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GHZ7YWPW.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 995,
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T21:00:22.501Z"
   }
 ]
