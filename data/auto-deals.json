@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b0bt38vfgv",
+    "asin": "B0BT38VFGV",
+    "title": "Minecraft Legends - Deluxe Edition - PS5",
+    "category": "Gaming",
+    "price": 15.54,
+    "checkedAt": "2026-12-01T05:16:45.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BT38VFGV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b074m1slql",
     "asin": "B074M1SLQL",
     "title": "Titel: SALCAR 26 m 360 LED-Weihnachtsbaumbeleuchtung, warmweiß, mit …",
@@ -2251,16 +2261,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CTN2FSL9.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T06:09:22.704Z"
-  },
-  {
-    "id": "auto-b0gy99m87j",
-    "asin": "B0GY99M87J",
-    "title": "BEDSURE Kuscheldecke Flauschige Kunstfelldecke 130x150",
-    "category": "Tech",
-    "price": 30.07,
-    "checkedAt": "2026-11-30T05:39:21.000Z",
-    "image": "https://static.mydealz.de/threads/raw/UdDYn/2885773_1/re/768x768/qt/55/2885773_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T06:09:28.154Z"
   }
 ]
