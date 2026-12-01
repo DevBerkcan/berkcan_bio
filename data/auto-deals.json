@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0c1srh89w",
+    "asin": "B0C1SRH89W",
+    "title": "LEGO Speed Champions 2 Fast 2 Furious – Nissan Skyline GT-R (R34) …",
+    "category": "Spielzeug & LEGO",
+    "price": 20.99,
+    "checkedAt": "2026-12-01T09:21:25.000Z",
+    "image": "https://static.mydealz.de/threads/raw/yg3xw/2886756_1/re/768x768/qt/55/2886756_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T10:09:18.949Z"
+  },
+  {
+    "id": "auto-b0cncgl7q7",
+    "asin": "B0CNCGL7Q7",
+    "title": "eSUN PLA Lite Filament 1.75 mm, Kühles Weiß, 1 kg Spule",
+    "category": "Tech",
+    "price": 9.99,
+    "checkedAt": "2026-12-01T09:59:25.000Z",
+    "image": "https://static.mydealz.de/threads/raw/4knIe/2886789_1/re/768x768/qt/55/2886789_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T10:09:12.347Z"
+  },
+  {
+    "id": "auto-b00xemvkhs",
+    "asin": "B00XEMVKHS",
+    "title": "Sabaton - Coat Of Arms",
+    "category": "Tech",
+    "price": 17.1,
+    "oldPrice": 23.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-01T09:56:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00XEMVKHS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T10:09:06.064Z"
+  },
+  {
     "id": "auto-b0bsp1g341",
     "asin": "B0BSP1G341",
     "title": "schleich HORSE CLUB Pferdetransporter 42619 227 Teile",
@@ -2024,18 +2059,5 @@
     "image": "https://static.mydealz.de/threads/raw/0DRi2/2885956_1/re/768x768/qt/55/2885956_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T10:20:43.772Z"
-  },
-  {
-    "id": "auto-b07rz8gv84",
-    "asin": "B07RZ8GV84",
-    "title": "Levi's Damen The Perfect V-Neck T-Shirt Gr XXS-XL 6,95€ /Herren …",
-    "subtitle": "🔥 114° bei mydealz",
-    "category": "Mode & Reise",
-    "price": 6.95,
-    "checkedAt": "2026-11-30T09:58:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07RZ8GV84.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 114,
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T10:06:07.312Z"
   }
 ]
