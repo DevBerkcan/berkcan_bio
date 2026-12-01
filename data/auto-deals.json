@@ -1,5 +1,49 @@
 [
   {
+    "id": "auto-b0dx1llfbx",
+    "asin": "B0DX1LLFBX",
+    "title": "ROKR 3D-Holzpuzzle „Dream Gift Factory",
+    "category": "Spielzeug & LEGO",
+    "price": 35,
+    "checkedAt": "2026-12-01T12:52:48.000Z",
+    "image": "https://static.mydealz.de/threads/raw/T6Gb1/2886944_1/re/768x768/qt/55/2886944_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T14:06:37.695Z"
+  },
+  {
+    "id": "auto-b000l0pcfw",
+    "asin": "B000L0PCFW",
+    "title": "Best Body Nutrition Waldmeister ZEROP Vital Zuckerfreier Sirup",
+    "category": "Tech",
+    "price": 8.47,
+    "checkedAt": "2026-12-01T13:59:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000L0PCFW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T14:06:31.353Z"
+  },
+  {
+    "id": "auto-b09nlfpd4q",
+    "asin": "B09NLFPD4Q",
+    "title": "DualSense Wireless-Controller - Nova Pink / Starlight Blue / Midnight …",
+    "category": "Gaming",
+    "price": 59.99,
+    "checkedAt": "2026-12-01T14:01:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09NLFPD4Q.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T14:06:26.212Z"
+  },
+  {
+    "id": "auto-b0hd1r8jbx",
+    "asin": "B0HD1R8JBX",
+    "title": "CORSAIR VOXARA USB RGB USB-Gaming-Kondensatormikrofon – Schwarz // …",
+    "category": "Gaming",
+    "price": 149.99,
+    "checkedAt": "2026-12-01T14:02:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HD1R8JBX.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T14:06:14.656Z"
+  },
+  {
     "id": "auto-b0dt155ks3",
     "asin": "B0DT155KS3",
     "title": "Feinmechaniker Werkzeug Set 122-teilig –Präzisions-Schraubendreher mit …",
@@ -1681,44 +1725,5 @@
     "temperature": 424,
     "source": "auto",
     "telegramPostedAt": "2026-11-30T14:34:23.408Z"
-  },
-  {
-    "id": "auto-b0h2mb6lby",
-    "asin": "B0H2MB6LBY",
-    "title": "Yankee Candle Weihnachtsduftkerzen Adventskalender",
-    "subtitle": "🔥 276° bei mydealz",
-    "category": "Tech",
-    "price": 23.99,
-    "checkedAt": "2026-11-30T13:55:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H2MB6LBY.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 276,
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T14:05:04.643Z"
-  },
-  {
-    "id": "auto-b00swwwmm2",
-    "asin": "B00SWWWMM2",
-    "title": "Bauknecht ExtraSpace Crisp MW 427 SL inkl. Crisp‑Platte + …",
-    "category": "Tech",
-    "price": 159,
-    "oldPrice": 202.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-30T13:58:55.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00SWWWMM2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T14:04:58.879Z"
-  },
-  {
-    "id": "auto-b0ccqtlwt1",
-    "asin": "B0CCQTLWT1",
-    "title": "Kandahar (Blu-ray)",
-    "category": "Bücher & Filme",
-    "price": 5.07,
-    "oldPrice": 22.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-30T13:59:18.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CCQTLWT1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T14:04:53.427Z"
   }
 ]
