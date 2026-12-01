@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0h2yjgd2j",
+    "asin": "B0H2YJGD2J",
+    "title": "Preisfehler? Hisense 100U7DS Pro Fernseher 100 Zoll",
+    "category": "TV & Heimkino",
+    "price": 1389,
+    "checkedAt": "2026-12-01T13:18:28.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H2YJGD2J.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T13:22:08.948Z"
+  },
+  {
     "id": "auto-b079hgk13m",
     "asin": "B079HGK13M",
     "title": "Katadyn Hiker Pro Wasserfilter",
@@ -1831,31 +1842,5 @@
     "image": "https://m.media-amazon.com/images/P/B0BT28Q873.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T13:34:45.402Z"
-  },
-  {
-    "id": "auto-b0cdbyqly9",
-    "asin": "B0CDBYQLY9",
-    "title": "Razer Huntsman V3 Pro Mini Gaming-Tastatur – 60% Format, mit Analog …",
-    "category": "Computer",
-    "price": 75.49,
-    "oldPrice": 89,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-30T13:14:06.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CDBYQLY9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T13:19:58.028Z"
-  },
-  {
-    "id": "auto-b09x5xyg12",
-    "asin": "B09X5XYG12",
-    "title": "Razer Ornata V3 X Gaming-Tastatur, flache Membran, RGB, QWERTZ, mit …",
-    "category": "Computer",
-    "price": 32.49,
-    "oldPrice": 42.35,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-30T13:09:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09X5XYG12.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T13:19:52.823Z"
   }
 ]
