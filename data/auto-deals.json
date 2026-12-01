@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0fgtlmxt3",
+    "asin": "B0FGTLMXT3",
+    "title": "The Old Woman with the Knife (4K UHD + Blu-ray)",
+    "category": "Bücher & Filme",
+    "price": 11.89,
+    "oldPrice": 14.61,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-01T13:25:06.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FGTLMXT3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T13:36:50.421Z"
+  },
+  {
     "id": "auto-b0h2yjgd2j",
     "asin": "B0H2YJGD2J",
     "title": "Preisfehler? Hisense 100U7DS Pro Fernseher 100 Zoll",
@@ -1768,79 +1781,5 @@
     "image": "https://m.media-amazon.com/images/P/B00ZESRZHE.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T13:49:59.674Z"
-  },
-  {
-    "id": "auto-b0cdxd7vbs",
-    "asin": "B0CDXD7VBS",
-    "title": "Sharkoon SKILLER SGK20 Gaming-Tastatur (Huano Red)",
-    "category": "Computer",
-    "price": 27.9,
-    "oldPrice": 43.69,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-30T13:33:40.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CDXD7VBS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T13:49:49.148Z"
-  },
-  {
-    "id": "auto-b00oorj86c",
-    "asin": "B00OORJ86C",
-    "title": "Cameo Nebel Fluid Xtra Heavy",
-    "category": "Tech",
-    "price": 9.92,
-    "checkedAt": "2026-11-30T13:29:12.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00OORJ86C.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T13:35:07.610Z"
-  },
-  {
-    "id": "auto-b0fbs6x4nx",
-    "asin": "B0FBS6X4NX",
-    "title": "Elgato Stream Deck Neo, 8 anpassbare LCD-Tasten, 2 Touch Points, …",
-    "category": "Tech",
-    "price": 68.99,
-    "checkedAt": "2026-11-30T13:29:50.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FBS6X4NX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T13:35:02.315Z"
-  },
-  {
-    "id": "auto-b0dszcx1mn",
-    "asin": "B0DSZCX1MN",
-    "title": "Inateck KB01105 kabellose Tablet-Tastatur mit Touchpad |",
-    "category": "Computer",
-    "price": 24.99,
-    "oldPrice": 28.98,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-30T13:25:05.000Z",
-    "image": "https://static.mydealz.de/threads/raw/Dt5ib/2886156_1/re/768x768/qt/55/2886156_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T13:34:57.330Z"
-  },
-  {
-    "id": "auto-b0g2lv9hxw",
-    "asin": "B0G2LV9HXW",
-    "title": "Anker Nano Hub Kompakter 6-in-1 USB-C Hub mit 85W PD-Ladefunktion 4K",
-    "subtitle": "🔥 106° bei mydealz",
-    "category": "Computer",
-    "price": 15.19,
-    "checkedAt": "2026-11-30T13:22:49.000Z",
-    "image": "https://static.mydealz.de/threads/raw/HUHOi/2867801_1/re/768x768/qt/55/2867801_1.jpg",
-    "temperature": 106,
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T13:34:51.391Z"
-  },
-  {
-    "id": "auto-b0bt28q873",
-    "asin": "B0BT28Q873",
-    "title": "RAZER Ornata V3 TKL Gaming-Tastatur -",
-    "category": "Computer",
-    "price": 35,
-    "oldPrice": 49.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-30T13:28:12.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BT28Q873.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T13:34:45.402Z"
   }
 ]
