@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b000ln3pwq",
+    "asin": "B000LN3PWQ",
+    "title": "Schmidt Spiele: Mensch ärgere Dich Nicht mit extra großen Holzfiguren",
+    "category": "Spielzeug & LEGO",
+    "price": 10.39,
+    "checkedAt": "2026-12-01T10:47:28.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000LN3PWQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T11:23:52.782Z"
+  },
+  {
+    "id": "auto-b09w19pzff",
+    "asin": "B09W19PZFF",
+    "title": "SteelSeries Aerox 5 – leichte Gaming-Maus",
+    "category": "Computer",
+    "price": 38.99,
+    "oldPrice": 56.78,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-01T11:21:32.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09W19PZFF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T11:23:45.899Z"
+  },
+  {
     "id": "auto-b0fy1frw5r",
     "asin": "B0FY1FRW5R",
     "title": "SONGMICS Toilettendeckel mit Absenkautomatik",
@@ -1937,17 +1961,6 @@
     "image": "https://m.media-amazon.com/images/P/B07MC4T3GJ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T12:05:11.712Z"
-  },
-  {
-    "id": "auto-b0dwf3cthv",
-    "asin": "B0DWF3CTHV",
-    "title": "LEGO Speed Champions Bugatti Centodieci Hypersportwagen 77240",
-    "category": "Spielzeug & LEGO",
-    "price": 16.9,
-    "checkedAt": "2026-11-30T11:21:11.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DWF3CTHV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T11:50:35.123Z"
   },
   {
     "id": "auto-b0gf9wjfy6",
