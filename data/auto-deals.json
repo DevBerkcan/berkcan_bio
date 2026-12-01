@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0fpxcyxhm",
+    "asin": "B0FPXCYXHM",
+    "title": "LEGO Speed Champions Lightning McQueen 77255",
+    "category": "Spielzeug & LEGO",
+    "price": 17.99,
+    "checkedAt": "2026-12-01T06:18:54.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXCYXHM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T07:27:55.869Z"
+  },
+  {
+    "id": "auto-b000mt8y98",
+    "asin": "B000MT8Y98",
+    "title": "Original Zippo Feuerzeug/Sturmfeuerzeug",
+    "category": "Tech",
+    "price": 17.19,
+    "checkedAt": "2026-12-01T07:19:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000MT8Y98.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T07:27:50.761Z"
+  },
+  {
+    "id": "auto-b0d6rg5ds5",
+    "asin": "B0D6RG5DS5",
+    "title": "HYCHIKA Schraubendreher Set mit Bitset & Tasche 30 teilig",
+    "category": "Werkzeug",
+    "price": 6.99,
+    "checkedAt": "2026-12-01T07:25:18.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D6RG5DS5.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T07:27:45.720Z"
+  },
+  {
     "id": "auto-b0fc2vsx1r",
     "asin": "B0FC2VSX1R",
     "title": "Roborock Saros 10R Saugroboter mit Wischfunktion & anhebbarem …",
@@ -2223,18 +2256,5 @@
     "temperature": 121,
     "source": "auto",
     "telegramPostedAt": "2026-11-30T07:52:12.422Z"
-  },
-  {
-    "id": "auto-b0bf4l2fdy",
-    "asin": "B0BF4L2FDY",
-    "title": "Assassin's Creed Mirage",
-    "subtitle": "🔥 744° bei mydealz",
-    "category": "Tech",
-    "price": 14.77,
-    "checkedAt": "2026-11-30T07:18:40.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BF4L2FDY.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 744,
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T07:23:00.922Z"
   }
 ]
