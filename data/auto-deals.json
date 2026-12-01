@@ -1358,19 +1358,6 @@
     "telegramPostedAt": "2026-11-30T17:04:12.892Z"
   },
   {
-    "id": "auto-b000i1tda4",
-    "asin": "B000I1TDA4",
-    "title": "Hasbro Tabu XXL – Party-Brettspiel mit 4 Spielvarianten inkl. …",
-    "category": "Spielzeug & LEGO",
-    "price": 30.49,
-    "oldPrice": 47.18,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-30T16:03:18.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000I1TDA4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T17:04:06.702Z"
-  },
-  {
     "id": "auto-b0fnnc1r99",
     "asin": "B0FNNC1R99",
     "title": "Ravensburger Las Vegas – spannendes Casino-Würfelspiel für 2–6 Spieler",
@@ -1415,32 +1402,6 @@
     "image": "https://m.media-amazon.com/images/P/B0BWRTQ6SF.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T16:49:06.765Z"
-  },
-  {
-    "id": "auto-b077y83t4s",
-    "asin": "B077Y83T4S",
-    "title": "Ravensburger Die Lese-Ratte",
-    "category": "Spielzeug & LEGO",
-    "price": 9.85,
-    "oldPrice": 12.65,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-30T16:01:11.000Z",
-    "image": "https://m.media-amazon.com/images/P/B077Y83T4S.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T16:48:59.692Z"
-  },
-  {
-    "id": "auto-b077y84zjk",
-    "asin": "B077Y84ZJK",
-    "title": "Ravensburger Wort für Wort – Lernspiel zum Lesen & Schreiben",
-    "category": "Spielzeug & LEGO",
-    "price": 12.99,
-    "oldPrice": 17.55,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-30T15:58:12.000Z",
-    "image": "https://m.media-amazon.com/images/P/B077Y84ZJK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T16:48:49.944Z"
   },
   {
     "id": "auto-b0f4fff7l4",
@@ -1510,18 +1471,5 @@
     "image": "https://m.media-amazon.com/images/P/B0C61F4R8Q.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T16:18:47.851Z"
-  },
-  {
-    "id": "auto-b0f8nlzgyt",
-    "asin": "B0F8NLZGYT",
-    "title": "TELESTAR TOP 300 – DAB+/Internetradio mit CD-Player, Stereo",
-    "category": "Tech",
-    "price": 119.23,
-    "oldPrice": 144.89,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-30T15:53:59.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F8NLZGYT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T16:04:12.858Z"
   }
 ]
