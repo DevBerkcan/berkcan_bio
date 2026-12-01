@@ -1456,17 +1456,6 @@
     "telegramPostedAt": "2026-11-30T16:48:43.400Z"
   },
   {
-    "id": "auto-b0dcc1zs2z",
-    "asin": "B0DCC1ZS2Z",
-    "title": "Plüschtier-Drache Ohnezahn mit Griff- und Gleitfunktion, 30 cm lang - …",
-    "category": "Spielzeug & LEGO",
-    "price": 11.02,
-    "checkedAt": "2026-11-30T15:39:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DCC1ZS2Z.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T16:34:02.054Z"
-  },
-  {
     "id": "auto-b0fdqj1v7j",
     "asin": "B0FDQJ1V7J",
     "title": "IP basierter kvm gl.inet comet",
@@ -1523,18 +1512,6 @@
     "telegramPostedAt": "2026-11-30T16:18:47.851Z"
   },
   {
-    "id": "queue-b0d37zdylh",
-    "asin": "B0D37ZDYLH",
-    "title": "Sonos Roam 2 Bluetooth/WLAN-Speaker Weiß, IP67",
-    "subtitle": "Tragbar mit WLAN und Bluetooth, wasserdicht nach IP67, bis zu 10 Std. Akku.",
-    "category": "Audio",
-    "price": 129,
-    "checkedAt": "2026-11-30T15:37:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D37ZDYLH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T16:18:43.344Z"
-  },
-  {
     "id": "auto-b0f8nlzgyt",
     "asin": "B0F8NLZGYT",
     "title": "TELESTAR TOP 300 – DAB+/Internetradio mit CD-Player, Stereo",
@@ -1546,40 +1523,5 @@
     "image": "https://m.media-amazon.com/images/P/B0F8NLZGYT.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T16:04:12.858Z"
-  },
-  {
-    "id": "auto-b09wnfvjrj",
-    "asin": "B09WNFVJRJ",
-    "title": "Dell S3423DWC 34\" Curved USB-C Monitor",
-    "category": "Computer",
-    "price": 399.99,
-    "checkedAt": "2026-11-30T15:40:08.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09WNFVJRJ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T15:49:30.371Z"
-  },
-  {
-    "id": "auto-b0f44w5hqh",
-    "asin": "B0F44W5HQH",
-    "title": "Xiaomi TV F Pro 55 Zoll 2025, 4K QLED Fire TV, HDR10+, 120Hz Game …",
-    "category": "Amazon-Geräte",
-    "price": 369.99,
-    "checkedAt": "2026-11-30T15:40:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F44W5HQH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T15:49:25.013Z"
-  },
-  {
-    "id": "auto-b07hwlxjgv",
-    "asin": "B07HWLXJGV",
-    "title": "TechniSat VIOLA 3 – tragbares DAB+-Radio",
-    "category": "Tech",
-    "price": 11.94,
-    "oldPrice": 17.06,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-30T15:45:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07HWLXJGV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T15:49:19.566Z"
   }
 ]
