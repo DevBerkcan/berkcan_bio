@@ -1358,19 +1358,6 @@
     "telegramPostedAt": "2026-11-30T17:04:12.892Z"
   },
   {
-    "id": "auto-b0fnnc1r99",
-    "asin": "B0FNNC1R99",
-    "title": "Ravensburger Las Vegas – spannendes Casino-Würfelspiel für 2–6 Spieler",
-    "category": "Spielzeug & LEGO",
-    "price": 9.48,
-    "oldPrice": 16.97,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-30T16:15:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FNNC1R99.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T17:03:59.887Z"
-  },
-  {
     "id": "auto-b0ddjyx1x6",
     "asin": "B0DDJYX1X6",
     "title": "Netgear GS305P PoE Switch, 5 Port Gigabit, unmanaged, 4x PoE",
@@ -1402,19 +1389,6 @@
     "image": "https://m.media-amazon.com/images/P/B0BWRTQ6SF.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T16:49:06.765Z"
-  },
-  {
-    "id": "auto-b0f4fff7l4",
-    "asin": "B0F4FFF7L4",
-    "title": "Rory’s Story Cubes Classic (Refresh) von Asmodee – kreatives …",
-    "category": "Spielzeug & LEGO",
-    "price": 9.99,
-    "oldPrice": 14.4,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-30T16:06:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F4FFF7L4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T16:48:43.400Z"
   },
   {
     "id": "auto-b0fdqj1v7j",
@@ -1459,17 +1433,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DWMCTQS3.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T16:33:38.588Z"
-  },
-  {
-    "id": "queue-b0c61f4r8q",
-    "asin": "B0C61F4R8Q",
-    "title": "Razer Cobra HyperSpeed kabellose Gaming-Maus 26K DPI",
-    "subtitle": "Nur 62 g leicht, 26K-DPI-Sensor, 3-fach-Konnektivität und Chroma RGB.",
-    "category": "Computer",
-    "price": 79.82,
-    "checkedAt": "2026-11-30T16:07:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C61F4R8Q.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T16:18:47.851Z"
   }
 ]
