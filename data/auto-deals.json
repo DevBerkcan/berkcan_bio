@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b018k9lfhy",
+    "asin": "B018K9LFHY",
+    "title": "Falke RU4 Short Damen Laufsocken (37-38 und 39-40)",
+    "category": "Tech",
+    "price": 6.65,
+    "checkedAt": "2026-12-01T08:17:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B018K9LFHY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T08:26:27.774Z"
+  },
+  {
     "id": "auto-b0dzd7x1rf",
     "asin": "B0DZD7X1RF",
     "title": "Victorinox 4-Stück Tafel bzw. Tomatenmesser",
@@ -2154,27 +2165,5 @@
     "image": "https://m.media-amazon.com/images/P/B098B7Z48F.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T08:51:40.787Z"
-  },
-  {
-    "id": "auto-b001159u2m",
-    "asin": "B001159U2M",
-    "title": "Cardhu 12 Jahre Single Malt Scotch Whisky",
-    "category": "Lebensmittel & Drinks",
-    "price": 28.63,
-    "checkedAt": "2026-11-30T08:12:30.000Z",
-    "image": "https://m.media-amazon.com/images/P/B001159U2M.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T08:22:22.749Z"
-  },
-  {
-    "id": "auto-b0f8c5xzlk",
-    "asin": "B0F8C5XZLK",
-    "title": "Stanley 1913 Quencher H2.0 FlowState Trinkbecher 1.18L - Azure",
-    "category": "Tech",
-    "price": 27.5,
-    "checkedAt": "2026-11-30T08:17:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F8C5XZLK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T08:22:16.854Z"
   }
 ]
