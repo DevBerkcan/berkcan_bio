@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0f3p4s18l",
+    "asin": "B0F3P4S18L",
+    "title": "Franzis Synthesizer Bausatz ohne Löten, ab 14 Jahren",
+    "category": "Tech",
+    "price": 15.55,
+    "checkedAt": "2026-12-01T14:15:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F3P4S18L.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T14:36:24.804Z"
+  },
+  {
+    "id": "auto-b00in5kz6s",
+    "asin": "B00IN5KZ6S",
+    "title": "Prime: Oasis Definitely Maybe (Remastered) Vinyl 2 LP",
+    "category": "Tech",
+    "price": 23.99,
+    "checkedAt": "2026-12-01T14:33:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00IN5KZ6S.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T14:36:14.669Z"
+  },
+  {
     "id": "auto-b0f9f9t6xj",
     "asin": "B0F9F9T6XJ",
     "title": "ROKR 3D-Holzpuzzle Kuckucksuhr LC901C",
@@ -1117,17 +1139,6 @@
     "telegramPostedAt": "2026-11-30T19:17:14.960Z"
   },
   {
-    "id": "auto-b0c36ppgk7",
-    "asin": "B0C36PPGK7",
-    "title": "Jack & Jones Regular Fit Sweat Shorts",
-    "category": "Sport & Outdoor",
-    "price": 8.79,
-    "checkedAt": "2026-11-30T14:27:26.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C36PPGK7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T19:02:36.298Z"
-  },
-  {
     "id": "auto-b0dkswlztn",
     "asin": "B0DKSWLZTN",
     "title": "Brennenstuhl Garant V2 IP44 Kabeltrommel 20m outdoor",
@@ -1734,18 +1745,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FZD6TJ29.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T14:49:11.606Z"
-  },
-  {
-    "id": "auto-b07nj2yqj1",
-    "asin": "B07NJ2YQJ1",
-    "title": "JACK & JONES Herren Glenn Original Jeans in Blau verschied. Größen & …",
-    "subtitle": "🔥 424° bei mydealz",
-    "category": "Mode & Reise",
-    "price": 12.79,
-    "checkedAt": "2026-11-30T14:27:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07NJ2YQJ1.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 424,
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T14:34:23.408Z"
   }
 ]
