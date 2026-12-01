@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0dzd7x1rf",
+    "asin": "B0DZD7X1RF",
+    "title": "Victorinox 4-Stück Tafel bzw. Tomatenmesser",
+    "category": "Küche",
+    "price": 14.18,
+    "checkedAt": "2026-12-01T07:58:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DZD7X1RF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T08:11:50.365Z"
+  },
+  {
     "id": "auto-b076kqp5lt",
     "asin": "B076KQP5LT",
     "title": "VAUDE Silkroad (M) Gepäckträgertasche inkl. Regenhülle",
@@ -2145,17 +2156,6 @@
     "telegramPostedAt": "2026-11-30T08:51:40.787Z"
   },
   {
-    "id": "auto-b0cc9tzhmv",
-    "asin": "B0CC9TZHMV",
-    "title": "HECO-TOPIX-plus Sortimentskoffer 3005",
-    "category": "Mode & Reise",
-    "price": 155.3,
-    "checkedAt": "2026-11-30T08:07:37.000Z",
-    "image": "https://static.mydealz.de/threads/raw/KtmWs/2885859_1/re/768x768/qt/55/2885859_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T08:22:30.028Z"
-  },
-  {
     "id": "auto-b001159u2m",
     "asin": "B001159U2M",
     "title": "Cardhu 12 Jahre Single Malt Scotch Whisky",
@@ -2176,73 +2176,5 @@
     "image": "https://m.media-amazon.com/images/P/B0F8C5XZLK.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T08:22:16.854Z"
-  },
-  {
-    "id": "auto-b00pb4ke4m",
-    "asin": "B00PB4KE4M",
-    "title": "Handgefertigter Holz-Weihnachtsbaum, 125 cm, plastikfrei, Aufbau ohne …",
-    "category": "Tech",
-    "price": 79.95,
-    "oldPrice": 149,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-11-30T08:05:58.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00PB4KE4M.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T08:22:11.538Z"
-  },
-  {
-    "id": "auto-b07b35pcf6",
-    "asin": "B07B35PCF6",
-    "title": "Super Mario Lampe Pilz / Mushroom Icon Light - Figurenlicht Nachtlicht",
-    "category": "Tech",
-    "price": 8.79,
-    "checkedAt": "2026-11-30T07:57:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07B35PCF6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T08:07:26.933Z"
-  },
-  {
-    "id": "auto-b0hb5sx3q6",
-    "asin": "B0HB5SX3Q6",
-    "title": "TechniSat AUDIOMASTER RLS 1 Aktivlautsprecher",
-    "category": "Audio",
-    "price": 75.72,
-    "checkedAt": "2026-11-30T07:59:02.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HB5SX3Q6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T08:07:21.688Z"
-  },
-  {
-    "id": "auto-b004ewgodw",
-    "asin": "B004EWGODW",
-    "title": "Schneider Rhodos Ampelschirm",
-    "category": "Tech",
-    "price": 210.49,
-    "checkedAt": "2026-11-30T07:59:19.000Z",
-    "image": "https://m.media-amazon.com/images/P/B004EWGODW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T08:07:16.439Z"
-  },
-  {
-    "id": "auto-b0dnt8qdtk",
-    "asin": "B0DNT8QDTK",
-    "title": "Hauptstadtkoffer Spree Handgepäck-Trolley",
-    "category": "Mode & Reise",
-    "price": 57.57,
-    "checkedAt": "2026-11-30T08:02:46.000Z",
-    "image": "https://static.mydealz.de/threads/raw/GqJn2/2885854_1/re/768x768/qt/55/2885854_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T08:07:11.204Z"
-  },
-  {
-    "id": "auto-b0gl3fxq5b",
-    "asin": "B0GL3FXQ5B",
-    "title": "JBL Flip Essential 3 SE, Tragbarer Bluetooth‑Lautsprecher, Schwarz",
-    "category": "Audio",
-    "price": 74.99,
-    "checkedAt": "2026-11-30T08:03:57.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GL3FXQ5B.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T08:07:04.755Z"
   }
 ]
