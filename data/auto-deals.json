@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-0593438531",
+    "asin": "0593438531",
+    "title": "Carley Fortune Every Summer After Englische Ausgabe Taschenbuch",
+    "category": "Bücher & Filme",
+    "price": 8.29,
+    "checkedAt": "2026-12-01T16:38:13.000Z",
+    "image": "https://m.media-amazon.com/images/P/0593438531.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-01T16:48:13.610Z"
+  },
+  {
     "id": "auto-b08n93zc7y",
     "asin": "B08N93ZC7Y",
     "title": "Zurück in die Zukunft - Trilogie (4K Ultra-HD) [Blu-ray]",
@@ -668,18 +679,6 @@
     "temperature": 102,
     "source": "auto",
     "telegramPostedAt": "2026-12-01T07:57:09.148Z"
-  },
-  {
-    "id": "queue-b0fv3rwwwf",
-    "asin": "B0FV3RWWWF",
-    "title": "JBL Tune 680NC On-Ear-Kopfhörer mit Noise-Cancelling",
-    "subtitle": "Kabelloser On-Ear-Kopfhörer von JBL mit aktiver Geräuschunterdrückung.",
-    "category": "Audio",
-    "price": 49.99,
-    "checkedAt": "2026-11-30T16:47:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FV3RWWWF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T07:42:16.202Z"
   },
   {
     "id": "auto-b0fpxcyxhm",
@@ -1354,38 +1353,5 @@
     "image": "https://static.mydealz.de/threads/raw/Op2n2/2886322_1/re/768x768/qt/55/2886322_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-11-30T17:04:12.892Z"
-  },
-  {
-    "id": "auto-b0ddjyx1x6",
-    "asin": "B0DDJYX1X6",
-    "title": "Netgear GS305P PoE Switch, 5 Port Gigabit, unmanaged, 4x PoE",
-    "category": "Tech",
-    "price": 43.19,
-    "checkedAt": "2026-11-30T16:34:19.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DDJYX1X6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T16:49:18.107Z"
-  },
-  {
-    "id": "auto-b08b6b6kh6",
-    "asin": "B08B6B6KH6",
-    "title": "Einhell Professional Akku-Winkelschleifer AXXIO 18/115 Q Li-Solo",
-    "category": "Werkzeug",
-    "price": 62.99,
-    "checkedAt": "2026-11-30T16:34:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08B6B6KH6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T16:49:12.290Z"
-  },
-  {
-    "id": "auto-b0bwrtq6sf",
-    "asin": "B0BWRTQ6SF",
-    "title": "MSI Strike Pro Wireless Gaming-Tastatur, QWERTZ DE, leise mechanisch, …",
-    "category": "Computer",
-    "price": 99.99,
-    "checkedAt": "2026-11-30T16:44:25.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BWRTQ6SF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-11-30T16:49:06.765Z"
   }
 ]
