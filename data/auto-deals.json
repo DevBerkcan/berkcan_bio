@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0049tup30",
+    "asin": "B0049TUP30",
+    "title": "1 kg Lavazza Caffè Crema Gustoso Kaffeebohnen",
+    "category": "Lebensmittel & Drinks",
+    "price": 11.29,
+    "checkedAt": "2026-12-02T19:16:46.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0049TUP30.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T19:27:38.937Z"
+  },
+  {
     "id": "auto-b000os72y0",
     "asin": "B000OS72Y0",
     "title": "Remington Bartschneider MB330C",
@@ -971,16 +982,5 @@
     "image": "https://m.media-amazon.com/images/P/B07PBHTVF3.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-01T20:57:27.861Z"
-  },
-  {
-    "id": "auto-b000ndb94a",
-    "asin": "B000NDB94A",
-    "title": "Proxxon 1/4\" Ratschenkasten",
-    "category": "Tech",
-    "price": 29.99,
-    "checkedAt": "2026-12-01T19:17:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000NDB94A.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T19:29:44.136Z"
   }
 ]
