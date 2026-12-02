@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b09q961ztn",
+    "asin": "B09Q961ZTN",
+    "title": "Einhell Akku-Laubbläser GP-LB 18/200 Li E-Solo Brushless",
+    "category": "Werkzeug",
+    "price": 66.4,
+    "checkedAt": "2026-12-02T08:34:09.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09Q961ZTN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T08:39:38.703Z"
+  },
+  {
+    "id": "auto-b0dcyr5vnr",
+    "asin": "B0DCYR5VNR",
+    "title": "Iniu Powerbank, 45 W, 20.000 mAh, integriertes USB-C-Kabel,",
+    "category": "Zubehör & Laden",
+    "price": 27.17,
+    "checkedAt": "2026-12-02T08:39:01.000Z",
+    "image": "https://static.mydealz.de/threads/raw/Gp3yH/2887550_1/re/768x768/qt/55/2887550_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T08:39:33.208Z"
+  },
+  {
     "id": "auto-b0hczl642n",
     "asin": "B0HCZL642N",
     "title": "SUNLU Engineering 3D Druck Filament 2 kg Bundles",
@@ -1113,17 +1135,6 @@
     "telegramPostedAt": "2026-12-01T10:09:06.064Z"
   },
   {
-    "id": "auto-b0bsp1g341",
-    "asin": "B0BSP1G341",
-    "title": "schleich HORSE CLUB Pferdetransporter 42619 227 Teile",
-    "category": "Spielzeug & LEGO",
-    "price": 83.99,
-    "checkedAt": "2026-12-01T08:39:05.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BSP1G341.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T09:25:17.244Z"
-  },
-  {
     "id": "auto-b0fdfr6vct",
     "asin": "B0FDFR6VCT",
     "title": "Sonoff CAM-B1P",
@@ -1144,44 +1155,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FGDT1LQR.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-01T08:55:59.974Z"
-  },
-  {
-    "id": "auto-b0dtkjjjht",
-    "asin": "B0DTKJJJHT",
-    "title": "CHERRY KW 300 MX, Compact Hot-Swap Keyboard, QWERTZ, MX2A Silent Red, …",
-    "subtitle": "🔥 103° bei mydealz",
-    "category": "Computer",
-    "price": 89.99,
-    "checkedAt": "2026-12-01T08:24:52.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DTKJJJHT.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 103,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T08:41:16.708Z"
-  },
-  {
-    "id": "auto-b07ftpx71f",
-    "asin": "B07FTPX71F",
-    "title": "DJI Neo Minidrohne",
-    "subtitle": "🔥 108° bei mydealz",
-    "category": "Foto & Video",
-    "price": 108,
-    "checkedAt": "2026-12-01T08:24:33.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07FTPX71F.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 108,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T08:41:11.563Z"
-  },
-  {
-    "id": "auto-b093cbbkg8",
-    "asin": "B093CBBKG8",
-    "title": "DURACELL Optimum AA Alkaline-Batterien",
-    "category": "Tech",
-    "price": 9.49,
-    "oldPrice": 14.49,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-01T08:36:33.000Z",
-    "image": "https://m.media-amazon.com/images/P/B093CBBKG8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T08:41:06.907Z"
   }
 ]
