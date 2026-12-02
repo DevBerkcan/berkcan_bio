@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0czn1gzt6",
+    "asin": "B0CZN1GZT6",
+    "title": "16-in-1 Lötkolben Set 60W – 220–480 °C",
+    "category": "Werkzeug",
+    "price": 15.29,
+    "checkedAt": "2026-12-02T09:11:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CZN1GZT6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T09:23:54.819Z"
+  },
+  {
+    "id": "auto-b07nj9ty6l",
+    "asin": "B07NJ9TY6L",
+    "title": "JACK & JONES Herren Glenn Original Jeans",
+    "subtitle": "🔥 111° bei mydealz",
+    "category": "Mode & Reise",
+    "price": 18.95,
+    "checkedAt": "2026-12-02T09:15:08.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07NJ9TY6L.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 111,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T09:23:43.599Z"
+  },
+  {
     "id": "auto-b0ck22cy1t",
     "asin": "B0CK22CY1T",
     "title": "Aberfeldy 15 Jahre Cadillac Sémillon Wine Cask Finish Single Malt …",
@@ -324,7 +348,8 @@
     "price": 12.99,
     "checkedAt": "2026-12-02T00:31:52.000Z",
     "image": "https://static.mydealz.de/threads/raw/LW7Qb/2887388_1/re/768x768/qt/55/2887388_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T09:23:48.526Z"
   },
   {
     "id": "auto-b0dbtzp7j7",
@@ -1111,17 +1136,6 @@
     "telegramPostedAt": "2026-12-01T10:23:57.433Z"
   },
   {
-    "id": "auto-b0c1srh89w",
-    "asin": "B0C1SRH89W",
-    "title": "LEGO Speed Champions 2 Fast 2 Furious – Nissan Skyline GT-R (R34) …",
-    "category": "Spielzeug & LEGO",
-    "price": 20.99,
-    "checkedAt": "2026-12-01T09:21:25.000Z",
-    "image": "https://static.mydealz.de/threads/raw/yg3xw/2886756_1/re/768x768/qt/55/2886756_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T10:09:18.949Z"
-  },
-  {
     "id": "auto-b0cncgl7q7",
     "asin": "B0CNCGL7Q7",
     "title": "eSUN PLA Lite Filament 1.75 mm, Kühles Weiß, 1 kg Spule",
@@ -1144,16 +1158,5 @@
     "image": "https://m.media-amazon.com/images/P/B00XEMVKHS.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-01T10:09:06.064Z"
-  },
-  {
-    "id": "auto-b0fdfr6vct",
-    "asin": "B0FDFR6VCT",
-    "title": "Sonoff CAM-B1P",
-    "category": "Tech",
-    "price": 14.16,
-    "checkedAt": "2026-12-01T09:17:02.000Z",
-    "image": "https://static.mydealz.de/threads/raw/mB66y/2886752_1/re/768x768/qt/55/2886752_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T09:25:11.661Z"
   }
 ]
