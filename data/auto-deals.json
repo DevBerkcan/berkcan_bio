@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b0dnbgspc1",
+    "asin": "B0DNBGSPC1",
+    "title": "Adidas Tonal Mütze Medium Grey Heather Gr S bis L/XL",
+    "category": "Tech",
+    "price": 12.99,
+    "checkedAt": "2026-12-02T00:31:52.000Z",
+    "image": "https://static.mydealz.de/threads/raw/LW7Qb/2887388_1/re/768x768/qt/55/2887388_1.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0dbtzp7j7",
     "asin": "B0DBTZP7J7",
     "title": "Intenso Energy Ultra AAA Micro LR03 Alkaline Batterien 150er Pack, …",
@@ -1083,26 +1093,6 @@
     "price": 114,
     "checkedAt": "2026-12-01T00:36:01.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DB2G516D.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b0d6fmc5zz",
-    "asin": "B0D6FMC5ZZ",
-    "title": "adidas Herren Grand Court Base 00s Schuhe",
-    "category": "Mode & Reise",
-    "price": 39.99,
-    "checkedAt": "2026-12-01T00:29:30.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D6FMC5ZZ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b07dnqwr23",
-    "asin": "B07DNQWR23",
-    "title": "KNIPEX Cobra-Set",
-    "category": "Werkzeug",
-    "price": 119,
-    "checkedAt": "2026-12-01T00:31:49.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07DNQWR23.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto"
   }
 ]
