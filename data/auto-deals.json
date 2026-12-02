@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0dqwllm7z",
+    "asin": "B0DQWLLM7Z",
+    "title": "Braun Barttrimmer Series 7 -Kabelloser Bartschneider Herren - BT7545 - …",
+    "category": "Beauty & Pflege",
+    "price": 59.99,
+    "checkedAt": "2026-12-02T11:24:32.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DQWLLM7Z.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T11:36:00.797Z"
+  },
+  {
+    "id": "auto-b0h7k1cy77",
+    "asin": "B0H7K1CY77",
+    "title": "EA Sports FC 27 für Switch 2 – physische Cartridge",
+    "category": "Gaming",
+    "price": 34.99,
+    "checkedAt": "2026-12-02T11:30:54.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H7K1CY77.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T11:35:55.516Z"
+  },
+  {
+    "id": "auto-b0dpxjt6xz",
+    "asin": "B0DPXJT6XZ",
+    "title": "Mepal - Isolierbecher Ellipse - 4 Stunden heiß & 8 Stunden kalt - …",
+    "subtitle": "🔥 234° bei mydealz",
+    "category": "Tech",
+    "price": 13.99,
+    "checkedAt": "2026-12-02T11:23:05.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DPXJT6XZ.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 234,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T11:35:50.172Z"
+  },
+  {
     "id": "auto-b09zl9ssd5",
     "asin": "B09ZL9SSD5",
     "title": "eneloop Standard AA / Mignon Ni-MH Akkus",
@@ -1013,18 +1048,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DR1K3DM1.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-01T11:53:15.023Z"
-  },
-  {
-    "id": "auto-b09w19pzff",
-    "asin": "B09W19PZFF",
-    "title": "SteelSeries Aerox 5 – leichte Gaming-Maus",
-    "category": "Computer",
-    "price": 38.99,
-    "oldPrice": 56.78,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-01T11:21:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09W19PZFF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T11:23:45.899Z"
   }
 ]
