@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0cs4rtc64",
+    "asin": "B0CS4RTC64",
+    "title": "Belkin BoostCharge 2-Port 30 W Kfz-Ladegerät",
+    "category": "Zubehör & Laden",
+    "price": 12.99,
+    "checkedAt": "2026-12-02T12:19:07.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CS4RTC64.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T12:20:03.735Z"
+  },
+  {
+    "id": "auto-b0d183z5ln",
+    "asin": "B0D183Z5LN",
+    "title": "PHILIPS Barista Brew (PSA3218/01)",
+    "subtitle": "🔥 333° bei mydealz",
+    "category": "Tech",
+    "price": 207.13,
+    "checkedAt": "2026-12-02T12:14:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D183Z5LN.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 333,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T12:19:54.893Z"
+  },
+  {
     "id": "auto-b0g29z7154",
     "asin": "B0G29Z7154",
     "title": "PS5 | RIDE 6 Day One Edition inkl. \"Made in Japan\" und \"Made in Italy\" …",
@@ -965,28 +989,6 @@
     "image": "https://m.media-amazon.com/images/P/B0D1Y9YVVF.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-01T12:37:57.574Z"
-  },
-  {
-    "id": "auto-b0hc6f8glv",
-    "asin": "B0HC6F8GLV",
-    "title": "Braun All-in-One Series 3 Multigroom 8in1 Trimmer",
-    "category": "Tech",
-    "price": 29.99,
-    "checkedAt": "2026-12-01T12:11:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HC6F8GLV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T12:23:12.145Z"
-  },
-  {
-    "id": "auto-b08z4hcgdh",
-    "asin": "B08Z4HCGDH",
-    "title": "Instant Pot Duo 7-in-1-Multikocher 5,7 l - black/stainless Steel",
-    "category": "Tech",
-    "price": 64.99,
-    "checkedAt": "2026-12-01T12:18:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08Z4HCGDH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T12:23:06.837Z"
   },
   {
     "id": "auto-b0g2b163cl",
