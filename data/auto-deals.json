@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b08v98cybg",
+    "asin": "B08V98CYBG",
+    "title": "Thermaltake Toughpower GF2 ARGB 850W NETZTEIL",
+    "category": "Zubehör & Laden",
+    "price": 69.9,
+    "checkedAt": "2026-12-02T17:46:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08V98CYBG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T17:58:48.848Z"
+  },
+  {
+    "id": "auto-b0f18f9mw1",
+    "asin": "B0F18F9MW1",
+    "title": "Inateck ultradünne Bluetooth-Tastatur, 3 Bluetooth Kanäle, ergonomisch …",
+    "subtitle": "🔥 103° bei mydealz",
+    "category": "Computer",
+    "price": 9.99,
+    "checkedAt": "2026-12-02T17:26:11.000Z",
+    "image": "https://static.mydealz.de/threads/raw/43C9S/2877166_1/re/768x768/qt/55/2877166_1.jpg",
+    "temperature": 103,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T17:58:43.189Z"
+  },
+  {
     "id": "auto-b0b9n9qjgv",
     "asin": "B0B9N9QJGV",
     "title": "Philips Senseo Maestro Kaffeepadmaschine Rot",
@@ -958,18 +982,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DXQD25TV.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-01T18:02:25.747Z"
-  },
-  {
-    "id": "auto-b0h2dpl7d3",
-    "asin": "B0H2DPL7D3",
-    "title": "The Devil Wears Prada 2 – Music From The Motion Picture - Noir Black …",
-    "category": "Tech",
-    "price": 22.35,
-    "oldPrice": 27.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-01T17:54:08.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H2DPL7D3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T18:02:19.774Z"
   }
 ]
