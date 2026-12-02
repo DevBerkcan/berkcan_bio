@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0dcfp3z14",
+    "asin": "B0DCFP3Z14",
+    "title": "PHILIPS OneBlade 360 Face - elektrischer Rasierer & Trimmer - schwarz",
+    "category": "Beauty & Pflege",
+    "price": 29.99,
+    "checkedAt": "2026-12-02T05:36:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DCFP3Z14.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0bw32b96c",
+    "asin": "B0BW32B96C",
+    "title": "9er Kaffee Geschenk-Set aus 9 Berliner Röstereien – 9 …",
+    "category": "Lebensmittel & Drinks",
+    "price": 41.9,
+    "oldPrice": 49.9,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-02T05:26:54.000Z",
+    "image": "https://static.mydealz.de/threads/raw/k2kfn/2887439_1/re/768x768/qt/55/2887439_1.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-1591848016",
     "asin": "1591848016",
     "title": "Simon Sinek Leaders Eat Last – Why Some Teams Pull Together and Others …",
