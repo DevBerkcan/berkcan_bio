@@ -1,5 +1,17 @@
 [
   {
+    "id": "auto-1591848016",
+    "asin": "1591848016",
+    "title": "Simon Sinek Leaders Eat Last – Why Some Teams Pull Together and Others …",
+    "category": "Tech",
+    "price": 9.9,
+    "oldPrice": 20.15,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-02T05:20:10.000Z",
+    "image": "https://m.media-amazon.com/images/P/1591848016.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b09pz3jnw2",
     "asin": "B09PZ3JNW2",
     "title": "100er Pack Spontex Extra Black Einmalhandschuhe aus Vinyl, ungepudert …",
@@ -1066,16 +1078,5 @@
     "image": "https://static.mydealz.de/threads/raw/9yZY7/2886640_1/re/768x768/qt/55/2886640_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-01T06:58:35.676Z"
-  },
-  {
-    "id": "auto-b0bt38vfgv",
-    "asin": "B0BT38VFGV",
-    "title": "Minecraft Legends - Deluxe Edition - PS5",
-    "category": "Gaming",
-    "price": 15.54,
-    "checkedAt": "2026-12-01T05:16:45.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BT38VFGV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T06:14:30.929Z"
   }
 ]
