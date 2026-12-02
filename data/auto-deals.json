@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b075v5h1pd",
+    "asin": "B075V5H1PD",
+    "title": "Silit Talis Bratpfanne 28cm mit CeraProtect-Keramikbeschichtung, …",
+    "category": "Küche",
+    "price": 29.99,
+    "oldPrice": 43.96,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-02T14:49:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B075V5H1PD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T15:16:48.064Z"
+  },
+  {
     "id": "auto-b0gwgvpxg4",
     "asin": "B0GWGVPXG4",
     "title": "DREAME X50s Ultra, ultradünn 7,95cm, 35.000 Pa, Saugroboter …",
@@ -934,27 +947,5 @@
     "image": "https://m.media-amazon.com/images/P/B08N93ZC7Y.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-01T16:33:21.266Z"
-  },
-  {
-    "id": "auto-b0h6wbxrdp",
-    "asin": "B0H6WBXRDP",
-    "title": "SONGMICS Reise-Schmuckkästchen in Pastellrosa",
-    "category": "Tech",
-    "price": 8.03,
-    "checkedAt": "2026-12-01T15:12:00.000Z",
-    "image": "https://static.mydealz.de/threads/raw/igzZt/2886817_1/re/768x768/qt/55/2886817_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T15:20:20.627Z"
-  },
-  {
-    "id": "auto-b0hl999513",
-    "asin": "B0HL999513",
-    "title": "Meross IR Lesekopf Stromzähler auslesen WLAN mit Home Assistant, App, …",
-    "category": "Tech",
-    "price": 49.99,
-    "checkedAt": "2026-12-01T14:50:27.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HL999513.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T15:05:39.485Z"
   }
 ]
