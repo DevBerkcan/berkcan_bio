@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0bvn1k7dn",
+    "asin": "B0BVN1K7DN",
+    "title": "Somat All in 1 Power Gel",
+    "category": "Tech",
+    "price": 5.59,
+    "checkedAt": "2026-12-02T07:53:19.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BVN1K7DN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T08:09:54.177Z"
+  },
+  {
+    "id": "auto-b0fsl9vyl6",
+    "asin": "B0FSL9VYL6",
+    "title": "Code Vein II - Playstation 5",
+    "category": "Gaming",
+    "price": 27.99,
+    "checkedAt": "2026-12-02T08:05:26.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FSL9VYL6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T08:09:43.132Z"
+  },
+  {
+    "id": "auto-b0f1fykt3m",
+    "asin": "B0F1FYKT3M",
+    "title": "Winning Moves Monopoly – The Witcher Edition (Deutsch), für 2–6 …",
+    "category": "Spielzeug & LEGO",
+    "price": 27.6,
+    "oldPrice": 44.95,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-02T07:02:21.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F1FYKT3M.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T08:09:37.751Z"
+  },
+  {
     "id": "auto-b0bbryhtps",
     "asin": "B0BBRYHTPS",
     "title": "LEGO Creator 3in1 Spaceshuttle (31134), 144 Teile, ab 6 Jahren",
@@ -1135,16 +1170,5 @@
     "image": "https://m.media-amazon.com/images/P/B018K9LFHY.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-01T08:26:27.774Z"
-  },
-  {
-    "id": "auto-b0dzd7x1rf",
-    "asin": "B0DZD7X1RF",
-    "title": "Victorinox 4-Stück Tafel bzw. Tomatenmesser",
-    "category": "Küche",
-    "price": 14.18,
-    "checkedAt": "2026-12-01T07:58:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DZD7X1RF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T08:11:50.365Z"
   }
 ]
