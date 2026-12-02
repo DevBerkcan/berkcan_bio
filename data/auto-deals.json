@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0g29z7154",
+    "asin": "B0G29Z7154",
+    "title": "PS5 | RIDE 6 Day One Edition inkl. \"Made in Japan\" und \"Made in Italy\" …",
+    "category": "Gaming",
+    "price": 34.99,
+    "checkedAt": "2026-12-02T12:00:23.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G29Z7154.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T12:05:21.021Z"
+  },
+  {
     "id": "auto-b0dqwllm7z",
     "asin": "B0DQWLLM7Z",
     "title": "Braun Barttrimmer Series 7 -Kabelloser Bartschneider Herren - BT7545 - …",
@@ -987,29 +998,5 @@
     "image": "https://static.mydealz.de/threads/raw/lICn9/2886923_1/re/768x768/qt/55/2886923_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-01T12:23:01.446Z"
-  },
-  {
-    "id": "auto-b000m002a6",
-    "asin": "B000M002A6",
-    "title": "JOOP! Homme Shower Gel – klassischer Duft als Geschenkidee |",
-    "category": "Tech",
-    "price": 6.3,
-    "checkedAt": "2026-12-01T11:54:18.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000M002A6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T12:08:10.832Z"
-  },
-  {
-    "id": "auto-b081q7vjgt",
-    "asin": "B081Q7VJGT",
-    "title": "eSUN PLA und PLA+ Filament",
-    "category": "Tech",
-    "price": 13.59,
-    "oldPrice": 19.56,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-01T11:52:43.000Z",
-    "image": "https://static.mydealz.de/threads/raw/tM8U4/2886896_1/re/768x768/qt/55/2886896_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T12:08:05.035Z"
   }
 ]
