@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b09crsnzgc",
+    "asin": "B09CRSNZGC",
+    "title": "Prime: Die Ärzte Das Ist Nicht die Ganze Wahrheit... Vinyl LP",
+    "category": "Tech",
+    "price": 15.99,
+    "checkedAt": "2026-12-02T21:26:07.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09CRSNZGC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T21:40:34.807Z"
+  },
+  {
     "id": "auto-b0ds2ptlrd",
     "asin": "B0DS2PTLRD",
     "title": "Nino Percussion Egg Shaker Set, Mehrfarbig (NINOSET21)",
@@ -983,27 +994,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DBTZP7J7.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-02T06:26:57.618Z"
-  },
-  {
-    "id": "auto-b01h4xe1zu",
-    "asin": "B01H4XE1ZU",
-    "title": "Keen Kinder Sandalen",
-    "category": "Tech",
-    "price": 19.8,
-    "checkedAt": "2026-12-01T21:34:37.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01H4XE1ZU.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T21:55:36.915Z"
-  },
-  {
-    "id": "auto-b07dvnmnwm",
-    "asin": "B07DVNMNWM",
-    "title": "Brennenstuhl Steckdosenadapter mit Überspannungsschutz 13.500 A",
-    "category": "Smart Home",
-    "price": 6.25,
-    "checkedAt": "2026-12-01T21:31:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07DVNMNWM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T21:41:05.130Z"
   }
 ]
