@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b07bn2txbh",
+    "asin": "B07BN2TXBH",
+    "title": "Phase 10 Strategy Brettspiel",
+    "category": "Spielzeug & LEGO",
+    "price": 12.95,
+    "checkedAt": "2026-12-02T15:29:18.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07BN2TXBH.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T16:59:50.834Z"
+  },
+  {
+    "id": "auto-b0dwxzfdn4",
+    "asin": "B0DWXZFDN4",
+    "title": "Ninja FrostVault Kühlbox 61L mit Rollen und Dry-Zone-Schublade, …",
+    "category": "Tech",
+    "price": 158.99,
+    "oldPrice": 299.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-02T16:51:52.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DWXZFDN4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T16:59:45.393Z"
+  },
+  {
+    "id": "auto-b0fvddd1yd",
+    "asin": "B0FVDDD1YD",
+    "title": "adidas Damen Essentials Rain Parka Coat, black, XL",
+    "category": "Tech",
+    "price": 26.65,
+    "oldPrice": 100,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-02T16:56:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FVDDD1YD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T16:59:40.031Z"
+  },
+  {
     "id": "auto-b0dchfxrw9",
     "asin": "B0DCHFXRW9",
     "title": "2 original Ninja Dessert Behälter kompatibel mit NC501EU",
@@ -980,27 +1017,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GXG4FVG8.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-01T17:17:40.823Z"
-  },
-  {
-    "id": "auto-b0bxdspspw",
-    "asin": "B0BXDSPSPW",
-    "title": "UGREEN Revodok Pro 109 USB-C Hub 9-in-1 (HDMI 4K",
-    "category": "Computer",
-    "price": 26.99,
-    "checkedAt": "2026-12-01T16:54:09.000Z",
-    "image": "https://static.mydealz.de/threads/raw/26TRZ/2887089_1/re/768x768/qt/55/2887089_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T17:03:00.441Z"
-  },
-  {
-    "id": "auto-b0cq1m1yxm",
-    "asin": "B0CQ1M1YXM",
-    "title": "Intel Core i5-14400, 6P+4E/16T, 2.50-4.70GHz, boxed, LGA1700 Sockel, …",
-    "category": "Computer",
-    "price": 164.7,
-    "checkedAt": "2026-12-01T16:56:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CQ1M1YXM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T17:02:50.303Z"
   }
 ]
