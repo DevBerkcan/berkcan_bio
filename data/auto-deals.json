@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b07lfg2spb",
+    "asin": "B07LFG2SPB",
+    "title": "Levi's Herren 2-Pack Crewneck Graphic Tee T-Shirt Gr. L",
+    "category": "Lebensmittel & Drinks",
+    "price": 13.74,
+    "checkedAt": "2026-12-02T13:19:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07LFG2SPB.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T13:33:29.444Z"
+  },
+  {
     "id": "auto-b0cpft191b",
     "asin": "B0CPFT191B",
     "title": "Ninja MAX PRO Heißluftfritteuse 6,2 L (AF180EU) Grau",
@@ -943,18 +954,5 @@
     "image": "https://static.mydealz.de/threads/raw/YMnQ9/2886972_1/re/768x768/qt/55/2886972_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-01T13:51:35.392Z"
-  },
-  {
-    "id": "auto-b0fgtlmxt3",
-    "asin": "B0FGTLMXT3",
-    "title": "The Old Woman with the Knife (4K UHD + Blu-ray)",
-    "category": "Bücher & Filme",
-    "price": 11.89,
-    "oldPrice": 14.61,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-01T13:25:06.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FGTLMXT3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T13:36:50.421Z"
   }
 ]
