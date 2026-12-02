@@ -915,7 +915,8 @@
     "price": 9.21,
     "checkedAt": "2026-12-02T00:39:31.000Z",
     "image": "https://m.media-amazon.com/images/P/B09ZL9W2MD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T20:55:53.017Z"
   },
   {
     "id": "auto-b0dnbgspc1",
@@ -951,30 +952,6 @@
     "telegramPostedAt": "2026-12-01T22:54:12.961Z"
   },
   {
-    "id": "auto-b0f487wtb3",
-    "asin": "B0F487WTB3",
-    "title": "HABA Spiel Geheimcode 13+4 - Rechenspiel & Mathe Lernspiel ab 8",
-    "category": "Spielzeug & LEGO",
-    "price": 17.84,
-    "checkedAt": "2026-12-01T20:48:06.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F487WTB3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T22:10:24.260Z"
-  },
-  {
-    "id": "auto-b0gcp9mgbn",
-    "asin": "B0GCP9MGBN",
-    "title": "Schleich HORSE CLUB Knabstrupper Wallach 14916 Pferdefigur",
-    "category": "Spielzeug & LEGO",
-    "price": 6.49,
-    "oldPrice": 8.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-01T20:48:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GCP9MGBN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T22:10:18.978Z"
-  },
-  {
     "id": "auto-b01h4xe1zu",
     "asin": "B01H4XE1ZU",
     "title": "Keen Kinder Sandalen",
@@ -995,16 +972,5 @@
     "image": "https://m.media-amazon.com/images/P/B07DVNMNWM.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-01T21:41:05.130Z"
-  },
-  {
-    "id": "auto-b07pbhtvf3",
-    "asin": "B07PBHTVF3",
-    "title": "STANLEY 1913 Classic Legendary Thermobehälter 0,94L Für Essen - Hält …",
-    "category": "Tech",
-    "price": 30.5,
-    "checkedAt": "2026-12-01T20:43:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07PBHTVF3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T20:57:27.861Z"
   }
 ]
