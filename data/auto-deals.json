@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0g6zn5q78",
+    "asin": "B0G6ZN5Q78",
+    "title": "Mannesmann ADAC Feinmechaniker-Bitsatz 28-tlg. – …",
+    "category": "Tech",
+    "price": 8.9,
+    "checkedAt": "2026-12-02T12:19:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G6ZN5Q78.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T12:34:50.714Z"
+  },
+  {
+    "id": "auto-b0g46rh1wz",
+    "asin": "B0G46RH1WZ",
+    "title": "X-Sense Kohlenmonoxid-Melder XC0M-SR mit Temperatur- und …",
+    "category": "Tech",
+    "price": 16.98,
+    "checkedAt": "2026-12-02T12:32:44.000Z",
+    "image": "https://static.mydealz.de/threads/raw/1frID/2887730_1/re/768x768/qt/55/2887730_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T12:34:45.315Z"
+  },
+  {
     "id": "auto-b0cs4rtc64",
     "asin": "B0CS4RTC64",
     "title": "Belkin BoostCharge 2-Port 30 W Kfz-Ladegerät",
@@ -989,16 +1011,5 @@
     "image": "https://m.media-amazon.com/images/P/B0D1Y9YVVF.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-01T12:37:57.574Z"
-  },
-  {
-    "id": "auto-b0g2b163cl",
-    "asin": "B0G2B163CL",
-    "title": "Silikonentferner Set 18-teilig – Fugenmesser, Flachschaber & …",
-    "category": "Küche",
-    "price": 7.59,
-    "checkedAt": "2026-12-01T12:21:59.000Z",
-    "image": "https://static.mydealz.de/threads/raw/lICn9/2886923_1/re/768x768/qt/55/2886923_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T12:23:01.446Z"
   }
 ]
