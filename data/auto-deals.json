@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b0dbtzp7j7",
+    "asin": "B0DBTZP7J7",
+    "title": "Intenso Energy Ultra AAA Micro LR03 Alkaline Batterien 150er Pack, …",
+    "category": "Tech",
+    "price": 21.77,
+    "checkedAt": "2026-12-02T00:06:28.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DBTZP7J7.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0dqvgzm78",
     "asin": "B0DQVGZM78",
     "title": "KOSMOS Cascadia Junior (684884), Familien-Legespiel ab 6 Jahren",
@@ -1094,16 +1104,5 @@
     "checkedAt": "2026-12-01T00:31:49.000Z",
     "image": "https://m.media-amazon.com/images/P/B07DNQWR23.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto"
-  },
-  {
-    "id": "auto-b099njby9m",
-    "asin": "B099NJBY9M",
-    "title": "Zweierpack Philips Sonicare 3100 elektrische Schallzahnbürste …",
-    "category": "Beauty & Pflege",
-    "price": 42.99,
-    "checkedAt": "2026-12-01T00:12:18.000Z",
-    "image": "https://m.media-amazon.com/images/P/B099NJBY9M.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T06:29:14.364Z"
   }
 ]
