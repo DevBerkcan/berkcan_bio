@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b09zl9ssd5",
+    "asin": "B09ZL9SSD5",
+    "title": "eneloop Standard AA / Mignon Ni-MH Akkus",
+    "category": "Tech",
+    "price": 10.49,
+    "checkedAt": "2026-12-02T10:51:12.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09ZL9SSD5.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T11:06:37.472Z"
+  },
+  {
     "id": "auto-b0gx5wf5b9",
     "asin": "B0GX5WF5B9",
     "title": "LISEN 240W USB-C Ladekabel Set",
@@ -1004,30 +1015,6 @@
     "telegramPostedAt": "2026-12-01T11:53:15.023Z"
   },
   {
-    "id": "auto-b00gkwqdhq",
-    "asin": "B00GKWQDHQ",
-    "title": "PUSTEFIX Nachfüllkanister 2,5 Liter",
-    "category": "Spielzeug & LEGO",
-    "price": 7.12,
-    "oldPrice": 13,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-01T11:01:20.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00GKWQDHQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T11:53:09.458Z"
-  },
-  {
-    "id": "auto-b0fpxk52k8",
-    "asin": "B0FPXK52K8",
-    "title": "LEGO Speed Champions Ferrari SF90 XX Stradale Sportwagen 77254",
-    "category": "Spielzeug & LEGO",
-    "price": 19.99,
-    "checkedAt": "2026-12-01T10:59:42.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPXK52K8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T11:38:31.797Z"
-  },
-  {
     "id": "auto-b09w19pzff",
     "asin": "B09W19PZFF",
     "title": "SteelSeries Aerox 5 – leichte Gaming-Maus",
@@ -1039,39 +1026,6 @@
     "image": "https://m.media-amazon.com/images/P/B09W19PZFF.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-01T11:23:45.899Z"
-  },
-  {
-    "id": "auto-b0fy1frw5r",
-    "asin": "B0FY1FRW5R",
-    "title": "SONGMICS Toilettendeckel mit Absenkautomatik",
-    "category": "Tech",
-    "price": 17.41,
-    "checkedAt": "2026-12-01T10:58:00.000Z",
-    "image": "https://static.mydealz.de/threads/raw/6bEMT/2886806_1/re/768x768/qt/55/2886806_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T11:09:03.330Z"
-  },
-  {
-    "id": "auto-b0cxxqrctr",
-    "asin": "B0CXXQRCTR",
-    "title": "SONGMICS HOME Wohnzimmerteppich, Waschbar, Rutschfest, 230 x 160 x 1 …",
-    "category": "Tech",
-    "price": 34.55,
-    "checkedAt": "2026-12-01T11:03:03.000Z",
-    "image": "https://static.mydealz.de/threads/raw/SZRUG/2886861_1/re/768x768/qt/55/2886861_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T11:08:56.414Z"
-  },
-  {
-    "id": "auto-b0dwxzsyxn",
-    "asin": "B0DWXZSYXN",
-    "title": "Elden Ring: Nightreign - Playstation 5",
-    "category": "Gaming",
-    "price": 16.99,
-    "checkedAt": "2026-12-01T11:04:42.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DWXZSYXN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T11:08:50.161Z"
   },
   {
     "id": "auto-b0hfk4gpqx",
@@ -1094,29 +1048,5 @@
     "image": "https://m.media-amazon.com/images/P/B0HC6BN8MQ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-01T11:08:39.948Z"
-  },
-  {
-    "id": "auto-b0g139ww1p",
-    "asin": "B0G139WW1P",
-    "title": "Nilfisk Classic 150 Bar Hochdruckreiniger",
-    "category": "Licht & Garten",
-    "price": 172.49,
-    "oldPrice": 229.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-01T11:00:12.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G139WW1P.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T11:08:34.528Z"
-  },
-  {
-    "id": "auto-b0d6d1qrsh",
-    "asin": "B0D6D1QRSH",
-    "title": "Hama Ball Shape tragbarer Bluetooth Lautsprecher, 5,3 Zoll, 5 …",
-    "category": "Audio",
-    "price": 6.99,
-    "checkedAt": "2026-12-01T10:53:23.000Z",
-    "image": "https://static.mydealz.de/threads/raw/Azlis/2886849_1/re/768x768/qt/55/2886849_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T10:53:50.723Z"
   }
 ]
