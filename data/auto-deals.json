@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b09pz3jnw2",
+    "asin": "B09PZ3JNW2",
+    "title": "100er Pack Spontex Extra Black Einmalhandschuhe aus Vinyl, ungepudert …",
+    "category": "Mode & Reise",
+    "price": 5.64,
+    "checkedAt": "2026-12-02T05:06:30.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09PZ3JNW2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b09qmjqgv6",
     "asin": "B09QMJQGV6",
     "title": "uvex Wanted Ski- & Snowboardhelm (schwarz matt)",
@@ -1067,18 +1077,5 @@
     "image": "https://m.media-amazon.com/images/P/B0BT38VFGV.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-01T06:14:30.929Z"
-  },
-  {
-    "id": "auto-b074m1slql",
-    "asin": "B074M1SLQL",
-    "title": "Titel: SALCAR 26 m 360 LED-Weihnachtsbaumbeleuchtung, warmweiß, mit …",
-    "category": "Tech",
-    "price": 17.99,
-    "oldPrice": 24.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-01T05:04:58.000Z",
-    "image": "https://static.mydealz.de/threads/raw/nn1Hl/2886591_1/re/768x768/qt/55/2886591_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T06:14:26.687Z"
   }
 ]
