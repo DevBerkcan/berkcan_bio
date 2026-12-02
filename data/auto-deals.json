@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0dsw7m1lb",
+    "asin": "B0DSW7M1LB",
+    "title": "G-Star Damen Vodan 2.0 Long JKT Wmn Jacket XS",
+    "category": "Mode & Reise",
+    "price": 70,
+    "checkedAt": "2026-12-02T09:58:11.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DSW7M1LB.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T10:07:45.602Z"
+  },
+  {
     "id": "auto-b073wg78np",
     "asin": "B073WG78NP",
     "title": "Waterpik Ultra Pro Munddusche Schwarz mit 10 Druckstufen und 7 …",
@@ -1147,29 +1158,5 @@
     "temperature": 341,
     "source": "auto",
     "telegramPostedAt": "2026-12-01T10:23:57.433Z"
-  },
-  {
-    "id": "auto-b0cncgl7q7",
-    "asin": "B0CNCGL7Q7",
-    "title": "eSUN PLA Lite Filament 1.75 mm, Kühles Weiß, 1 kg Spule",
-    "category": "Tech",
-    "price": 9.99,
-    "checkedAt": "2026-12-01T09:59:25.000Z",
-    "image": "https://static.mydealz.de/threads/raw/4knIe/2886789_1/re/768x768/qt/55/2886789_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T10:09:12.347Z"
-  },
-  {
-    "id": "auto-b00xemvkhs",
-    "asin": "B00XEMVKHS",
-    "title": "Sabaton - Coat Of Arms",
-    "category": "Tech",
-    "price": 17.1,
-    "oldPrice": 23.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-01T09:56:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00XEMVKHS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T10:09:06.064Z"
   }
 ]
