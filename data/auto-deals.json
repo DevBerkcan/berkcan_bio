@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0h1y93gvc",
+    "asin": "B0H1Y93GVC",
+    "title": "Braun NEVO Rasierer Herren Elektrisch, NEVO11015C",
+    "category": "Beauty & Pflege",
+    "price": 399.99,
+    "oldPrice": 580.63,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-02T17:03:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H1Y93GVC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T17:14:31.116Z"
+  },
+  {
     "id": "auto-b07bn2txbh",
     "asin": "B07BN2TXBH",
     "title": "Phase 10 Strategy Brettspiel",
@@ -995,27 +1008,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DD4FZSVX.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-01T17:32:33.602Z"
-  },
-  {
-    "id": "auto-b0h341szvb",
-    "asin": "B0H341SZVB",
-    "title": "PHILIPS 65PUS7061/12",
-    "category": "Tech",
-    "price": 419,
-    "checkedAt": "2026-12-01T17:07:24.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H341SZVB.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T17:17:46.104Z"
-  },
-  {
-    "id": "auto-b0gxg4fvg8",
-    "asin": "B0GXG4FVG8",
-    "title": "Somat All in 1 Extra Spülmaschinentabs (92 Tabs), Geschirrspülmittel",
-    "category": "Küche",
-    "price": 9.35,
-    "checkedAt": "2026-12-01T17:07:57.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GXG4FVG8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T17:17:40.823Z"
   }
 ]
