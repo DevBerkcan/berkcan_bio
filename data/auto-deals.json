@@ -956,19 +956,6 @@
     "telegramPostedAt": "2026-12-01T12:37:57.574Z"
   },
   {
-    "id": "auto-b0dhsdwg2r",
-    "asin": "B0DHSDWG2R",
-    "title": "LEGO Art LOVE (31214) Deko-Bausatz für Erwachsene",
-    "category": "Spielzeug & LEGO",
-    "price": 46.99,
-    "oldPrice": 59,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-01T11:36:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DHSDWG2R.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T12:37:52.157Z"
-  },
-  {
     "id": "auto-b0hc6f8glv",
     "asin": "B0HC6F8GLV",
     "title": "Braun All-in-One Series 3 Multigroom 8in1 Trimmer",
@@ -1024,29 +1011,5 @@
     "image": "https://static.mydealz.de/threads/raw/tM8U4/2886896_1/re/768x768/qt/55/2886896_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-01T12:08:05.035Z"
-  },
-  {
-    "id": "auto-b0fm85v167",
-    "asin": "B0FM85V167",
-    "title": "Teufel Rockster Neo",
-    "category": "Tech",
-    "price": 589.99,
-    "checkedAt": "2026-12-01T11:39:38.000Z",
-    "image": "https://static.mydealz.de/threads/raw/tX3Q6/2886891_1/re/768x768/qt/55/2886891_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T11:53:21.241Z"
-  },
-  {
-    "id": "auto-b0dr1k3dm1",
-    "asin": "B0DR1K3DM1",
-    "title": "UGREEN 65042 Vertikale Ergonomische Maus",
-    "category": "Computer",
-    "price": 13.95,
-    "oldPrice": 19.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-01T11:43:26.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DR1K3DM1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T11:53:15.023Z"
   }
 ]
