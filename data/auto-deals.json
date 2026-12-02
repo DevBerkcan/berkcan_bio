@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b09zl9w2md",
+    "asin": "B09ZL9W2MD",
+    "title": "eneloop, AAA/Micro Ni-MH Akku, 4er-Pack, Kapazität mit min. 800 mAh, …",
+    "category": "Tech",
+    "price": 9.21,
+    "checkedAt": "2026-12-02T00:39:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09ZL9W2MD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0dnbgspc1",
     "asin": "B0DNBGSPC1",
     "title": "Adidas Tonal Mütze Medium Grey Heather Gr S bis L/XL",
@@ -1083,16 +1093,6 @@
     "price": 44,
     "checkedAt": "2026-12-01T00:57:37.000Z",
     "image": "https://m.media-amazon.com/images/P/B06XRX78LK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b0db2g516d",
-    "asin": "B0DB2G516D",
-    "title": "Philips Sonicare kabellose Power Flosser Munddusche und DiamondClean …",
-    "category": "Beauty & Pflege",
-    "price": 114,
-    "checkedAt": "2026-12-01T00:36:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DB2G516D.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto"
   }
 ]
