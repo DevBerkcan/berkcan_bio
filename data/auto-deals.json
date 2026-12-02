@@ -359,7 +359,8 @@
     "price": 5.64,
     "checkedAt": "2026-12-02T05:06:30.000Z",
     "image": "https://m.media-amazon.com/images/P/B09PZ3JNW2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T10:51:55.565Z"
   },
   {
     "id": "auto-b09qmjqgv6",
@@ -1027,30 +1028,6 @@
     "telegramPostedAt": "2026-12-01T11:38:31.797Z"
   },
   {
-    "id": "auto-b0dd4g5xq3",
-    "asin": "B0DD4G5XQ3",
-    "title": "Schmidt Spiele „Mensch ärgere Dich nicht“ Deluxe",
-    "category": "Spielzeug & LEGO",
-    "price": 19.99,
-    "oldPrice": 31.46,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-01T10:50:15.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DD4G5XQ3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T11:38:26.187Z"
-  },
-  {
-    "id": "auto-b000ln3pwq",
-    "asin": "B000LN3PWQ",
-    "title": "Schmidt Spiele: Mensch ärgere Dich Nicht mit extra großen Holzfiguren",
-    "category": "Spielzeug & LEGO",
-    "price": 10.39,
-    "checkedAt": "2026-12-01T10:47:28.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000LN3PWQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T11:23:52.782Z"
-  },
-  {
     "id": "auto-b09w19pzff",
     "asin": "B09W19PZFF",
     "title": "SteelSeries Aerox 5 – leichte Gaming-Maus",
@@ -1130,17 +1107,6 @@
     "image": "https://m.media-amazon.com/images/P/B0G139WW1P.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-01T11:08:34.528Z"
-  },
-  {
-    "id": "auto-b0fnrz4hpc",
-    "asin": "B0FNRZ4HPC",
-    "title": "CORSAIR VANGUARD PRO 96 mit Hall Effect Switches – kabelgebundene …",
-    "category": "Tech",
-    "price": 169.99,
-    "checkedAt": "2026-12-01T10:40:30.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FNRZ4HPC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T10:53:56.047Z"
   },
   {
     "id": "auto-b0d6d1qrsh",
