@@ -1,5 +1,44 @@
 [
   {
+    "id": "auto-b0bbryhtps",
+    "asin": "B0BBRYHTPS",
+    "title": "LEGO Creator 3in1 Spaceshuttle (31134), 144 Teile, ab 6 Jahren",
+    "category": "Spielzeug & LEGO",
+    "price": 7.62,
+    "oldPrice": 9.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-02T06:40:27.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BBRYHTPS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T07:54:57.429Z"
+  },
+  {
+    "id": "auto-b0cfvypkgb",
+    "asin": "B0CFVYPKGB",
+    "title": "LEGO Creator 3in1 Tieflader mit Hubschrauber (31146), 270 Teile",
+    "category": "Werkzeug",
+    "price": 15.27,
+    "oldPrice": 19.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-02T06:46:40.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CFVYPKGB.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T07:54:51.832Z"
+  },
+  {
+    "id": "auto-b0fpxfb5xp",
+    "asin": "B0FPXFB5XP",
+    "title": "LEGO Creator 3in1 Retro-Spielkonsole (31380), 268 Teile",
+    "category": "Spielzeug & LEGO",
+    "price": 12.99,
+    "oldPrice": 19.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-02T06:56:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXFB5XP.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T07:54:42.811Z"
+  },
+  {
     "id": "auto-b0f3j6qjyt",
     "asin": "B0F3J6QJYT",
     "title": "SUNLU Engineering 3D Druck Drucker Filament",
@@ -1107,29 +1146,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DZD7X1RF.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-01T08:11:50.365Z"
-  },
-  {
-    "id": "auto-b076kqp5lt",
-    "asin": "B076KQP5LT",
-    "title": "VAUDE Silkroad (M) Gepäckträgertasche inkl. Regenhülle",
-    "category": "Tech",
-    "price": 19.99,
-    "checkedAt": "2026-12-01T07:45:45.000Z",
-    "image": "https://m.media-amazon.com/images/P/B076KQP5LT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T07:57:14.492Z"
-  },
-  {
-    "id": "auto-b0hj2yk493",
-    "asin": "B0HJ2YK493",
-    "title": "Oral-B Pro-Expert Professioneller Schutz Zahnpasta, 6 X 75ml",
-    "subtitle": "🔥 102° bei mydealz",
-    "category": "Beauty & Pflege",
-    "price": 15.98,
-    "checkedAt": "2026-12-01T07:54:20.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HJ2YK493.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 102,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T07:57:09.148Z"
   }
 ]
