@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0f21hfrns",
+    "asin": "B0F21HFRNS",
+    "title": "5er-Pack | X-Sense Rauchmelder SD11 mit Magnethalterung, …",
+    "category": "Tech",
+    "price": 52.45,
+    "checkedAt": "2026-12-02T13:41:35.000Z",
+    "image": "https://static.mydealz.de/threads/raw/9x1qV/2887768_1/re/768x768/qt/55/2887768_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T13:48:18.527Z"
+  },
+  {
+    "id": "auto-b00dmu2ihs",
+    "asin": "B00DMU2IHS",
+    "title": "New Era Herren Cap League Essential 940 Neyyan - schwarz / beige / …",
+    "category": "Tech",
+    "price": 12.99,
+    "checkedAt": "2026-12-02T13:42:10.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00DMU2IHS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T13:48:12.288Z"
+  },
+  {
+    "id": "auto-b0b5b1dmg3",
+    "asin": "B0B5B1DMG3",
+    "title": "Oral-B iO Series 10 Elektrische Zahnbürste Schwarz mit 3 …",
+    "category": "Beauty & Pflege",
+    "price": 299.99,
+    "oldPrice": 609.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-02T13:35:14.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0B5B1DMG3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T13:48:06.873Z"
+  },
+  {
     "id": "auto-b07lfg2spb",
     "asin": "B07LFG2SPB",
     "title": "Levi's Herren 2-Pack Crewneck Graphic Tee T-Shirt Gr. L",
@@ -943,16 +978,5 @@
     "image": "https://m.media-amazon.com/images/P/B0HD1R8JBX.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-01T14:06:14.656Z"
-  },
-  {
-    "id": "auto-b0dt155ks3",
-    "asin": "B0DT155KS3",
-    "title": "Feinmechaniker Werkzeug Set 122-teilig –Präzisions-Schraubendreher mit …",
-    "category": "Werkzeug",
-    "price": 9.99,
-    "checkedAt": "2026-12-01T13:46:49.000Z",
-    "image": "https://static.mydealz.de/threads/raw/YMnQ9/2886972_1/re/768x768/qt/55/2886972_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T13:51:35.392Z"
   }
 ]
