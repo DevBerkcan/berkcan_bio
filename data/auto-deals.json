@@ -1,14 +1,26 @@
 [
   {
-    "id": "auto-b0dxfx5w51",
+    "id": "auto-b0f3j6qjyt",
+    "asin": "B0F3J6QJYT",
+    "title": "SUNLU Engineering 3D Druck Drucker Filament",
+    "category": "Computer",
+    "price": 75.84,
+    "checkedAt": "2026-12-02T07:30:26.000Z",
+    "image": "https://static.mydealz.de/threads/raw/BZ5JU/2887506_1/re/768x768/qt/55/2887506_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-02T07:40:05.554Z"
+  },
+  {
+    "id": "queue-b0dxfx5w51",
     "asin": "B0DXFX5W51",
-    "title": "Lost Soul Aside PS5",
+    "title": "Lost Soul Aside (PS5)",
+    "subtitle": "Action-Spiel für die PS5 – Geschmackssache, aber spannend für Genre-Fans.",
     "category": "Gaming",
     "price": 17,
     "checkedAt": "2026-12-02T07:15:37.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DXFX5W51.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
-    "telegramPostedAt": "2026-12-02T07:25:22.510Z"
+    "telegramPostedAt": "2026-12-02T07:39:45.706Z"
   },
   {
     "id": "queue-b0f1dljyj1",
@@ -1119,16 +1131,5 @@
     "temperature": 102,
     "source": "auto",
     "telegramPostedAt": "2026-12-01T07:57:09.148Z"
-  },
-  {
-    "id": "auto-b0d6rg5ds5",
-    "asin": "B0D6RG5DS5",
-    "title": "HYCHIKA Schraubendreher Set mit Bitset & Tasche 30 teilig",
-    "category": "Werkzeug",
-    "price": 6.99,
-    "checkedAt": "2026-12-01T07:25:18.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D6RG5DS5.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-01T07:27:45.720Z"
   }
 ]
