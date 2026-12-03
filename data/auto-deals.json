@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0dggdmv83",
+    "asin": "B0DGGDMV83",
+    "title": "Bosch Diagonal-Seitenschneider 160 mm – präzise, induktionsgehärtete …",
+    "category": "Tech",
+    "price": 9.12,
+    "checkedAt": "2026-12-03T13:24:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DGGDMV83.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T13:35:47.863Z"
+  },
+  {
     "id": "auto-b0gtvvcw9p",
     "asin": "B0GTVVCW9P",
     "title": "CLIF BAR Peanut Muesli Mix I 12 x 68g I Plant Based I ca. 1,12€ pro …",
@@ -1101,18 +1112,5 @@
     "image": "https://m.media-amazon.com/images/P/B00DMU2IHS.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-02T13:48:12.288Z"
-  },
-  {
-    "id": "auto-b0b5b1dmg3",
-    "asin": "B0B5B1DMG3",
-    "title": "Oral-B iO Series 10 Elektrische Zahnbürste Schwarz mit 3 …",
-    "category": "Beauty & Pflege",
-    "price": 299.99,
-    "oldPrice": 609.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-02T13:35:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0B5B1DMG3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T13:48:06.873Z"
   }
 ]
