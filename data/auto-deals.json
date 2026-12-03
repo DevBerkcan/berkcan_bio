@@ -942,17 +942,6 @@
     "telegramPostedAt": "2026-12-02T07:25:06.939Z"
   },
   {
-    "id": "auto-b09p4b1fgw",
-    "asin": "B09P4B1FGW",
-    "title": "Star Trek Klingon Bird of Prey - Playmobil 71089",
-    "category": "Spielzeug & LEGO",
-    "price": 109.5,
-    "checkedAt": "2026-12-02T05:37:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09P4B1FGW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T06:41:39.277Z"
-  },
-  {
     "id": "auto-b0f6cbmrbh",
     "asin": "B0F6CBMRBH",
     "title": "Insta360 Flow 2 Plus KI-Tracker-Bundle Weiß – Smartphone-Gimbal mit …",
@@ -975,16 +964,5 @@
     "temperature": 344,
     "source": "auto",
     "telegramPostedAt": "2026-12-02T06:12:04.508Z"
-  },
-  {
-    "id": "auto-b0dcfp3z14",
-    "asin": "B0DCFP3Z14",
-    "title": "PHILIPS OneBlade 360 Face - elektrischer Rasierer & Trimmer - schwarz",
-    "category": "Beauty & Pflege",
-    "price": 29.99,
-    "checkedAt": "2026-12-02T05:36:02.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DCFP3Z14.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T06:12:18.077Z"
   }
 ]
