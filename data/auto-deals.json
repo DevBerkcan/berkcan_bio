@@ -1,5 +1,64 @@
 [
   {
+    "id": "auto-b0hdm37qnc",
+    "asin": "B0HDM37QNC",
+    "title": "Heißwasserspender 3,5L – 2000W Heißwasserspender mit Touch Display, 7 …",
+    "category": "Tech",
+    "price": 69.9,
+    "checkedAt": "2026-12-03T14:19:25.000Z",
+    "image": "https://static.mydealz.de/threads/raw/qpRD6/2888478_1/re/768x768/qt/55/2888478_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T14:35:44.741Z"
+  },
+  {
+    "id": "auto-b0gnyz8xfl",
+    "asin": "B0GNYZ8XFL",
+    "title": "Timex Expedition Ridge TW4B34400 - Orologio Digitale al quarzo da …",
+    "category": "Tech",
+    "price": 53.15,
+    "checkedAt": "2026-12-03T14:25:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GNYZ8XFL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T14:35:33.159Z"
+  },
+  {
+    "id": "auto-b0dpn88gbb",
+    "asin": "B0DPN88GBB",
+    "title": "Samsung Galaxy S25 12 GB RAM, 256 GB, 3 Jahre Herstellergarantie",
+    "category": "Smartphone & Tablet",
+    "price": 529,
+    "checkedAt": "2026-12-03T14:32:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DPN88GBB.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T14:35:27.649Z"
+  },
+  {
+    "id": "auto-b0016kw97u",
+    "asin": "B0016KW97U",
+    "title": "High Peak Nevada 3 Kuppelzelt für 3 Personen",
+    "subtitle": "🔥 185° bei mydealz",
+    "category": "Sport & Outdoor",
+    "price": 35.63,
+    "checkedAt": "2026-12-03T14:27:34.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0016KW97U.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 185,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T14:35:21.015Z"
+  },
+  {
+    "id": "auto-b0bzdz2s8c",
+    "asin": "B0BZDZ2S8C",
+    "title": "Ferrino Thar 2 Campingzelt in Sand",
+    "category": "Sport & Outdoor",
+    "price": 83.74,
+    "oldPrice": 167.9,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-03T14:22:53.000Z",
+    "image": "https://static.mydealz.de/threads/raw/9C9SS/2888482_1/re/768x768/qt/55/2888482_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T14:35:13.847Z"
+  },
+  {
     "id": "auto-b0d316jvwz",
     "asin": "B0D316JVWZ",
     "title": "PUMA Phase Backpack II Rucksack schwarz",
@@ -20,7 +79,8 @@
     "oldPriceLabel": "Vergleichspreis",
     "checkedAt": "2026-12-03T14:19:36.000Z",
     "image": "https://static.mydealz.de/threads/raw/Fyauu/2888479_1/re/768x768/qt/55/2888479_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T14:35:06.061Z"
   },
   {
     "id": "auto-b0dpn8gdjs",
