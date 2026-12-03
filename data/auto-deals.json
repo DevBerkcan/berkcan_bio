@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0dpn6824q",
+    "asin": "B0DPN6824Q",
+    "title": "Samsung Galaxy S25",
+    "category": "Smartphone & Tablet",
+    "price": 529,
+    "oldPrice": 579.9,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-03T19:29:34.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DPN6824Q.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T19:30:02.353Z"
+  },
+  {
     "id": "auto-b0gsbsj54s",
     "asin": "B0GSBSJ54S",
     "title": "JBL Tour Pro 3, True-Wireless-In-Ear-Kopfhörer, Noise Cancelling - …",
@@ -1147,16 +1160,5 @@
     "image": "https://static.mydealz.de/threads/raw/tjMg2/2887972_1/re/768x768/qt/55/2887972_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-02T20:11:58.136Z"
-  },
-  {
-    "id": "auto-b0049tup30",
-    "asin": "B0049TUP30",
-    "title": "1 kg Lavazza Caffè Crema Gustoso Kaffeebohnen",
-    "category": "Lebensmittel & Drinks",
-    "price": 11.29,
-    "checkedAt": "2026-12-02T19:16:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0049TUP30.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T19:27:38.937Z"
   }
 ]
