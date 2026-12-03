@@ -1,5 +1,53 @@
 [
   {
+    "id": "auto-b003clpw02",
+    "asin": "B003CLPW02",
+    "title": "KNIPEX | vollisolierte Kunststoffklammer | 150 mm | 98 64 02",
+    "category": "Werkzeug",
+    "price": 9.34,
+    "checkedAt": "2026-12-03T11:30:07.000Z",
+    "image": "https://m.media-amazon.com/images/P/B003CLPW02.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T11:37:05.043Z"
+  },
+  {
+    "id": "auto-b0fqtydw69",
+    "asin": "B0FQTYDW69",
+    "title": "Bosch Professional GSR 12V-32 FC - Akku Bohrschrauber",
+    "category": "Werkzeug",
+    "price": 83.93,
+    "checkedAt": "2026-12-03T11:33:46.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FQTYDW69.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T11:36:59.525Z"
+  },
+  {
+    "id": "auto-b0d8114lpq",
+    "asin": "B0D8114LPQ",
+    "title": "Cascha Carbon-Faser-Akustikgitarre Amazon",
+    "category": "Tech",
+    "price": 144.19,
+    "oldPrice": 184.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-03T11:21:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D8114LPQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T11:36:54.132Z"
+  },
+  {
+    "id": "auto-b0clvrl7yw",
+    "asin": "B0CLVRL7YW",
+    "title": "Alesis Recital Play Digitalpiano – 88 Tasten, 480 Sounds, inkl. …",
+    "category": "Tech",
+    "price": 189.99,
+    "oldPrice": 254.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-03T11:30:55.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CLVRL7YW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T11:36:48.207Z"
+  },
+  {
     "id": "auto-b0bbr9jfnt",
     "asin": "B0BBR9JFNT",
     "title": "1TB Netac NV3000, M.2 2280 / M-Key / PCIe 3.0 x4, 3D-NAND TLC, …",
@@ -996,40 +1044,5 @@
     "image": "https://m.media-amazon.com/images/P/B0G29Z7154.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-02T12:05:21.021Z"
-  },
-  {
-    "id": "auto-b0dqwllm7z",
-    "asin": "B0DQWLLM7Z",
-    "title": "Braun Barttrimmer Series 7 -Kabelloser Bartschneider Herren - BT7545 - …",
-    "category": "Beauty & Pflege",
-    "price": 59.99,
-    "checkedAt": "2026-12-02T11:24:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DQWLLM7Z.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T11:36:00.797Z"
-  },
-  {
-    "id": "auto-b0h7k1cy77",
-    "asin": "B0H7K1CY77",
-    "title": "EA Sports FC 27 für Switch 2 – physische Cartridge",
-    "category": "Gaming",
-    "price": 34.99,
-    "checkedAt": "2026-12-02T11:30:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H7K1CY77.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T11:35:55.516Z"
-  },
-  {
-    "id": "auto-b0dpxjt6xz",
-    "asin": "B0DPXJT6XZ",
-    "title": "Mepal - Isolierbecher Ellipse - 4 Stunden heiß & 8 Stunden kalt - …",
-    "subtitle": "🔥 234° bei mydealz",
-    "category": "Tech",
-    "price": 13.99,
-    "checkedAt": "2026-12-02T11:23:05.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DPXJT6XZ.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 234,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T11:35:50.172Z"
   }
 ]
