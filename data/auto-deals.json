@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-b012wofo4s",
+    "asin": "B012WOFO4S",
+    "title": "KITKAT ChunKy White Schokoriegel, 24er Pack (24 x 40g)",
+    "category": "Tech",
+    "price": 10.24,
+    "checkedAt": "2026-12-03T05:15:52.000Z",
+    "image": "https://m.media-amazon.com/images/P/B012WOFO4S.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b09pllc8yp",
+    "asin": "B09PLLC8YP",
+    "title": "Bosch DIY Akku-Schlagbohrmaschine EasyImpact 18V-40(1x2.0Ah) im Koffer …",
+    "category": "Werkzeug",
+    "price": 43.99,
+    "checkedAt": "2026-12-03T05:16:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09PLLC8YP.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0d2j35gzm",
+    "asin": "B0D2J35GZM",
+    "title": "Old Spice Captain Deostick für Männer 6x50ml ohne Aluminiumsalze",
+    "category": "Tech",
+    "price": 12.5,
+    "checkedAt": "2026-12-03T05:25:21.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D2J35GZM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0crb2wt6x",
     "asin": "B0CRB2WT6X",
     "title": "Syncwire Bluetooth 5.4 FM Transmitter Auto Ladegerät 54W PD&QC3.0 USB …",
@@ -956,31 +986,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DCFP3Z14.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-02T06:12:18.077Z"
-  },
-  {
-    "id": "auto-b0bw32b96c",
-    "asin": "B0BW32B96C",
-    "title": "9er Kaffee Geschenk-Set aus 9 Berliner Röstereien – 9 …",
-    "category": "Lebensmittel & Drinks",
-    "price": 41.9,
-    "oldPrice": 49.9,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-02T05:26:54.000Z",
-    "image": "https://static.mydealz.de/threads/raw/k2kfn/2887439_1/re/768x768/qt/55/2887439_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T06:12:13.805Z"
-  },
-  {
-    "id": "auto-1591848016",
-    "asin": "1591848016",
-    "title": "Simon Sinek Leaders Eat Last – Why Some Teams Pull Together and Others …",
-    "category": "Tech",
-    "price": 9.9,
-    "oldPrice": 20.15,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-02T05:20:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/1591848016.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T06:12:00.260Z"
   }
 ]
