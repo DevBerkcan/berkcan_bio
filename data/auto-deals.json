@@ -1,5 +1,28 @@
 [
   {
+    "id": "auto-b0d316jvwz",
+    "asin": "B0D316JVWZ",
+    "title": "PUMA Phase Backpack II Rucksack schwarz",
+    "category": "Sport & Outdoor",
+    "price": 12.28,
+    "checkedAt": "2026-12-03T14:08:37.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D316JVWZ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T14:20:26.031Z"
+  },
+  {
+    "id": "auto-b0fhk85bxt",
+    "asin": "B0FHK85BXT",
+    "title": "GRAND CANYON Robson 2 Tunnelzelt für 2 Personen",
+    "category": "Sport & Outdoor",
+    "price": 34.82,
+    "oldPrice": 84.95,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-03T14:19:36.000Z",
+    "image": "https://static.mydealz.de/threads/raw/Fyauu/2888479_1/re/768x768/qt/55/2888479_1.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0dpn8gdjs",
     "asin": "B0DPN8GDJS",
     "title": "Samsung Galaxy S 25 256 GB, 128 GB",
@@ -1079,16 +1102,5 @@
     "image": "https://m.media-amazon.com/images/P/B075V5H1PD.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-02T15:16:48.064Z"
-  },
-  {
-    "id": "auto-b0gwgvpxg4",
-    "asin": "B0GWGVPXG4",
-    "title": "DREAME X50s Ultra, ultradünn 7,95cm, 35.000 Pa, Saugroboter …",
-    "category": "Haushalt",
-    "price": 799,
-    "checkedAt": "2026-12-02T14:09:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GWGVPXG4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T14:17:57.655Z"
   }
 ]
