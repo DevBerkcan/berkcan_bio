@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0fstb34lf",
+    "asin": "B0FSTB34LF",
+    "title": "adidas Unisex Kinder BARREDA Decode Schuhe Children Größe 30 EU |",
+    "category": "Mode & Reise",
+    "price": 27,
+    "checkedAt": "2026-12-03T19:56:13.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FSTB34LF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T21:27:28.674Z"
+  },
+  {
+    "id": "auto-b0g35zd3j4",
+    "asin": "B0G35ZD3J4",
+    "title": "Sword of the Necromancer Collection Special Edition (PS5) (PEGI …",
+    "category": "Gaming",
+    "price": 49.99,
+    "checkedAt": "2026-12-03T21:20:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G35ZD3J4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T21:27:23.117Z"
+  },
+  {
     "id": "auto-b0g7l6w9kf",
     "asin": "B0G7L6W9KF",
     "title": "Lico Unisex Kinder Allen High Vs Trekkingsstiefel -Gr. 40 |",
@@ -1160,27 +1182,5 @@
     "image": "https://m.media-amazon.com/images/P/B0HFRK437N.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-02T21:55:32.344Z"
-  },
-  {
-    "id": "auto-b09crsnzgc",
-    "asin": "B09CRSNZGC",
-    "title": "Prime: Die Ärzte Das Ist Nicht die Ganze Wahrheit... Vinyl LP",
-    "category": "Tech",
-    "price": 15.99,
-    "checkedAt": "2026-12-02T21:26:07.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09CRSNZGC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T21:40:34.807Z"
-  },
-  {
-    "id": "auto-b07gtry8tk",
-    "asin": "B07GTRY8TK",
-    "title": "Mares Xr3 Neopren Latex Taucheranzug/Trockentaucheranzug",
-    "category": "Sport & Outdoor",
-    "price": 175.87,
-    "checkedAt": "2026-12-02T21:24:18.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07GTRY8TK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T21:25:27.805Z"
   }
 ]
