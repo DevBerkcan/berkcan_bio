@@ -1,5 +1,25 @@
 [
   {
+    "id": "auto-b0bb8yjkpd",
+    "asin": "B0BB8YJKPD",
+    "title": "Falke TK2 Wool Short Damen Merino Wandersocken",
+    "category": "Tech",
+    "price": 13,
+    "checkedAt": "2026-12-03T05:44:05.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BB8YJKPD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0fxx69ktg",
+    "asin": "B0FXX69KTG",
+    "title": "Hisense RS3P558NEFC / RS3P558NEFE Side-by-Side Kühlschrank",
+    "category": "Tech",
+    "price": 549,
+    "checkedAt": "2026-12-03T05:46:14.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FXX69KTG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b012wofo4s",
     "asin": "B012WOFO4S",
     "title": "KITKAT ChunKy White Schokoriegel, 24er Pack (24 x 40g)",
@@ -951,18 +971,5 @@
     "image": "https://static.mydealz.de/threads/raw/izeuN/2887466_1/re/768x768/qt/55/2887466_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-02T06:26:53.277Z"
-  },
-  {
-    "id": "auto-b0fkt27hqc",
-    "asin": "B0FKT27HQC",
-    "title": "Cronos: The New Dawn - Nintendo Switch 2 (GKC)",
-    "subtitle": "🔥 344° bei mydealz",
-    "category": "Gaming",
-    "price": 27.99,
-    "checkedAt": "2026-12-02T05:52:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FKT27HQC.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 344,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T06:12:04.508Z"
   }
 ]
