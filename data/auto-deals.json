@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0fklz8yny",
+    "asin": "B0FKLZ8YNY",
+    "title": "Retro Games The C64 Mini Black Edition |",
+    "category": "Tech",
+    "price": 69.99,
+    "checkedAt": "2026-12-03T21:32:07.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FKLZ8YNY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T21:42:10.768Z"
+  },
+  {
     "id": "auto-b0fstb34lf",
     "asin": "B0FSTB34LF",
     "title": "adidas Unisex Kinder BARREDA Decode Schuhe Children Größe 30 EU |",
@@ -1169,18 +1180,5 @@
     "image": "https://m.media-amazon.com/images/P/B08P2C69F4.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-02T21:55:38.442Z"
-  },
-  {
-    "id": "auto-b0hfrk437n",
-    "asin": "B0HFRK437N",
-    "title": "Kneipp Winterzauber Pflegemomente Geschenkset",
-    "category": "Tech",
-    "price": 5.28,
-    "oldPrice": 8.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-02T21:40:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HFRK437N.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T21:55:32.344Z"
   }
 ]
