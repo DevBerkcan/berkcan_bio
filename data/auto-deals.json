@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0c3vlcfjr",
+    "asin": "B0C3VLCFJR",
+    "title": "Govee Smart LED-Lampen E27 RGBWW im 2er-Pack",
+    "category": "Licht & Garten",
+    "price": 13.99,
+    "checkedAt": "2026-12-03T21:57:49.000Z",
+    "image": "https://static.mydealz.de/threads/raw/tCvMa/2888714_1/re/768x768/qt/55/2888714_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T22:11:26.234Z"
+  },
+  {
     "id": "auto-b0fpxhzzff",
     "asin": "B0FPXHZZFF",
     "title": "LEGO City - Gelber Baggerlader (60480)",
@@ -1158,18 +1169,5 @@
     "image": "https://static.mydealz.de/threads/raw/VnRr4/2888049_1/re/768x768/qt/55/2888049_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-02T23:52:57.762Z"
-  },
-  {
-    "id": "auto-b0cxc298r6",
-    "asin": "B0CXC298R6",
-    "title": "Sade – Diamond Life - Vinyl |",
-    "category": "Tech",
-    "price": 22.39,
-    "oldPrice": 27.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-02T22:06:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CXC298R6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T22:10:39.277Z"
   }
 ]
