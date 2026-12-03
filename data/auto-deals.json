@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0gsbsj54s",
+    "asin": "B0GSBSJ54S",
+    "title": "JBL Tour Pro 3, True-Wireless-In-Ear-Kopfhörer, Noise Cancelling - …",
+    "category": "Audio",
+    "price": 179.99,
+    "checkedAt": "2026-12-03T19:03:47.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GSBSJ54S.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T19:15:23.244Z"
+  },
+  {
+    "id": "auto-b0bt4ylmwm",
+    "asin": "B0BT4YLMWM",
+    "title": "HEAD Flash 2023 Padelschläger",
+    "category": "Sport & Outdoor",
+    "price": 70,
+    "checkedAt": "2026-12-03T19:14:16.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BT4YLMWM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T19:15:17.339Z"
+  },
+  {
     "id": "auto-b09rx3r54c",
     "asin": "B09RX3R54C",
     "title": "Zertifiziert und generalüberholt Echo Dot",
@@ -1136,16 +1158,5 @@
     "image": "https://m.media-amazon.com/images/P/B0049TUP30.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-02T19:27:38.937Z"
-  },
-  {
-    "id": "auto-b000os72y0",
-    "asin": "B000OS72Y0",
-    "title": "Remington Bartschneider MB330C",
-    "category": "Beauty & Pflege",
-    "price": 19.99,
-    "checkedAt": "2026-12-02T19:02:56.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000OS72Y0.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T19:12:50.161Z"
   }
 ]
