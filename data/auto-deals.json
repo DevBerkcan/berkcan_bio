@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0b7gwwn5d",
+    "asin": "B0B7GWWN5D",
+    "title": "STONE REEF Stufenbohrer 4-32 mm HSS",
+    "category": "Werkzeug",
+    "price": 13.29,
+    "checkedAt": "2026-12-03T20:07:53.000Z",
+    "image": "https://static.mydealz.de/threads/raw/NNbtX/2888674_1/re/768x768/qt/55/2888674_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T20:14:08.798Z"
+  },
+  {
     "id": "auto-b0f6yhzhhr",
     "asin": "B0F6YHZHHR",
     "title": "Philips Bartschneider 3000er-Serie BT3660/15",
@@ -1138,18 +1149,5 @@
     "image": "https://static.mydealz.de/threads/raw/HONBL/2888000_1/re/768x768/qt/55/2888000_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-02T21:10:46.643Z"
-  },
-  {
-    "id": "auto-b0gzzm4cxf",
-    "asin": "B0GZZM4CXF",
-    "title": "roborock Qrevo 2 Pro Saug- & Wischroboter mit Absaugstation",
-    "category": "Haushalt",
-    "price": 399.99,
-    "oldPrice": 649,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-02T20:01:25.000Z",
-    "image": "https://static.mydealz.de/threads/raw/tjMg2/2887972_1/re/768x768/qt/55/2887972_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T20:11:58.136Z"
   }
 ]
