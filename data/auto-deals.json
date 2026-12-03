@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b07yzqm9f4",
+    "asin": "B07YZQM9F4",
+    "title": "Jack & Jones Herren Skinny Jeans Liam original AKM 004 Noos Gr. 30-36",
+    "category": "Mode & Reise",
+    "price": 16.99,
+    "checkedAt": "2026-12-03T17:57:14.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07YZQM9F4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T18:01:37.911Z"
+  },
+  {
     "id": "auto-b08557lzmm",
     "asin": "B08557LZMM",
     "title": "Philips Sonicare DiamondClean 9000 (HX9911/09), elektrische …",
@@ -1123,16 +1134,5 @@
     "temperature": 808,
     "source": "auto",
     "telegramPostedAt": "2026-12-02T18:13:36.318Z"
-  },
-  {
-    "id": "auto-b08v98cybg",
-    "asin": "B08V98CYBG",
-    "title": "Thermaltake Toughpower GF2 ARGB 850W NETZTEIL",
-    "category": "Zubehör & Laden",
-    "price": 69.9,
-    "checkedAt": "2026-12-02T17:46:33.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08V98CYBG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T17:58:48.848Z"
   }
 ]
