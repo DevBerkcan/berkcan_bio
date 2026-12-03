@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0dvzmmxdy",
+    "asin": "B0DVZMMXDY",
+    "title": "Ladival Empfindliche Kinderhaut Sonnencreme LSF 50+",
+    "category": "Beauty & Pflege",
+    "price": 10.39,
+    "checkedAt": "2026-12-03T10:46:50.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DVZMMXDY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T10:52:42.430Z"
+  },
+  {
+    "id": "auto-b0f8j52j5b",
+    "asin": "B0F8J52J5B",
+    "title": "Crocs Mellow Recovery Slide Latschen Badesandalen auch in Schwarz",
+    "category": "Mode & Reise",
+    "price": 19.99,
+    "checkedAt": "2026-12-03T10:51:39.000Z",
+    "image": "https://static.mydealz.de/threads/raw/b4DMT/2888311_1/re/768x768/qt/55/2888311_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T10:52:37.040Z"
+  },
+  {
     "id": "auto-b0hkfjbhvk",
     "asin": "B0HKFJBHVK",
     "title": "LUMKEE - Nackenkissen, Memory foam Kissen, Ergonomisches Nackenkissen …",
@@ -972,16 +994,5 @@
     "temperature": 234,
     "source": "auto",
     "telegramPostedAt": "2026-12-02T11:35:50.172Z"
-  },
-  {
-    "id": "auto-b09zl9ssd5",
-    "asin": "B09ZL9SSD5",
-    "title": "eneloop Standard AA / Mignon Ni-MH Akkus",
-    "category": "Tech",
-    "price": 10.49,
-    "checkedAt": "2026-12-02T10:51:12.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09ZL9SSD5.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T11:06:37.472Z"
   }
 ]
