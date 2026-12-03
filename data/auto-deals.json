@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b077xn8cvk",
+    "asin": "B077XN8CVK",
+    "title": "Under Armour Tech 2.0 T-Shirt Gr S & L-XXL 13,66€ / Under Armour …",
+    "category": "Mode & Reise",
+    "price": 13.66,
+    "checkedAt": "2026-12-03T12:27:12.000Z",
+    "image": "https://m.media-amazon.com/images/P/B077XN8CVK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T12:36:23.460Z"
+  },
+  {
+    "id": "auto-b01cfwdozs",
+    "asin": "B01CFWDOZS",
+    "title": "Coca-Cola Zero Sugar, Softdrink ohne Zucker, Einweg Dosen, 24 x 330 ml",
+    "category": "Tech",
+    "price": 10.67,
+    "checkedAt": "2026-12-03T12:29:16.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01CFWDOZS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T12:36:18.025Z"
+  },
+  {
+    "id": "auto-b0cww17wfz",
+    "asin": "B0CWW17WFZ",
+    "title": "Amazon Fire Max 11 Tablet 64 GB, mit Werbung, zertifiziert …",
+    "subtitle": "🔥 189° bei mydealz",
+    "category": "Smartphone & Tablet",
+    "price": 89.99,
+    "checkedAt": "2026-12-03T12:30:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CWW17WFZ.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 189,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T12:36:08.836Z"
+  },
+  {
     "id": "auto-b000lxzsb2",
     "asin": "B000LXZSB2",
     "title": "1 kg Lavazza Caffè Crema Classico Kaffeebohnen",
@@ -1033,16 +1068,5 @@
     "image": "https://static.mydealz.de/threads/raw/CVlgj/2887744_1/re/768x768/qt/55/2887744_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-02T13:04:14.252Z"
-  },
-  {
-    "id": "auto-b0g46rh1wz",
-    "asin": "B0G46RH1WZ",
-    "title": "X-Sense Kohlenmonoxid-Melder XC0M-SR mit Temperatur- und …",
-    "category": "Tech",
-    "price": 16.98,
-    "checkedAt": "2026-12-02T12:32:44.000Z",
-    "image": "https://static.mydealz.de/threads/raw/1frID/2887730_1/re/768x768/qt/55/2887730_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T12:34:45.315Z"
   }
 ]
