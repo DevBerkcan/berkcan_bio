@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b000lxzsb2",
+    "asin": "B000LXZSB2",
+    "title": "1 kg Lavazza Caffè Crema Classico Kaffeebohnen",
+    "category": "Lebensmittel & Drinks",
+    "price": 11.29,
+    "checkedAt": "2026-12-03T12:18:06.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000LXZSB2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T12:21:23.914Z"
+  },
+  {
     "id": "auto-b0gzpnqvqr",
     "asin": "B0GZPNQVQR",
     "title": "Vtopmart 14-tlg. Glasbehälter-Set – 7 Größen, auslaufsicher, BPA-frei, …",
@@ -1024,17 +1035,6 @@
     "telegramPostedAt": "2026-12-02T13:04:14.252Z"
   },
   {
-    "id": "auto-b0g6zn5q78",
-    "asin": "B0G6ZN5Q78",
-    "title": "Mannesmann ADAC Feinmechaniker-Bitsatz 28-tlg. – …",
-    "category": "Tech",
-    "price": 8.9,
-    "checkedAt": "2026-12-02T12:19:57.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G6ZN5Q78.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T12:34:50.714Z"
-  },
-  {
     "id": "auto-b0g46rh1wz",
     "asin": "B0G46RH1WZ",
     "title": "X-Sense Kohlenmonoxid-Melder XC0M-SR mit Temperatur- und …",
@@ -1044,29 +1044,5 @@
     "image": "https://static.mydealz.de/threads/raw/1frID/2887730_1/re/768x768/qt/55/2887730_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-02T12:34:45.315Z"
-  },
-  {
-    "id": "auto-b0cs4rtc64",
-    "asin": "B0CS4RTC64",
-    "title": "Belkin BoostCharge 2-Port 30 W Kfz-Ladegerät",
-    "category": "Zubehör & Laden",
-    "price": 12.99,
-    "checkedAt": "2026-12-02T12:19:07.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CS4RTC64.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T12:20:03.735Z"
-  },
-  {
-    "id": "auto-b0d183z5ln",
-    "asin": "B0D183Z5LN",
-    "title": "PHILIPS Barista Brew (PSA3218/01)",
-    "subtitle": "🔥 333° bei mydealz",
-    "category": "Tech",
-    "price": 207.13,
-    "checkedAt": "2026-12-02T12:14:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D183Z5LN.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 333,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T12:19:54.893Z"
   }
 ]
