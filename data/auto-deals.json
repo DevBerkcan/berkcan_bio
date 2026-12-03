@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0f7xn978d",
+    "asin": "B0F7XN978D",
+    "title": "WOWDSGN LED Eisregen Lichterkette Außen, 5M 220LED Eiszapfen",
+    "category": "Licht & Garten",
+    "price": 12.99,
+    "checkedAt": "2026-12-03T07:55:30.000Z",
+    "image": "https://static.mydealz.de/threads/raw/lb0El/2888179_1/re/768x768/qt/55/2888179_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T08:10:16.721Z"
+  },
+  {
     "id": "auto-b0hcxv9538",
     "asin": "B0HCXV9538",
     "title": "Dyson Airstrait Haarglätter & Haartrockner",
@@ -917,16 +928,5 @@
     "temperature": 256,
     "source": "auto",
     "telegramPostedAt": "2026-12-02T08:24:48.924Z"
-  },
-  {
-    "id": "auto-b0fsl9vyl6",
-    "asin": "B0FSL9VYL6",
-    "title": "Code Vein II - Playstation 5",
-    "category": "Gaming",
-    "price": 27.99,
-    "checkedAt": "2026-12-02T08:05:26.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FSL9VYL6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T08:09:43.132Z"
   }
 ]
