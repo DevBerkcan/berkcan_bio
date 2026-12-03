@@ -1175,17 +1175,6 @@
     "telegramPostedAt": "2026-12-02T16:45:01.319Z"
   },
   {
-    "id": "auto-b0c1bn99lf",
-    "asin": "B0C1BN99LF",
-    "title": "Cooler Master CK721 Mechanische Gaming Tastatur",
-    "category": "Computer",
-    "price": 56.92,
-    "checkedAt": "2026-12-02T15:47:16.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C1BN99LF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T16:01:12.512Z"
-  },
-  {
     "id": "auto-b0c8v6kzms",
     "asin": "B0C8V6KZMS",
     "title": "Bauknecht B7F HS51 X Freistehender Geschirrspüler mit 100€ Cashback",
@@ -1195,16 +1184,5 @@
     "image": "https://m.media-amazon.com/images/P/B0C8V6KZMS.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-02T16:01:04.502Z"
-  },
-  {
-    "id": "auto-b0f6y9kw9j",
-    "asin": "B0F6Y9KW9J",
-    "title": "Braun Series 3 Elektrorasierer Scherkopf 32B, Kompatibel mit Braun …",
-    "category": "Beauty & Pflege",
-    "price": 17.69,
-    "checkedAt": "2026-12-02T15:39:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F6Y9KW9J.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T15:46:19.566Z"
   }
 ]
