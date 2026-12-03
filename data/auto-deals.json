@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0f6yhzhhr",
+    "asin": "B0F6YHZHHR",
+    "title": "Philips Bartschneider 3000er-Serie BT3660/15",
+    "category": "Beauty & Pflege",
+    "price": 29.99,
+    "oldPrice": 44.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-03T19:44:09.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F6YHZHHR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T19:44:45.369Z"
+  },
+  {
     "id": "auto-b0dpn6824q",
     "asin": "B0DPN6824Q",
     "title": "Samsung Galaxy S25",
@@ -1103,17 +1116,6 @@
     "image": "https://m.media-amazon.com/images/P/B09CRSNZGC.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-02T21:40:34.807Z"
-  },
-  {
-    "id": "auto-b0ds2ptlrd",
-    "asin": "B0DS2PTLRD",
-    "title": "Nino Percussion Egg Shaker Set, Mehrfarbig (NINOSET21)",
-    "category": "Spielzeug & LEGO",
-    "price": 13.21,
-    "checkedAt": "2026-12-02T19:44:05.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DS2PTLRD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T21:25:39.416Z"
   },
   {
     "id": "auto-b0h8swp7xm",
