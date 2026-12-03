@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b01mz6qpsm",
+    "asin": "B01MZ6QPSM",
+    "title": "Nilfisk Multi II 30L T Nass Trockensauger mit Steckdose",
+    "category": "Smart Home",
+    "price": 195,
+    "checkedAt": "2026-12-03T08:20:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01MZ6QPSM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T08:24:52.773Z"
+  },
+  {
     "id": "auto-b0f7xn978d",
     "asin": "B0F7XN978D",
     "title": "WOWDSGN LED Eisregen Lichterkette Außen, 5M 220LED Eiszapfen",
@@ -904,29 +915,5 @@
     "image": "https://static.mydealz.de/threads/raw/Gp3yH/2887550_1/re/768x768/qt/55/2887550_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-02T08:39:33.208Z"
-  },
-  {
-    "id": "auto-b0hczl642n",
-    "asin": "B0HCZL642N",
-    "title": "SUNLU Engineering 3D Druck Filament 2 kg Bundles",
-    "category": "Computer",
-    "price": 40.99,
-    "checkedAt": "2026-12-02T08:22:48.000Z",
-    "image": "https://static.mydealz.de/threads/raw/5ST3S/2887543_1/re/768x768/qt/55/2887543_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T08:24:56.297Z"
-  },
-  {
-    "id": "auto-b00rzdsrhs",
-    "asin": "B00RZDSRHS",
-    "title": "Victorinox Swiss Made Korkenzieher mit integriertem Kapselschneider",
-    "subtitle": "🔥 256° bei mydealz",
-    "category": "Tech",
-    "price": 8.43,
-    "checkedAt": "2026-12-02T08:17:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00RZDSRHS.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 256,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T08:24:48.924Z"
   }
 ]
