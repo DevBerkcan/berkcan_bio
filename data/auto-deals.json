@@ -1,5 +1,31 @@
 [
   {
+    "id": "auto-b08557lzmm",
+    "asin": "B08557LZMM",
+    "title": "Philips Sonicare DiamondClean 9000 (HX9911/09), elektrische …",
+    "category": "Beauty & Pflege",
+    "price": 115.9,
+    "oldPrice": 157.89,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-03T17:33:10.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08557LZMM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T17:46:46.961Z"
+  },
+  {
+    "id": "auto-b000nrx8fe",
+    "asin": "B000NRX8FE",
+    "title": "ABUS Steel-O-Flex 950/100 Panzerkabelschloss, 27 mm, 100 cm",
+    "category": "Tech",
+    "price": 36.95,
+    "oldPrice": 76.98,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-03T17:42:53.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000NRX8FE.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T17:46:41.556Z"
+  },
+  {
     "id": "auto-b0h3w2btwr",
     "asin": "B0H3W2BTWR",
     "title": "Revell Bausatz Sd.Kfz.9 Famo 21cm Mörser 18 / or 17cm Kanone 18 …",
@@ -1084,19 +1110,6 @@
     "image": "https://m.media-amazon.com/images/P/B000OS72Y0.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-02T19:12:50.161Z"
-  },
-  {
-    "id": "auto-b0dglmg4ky",
-    "asin": "B0DGLMG4KY",
-    "title": "Noris Gegenteil-Spiel – Brett- und Partyspiel für 3–6 Spieler ab 10 …",
-    "category": "Spielzeug & LEGO",
-    "price": 7.99,
-    "oldPrice": 9.69,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-02T17:42:31.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DGLMG4KY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T18:58:07.627Z"
   },
   {
     "id": "auto-b0dydz2tmw",
