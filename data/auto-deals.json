@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0cfw2kc3h",
+    "asin": "B0CFW2KC3H",
+    "title": "LEGO City Foodtrucks: Pommes-Truck (60488) & Burger-Truck",
+    "category": "Spielzeug & LEGO",
+    "price": 12.25,
+    "checkedAt": "2026-12-03T05:36:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CFW2KC3H.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T06:56:59.778Z"
+  },
+  {
+    "id": "auto-b00h2dnlhm",
+    "asin": "B00H2DNLHM",
+    "title": "Fanta Orange, Limonade, Einweg Flasche, 12 x 500 ml - Preis gilt mit …",
+    "category": "Tech",
+    "price": 8.7,
+    "checkedAt": "2026-12-03T06:51:48.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00H2DNLHM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T06:56:54.136Z"
+  },
+  {
     "id": "auto-b0bs3tz1b1",
     "asin": "B0BS3TZ1B1",
     "title": "2x Lisen KfZ Ladegerät USB-C USB-A (54W Gesamtleistung)",
@@ -915,32 +937,6 @@
     "image": "https://m.media-amazon.com/images/P/B0F1FYKT3M.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-02T08:09:37.751Z"
-  },
-  {
-    "id": "auto-b0cfvypkgb",
-    "asin": "B0CFVYPKGB",
-    "title": "LEGO Creator 3in1 Tieflader mit Hubschrauber (31146), 270 Teile",
-    "category": "Werkzeug",
-    "price": 15.27,
-    "oldPrice": 19.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-02T06:46:40.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CFVYPKGB.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T07:54:51.832Z"
-  },
-  {
-    "id": "auto-b0fpxfb5xp",
-    "asin": "B0FPXFB5XP",
-    "title": "LEGO Creator 3in1 Retro-Spielkonsole (31380), 268 Teile",
-    "category": "Spielzeug & LEGO",
-    "price": 12.99,
-    "oldPrice": 19.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-02T06:56:31.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPXFB5XP.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T07:54:42.811Z"
   },
   {
     "id": "auto-b0f3j6qjyt",
