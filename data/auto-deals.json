@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0f5b88mrj",
+    "asin": "B0F5B88MRJ",
+    "title": "20er Kiste (20x0,5l) Warsteiner Radler Zitrone Flaschenbier 2,5% vol",
+    "category": "Tech",
+    "price": 10.73,
+    "checkedAt": "2026-12-03T13:36:09.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F5B88MRJ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T13:50:25.014Z"
+  },
+  {
     "id": "auto-b0dggdmv83",
     "asin": "B0DGGDMV83",
     "title": "Bosch Diagonal-Seitenschneider 160 mm – präzise, induktionsgehärtete …",
@@ -1090,27 +1101,5 @@
     "image": "https://m.media-amazon.com/images/P/B0F8W5PSCP.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-02T14:03:00.742Z"
-  },
-  {
-    "id": "auto-b0f21hfrns",
-    "asin": "B0F21HFRNS",
-    "title": "5er-Pack | X-Sense Rauchmelder SD11 mit Magnethalterung, …",
-    "category": "Tech",
-    "price": 52.45,
-    "checkedAt": "2026-12-02T13:41:35.000Z",
-    "image": "https://static.mydealz.de/threads/raw/9x1qV/2887768_1/re/768x768/qt/55/2887768_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T13:48:18.527Z"
-  },
-  {
-    "id": "auto-b00dmu2ihs",
-    "asin": "B00DMU2IHS",
-    "title": "New Era Herren Cap League Essential 940 Neyyan - schwarz / beige / …",
-    "category": "Tech",
-    "price": 12.99,
-    "checkedAt": "2026-12-02T13:42:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00DMU2IHS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T13:48:12.288Z"
   }
 ]
