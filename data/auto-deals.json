@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b000rplzam",
+    "asin": "B000RPLZAM",
+    "title": "Hugo Boss Bottled Eau de Toilette 100ml",
+    "category": "Beauty & Pflege",
+    "price": 39.9,
+    "checkedAt": "2026-12-03T09:35:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000RPLZAM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T10:23:02.360Z"
+  },
+  {
+    "id": "auto-b07nx1dsmp",
+    "asin": "B07NX1DSMP",
+    "title": "Amazon Basics 12er-Pack wiederaufladbare AAA Batterien - NiMH-Akkus …",
+    "category": "Tech",
+    "price": 7.4,
+    "checkedAt": "2026-12-03T10:12:16.000Z",
+    "image": "https://static.mydealz.de/threads/raw/PrqkK/2888283_1/re/768x768/qt/55/2888283_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T10:22:53.937Z"
+  },
+  {
     "id": "auto-b0fzwlj7dp",
     "asin": "B0FZWLJ7DP",
     "title": "Somat Excellence 4in1 Spülmaschinen Caps [Spar-Abo]",
@@ -926,71 +948,5 @@
     "image": "https://m.media-amazon.com/images/P/B09ZL9SSD5.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-02T11:06:37.472Z"
-  },
-  {
-    "id": "auto-b0gx5wf5b9",
-    "asin": "B0GX5WF5B9",
-    "title": "LISEN 240W USB-C Ladekabel Set",
-    "category": "Zubehör & Laden",
-    "price": 8.98,
-    "checkedAt": "2026-12-02T10:22:32.000Z",
-    "image": "https://static.mydealz.de/threads/raw/6jsAt/2887621_1/re/768x768/qt/55/2887621_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T10:37:22.236Z"
-  },
-  {
-    "id": "auto-b0c5r5vvff",
-    "asin": "B0C5R5VVFF",
-    "title": "ON Running Cloud X 3 AD Sneaker Trainer Schuhe",
-    "category": "Mode & Reise",
-    "price": 49.05,
-    "checkedAt": "2026-12-02T10:14:53.000Z",
-    "image": "https://static.mydealz.de/threads/raw/4j3kt/2887613_1/re/768x768/qt/55/2887613_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T10:22:45.608Z"
-  },
-  {
-    "id": "auto-b0hb8y13sn",
-    "asin": "B0HB8Y13SN",
-    "title": "SONGMICS Laptop Rucksack, Schulrucksack, 17,3 Zoll, 35 L, mit …",
-    "category": "Computer",
-    "price": 15.99,
-    "checkedAt": "2026-12-02T10:15:39.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HB8Y13SN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T10:22:39.647Z"
-  },
-  {
-    "id": "auto-b0dzxd9rwz",
-    "asin": "B0DZXD9RWZ",
-    "title": "JBL Partybox Encore 2, Kabelloser Bluetooth Partylautsprecher, Schwarz",
-    "category": "Audio",
-    "price": 199.99,
-    "checkedAt": "2026-12-02T10:15:43.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DZXD9RWZ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T10:22:34.585Z"
-  },
-  {
-    "id": "auto-b00109o2t0",
-    "asin": "B00109O2T0",
-    "title": "Stanley Tylon Bandmaß 8 m (1-30-657)",
-    "category": "Tech",
-    "price": 6.39,
-    "checkedAt": "2026-12-02T10:15:57.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00109O2T0.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T10:22:29.291Z"
-  },
-  {
-    "id": "auto-b08w5fv9gn",
-    "asin": "B08W5FV9GN",
-    "title": "LEGO DUPLO Zahlenzug – Zählen lernen 10954 - mit Babywunschliste …",
-    "category": "Spielzeug & LEGO",
-    "price": 11.99,
-    "checkedAt": "2026-12-02T10:20:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08W5FV9GN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T10:22:23.561Z"
   }
 ]
