@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0fpxdhcx5",
+    "asin": "B0FPXDHCX5",
+    "title": "LEGO City 60479 Gefangenentransporter",
+    "category": "Spielzeug & LEGO",
+    "price": 12.34,
+    "checkedAt": "2026-12-03T08:33:50.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXDHCX5.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T09:24:29.242Z"
+  },
+  {
+    "id": "auto-b01m0lpe5p",
+    "asin": "B01M0LPE5P",
+    "title": "Brennenstuhl Comfort-Line Plus Steckdosenleiste 4-fach",
+    "category": "Smart Home",
+    "price": 6.89,
+    "checkedAt": "2026-12-03T09:21:13.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01M0LPE5P.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T09:24:23.276Z"
+  },
+  {
+    "id": "auto-b0c89gb3w4",
+    "asin": "B0C89GB3W4",
+    "title": "Nedis Bidirektionaler analoger Audio-Umschalter",
+    "category": "Tech",
+    "price": 17.88,
+    "oldPrice": 31.45,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-03T09:19:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C89GB3W4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T09:24:17.354Z"
+  },
+  {
     "id": "auto-b0d2ybkd62",
     "asin": "B0D2YBKD62",
     "title": "Arctis Nova 5p Wireless Bestpreis",
@@ -970,29 +1005,5 @@
     "image": "https://m.media-amazon.com/images/P/B073WG78NP.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-02T09:53:05.775Z"
-  },
-  {
-    "id": "auto-b0czn1gzt6",
-    "asin": "B0CZN1GZT6",
-    "title": "16-in-1 Lötkolben Set 60W – 220–480 °C",
-    "category": "Werkzeug",
-    "price": 15.29,
-    "checkedAt": "2026-12-02T09:11:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CZN1GZT6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T09:23:54.819Z"
-  },
-  {
-    "id": "auto-b07nj9ty6l",
-    "asin": "B07NJ9TY6L",
-    "title": "JACK & JONES Herren Glenn Original Jeans",
-    "subtitle": "🔥 111° bei mydealz",
-    "category": "Mode & Reise",
-    "price": 18.95,
-    "checkedAt": "2026-12-02T09:15:08.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07NJ9TY6L.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 111,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T09:23:43.599Z"
   }
 ]
