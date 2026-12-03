@@ -20,7 +20,8 @@
     "price": 13,
     "checkedAt": "2026-12-03T05:44:05.000Z",
     "image": "https://m.media-amazon.com/images/P/B0BB8YJKPD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T06:27:18.324Z"
   },
   {
     "id": "auto-b0fxx69ktg",
@@ -51,7 +52,8 @@
     "price": 43.99,
     "checkedAt": "2026-12-03T05:16:31.000Z",
     "image": "https://m.media-amazon.com/images/P/B09PLLC8YP.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T06:27:26.911Z"
   },
   {
     "id": "auto-b0d2j35gzm",
@@ -61,7 +63,8 @@
     "price": 12.5,
     "checkedAt": "2026-12-03T05:25:21.000Z",
     "image": "https://m.media-amazon.com/images/P/B0D2J35GZM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T06:27:22.638Z"
   },
   {
     "id": "auto-b0crb2wt6x",
@@ -974,16 +977,5 @@
     "image": "https://m.media-amazon.com/images/P/B0F1DLJYJ1.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-02T07:25:06.939Z"
-  },
-  {
-    "id": "auto-b0f6cbmrbh",
-    "asin": "B0F6CBMRBH",
-    "title": "Insta360 Flow 2 Plus KI-Tracker-Bundle Weiß – Smartphone-Gimbal mit …",
-    "category": "Smartphone & Tablet",
-    "price": 99,
-    "checkedAt": "2026-12-02T06:18:38.000Z",
-    "image": "https://static.mydealz.de/threads/raw/izeuN/2887466_1/re/768x768/qt/55/2887466_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T06:26:53.277Z"
   }
 ]
