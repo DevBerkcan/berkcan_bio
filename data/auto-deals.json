@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b000siyxxy",
+    "asin": "B000SIYXXY",
+    "title": "REV Verlängerungskabel 10m - Outdoor, schwarz",
+    "category": "Tech",
+    "price": 16.77,
+    "checkedAt": "2026-12-03T17:10:47.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000SIYXXY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T17:17:10.286Z"
+  },
+  {
     "id": "auto-b001jgedj8",
     "asin": "B001JGEDJ8",
     "title": "Wiha Schlitz/Phillips-Schraubendreher-Satz mit Rundklinge und …",
@@ -1064,17 +1075,6 @@
     "telegramPostedAt": "2026-12-02T18:58:07.627Z"
   },
   {
-    "id": "auto-b0df33p1sx",
-    "asin": "B0DF33P1SX",
-    "title": "Nova Roma (Queen Games, DE)",
-    "category": "Spielzeug & LEGO",
-    "price": 29.99,
-    "checkedAt": "2026-12-02T17:07:21.000Z",
-    "image": "https://static.mydealz.de/threads/raw/Dpayl/2887882_1/re/768x768/qt/55/2887882_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T18:28:30.948Z"
-  },
-  {
     "id": "auto-b0dydz2tmw",
     "asin": "B0DYDZ2TMW",
     "title": "Flexispot Walking Pad, Laufband für Zuhause mit 7 % Steigung 1–12 …",
@@ -1134,18 +1134,5 @@
     "temperature": 283,
     "source": "auto",
     "telegramPostedAt": "2026-12-02T17:29:11.060Z"
-  },
-  {
-    "id": "auto-b0h1y93gvc",
-    "asin": "B0H1Y93GVC",
-    "title": "Braun NEVO Rasierer Herren Elektrisch, NEVO11015C",
-    "category": "Beauty & Pflege",
-    "price": 399.99,
-    "oldPrice": 580.63,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-02T17:03:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H1Y93GVC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T17:14:31.116Z"
   }
 ]
