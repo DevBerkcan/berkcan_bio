@@ -1,5 +1,51 @@
 [
   {
+    "id": "auto-b0gyfj7m78",
+    "asin": "B0GYFJ7M78",
+    "title": "CORSAIR CLIPPER PRO MINI 60 SOCD Gaming-Tastatur mit Hall-Effekt – …",
+    "category": "Computer",
+    "price": 69.99,
+    "checkedAt": "2026-12-03T14:34:28.000Z",
+    "image": "https://static.mydealz.de/threads/raw/GyQpz/2888489_1/re/768x768/qt/55/2888489_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T14:50:42.410Z"
+  },
+  {
+    "id": "auto-b07w5jk4vs",
+    "asin": "B07W5JK4VS",
+    "title": "Logitech MX Keys S Kabellos Tastatur - FRA AZERTY",
+    "category": "Computer",
+    "price": 79.99,
+    "checkedAt": "2026-12-03T14:45:02.000Z",
+    "image": "https://static.mydealz.de/threads/raw/nSREi/2888498_1/re/768x768/qt/55/2888498_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T14:50:35.808Z"
+  },
+  {
+    "id": "auto-b0fn7zg39d",
+    "asin": "B0FN7ZG39D",
+    "title": "Playstation5 Digital Edition Konsole - 825 GB - 599,99€",
+    "category": "Gaming",
+    "price": 599.99,
+    "checkedAt": "2026-12-03T14:49:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FN7ZG39D.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T14:50:29.546Z"
+  },
+  {
+    "id": "auto-b00k3lho9q",
+    "asin": "B00K3LHO9Q",
+    "title": "Victorinox Evolution S17 – Schweizer Taschenmesser mit 15 Funktionen, …",
+    "category": "Küche",
+    "price": 37.47,
+    "oldPrice": 56.24,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-03T14:37:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00K3LHO9Q.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T14:50:23.885Z"
+  },
+  {
     "id": "auto-b0hdm37qnc",
     "asin": "B0HDM37QNC",
     "title": "Heißwasserspender 3,5L – 2000W Heißwasserspender mit Touch Display, 7 …",
@@ -1149,18 +1195,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GPFCQZC9.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-02T15:31:31.808Z"
-  },
-  {
-    "id": "auto-b075v5h1pd",
-    "asin": "B075V5H1PD",
-    "title": "Silit Talis Bratpfanne 28cm mit CeraProtect-Keramikbeschichtung, …",
-    "category": "Küche",
-    "price": 29.99,
-    "oldPrice": 43.96,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-02T14:49:31.000Z",
-    "image": "https://m.media-amazon.com/images/P/B075V5H1PD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T15:16:48.064Z"
   }
 ]
