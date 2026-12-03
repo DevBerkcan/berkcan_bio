@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0bs3tz1b1",
+    "asin": "B0BS3TZ1B1",
+    "title": "2x Lisen KfZ Ladegerät USB-C USB-A (54W Gesamtleistung)",
+    "category": "Zubehör & Laden",
+    "price": 5.09,
+    "checkedAt": "2026-12-03T06:39:38.000Z",
+    "image": "https://static.mydealz.de/threads/raw/n1ko7/2888136_1/re/768x768/qt/55/2888136_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T06:42:03.758Z"
+  },
+  {
     "id": "auto-b0ggt3ycxn",
     "asin": "B0GGT3YCXN",
     "title": "LEGO Ideas La Catrina 21372 - 43cm - 1.212 Teile - aus dem Disney FIlm …",
@@ -42,7 +53,8 @@
     "price": 10.24,
     "checkedAt": "2026-12-03T05:15:52.000Z",
     "image": "https://m.media-amazon.com/images/P/B012WOFO4S.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T06:42:08.199Z"
   },
   {
     "id": "auto-b09pllc8yp",
@@ -903,19 +915,6 @@
     "image": "https://m.media-amazon.com/images/P/B0F1FYKT3M.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-02T08:09:37.751Z"
-  },
-  {
-    "id": "auto-b0bbryhtps",
-    "asin": "B0BBRYHTPS",
-    "title": "LEGO Creator 3in1 Spaceshuttle (31134), 144 Teile, ab 6 Jahren",
-    "category": "Spielzeug & LEGO",
-    "price": 7.62,
-    "oldPrice": 9.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-02T06:40:27.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BBRYHTPS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T07:54:57.429Z"
   },
   {
     "id": "auto-b0cfvypkgb",
