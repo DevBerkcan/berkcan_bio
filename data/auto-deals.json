@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0hc6gmhss",
+    "asin": "B0HC6GMHSS",
+    "title": "Braun Barttrimmer Series 9, Kabelloser Bartschneider Herren, BT9545n, …",
+    "category": "Beauty & Pflege",
+    "price": 99.99,
+    "checkedAt": "2026-12-03T15:19:36.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HC6GMHSS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T15:35:11.157Z"
+  },
+  {
+    "id": "auto-b0gzgry1ll",
+    "asin": "B0GZGRY1LL",
+    "title": "Deep Purple - SPLAT! Doppelvinyl, 180 Gramm, Farbiges Vinyl, 2 CD,",
+    "category": "Tech",
+    "price": 44.99,
+    "checkedAt": "2026-12-03T15:29:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GZGRY1LL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T15:35:05.744Z"
+  },
+  {
+    "id": "auto-b0fpnxhjvx",
+    "asin": "B0FPNXHJVX",
+    "title": "Beats Powerbeats Fit – Kabellose Workout In-Ear Kopfhörer + …",
+    "category": "Audio",
+    "price": 109,
+    "checkedAt": "2026-12-03T15:30:42.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPNXHJVX.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-03T15:35:00.372Z"
+  },
+  {
     "id": "auto-b0dphfyny4",
     "asin": "B0DPHFYNY4",
     "title": "KOORUI 27 Zoll Gaming Monitor 180Hz IPS FHD Flacher PC Bildschirm …",
@@ -1105,17 +1138,6 @@
     "telegramPostedAt": "2026-12-02T17:14:31.116Z"
   },
   {
-    "id": "auto-b07bn2txbh",
-    "asin": "B07BN2TXBH",
-    "title": "Phase 10 Strategy Brettspiel",
-    "category": "Spielzeug & LEGO",
-    "price": 12.95,
-    "checkedAt": "2026-12-02T15:29:18.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07BN2TXBH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T16:59:50.834Z"
-  },
-  {
     "id": "auto-b0dwxzfdn4",
     "asin": "B0DWXZFDN4",
     "title": "Ninja FrostVault Kühlbox 61L mit Rollen und Dry-Zone-Schublade, …",
@@ -1184,27 +1206,5 @@
     "image": "https://m.media-amazon.com/images/P/B0F6Y9KW9J.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-02T15:46:19.566Z"
-  },
-  {
-    "id": "auto-b0bbtqsjk3",
-    "asin": "B0BBTQSJK3",
-    "title": "Hogwarts Legacy (Xbox Series X)",
-    "category": "Gaming",
-    "price": 18.99,
-    "checkedAt": "2026-12-02T15:20:50.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BBTQSJK3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T15:31:37.765Z"
-  },
-  {
-    "id": "auto-b0gpfcqzc9",
-    "asin": "B0GPFCQZC9",
-    "title": "LG UltraGear 27GX790B-B 27\" QHD OLED Gaming-Monitor",
-    "category": "Computer",
-    "price": 618.04,
-    "checkedAt": "2026-12-02T15:23:05.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GPFCQZC9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-02T15:31:31.808Z"
   }
 ]
