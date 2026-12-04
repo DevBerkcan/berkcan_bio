@@ -1,5 +1,51 @@
 [
   {
+    "id": "auto-b0cytc7fg5",
+    "asin": "B0CYTC7FG5",
+    "title": "Adidas Run 70s 2.0 Sneaker – Weiß",
+    "category": "Mode & Reise",
+    "price": 31.99,
+    "checkedAt": "2026-12-04T23:13:56.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CYTC7FG5.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T23:30:29.555Z"
+  },
+  {
+    "id": "auto-b09v84xdqp",
+    "asin": "B09V84XDQP",
+    "title": "hansgrohe Zesis M33 Küchenarmatur mit Ausziehbrause, 2 Strahlarten, …",
+    "category": "Tech",
+    "price": 77.49,
+    "checkedAt": "2026-12-04T23:24:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09V84XDQP.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T23:30:24.313Z"
+  },
+  {
+    "id": "auto-b0fhx22kcx",
+    "asin": "B0FHX22KCX",
+    "title": "Lübzer Urkraft, Kasten Mehrweg (20 x 0,5 L) 6% Alkohol",
+    "category": "Tech",
+    "price": 11.25,
+    "checkedAt": "2026-12-04T23:26:49.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FHX22KCX.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T23:30:19.127Z"
+  },
+  {
+    "id": "auto-b0g3pwfwpx",
+    "asin": "B0G3PWFWPX",
+    "title": "Moon Colony Blood Bath",
+    "category": "Spielzeug & LEGO",
+    "price": 29.98,
+    "oldPrice": 34.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-04T22:24:16.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G3PWFWPX.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T23:30:13.513Z"
+  },
+  {
     "id": "auto-b09t6zfr56",
     "asin": "B09T6ZFR56",
     "title": "Ravensburger Scotland Yard: Sherlock Holmes Edition",
