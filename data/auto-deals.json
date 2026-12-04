@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0h342q8l5",
+    "asin": "B0H342Q8L5",
+    "title": "PHILIPS Ambilight TV 65PQS8501/12 65 Zoll 4K QLED Smart-TV, 2026",
+    "category": "TV & Heimkino",
+    "price": 503.21,
+    "checkedAt": "2026-12-04T21:49:06.000Z",
+    "image": "https://static.mydealz.de/threads/raw/3qpxf/2889362_1/re/768x768/qt/55/2889362_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T22:01:47.714Z"
+  },
+  {
+    "id": "auto-b0bn4ml7ns",
+    "asin": "B0BN4ML7NS",
+    "title": "Spirit of Yorkshire Filey Bay Port Finish Batch 1 Whisky 0.7l 46%",
+    "category": "Lebensmittel & Drinks",
+    "price": 43.11,
+    "checkedAt": "2026-12-04T21:52:42.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BN4ML7NS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T22:01:41.089Z"
+  },
+  {
+    "id": "auto-b09171y3rv",
+    "asin": "B09171Y3RV",
+    "title": "Kosmos Die drei ??? Detektiv-Koffer (Art.-Nr. 630555)",
+    "category": "Mode & Reise",
+    "price": 24.4,
+    "oldPrice": 39.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-04T20:53:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09171Y3RV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T22:01:35.375Z"
+  },
+  {
     "id": "auto-b0844r1xz7",
     "asin": "B0844R1XZ7",
     "title": "Tonie Fünf Freunde und die doppelte Erfindung",
@@ -1076,16 +1111,5 @@
     "image": "https://static.mydealz.de/threads/raw/7exmQ/2888724_1/re/768x768/qt/55/2888724_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-03T22:26:08.248Z"
-  },
-  {
-    "id": "auto-b0c3vlcfjr",
-    "asin": "B0C3VLCFJR",
-    "title": "Govee Smart LED-Lampen E27 RGBWW im 2er-Pack",
-    "category": "Licht & Garten",
-    "price": 13.99,
-    "checkedAt": "2026-12-03T21:57:49.000Z",
-    "image": "https://static.mydealz.de/threads/raw/tCvMa/2888714_1/re/768x768/qt/55/2888714_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T22:11:26.234Z"
   }
 ]
