@@ -1,5 +1,49 @@
 [
   {
+    "id": "auto-b0fpxflnr7",
+    "asin": "B0FPXFLNR7",
+    "title": "LEGO Botanicals Schaukelnde Pflanzen 11506",
+    "category": "Spielzeug & LEGO",
+    "price": 13.29,
+    "checkedAt": "2026-12-04T20:21:14.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXFLNR7.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T21:31:56.297Z"
+  },
+  {
+    "id": "auto-b0ggsn9tb3",
+    "asin": "B0GGSN9TB3",
+    "title": "LEGO Technic Ducati Desmo450 MX Factory Motorrad 42238",
+    "category": "Spielzeug & LEGO",
+    "price": 33.99,
+    "checkedAt": "2026-12-04T20:34:42.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GGSN9TB3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T21:31:50.061Z"
+  },
+  {
+    "id": "auto-b0bf7md3ts",
+    "asin": "B0BF7MD3TS",
+    "title": "Sonos Sub Mini in Schwarz durch Coupon",
+    "category": "Audio",
+    "price": 319.2,
+    "checkedAt": "2026-12-04T21:17:17.000Z",
+    "image": "https://static.mydealz.de/threads/raw/uIQjZ/2889344_1/re/768x768/qt/55/2889344_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T21:31:43.629Z"
+  },
+  {
+    "id": "auto-b0883kjxwd",
+    "asin": "B0883KJXWD",
+    "title": "Sonos Five WLAN Speaker Five White",
+    "category": "Audio",
+    "price": 383.2,
+    "checkedAt": "2026-12-04T21:18:25.000Z",
+    "image": "https://static.mydealz.de/threads/raw/KaFtp/2889345_1/re/768x768/qt/55/2889345_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T21:31:37.401Z"
+  },
+  {
     "id": "auto-b09b14lpn3",
     "asin": "B09B14LPN3",
     "title": "Sonos Beam (Gen 2) The Smart Soundbar for TV, Music and More",
@@ -1032,16 +1076,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FKLZ8YNY.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-03T21:42:10.768Z"
-  },
-  {
-    "id": "auto-b0g35zd3j4",
-    "asin": "B0G35ZD3J4",
-    "title": "Sword of the Necromancer Collection Special Edition (PS5) (PEGI …",
-    "category": "Gaming",
-    "price": 49.99,
-    "checkedAt": "2026-12-03T21:20:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G35ZD3J4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T21:27:23.117Z"
   }
 ]
