@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0748gsq8b",
+    "asin": "B0748GSQ8B",
+    "title": "Jizz Action-Trinkspiel Spencer and Fleetwood Ltd",
+    "category": "Tech",
+    "price": 6.19,
+    "checkedAt": "2026-12-04T16:30:19.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0748GSQ8B.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T16:37:57.390Z"
+  },
+  {
     "id": "auto-b002vzy62k",
     "asin": "B002VZY62K",
     "title": "Lagavulin 16 Whisky",
@@ -1050,16 +1061,5 @@
     "image": "https://m.media-amazon.com/images/P/B000SIYXXY.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-03T17:17:10.286Z"
-  },
-  {
-    "id": "auto-b001jgedj8",
-    "asin": "B001JGEDJ8",
-    "title": "Wiha Schlitz/Phillips-Schraubendreher-Satz mit Rundklinge und …",
-    "category": "Tech",
-    "price": 14,
-    "checkedAt": "2026-12-03T16:23:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B001JGEDJ8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T16:33:32.612Z"
   }
 ]
