@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0844r1xz7",
+    "asin": "B0844R1XZ7",
+    "title": "Tonie Fünf Freunde und die doppelte Erfindung",
+    "category": "Spielzeug & LEGO",
+    "price": 16.99,
+    "checkedAt": "2026-12-04T20:52:49.000Z",
+    "image": "https://static.mydealz.de/threads/raw/VPj1z/2889322_1/re/768x768/qt/55/2889322_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T21:46:43.174Z"
+  },
+  {
+    "id": "auto-b093346f69",
+    "asin": "B093346F69",
+    "title": "Belkin AirTag Hülle mit Schlaufe [Prime & Sparabo]",
+    "category": "Tech",
+    "price": 7.59,
+    "checkedAt": "2026-12-04T21:24:12.000Z",
+    "image": "https://m.media-amazon.com/images/P/B093346F69.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T21:46:36.424Z"
+  },
+  {
     "id": "auto-b0fpxflnr7",
     "asin": "B0FPXFLNR7",
     "title": "LEGO Botanicals Schaukelnde Pflanzen 11506",
@@ -1065,16 +1087,5 @@
     "image": "https://static.mydealz.de/threads/raw/tCvMa/2888714_1/re/768x768/qt/55/2888714_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-03T22:11:26.234Z"
-  },
-  {
-    "id": "auto-b0fklz8yny",
-    "asin": "B0FKLZ8YNY",
-    "title": "Retro Games The C64 Mini Black Edition |",
-    "category": "Tech",
-    "price": 69.99,
-    "checkedAt": "2026-12-03T21:32:07.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FKLZ8YNY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T21:42:10.768Z"
   }
 ]
