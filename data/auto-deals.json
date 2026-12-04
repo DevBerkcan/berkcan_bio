@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0cr9z6476",
+    "asin": "B0CR9Z6476",
+    "title": "Miracase für iPhone 14 Hülle mit Magsafe-2 9H+ Panzerglas-schwarz",
+    "category": "Smartphone & Tablet",
+    "price": 15.98,
+    "checkedAt": "2026-12-04T07:52:19.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CR9Z6476.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T08:02:53.861Z"
+  },
+  {
+    "id": "auto-b0gff8ky1z",
+    "asin": "B0GFF8KY1Z",
+    "title": "SCUF Valor Pro Wireless – Xbox/PC-Controller",
+    "category": "Gaming",
+    "price": 147.99,
+    "oldPrice": 179.76,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-04T07:54:34.000Z",
+    "image": "https://static.mydealz.de/threads/raw/0hyfK/2888851_1/re/768x768/qt/55/2888851_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T08:02:48.683Z"
+  },
+  {
     "id": "auto-b0dt4xstrw",
     "asin": "B0DT4XSTRW",
     "title": "Dyson Supersonic HD07 Straight+Wavy Haartrockner, Nachtblau/Kupfer, …",
@@ -1228,16 +1252,5 @@
     "image": "https://m.media-amazon.com/images/P/B01MZ6QPSM.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-03T08:24:52.773Z"
-  },
-  {
-    "id": "auto-b0f7xn978d",
-    "asin": "B0F7XN978D",
-    "title": "WOWDSGN LED Eisregen Lichterkette Außen, 5M 220LED Eiszapfen",
-    "category": "Licht & Garten",
-    "price": 12.99,
-    "checkedAt": "2026-12-03T07:55:30.000Z",
-    "image": "https://static.mydealz.de/threads/raw/lb0El/2888179_1/re/768x768/qt/55/2888179_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T08:10:16.721Z"
   }
 ]
