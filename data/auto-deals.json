@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b09t6zfr56",
+    "asin": "B09T6ZFR56",
+    "title": "Ravensburger Scotland Yard: Sherlock Holmes Edition",
+    "category": "Spielzeug & LEGO",
+    "price": 20,
+    "checkedAt": "2026-12-04T21:37:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09T6ZFR56.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T23:15:20.640Z"
+  },
+  {
+    "id": "auto-b0fjxwlv4p",
+    "asin": "B0FJXWLV4P",
+    "title": "Battlefield 6",
+    "category": "Tech",
+    "price": 16.06,
+    "checkedAt": "2026-12-04T23:00:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FJXWLV4P.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T23:15:15.542Z"
+  },
+  {
+    "id": "auto-b08ldfg96j",
+    "asin": "B08LDFG96J",
+    "title": "Bauknecht BFP 5O41 PLT X, freistehender Geschirrspüler, 60 cm, 14 …",
+    "category": "Küche",
+    "price": 374.1,
+    "checkedAt": "2026-12-04T23:03:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08LDFG96J.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T23:15:10.537Z"
+  },
+  {
     "id": "auto-b0hbqg27fm",
     "asin": "B0HBQG27FM",
     "title": "Siemens iQ700 Waschmaschine WG56B2A42 – 10 kg, 1.600 U/min, i-Dos, …",
@@ -1087,17 +1120,6 @@
     "telegramPostedAt": "2026-12-04T06:19:30.324Z"
   },
   {
-    "id": "auto-b0b2fcys54",
-    "asin": "B0B2FCYS54",
-    "title": "Ravensburger - Super Mario Mini Memory",
-    "category": "Spielzeug & LEGO",
-    "price": 6.95,
-    "checkedAt": "2026-12-03T23:02:23.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0B2FCYS54.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T06:19:34.662Z"
-  },
-  {
     "id": "auto-b09tr23k4f",
     "asin": "B09TR23K4F",
     "title": "G-STAR RAW Herren Revend Jeans",
@@ -1120,29 +1142,5 @@
     "temperature": 200,
     "source": "auto",
     "telegramPostedAt": "2026-12-03T23:39:26.101Z"
-  },
-  {
-    "id": "auto-b0f84g7ph7",
-    "asin": "B0F84G7PH7",
-    "title": "Mafia: The Old Country",
-    "category": "Tech",
-    "price": 18.99,
-    "checkedAt": "2026-12-03T23:13:20.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F84G7PH7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T23:24:52.387Z"
-  },
-  {
-    "id": "auto-b0gc7zg4zx",
-    "asin": "B0GC7ZG4ZX",
-    "title": "VULKKANO A5 ARC MKII Aktiv PC Lautsprecher für TV, HiFi …",
-    "subtitle": "🔥 100° bei mydealz",
-    "category": "TV & Heimkino",
-    "price": 139.99,
-    "checkedAt": "2026-12-03T23:06:34.000Z",
-    "image": "https://static.mydealz.de/threads/raw/nGc3U/2874961_1/re/768x768/qt/55/2874961_1.jpg",
-    "temperature": 100,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T23:10:18.214Z"
   }
 ]
