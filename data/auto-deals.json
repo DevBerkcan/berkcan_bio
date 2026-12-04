@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0cq8cr1px",
+    "asin": "B0CQ8CR1PX",
+    "title": "Ravensburger Puzzle Challenge: Pokémon - 1000 Teile Puzzle für …",
+    "category": "Spielzeug & LEGO",
+    "price": 6.99,
+    "checkedAt": "2026-12-04T10:01:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CQ8CR1PX.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T12:27:48.339Z"
+  },
+  {
+    "id": "auto-b0dcjmn7q9",
+    "asin": "B0DCJMN7Q9",
+    "title": "Netflix-Serie Squid Game Young-Hee Puppenspiel, rotes & grünes Licht, …",
+    "category": "Spielzeug & LEGO",
+    "price": 17.05,
+    "checkedAt": "2026-12-04T11:40:09.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DCJMN7Q9.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T12:27:42.841Z"
+  },
+  {
     "id": "auto-b0gytbfyl1",
     "asin": "B0GYTBFYL1",
     "title": "The Blood of Dawnwalker Collector Edition - PC",
@@ -1122,17 +1144,6 @@
     "telegramPostedAt": "2026-12-03T12:51:05.436Z"
   },
   {
-    "id": "auto-b077xn8cvk",
-    "asin": "B077XN8CVK",
-    "title": "Under Armour Tech 2.0 T-Shirt Gr S & L-XXL 13,66€ / Under Armour …",
-    "category": "Mode & Reise",
-    "price": 13.66,
-    "checkedAt": "2026-12-03T12:27:12.000Z",
-    "image": "https://m.media-amazon.com/images/P/B077XN8CVK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T12:36:23.460Z"
-  },
-  {
     "id": "auto-b01cfwdozs",
     "asin": "B01CFWDOZS",
     "title": "Coca-Cola Zero Sugar, Softdrink ohne Zucker, Einweg Dosen, 24 x 330 ml",
@@ -1155,16 +1166,5 @@
     "temperature": 189,
     "source": "auto",
     "telegramPostedAt": "2026-12-03T12:36:08.836Z"
-  },
-  {
-    "id": "auto-b000lxzsb2",
-    "asin": "B000LXZSB2",
-    "title": "1 kg Lavazza Caffè Crema Classico Kaffeebohnen",
-    "category": "Lebensmittel & Drinks",
-    "price": 11.29,
-    "checkedAt": "2026-12-03T12:18:06.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000LXZSB2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T12:21:23.914Z"
   }
 ]
