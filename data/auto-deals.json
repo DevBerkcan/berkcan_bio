@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0cfw21mg7",
+    "asin": "B0CFW21MG7",
+    "title": "LEGO Harry Potter Fliegender Ford Anglia (76424), 165 Teile",
+    "category": "Spielzeug & LEGO",
+    "price": 11.69,
+    "oldPrice": 14.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-04T17:24:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CFW21MG7.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T18:50:00.010Z"
+  },
+  {
     "id": "auto-b0gf2nzbq8",
     "asin": "B0GF2NZBQ8",
     "title": "Seagate FireCuda X1070 1TB interne SSD / M.2 PCIe Gen4 3D QLC",
@@ -1019,29 +1032,5 @@
     "image": "https://m.media-amazon.com/images/P/B0BT4YLMWM.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-03T19:15:17.339Z"
-  },
-  {
-    "id": "auto-b09rx3r54c",
-    "asin": "B09RX3R54C",
-    "title": "Zertifiziert und generalüberholt Echo Dot",
-    "category": "Amazon-Geräte",
-    "price": 31.99,
-    "checkedAt": "2026-12-03T18:37:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09RX3R54C.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T18:45:44.886Z"
-  },
-  {
-    "id": "auto-b0f6nrjntr",
-    "asin": "B0F6NRJNTR",
-    "title": "Dyson Car+Boat Handstaubsauger, 169€ statt 279€ -39% bei mehreren …",
-    "category": "Haushalt",
-    "price": 169,
-    "oldPrice": 279,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-03T18:39:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F6NRJNTR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T18:45:39.634Z"
   }
 ]
