@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0ftx2gx3n",
+    "asin": "B0FTX2GX3N",
+    "title": "LEGO Große Weihnachtsmann-Minifigur (40820)",
+    "category": "Spielzeug & LEGO",
+    "price": 39.99,
+    "oldPrice": 59.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-04T11:02:19.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FTX2GX3N.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T13:12:12.194Z"
+  },
+  {
     "id": "auto-b0bcf8pv6x",
     "asin": "B0BCF8PV6X",
     "title": "Ravensburger 27460 - Disney Labyrinth - Der Familienspiel-Klassiker …",
@@ -1120,16 +1133,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GTVVCW9P.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-03T13:21:01.732Z"
-  },
-  {
-    "id": "auto-b0cgx5synq",
-    "asin": "B0CGX5SYNQ",
-    "title": "VEVOR Olivenbaum Künstlich 60x60x155cm Kunstpflanze PE - perfect fürs …",
-    "category": "Tech",
-    "price": 30.2,
-    "checkedAt": "2026-12-03T13:04:05.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CGX5SYNQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T13:06:00.308Z"
   }
 ]
