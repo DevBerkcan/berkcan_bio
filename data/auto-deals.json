@@ -1,5 +1,51 @@
 [
   {
+    "id": "auto-b07grczwvr",
+    "asin": "B07GRCZWVR",
+    "title": "Naturino Cocoon Nappa für Mädchen",
+    "category": "Mode & Reise",
+    "price": 40.23,
+    "checkedAt": "2026-12-04T11:14:11.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07GRCZWVR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T11:29:01.521Z"
+  },
+  {
+    "id": "auto-b0dbrllx5c",
+    "asin": "B0DBRLLX5C",
+    "title": "Dakine 365 Pack 21L Tagesrucksack & Schulrucksack",
+    "category": "Sport & Outdoor",
+    "price": 20.83,
+    "checkedAt": "2026-12-04T11:14:30.000Z",
+    "image": "https://static.mydealz.de/threads/raw/IPXsT/2889004_1/re/768x768/qt/55/2889004_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T11:28:56.238Z"
+  },
+  {
+    "id": "auto-b0gzkfnz93",
+    "asin": "B0GZKFNZ93",
+    "title": "Shark DePuffi Instant Hot + Cold Kontrasttherapie-Gerät, 6 Stufen",
+    "category": "Tech",
+    "price": 99.99,
+    "checkedAt": "2026-12-04T11:22:50.000Z",
+    "image": "https://static.mydealz.de/threads/raw/cIR3t/2889008_1/re/768x768/qt/55/2889008_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T11:28:49.699Z"
+  },
+  {
+    "id": "auto-b0gtwnyvgl",
+    "asin": "B0GTWNYVGL",
+    "title": "Monet bis Klee 2027: Kunstkalender 42x56 cm mit Meisterwerken von …",
+    "category": "Tech",
+    "price": 12.99,
+    "oldPrice": 24.79,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-04T10:56:18.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GTWNYVGL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T11:28:42.719Z"
+  },
+  {
     "id": "auto-b0g44ws3qy",
     "asin": "B0G44WS3QY",
     "title": "NICI Kuscheltier Hase 20cm - beige - 62675 |",
@@ -1133,19 +1179,6 @@
     "telegramPostedAt": "2026-12-03T11:36:59.525Z"
   },
   {
-    "id": "auto-b0d8114lpq",
-    "asin": "B0D8114LPQ",
-    "title": "Cascha Carbon-Faser-Akustikgitarre Amazon",
-    "category": "Tech",
-    "price": 144.19,
-    "oldPrice": 184.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-03T11:21:33.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D8114LPQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T11:36:54.132Z"
-  },
-  {
     "id": "auto-b0clvrl7yw",
     "asin": "B0CLVRL7YW",
     "title": "Alesis Recital Play Digitalpiano – 88 Tasten, 480 Sounds, inkl. …",
@@ -1157,16 +1190,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CLVRL7YW.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-03T11:36:48.207Z"
-  },
-  {
-    "id": "auto-b0bbr9jfnt",
-    "asin": "B0BBR9JFNT",
-    "title": "1TB Netac NV3000, M.2 2280 / M-Key / PCIe 3.0 x4, 3D-NAND TLC, …",
-    "category": "Computer",
-    "price": 109.65,
-    "checkedAt": "2026-12-03T11:15:22.000Z",
-    "image": "https://static.mydealz.de/threads/raw/WCrX1/2888334_1/re/768x768/qt/55/2888334_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T11:22:04.397Z"
   }
 ]
