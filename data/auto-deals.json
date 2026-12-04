@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b019lzbyl8",
+    "asin": "B019LZBYL8",
+    "title": "Brennenstuhl Garant S 4, Kabeltrommel, Stahl, H05RRF3G 1.5, 4 Buchsen, …",
+    "category": "Tech",
+    "price": 57.23,
+    "checkedAt": "2026-12-04T07:08:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B019LZBYL8.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T07:18:21.923Z"
+  },
+  {
+    "id": "auto-b0fvs4bdq7",
+    "asin": "B0FVS4BDQ7",
+    "title": "Adidas Socken white/olive strata/Khaki Six/maroon",
+    "category": "Tech",
+    "price": 8.99,
+    "checkedAt": "2026-12-04T07:14:40.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FVS4BDQ7.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T07:18:16.545Z"
+  },
+  {
+    "id": "queue-b092hgcqxw",
+    "asin": "B092HGCQXW",
+    "title": "GreedFall Gold Edition (PS5, Disc)",
+    "subtitle": "Komplettes Rollenspiel inkl. Erweiterung „The de Vespe Conspiracy“.",
+    "category": "Gaming",
+    "price": 16.97,
+    "checkedAt": "2026-12-04T07:09:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B092HGCQXW.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 104,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T07:17:57.270Z"
+  },
+  {
     "id": "auto-b0hcnn7g87",
     "asin": "B0HCNN7G87",
     "title": "LISEN 136W 3-in-1 Zigarettenanzünder-Schnellladegerät",
@@ -1158,20 +1193,5 @@
     "image": "https://static.mydealz.de/threads/raw/lb0El/2888179_1/re/768x768/qt/55/2888179_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-03T08:10:16.721Z"
-  },
-  {
-    "id": "auto-b0hcxv9538",
-    "asin": "B0HCXV9538",
-    "title": "Dyson Airstrait Haarglätter & Haartrockner",
-    "subtitle": "🔥 191° bei mydealz",
-    "category": "Haushalt",
-    "price": 329,
-    "oldPrice": 399,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-03T07:13:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HCXV9538.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 191,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T07:26:15.585Z"
   }
 ]
