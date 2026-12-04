@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0bxllx7nq",
+    "asin": "B0BXLLX7NQ",
+    "title": "Sonos Era 100 (mit Sprachsteuerung)",
+    "category": "Audio",
+    "price": 151.2,
+    "checkedAt": "2026-12-04T20:13:14.000Z",
+    "image": "https://static.mydealz.de/threads/raw/8z0zd/2889307_1/re/768x768/qt/55/2889307_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T20:18:01.410Z"
+  },
+  {
+    "id": "auto-b0f6kf3v7y",
+    "asin": "B0F6KF3V7Y",
+    "title": "LEGO Pickup mit Halloweenkürbis (40822)",
+    "category": "Spielzeug & LEGO",
+    "price": 8.55,
+    "oldPrice": 14.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-04T18:44:27.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F6KF3V7Y.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T20:17:56.086Z"
+  },
+  {
     "id": "auto-b0dzn7r5mv",
     "asin": "B0DZN7R5MV",
     "title": "48 x Knorr Pasta Snack Pot Käse & Sahne leckere Instant Nudeln",
@@ -997,27 +1021,5 @@
     "image": "https://static.mydealz.de/threads/raw/ZX0j8/2888685_1/re/768x768/qt/55/2888685_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-03T20:43:32.144Z"
-  },
-  {
-    "id": "auto-b0bmb5wfhw",
-    "asin": "B0BMB5WFHW",
-    "title": "T3 Rush Corsair Gamingstuhl",
-    "category": "Gaming",
-    "price": 259.9,
-    "checkedAt": "2026-12-03T20:15:05.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BMB5WFHW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T20:28:47.219Z"
-  },
-  {
-    "id": "auto-b0b7gwwn5d",
-    "asin": "B0B7GWWN5D",
-    "title": "STONE REEF Stufenbohrer 4-32 mm HSS",
-    "category": "Werkzeug",
-    "price": 13.29,
-    "checkedAt": "2026-12-03T20:07:53.000Z",
-    "image": "https://static.mydealz.de/threads/raw/NNbtX/2888674_1/re/768x768/qt/55/2888674_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T20:14:08.798Z"
   }
 ]
