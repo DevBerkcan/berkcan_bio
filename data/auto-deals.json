@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0ck2h6vvr",
+    "asin": "B0CK2H6VVR",
+    "title": "PLAYMOBIL My Life 71536 Spielwarenladen mit Gamingecke & Fotowand",
+    "category": "Gaming",
+    "price": 15.99,
+    "checkedAt": "2026-12-04T07:39:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CK2H6VVR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T09:01:29.414Z"
+  },
+  {
+    "id": "auto-b0gxzmw88y",
+    "asin": "B0GXZMW88Y",
+    "title": "Samsung OLED S85H 4K 55 Zoll (138 cm), UHD Fernseher, Smart AI TV",
+    "category": "TV & Heimkino",
+    "price": 899,
+    "checkedAt": "2026-12-04T08:52:53.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GXZMW88Y.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T09:01:22.079Z"
+  },
+  {
     "id": "auto-b0fy76yn4g",
     "asin": "B0FY76YN4G",
     "title": "Vanessa Mai - Christmas in this Room - Vinyl mit Adventskalender - …",
@@ -1184,40 +1206,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FYQB4N9D.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-03T09:09:24.853Z"
-  },
-  {
-    "id": "auto-b0gr9jwh4t",
-    "asin": "B0GR9JWH4T",
-    "title": "TCL 55T8D 55\" QD-Mini-LED 4K Fernseher",
-    "subtitle": "🔥 104° bei mydealz",
-    "category": "TV & Heimkino",
-    "price": 499,
-    "checkedAt": "2026-12-03T09:00:23.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GR9JWH4T.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 104,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T09:09:15.499Z"
-  },
-  {
-    "id": "auto-b0fpnv7h69",
-    "asin": "B0FPNV7H69",
-    "title": "Beats Powerbeats Fit – Kabellose Workout In-Ear Kopfhörer mit …",
-    "category": "Audio",
-    "price": 109,
-    "checkedAt": "2026-12-03T08:46:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPNV7H69.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T08:54:27.449Z"
-  },
-  {
-    "id": "auto-b0chsg6xc9",
-    "asin": "B0CHSG6XC9",
-    "title": "Prime Lagavulin 12 Jahre Cask Strength Special Release 2023 - The Ink …",
-    "category": "Tech",
-    "price": 76.77,
-    "checkedAt": "2026-12-03T08:51:26.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CHSG6XC9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T08:54:22.235Z"
   }
 ]
