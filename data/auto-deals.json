@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b0gxztvxcy",
+    "asin": "B0GXZTVXCY",
+    "title": "Samsung GQ65S85H 65\" OLED S85H",
+    "category": "Tech",
+    "price": 999,
+    "checkedAt": "2026-12-04T05:45:53.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GXZTVXCY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0b2fcys54",
     "asin": "B0B2FCYS54",
     "title": "Ravensburger - Super Mario Mini Memory",
@@ -1140,17 +1150,6 @@
     "telegramPostedAt": "2026-12-03T07:26:15.585Z"
   },
   {
-    "id": "auto-b0cfw2kc3h",
-    "asin": "B0CFW2KC3H",
-    "title": "LEGO City Foodtrucks: Pommes-Truck (60488) & Burger-Truck",
-    "category": "Spielzeug & LEGO",
-    "price": 12.25,
-    "checkedAt": "2026-12-03T05:36:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CFW2KC3H.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T06:56:59.778Z"
-  },
-  {
     "id": "auto-b00h2dnlhm",
     "asin": "B00H2DNLHM",
     "title": "Fanta Orange, Limonade, Einweg Flasche, 12 x 500 ml - Preis gilt mit …",
@@ -1171,27 +1170,5 @@
     "image": "https://static.mydealz.de/threads/raw/n1ko7/2888136_1/re/768x768/qt/55/2888136_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-03T06:42:03.758Z"
-  },
-  {
-    "id": "auto-b0bb8yjkpd",
-    "asin": "B0BB8YJKPD",
-    "title": "Falke TK2 Wool Short Damen Merino Wandersocken",
-    "category": "Tech",
-    "price": 13,
-    "checkedAt": "2026-12-03T05:44:05.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BB8YJKPD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T06:27:18.324Z"
-  },
-  {
-    "id": "auto-b0fxx69ktg",
-    "asin": "B0FXX69KTG",
-    "title": "Hisense RS3P558NEFC / RS3P558NEFE Side-by-Side Kühlschrank",
-    "category": "Tech",
-    "price": 549,
-    "checkedAt": "2026-12-03T05:46:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FXX69KTG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T06:12:39.184Z"
   }
 ]
