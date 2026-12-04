@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b09b14lpn3",
+    "asin": "B09B14LPN3",
+    "title": "Sonos Beam (Gen 2) The Smart Soundbar for TV, Music and More",
+    "category": "TV & Heimkino",
+    "price": 279.2,
+    "checkedAt": "2026-12-04T21:07:16.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09B14LPN3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T21:17:01.718Z"
+  },
+  {
+    "id": "auto-b0gk9rfvkx",
+    "asin": "B0GK9RFVKX",
+    "title": "Sonos Play - Streaming Mobile Speaker in Weiß",
+    "category": "Audio",
+    "price": 223.2,
+    "checkedAt": "2026-12-04T21:11:06.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GK9RFVKX.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T21:16:56.419Z"
+  },
+  {
     "id": "auto-b0chry437c",
     "asin": "B0CHRY437C",
     "title": "Fissler, Original-Profi Collection Pfannenset 2-teilig Amazon",
@@ -1021,16 +1043,5 @@
     "image": "https://m.media-amazon.com/images/P/B0G35ZD3J4.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-03T21:27:23.117Z"
-  },
-  {
-    "id": "auto-b0h4vnxgy9",
-    "asin": "B0H4VNXGY9",
-    "title": "Hello Kitty Party Land Launch Edition [Nintendo Switch] |",
-    "category": "Gaming",
-    "price": 34.99,
-    "checkedAt": "2026-12-03T21:10:08.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H4VNXGY9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T21:12:38.036Z"
   }
 ]
