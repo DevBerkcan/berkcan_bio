@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0dh4z9fsb",
+    "asin": "B0DH4Z9FSB",
+    "title": "Playboy VIP for Men Eau de Toilette, 100 ml",
+    "category": "Beauty & Pflege",
+    "price": 11.5,
+    "checkedAt": "2026-12-04T10:45:19.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DH4Z9FSB.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T10:59:10.628Z"
+  },
+  {
     "id": "auto-b0dtbstnhw",
     "asin": "B0DTBSTNHW",
     "title": "Philips Sonicare 5300 HX7101/04 Schallzahnbürste inkl. 3 …",
@@ -1147,40 +1158,5 @@
     "image": "https://m.media-amazon.com/images/P/B00S2WDIGG.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-03T11:21:58.618Z"
-  },
-  {
-    "id": "auto-b0037036qa",
-    "asin": "B0037036QA",
-    "title": "Behringer Xenyx X2442USB 24-Kanal Mischpult",
-    "category": "Tech",
-    "price": 207.4,
-    "oldPrice": 241,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-03T10:58:05.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0037036QA.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T11:07:20.704Z"
-  },
-  {
-    "id": "auto-b0dvzmmxdy",
-    "asin": "B0DVZMMXDY",
-    "title": "Ladival Empfindliche Kinderhaut Sonnencreme LSF 50+",
-    "category": "Beauty & Pflege",
-    "price": 10.39,
-    "checkedAt": "2026-12-03T10:46:50.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DVZMMXDY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T10:52:42.430Z"
-  },
-  {
-    "id": "auto-b0f8j52j5b",
-    "asin": "B0F8J52J5B",
-    "title": "Crocs Mellow Recovery Slide Latschen Badesandalen auch in Schwarz",
-    "category": "Mode & Reise",
-    "price": 19.99,
-    "checkedAt": "2026-12-03T10:51:39.000Z",
-    "image": "https://static.mydealz.de/threads/raw/b4DMT/2888311_1/re/768x768/qt/55/2888311_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T10:52:37.040Z"
   }
 ]
