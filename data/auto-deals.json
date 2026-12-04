@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0bcf8pv6x",
+    "asin": "B0BCF8PV6X",
+    "title": "Ravensburger 27460 - Disney Labyrinth - Der Familienspiel-Klassiker …",
+    "category": "Spielzeug & LEGO",
+    "price": 17.5,
+    "checkedAt": "2026-12-04T11:53:14.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BCF8PV6X.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T12:57:20.524Z"
+  },
+  {
+    "id": "auto-b0dkfg8kzp",
+    "asin": "B0DKFG8KZP",
+    "title": "2er-Pack INIU A12 30W GaN Dual-Port-Ladegerät (USB C + USB A) + 1,5m …",
+    "category": "Zubehör & Laden",
+    "price": 9.17,
+    "checkedAt": "2026-12-04T12:44:12.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DKFG8KZP.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T12:57:15.142Z"
+  },
+  {
+    "id": "auto-b0f1ycj7bq",
+    "asin": "B0F1YCJ7BQ",
+    "title": "VARTA Batterien AAA, 24 Stück Cube, Longlife, Alkaline",
+    "category": "Tech",
+    "price": 6.99,
+    "checkedAt": "2026-12-04T12:45:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F1YCJ7BQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T12:57:09.831Z"
+  },
+  {
     "id": "auto-b0gv1ln76x",
     "asin": "B0GV1LN76X",
     "title": "adidas Unisex Real Madrid Heimrucksack",
@@ -1089,17 +1122,6 @@
     "telegramPostedAt": "2026-12-03T13:21:01.732Z"
   },
   {
-    "id": "auto-b0h2d6qs8z",
-    "asin": "B0H2D6QS8Z",
-    "title": "Samsung Carbon Magnet Case EF-KF971 für Galaxy Z Fold8, Violet |",
-    "category": "Smartphone & Tablet",
-    "price": 37,
-    "checkedAt": "2026-12-03T12:51:43.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H2D6QS8Z.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T13:06:05.737Z"
-  },
-  {
     "id": "auto-b0cgx5synq",
     "asin": "B0CGX5SYNQ",
     "title": "VEVOR Olivenbaum Künstlich 60x60x155cm Kunstpflanze PE - perfect fürs …",
@@ -1109,38 +1131,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CGX5SYNQ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-03T13:06:00.308Z"
-  },
-  {
-    "id": "auto-b0056i3idw",
-    "asin": "B0056I3IDW",
-    "title": "Logitech M185 Kabellose Maus, 2,4 GHz mit USB-Nano-Empfänger |",
-    "category": "Computer",
-    "price": 6.39,
-    "checkedAt": "2026-12-03T12:45:52.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0056I3IDW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T12:51:16.983Z"
-  },
-  {
-    "id": "auto-b0bymyz1fp",
-    "asin": "B0BYMYZ1FP",
-    "title": "NZXT F120 RGB Core - 120mm Hub-montierter RGB PC-Lüfter - Schwarz |",
-    "category": "Tech",
-    "price": 11.9,
-    "checkedAt": "2026-12-03T12:47:57.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BYMYZ1FP.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T12:51:11.006Z"
-  },
-  {
-    "id": "auto-b0ddy4ly35",
-    "asin": "B0DDY4LY35",
-    "title": "Trust Liro Soundbar PC Lautsprecher 12W, Stereo Computer Boxen, …",
-    "category": "TV & Heimkino",
-    "price": 15.99,
-    "checkedAt": "2026-12-03T12:49:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DDY4LY35.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T12:51:05.436Z"
   }
 ]
