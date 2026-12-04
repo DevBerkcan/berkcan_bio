@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b08p2gqz8r",
+    "asin": "B08P2GQZ8R",
+    "title": "Schmidt 58050 Thomas Kinkade Disney Fox and Hound Puzzle, 1000 Teile - …",
+    "category": "Spielzeug & LEGO",
+    "price": 8.99,
+    "checkedAt": "2026-12-04T17:32:58.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08P2GQZ8R.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T20:32:50.144Z"
+  },
+  {
+    "id": "auto-b0dmp1kpz9",
+    "asin": "B0DMP1KPZ9",
+    "title": "Nikon Z50II Body - APS-C",
+    "category": "Tech",
+    "price": 719.2,
+    "checkedAt": "2026-12-04T20:24:07.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DMP1KPZ9.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T20:32:44.368Z"
+  },
+  {
     "id": "auto-b0bxllx7nq",
     "asin": "B0BXLLX7NQ",
     "title": "Sonos Era 100 (mit Sprachsteuerung)",
@@ -1010,16 +1032,5 @@
     "image": "https://m.media-amazon.com/images/P/B0H4VNXGY9.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-03T21:12:38.036Z"
-  },
-  {
-    "id": "auto-b0h1r7nbpc",
-    "asin": "B0H1R7NBPC",
-    "title": "Endorfy Ventum 400 ARGB, Glasfenster",
-    "category": "Tech",
-    "price": 62.98,
-    "checkedAt": "2026-12-03T20:27:36.000Z",
-    "image": "https://static.mydealz.de/threads/raw/ZX0j8/2888685_1/re/768x768/qt/55/2888685_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T20:43:32.144Z"
   }
 ]
