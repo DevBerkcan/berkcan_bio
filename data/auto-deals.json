@@ -1061,17 +1061,6 @@
     "telegramPostedAt": "2026-12-03T15:05:26.117Z"
   },
   {
-    "id": "auto-b0gyfj7m78",
-    "asin": "B0GYFJ7M78",
-    "title": "CORSAIR CLIPPER PRO MINI 60 SOCD Gaming-Tastatur mit Hall-Effekt – …",
-    "category": "Computer",
-    "price": 69.99,
-    "checkedAt": "2026-12-03T14:34:28.000Z",
-    "image": "https://static.mydealz.de/threads/raw/GyQpz/2888489_1/re/768x768/qt/55/2888489_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T14:50:42.410Z"
-  },
-  {
     "id": "auto-b07w5jk4vs",
     "asin": "B07W5JK4VS",
     "title": "Logitech MX Keys S Kabellos Tastatur - FRA AZERTY",
@@ -1092,42 +1081,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FN7ZG39D.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-03T14:50:29.546Z"
-  },
-  {
-    "id": "auto-b00k3lho9q",
-    "asin": "B00K3LHO9Q",
-    "title": "Victorinox Evolution S17 – Schweizer Taschenmesser mit 15 Funktionen, …",
-    "category": "Küche",
-    "price": 37.47,
-    "oldPrice": 56.24,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-03T14:37:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00K3LHO9Q.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T14:50:23.885Z"
-  },
-  {
-    "id": "auto-b0dpn88gbb",
-    "asin": "B0DPN88GBB",
-    "title": "Samsung Galaxy S25 12 GB RAM, 256 GB, 3 Jahre Herstellergarantie",
-    "category": "Smartphone & Tablet",
-    "price": 529,
-    "checkedAt": "2026-12-03T14:32:25.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DPN88GBB.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T14:35:27.649Z"
-  },
-  {
-    "id": "auto-b0016kw97u",
-    "asin": "B0016KW97U",
-    "title": "High Peak Nevada 3 Kuppelzelt für 3 Personen",
-    "subtitle": "🔥 185° bei mydealz",
-    "category": "Sport & Outdoor",
-    "price": 35.63,
-    "checkedAt": "2026-12-03T14:27:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0016KW97U.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 185,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T14:35:21.015Z"
   }
 ]
