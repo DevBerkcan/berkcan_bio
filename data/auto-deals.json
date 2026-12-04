@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0dtbstnhw",
+    "asin": "B0DTBSTNHW",
+    "title": "Philips Sonicare 5300 HX7101/04 Schallzahnbürste inkl. 3 …",
+    "category": "Beauty & Pflege",
+    "price": 69.99,
+    "checkedAt": "2026-12-04T10:41:39.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DTBSTNHW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T10:44:27.962Z"
+  },
+  {
     "id": "auto-b08wplqgvr",
     "asin": "B08WPLQGVR",
     "title": "Trust Nito Funkmaus (24115), ergonomische Daumenablage, 6 Tasten, …",
@@ -1171,18 +1182,5 @@
     "image": "https://static.mydealz.de/threads/raw/b4DMT/2888311_1/re/768x768/qt/55/2888311_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-03T10:52:37.040Z"
-  },
-  {
-    "id": "auto-b0fxgrkgbw",
-    "asin": "B0FXGRKGBW",
-    "title": "UGREEN Zapix Qi2 15W magnetisches Ladepad mit 1,5 m USB-C-Kabel",
-    "category": "Tech",
-    "price": 12.99,
-    "oldPrice": 21.2,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-03T10:30:55.000Z",
-    "image": "https://static.mydealz.de/threads/raw/ynQhS/2888297_1/re/768x768/qt/55/2888297_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T10:37:46.434Z"
   }
 ]
