@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0gf2nzbq8",
+    "asin": "B0GF2NZBQ8",
+    "title": "Seagate FireCuda X1070 1TB interne SSD / M.2 PCIe Gen4 3D QLC",
+    "category": "Computer",
+    "price": 139.99,
+    "checkedAt": "2026-12-04T18:25:39.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GF2NZBQ8.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T18:35:17.525Z"
+  },
+  {
+    "id": "auto-b01n5b2ill",
+    "asin": "B01N5B2ILL",
+    "title": "LEGO Botanicals Kleiner Sommerstrauß (10347), 373 Teile",
+    "category": "Spielzeug & LEGO",
+    "price": 18.26,
+    "oldPrice": 29.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-04T17:19:28.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01N5B2ILL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T18:35:12.177Z"
+  },
+  {
     "id": "auto-b0dsjsy432",
     "asin": "B0DSJSY432",
     "title": "Sterntaler Winter-Strickmütze Beanie Gr 47 bis 55 in 4 Farben",
@@ -628,18 +652,6 @@
     "image": "https://m.media-amazon.com/images/P/B0DT4XSTRW.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-04T07:48:13.775Z"
-  },
-  {
-    "id": "queue-b0gkh1bgqq",
-    "asin": "B0GKH1BGQQ",
-    "title": "The Disney Afternoon Collection (Nintendo Switch)",
-    "subtitle": "Retro-Sammlung mit Klassikern aus den Disney-Afternoon-Serien der 90er.",
-    "category": "Gaming",
-    "price": 18.99,
-    "checkedAt": "2026-12-03T18:29:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GKH1BGQQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T07:47:55.578Z"
   },
   {
     "id": "auto-b0dz9rx896",
