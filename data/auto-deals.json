@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b072dwd13h",
+    "asin": "B072DWD13H",
+    "title": "Preisfehler 0,20€ + 6,90€ Versand - SPAX Montagekoffer L-Boxx Mini - …",
+    "category": "Mode & Reise",
+    "price": 7.1,
+    "checkedAt": "2026-12-04T14:11:54.000Z",
+    "image": "https://m.media-amazon.com/images/P/B072DWD13H.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T14:26:01.977Z"
+  },
+  {
     "id": "auto-b0dxfbqql4",
     "asin": "B0DXFBQQL4",
     "title": "SIKA - Epoxidharz Bodenbeschichtung - Sikafloor Garage - Kieselgrau - …",
@@ -1096,28 +1107,6 @@
     "telegramPostedAt": "2026-12-03T14:50:23.885Z"
   },
   {
-    "id": "auto-b0hdm37qnc",
-    "asin": "B0HDM37QNC",
-    "title": "Heißwasserspender 3,5L – 2000W Heißwasserspender mit Touch Display, 7 …",
-    "category": "Tech",
-    "price": 69.9,
-    "checkedAt": "2026-12-03T14:19:25.000Z",
-    "image": "https://static.mydealz.de/threads/raw/qpRD6/2888478_1/re/768x768/qt/55/2888478_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T14:35:44.741Z"
-  },
-  {
-    "id": "auto-b0gnyz8xfl",
-    "asin": "B0GNYZ8XFL",
-    "title": "Timex Expedition Ridge TW4B34400 - Orologio Digitale al quarzo da …",
-    "category": "Tech",
-    "price": 53.15,
-    "checkedAt": "2026-12-03T14:25:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GNYZ8XFL.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T14:35:33.159Z"
-  },
-  {
     "id": "auto-b0dpn88gbb",
     "asin": "B0DPN88GBB",
     "title": "Samsung Galaxy S25 12 GB RAM, 256 GB, 3 Jahre Herstellergarantie",
@@ -1140,31 +1129,5 @@
     "temperature": 185,
     "source": "auto",
     "telegramPostedAt": "2026-12-03T14:35:21.015Z"
-  },
-  {
-    "id": "auto-b0bzdz2s8c",
-    "asin": "B0BZDZ2S8C",
-    "title": "Ferrino Thar 2 Campingzelt in Sand",
-    "category": "Sport & Outdoor",
-    "price": 83.74,
-    "oldPrice": 167.9,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-03T14:22:53.000Z",
-    "image": "https://static.mydealz.de/threads/raw/9C9SS/2888482_1/re/768x768/qt/55/2888482_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T14:35:13.847Z"
-  },
-  {
-    "id": "auto-b0fhk85bxt",
-    "asin": "B0FHK85BXT",
-    "title": "GRAND CANYON Robson 2 Tunnelzelt für 2 Personen",
-    "category": "Sport & Outdoor",
-    "price": 34.82,
-    "oldPrice": 84.95,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-03T14:19:36.000Z",
-    "image": "https://static.mydealz.de/threads/raw/Fyauu/2888479_1/re/768x768/qt/55/2888479_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T14:35:06.061Z"
   }
 ]
