@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0blyf7rx4",
+    "asin": "B0BLYF7RX4",
+    "title": "KOSMOS EXIT Kids – Das Spiel",
+    "category": "Spielzeug & LEGO",
+    "price": 8.54,
+    "checkedAt": "2026-12-04T08:47:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BLYF7RX4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T09:45:30.363Z"
+  },
+  {
+    "id": "auto-b00eupldny",
+    "asin": "B00EUPLDNY",
+    "title": "1 kg Lavazza Caffè Crema e Gusto Tradizione Italiana",
+    "subtitle": "🔥 345° bei mydealz",
+    "category": "Tech",
+    "price": 12.18,
+    "checkedAt": "2026-12-04T09:32:56.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00EUPLDNY.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 345,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T09:45:25.133Z"
+  },
+  {
     "id": "auto-b0ck2h6vvr",
     "asin": "B0CK2H6VVR",
     "title": "PLAYMOBIL My Life 71536 Spielwarenladen mit Gamingecke & Fotowand",
@@ -1118,17 +1142,6 @@
     "telegramPostedAt": "2026-12-03T10:37:46.434Z"
   },
   {
-    "id": "auto-b000rplzam",
-    "asin": "B000RPLZAM",
-    "title": "Hugo Boss Bottled Eau de Toilette 100ml",
-    "category": "Beauty & Pflege",
-    "price": 39.9,
-    "checkedAt": "2026-12-03T09:35:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000RPLZAM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T10:23:02.360Z"
-  },
-  {
     "id": "auto-b07nx1dsmp",
     "asin": "B07NX1DSMP",
     "title": "Amazon Basics 12er-Pack wiederaufladbare AAA Batterien - NiMH-Akkus …",
@@ -1138,16 +1151,5 @@
     "image": "https://static.mydealz.de/threads/raw/PrqkK/2888283_1/re/768x768/qt/55/2888283_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-03T10:22:53.937Z"
-  },
-  {
-    "id": "auto-b0fzwlj7dp",
-    "asin": "B0FZWLJ7DP",
-    "title": "Somat Excellence 4in1 Spülmaschinen Caps [Spar-Abo]",
-    "category": "Tech",
-    "price": 8.63,
-    "checkedAt": "2026-12-03T09:41:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FZWLJ7DP.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T09:53:41.282Z"
   }
 ]
