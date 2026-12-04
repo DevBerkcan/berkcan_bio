@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0dwfmd52t",
+    "asin": "B0DWFMD52T",
+    "title": "Samsung 9100 PRO 1 TB",
+    "category": "Tech",
+    "price": 201.6,
+    "checkedAt": "2026-12-04T17:45:06.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DWFMD52T.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T17:51:02.856Z"
+  },
+  {
+    "id": "auto-b003lpudk8",
+    "asin": "B003LPUDK8",
+    "title": "ritter compact 1 Elektrischer Allesschneider aus Metall – Made in …",
+    "category": "Tech",
+    "price": 59.99,
+    "checkedAt": "2026-12-04T17:45:18.000Z",
+    "image": "https://m.media-amazon.com/images/P/B003LPUDK8.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T17:50:53.278Z"
+  },
+  {
     "id": "auto-b0ftg2xbb7",
     "asin": "B0FTG2XBB7",
     "title": "adidas Unisex Adilette Shower Badeschlappen",
@@ -1022,18 +1044,5 @@
     "image": "https://m.media-amazon.com/images/P/B07YZQM9F4.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-03T18:01:37.911Z"
-  },
-  {
-    "id": "auto-b000nrx8fe",
-    "asin": "B000NRX8FE",
-    "title": "ABUS Steel-O-Flex 950/100 Panzerkabelschloss, 27 mm, 100 cm",
-    "category": "Tech",
-    "price": 36.95,
-    "oldPrice": 76.98,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-03T17:42:53.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000NRX8FE.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T17:46:41.556Z"
   }
 ]
