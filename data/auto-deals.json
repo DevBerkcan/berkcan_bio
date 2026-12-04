@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0ctcxgfd8",
+    "asin": "B0CTCXGFD8",
+    "title": "Arlo Essential 2K Video-Türklingel inkl. Chime 2 – kabelloses Set, …",
+    "category": "Smart Home",
+    "price": 84.99,
+    "checkedAt": "2026-12-04T13:30:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CTCXGFD8.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T13:42:03.885Z"
+  },
+  {
+    "id": "auto-b00edlpg7y",
+    "asin": "B00EDLPG7Y",
+    "title": "3M VHB 5952F Montageband, 19 mm × 3 m, schwarz, doppelseitig",
+    "category": "Tech",
+    "price": 8.54,
+    "checkedAt": "2026-12-04T13:33:08.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00EDLPG7Y.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T13:41:58.354Z"
+  },
+  {
+    "id": "auto-b0f5hrr1sn",
+    "asin": "B0F5HRR1SN",
+    "title": "Canon Originaltinte CL-551 Y XL, Größe XL, Gelb, Recyclebare …",
+    "category": "Tech",
+    "price": 17.36,
+    "oldPrice": 19.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-04T13:34:20.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F5HRR1SN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T13:41:49.270Z"
+  },
+  {
     "id": "auto-b01k788w36",
     "asin": "B01K788W36",
     "title": "Prime: blink-182 Enema of the State Vinyl LP",
@@ -1142,16 +1177,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CVDCGT6W.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-03T14:05:07.025Z"
-  },
-  {
-    "id": "auto-b0f5b88mrj",
-    "asin": "B0F5B88MRJ",
-    "title": "20er Kiste (20x0,5l) Warsteiner Radler Zitrone Flaschenbier 2,5% vol",
-    "category": "Tech",
-    "price": 10.73,
-    "checkedAt": "2026-12-03T13:36:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F5B88MRJ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T13:50:25.014Z"
   }
 ]
