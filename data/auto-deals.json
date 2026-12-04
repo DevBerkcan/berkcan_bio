@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0dsjsy432",
+    "asin": "B0DSJSY432",
+    "title": "Sterntaler Winter-Strickmütze Beanie Gr 47 bis 55 in 4 Farben",
+    "category": "Tech",
+    "price": 8.49,
+    "checkedAt": "2026-12-04T18:00:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DSJSY432.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T18:05:51.473Z"
+  },
+  {
     "id": "auto-b0dwfmd52t",
     "asin": "B0DWFMD52T",
     "title": "Samsung 9100 PRO 1 TB",
@@ -1033,16 +1044,5 @@
     "image": "https://m.media-amazon.com/images/P/B0HHRR7YK1.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-03T18:16:23.339Z"
-  },
-  {
-    "id": "auto-b07yzqm9f4",
-    "asin": "B07YZQM9F4",
-    "title": "Jack & Jones Herren Skinny Jeans Liam original AKM 004 Noos Gr. 30-36",
-    "category": "Mode & Reise",
-    "price": 16.99,
-    "checkedAt": "2026-12-03T17:57:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07YZQM9F4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T18:01:37.911Z"
   }
 ]
