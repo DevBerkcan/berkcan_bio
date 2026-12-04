@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b0cgjvlf9q",
+    "asin": "B0CGJVLF9Q",
+    "title": "Pink Floyd - The Dark Side of the Moon Vinyl",
+    "category": "Tech",
+    "price": 26.39,
+    "checkedAt": "2026-12-04T19:10:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CGJVLF9Q.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T19:19:27.942Z"
+  },
+  {
+    "id": "auto-b07xtw88sm",
+    "asin": "B07XTW88SM",
+    "title": "KS Tools 897.7215 - Werkstattwagen",
+    "subtitle": "🔥 100° bei mydealz",
+    "category": "Tech",
+    "price": 542.15,
+    "checkedAt": "2026-12-04T19:11:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07XTW88SM.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 100,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T19:19:22.666Z"
+  },
+  {
+    "id": "auto-b08h96w864",
+    "asin": "B08H96W864",
+    "title": "PlayStation 5 Medienfernbedienung PS5 Fernbedienung",
+    "subtitle": "🔥 374° bei mydealz",
+    "category": "Gaming",
+    "price": 15.99,
+    "checkedAt": "2026-12-04T19:14:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08H96W864.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 374,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T19:19:17.230Z"
+  },
+  {
     "id": "auto-b0ck5xdqll",
     "asin": "B0CK5XDQLL",
     "title": "WAGO Green Range Klemme 2-Leiter 16 Stück",
@@ -896,19 +933,6 @@
     "telegramPostedAt": "2026-12-03T22:11:26.234Z"
   },
   {
-    "id": "auto-b0fpxhzzff",
-    "asin": "B0FPXHZZFF",
-    "title": "LEGO City - Gelber Baggerlader (60480)",
-    "category": "Spielzeug & LEGO",
-    "price": 18.04,
-    "oldPrice": 29.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-03T19:07:57.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPXHZZFF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T21:56:48.103Z"
-  },
-  {
     "id": "auto-b0fklz8yny",
     "asin": "B0FKLZ8YNY",
     "title": "Retro Games The C64 Mini Black Edition |",
@@ -975,17 +999,6 @@
     "telegramPostedAt": "2026-12-03T20:43:32.144Z"
   },
   {
-    "id": "auto-b0b4ywygxg",
-    "asin": "B0B4YWYGXG",
-    "title": "Kinetic Sand Squish N' Create Set, 382g kinetischer Sand, ab 3 Jahren …",
-    "category": "Spielzeug & LEGO",
-    "price": 6.99,
-    "checkedAt": "2026-12-03T19:14:59.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0B4YWYGXG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T20:28:52.197Z"
-  },
-  {
     "id": "auto-b0bmb5wfhw",
     "asin": "B0BMB5WFHW",
     "title": "T3 Rush Corsair Gamingstuhl",
@@ -1032,16 +1045,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DPN6824Q.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-03T19:30:02.353Z"
-  },
-  {
-    "id": "auto-b0bt4ylmwm",
-    "asin": "B0BT4YLMWM",
-    "title": "HEAD Flash 2023 Padelschläger",
-    "category": "Sport & Outdoor",
-    "price": 70,
-    "checkedAt": "2026-12-03T19:14:16.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BT4YLMWM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T19:15:17.339Z"
   }
 ]
