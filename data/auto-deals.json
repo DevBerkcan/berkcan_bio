@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b07nwvwkrg",
+    "asin": "B07NWVWKRG",
+    "title": "Amazon Basics AA-Akkus 2400 mAh – 16er-Pack",
+    "category": "Tech",
+    "price": 12.47,
+    "oldPrice": 23.39,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-04T11:37:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07NWVWKRG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T11:43:45.638Z"
+  },
+  {
     "id": "auto-b07grczwvr",
     "asin": "B07GRCZWVR",
     "title": "Naturino Cocoon Nappa für Mädchen",
@@ -1155,40 +1168,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FH5NMXHK.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-03T11:51:46.758Z"
-  },
-  {
-    "id": "auto-b003clpw02",
-    "asin": "B003CLPW02",
-    "title": "KNIPEX | vollisolierte Kunststoffklammer | 150 mm | 98 64 02",
-    "category": "Werkzeug",
-    "price": 9.34,
-    "checkedAt": "2026-12-03T11:30:07.000Z",
-    "image": "https://m.media-amazon.com/images/P/B003CLPW02.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T11:37:05.043Z"
-  },
-  {
-    "id": "auto-b0fqtydw69",
-    "asin": "B0FQTYDW69",
-    "title": "Bosch Professional GSR 12V-32 FC - Akku Bohrschrauber",
-    "category": "Werkzeug",
-    "price": 83.93,
-    "checkedAt": "2026-12-03T11:33:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FQTYDW69.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T11:36:59.525Z"
-  },
-  {
-    "id": "auto-b0clvrl7yw",
-    "asin": "B0CLVRL7YW",
-    "title": "Alesis Recital Play Digitalpiano – 88 Tasten, 480 Sounds, inkl. …",
-    "category": "Tech",
-    "price": 189.99,
-    "oldPrice": 254.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-03T11:30:55.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CLVRL7YW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T11:36:48.207Z"
   }
 ]
