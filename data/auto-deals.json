@@ -1,14 +1,37 @@
 [
   {
-    "id": "auto-b019lzbyl8",
-    "asin": "B019LZBYL8",
-    "title": "Brennenstuhl Garant S 4, Kabeltrommel, Stahl, H05RRF3G 1.5, 4 Buchsen, …",
+    "id": "auto-b0dz9rx896",
+    "asin": "B0DZ9RX896",
+    "title": "Die Ärzte - Vinyl - NUMMUS CECIDIT - Schallplatte",
     "category": "Tech",
+    "price": 15.99,
+    "checkedAt": "2026-12-04T07:23:34.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DZ9RX896.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T07:33:25.526Z"
+  },
+  {
+    "id": "auto-b0dxn3cd7k",
+    "asin": "B0DXN3CD7K",
+    "title": "Amazon Echo Studio (2025) - Graphit - zertifiziert und generalüberholt",
+    "category": "Amazon-Geräte",
+    "price": 157.99,
+    "checkedAt": "2026-12-04T07:26:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DXN3CD7K.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T07:33:20.438Z"
+  },
+  {
+    "id": "queue-b019lzbyl8",
+    "asin": "B019LZBYL8",
+    "title": "Brennenstuhl Garant S 4 Kabeltrommel 25 m, IP44",
+    "subtitle": "Stahltrommel mit 25 m Gummikabel, 4 Steckdosen und IP44 für den Einsatz im Freien.",
+    "category": "Werkzeug",
     "price": 57.23,
     "checkedAt": "2026-12-04T07:08:01.000Z",
     "image": "https://m.media-amazon.com/images/P/B019LZBYL8.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
-    "telegramPostedAt": "2026-12-04T07:18:21.923Z"
+    "telegramPostedAt": "2026-12-04T07:32:53.372Z"
   },
   {
     "id": "auto-b0fvs4bdq7",
