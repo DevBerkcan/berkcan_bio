@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0gc47pvff",
+    "asin": "B0GC47PVFF",
+    "title": "Hot Wheels Monster Trucks Mutant Monster Takedown Spielset und …",
+    "category": "Spielzeug & LEGO",
+    "price": 47.99,
+    "checkedAt": "2026-12-04T14:39:18.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GC47PVFF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T15:39:36.368Z"
+  },
+  {
+    "id": "auto-b0fhwzwwyw",
+    "asin": "B0FHWZWWYW",
+    "title": "Lübzer Schwarzbier, Kasten Mehrweg (20 x 0,5 L), Kasten Schwarzbier …",
+    "category": "Lebensmittel & Drinks",
+    "price": 9.99,
+    "checkedAt": "2026-12-04T15:38:52.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FHWZWWYW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T15:39:30.505Z"
+  },
+  {
+    "id": "auto-b0fb989wn8",
+    "asin": "B0FB989WN8",
+    "title": "Akko TAC75 HE Gaming-Tastatur 75%, Hall-Effect-Switches, Rapid …",
+    "subtitle": "🔥 102° bei mydealz",
+    "category": "Computer",
+    "price": 50.86,
+    "checkedAt": "2026-12-04T15:31:03.000Z",
+    "image": "https://static.mydealz.de/threads/raw/V5agj/2876944_1/re/768x768/qt/55/2876944_1.jpg",
+    "temperature": 102,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-04T15:39:25.073Z"
+  },
+  {
     "id": "auto-b0fmxzdmnb",
     "asin": "B0FMXZDMNB",
     "title": "Winning Moves Monopoly Ulm / Neu-Ulm - 2-6 Spieler 8+ Jahren - Deutsch …",
@@ -1015,27 +1050,5 @@
     "image": "https://m.media-amazon.com/images/P/B001JGEDJ8.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-03T16:33:32.612Z"
-  },
-  {
-    "id": "auto-b0gzgry1ll",
-    "asin": "B0GZGRY1LL",
-    "title": "Deep Purple - SPLAT! Doppelvinyl, 180 Gramm, Farbiges Vinyl, 2 CD,",
-    "category": "Tech",
-    "price": 44.99,
-    "checkedAt": "2026-12-03T15:29:15.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GZGRY1LL.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T15:35:05.744Z"
-  },
-  {
-    "id": "auto-b0fpnxhjvx",
-    "asin": "B0FPNXHJVX",
-    "title": "Beats Powerbeats Fit – Kabellose Workout In-Ear Kopfhörer + …",
-    "category": "Audio",
-    "price": 109,
-    "checkedAt": "2026-12-03T15:30:42.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPNXHJVX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-03T15:35:00.372Z"
   }
 ]
