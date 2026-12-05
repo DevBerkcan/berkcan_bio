@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0b69gtlvn",
+    "asin": "B0B69GTLVN",
+    "title": "Zertifiziert und generalüberholt Der schnurlose Luna-Controller",
+    "category": "Gaming",
+    "price": 35.99,
+    "checkedAt": "2026-12-05T17:24:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0B69GTLVN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T17:37:18.843Z"
+  },
+  {
     "id": "auto-b093h84py6",
     "asin": "B093H84PY6",
     "title": "JACK & JONES Herren T-Shirt 5er-Pack – Regular Fit, Navy Blazer, …",
@@ -1547,17 +1558,6 @@
     "telegramPostedAt": "2026-12-04T21:01:59.081Z"
   },
   {
-    "id": "auto-b08p2gqz8r",
-    "asin": "B08P2GQZ8R",
-    "title": "Schmidt 58050 Thomas Kinkade Disney Fox and Hound Puzzle, 1000 Teile - …",
-    "category": "Spielzeug & LEGO",
-    "price": 8.99,
-    "checkedAt": "2026-12-04T17:32:58.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08P2GQZ8R.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T20:32:50.144Z"
-  },
-  {
     "id": "auto-b0dmp1kpz9",
     "asin": "B0DMP1KPZ9",
     "title": "Nikon Z50II Body - APS-C",
@@ -1663,19 +1663,6 @@
     "telegramPostedAt": "2026-12-04T19:04:33.140Z"
   },
   {
-    "id": "auto-b0cfw21mg7",
-    "asin": "B0CFW21MG7",
-    "title": "LEGO Harry Potter Fliegender Ford Anglia (76424), 165 Teile",
-    "category": "Spielzeug & LEGO",
-    "price": 11.69,
-    "oldPrice": 14.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-04T17:24:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CFW21MG7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T18:50:00.010Z"
-  },
-  {
     "id": "auto-b0gf2nzbq8",
     "asin": "B0GF2NZBQ8",
     "title": "Seagate FireCuda X1070 1TB interne SSD / M.2 PCIe Gen4 3D QLC",
@@ -1718,16 +1705,5 @@
     "image": "https://m.media-amazon.com/images/P/B003LPUDK8.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-04T17:50:53.278Z"
-  },
-  {
-    "id": "auto-b0ftg2xbb7",
-    "asin": "B0FTG2XBB7",
-    "title": "adidas Unisex Adilette Shower Badeschlappen",
-    "category": "Tech",
-    "price": 15.99,
-    "checkedAt": "2026-12-04T17:30:27.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FTG2XBB7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T17:36:15.841Z"
   }
 ]
