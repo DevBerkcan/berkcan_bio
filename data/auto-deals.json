@@ -1,5 +1,43 @@
 [
   {
+    "id": "auto-b0gzl2qt3v",
+    "asin": "B0GZL2QT3V",
+    "title": "MARSUPILAMI 2 - SALSA PALOMBIA PS5 / Nintendo Switch",
+    "subtitle": "🔥 211° bei mydealz",
+    "category": "Gaming",
+    "price": 19.99,
+    "checkedAt": "2026-12-05T10:56:27.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GZL2QT3V.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 211,
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0fpxf7tzv",
+    "asin": "B0FPXF7TZV",
+    "title": "LEGO Botanicals Blühender Kaktus (11509) – Deko-Kunstpflanze mit 2 …",
+    "category": "Spielzeug & LEGO",
+    "price": 17.63,
+    "oldPrice": 29.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-05T10:15:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXF7TZV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T10:58:39.571Z"
+  },
+  {
+    "id": "auto-b0fldpjqlf",
+    "asin": "B0FLDPJQLF",
+    "title": "STANLEY 1913 IceFlow Bottle Twist Flip 0,71 l",
+    "category": "Tech",
+    "price": 22.5,
+    "oldPrice": 44.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-05T10:48:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FLDPJQLF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T10:58:34.454Z"
+  },
+  {
     "id": "auto-b07rjz5f1y",
     "asin": "B07RJZ5F1Y",
     "title": "Homematic IP stellmotor FalMot Fußbodenheizung",
@@ -1397,40 +1435,5 @@
     "image": "https://static.mydealz.de/threads/raw/cIR3t/2889008_1/re/768x768/qt/55/2889008_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-04T11:28:49.699Z"
-  },
-  {
-    "id": "auto-b0gtwnyvgl",
-    "asin": "B0GTWNYVGL",
-    "title": "Monet bis Klee 2027: Kunstkalender 42x56 cm mit Meisterwerken von …",
-    "category": "Tech",
-    "price": 12.99,
-    "oldPrice": 24.79,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-04T10:56:18.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GTWNYVGL.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T11:28:42.719Z"
-  },
-  {
-    "id": "auto-b0fw548v1p",
-    "asin": "B0FW548V1P",
-    "title": "adidas Unisex Kids TENSAUR Sport 3.0 Kleinkinder Schuh Größe 26 1/2 EU …",
-    "category": "Tech",
-    "price": 14.85,
-    "checkedAt": "2026-12-04T10:56:16.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FW548V1P.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T11:13:51.015Z"
-  },
-  {
-    "id": "auto-b0dh4z9fsb",
-    "asin": "B0DH4Z9FSB",
-    "title": "Playboy VIP for Men Eau de Toilette, 100 ml",
-    "category": "Beauty & Pflege",
-    "price": 11.5,
-    "checkedAt": "2026-12-04T10:45:19.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DH4Z9FSB.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T10:59:10.628Z"
   }
 ]
