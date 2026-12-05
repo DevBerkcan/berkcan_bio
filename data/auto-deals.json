@@ -1,5 +1,47 @@
 [
   {
+    "id": "auto-b0cqtjcf6f",
+    "asin": "B0CQTJCF6F",
+    "title": "Kärcher Dampfreiniger SC 3 Deluxe",
+    "category": "Haushalt",
+    "price": 133.37,
+    "checkedAt": "2026-12-05T07:40:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CQTJCF6F.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b00zvuzvfi",
+    "asin": "B00ZVUZVFI",
+    "title": "WMF Gourmet Schüsselset 4-teilig, Edelstahl - 0,75l - 2,75l, …",
+    "category": "Tech",
+    "price": 23.98,
+    "checkedAt": "2026-12-05T07:41:32.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00ZVUZVFI.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0dsldxm6f",
+    "asin": "B0DSLDXM6F",
+    "title": "Homematic IP Rauchwarnmelder mit LED-Notbeleuchtung",
+    "category": "Tech",
+    "price": 46.39,
+    "checkedAt": "2026-12-05T07:42:20.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DSLDXM6F.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T07:45:45.868Z"
+  },
+  {
+    "id": "auto-b0h4p4psy6",
+    "asin": "B0H4P4PSY6",
+    "title": "Lies of P: Complete Edition Switch 2 Amazon Coupon Nintendo iam8bit",
+    "category": "Gaming",
+    "price": 52.9,
+    "checkedAt": "2026-12-05T07:43:09.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H4P4PSY6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T07:45:40.557Z"
+  },
+  {
     "id": "auto-b0ddxvkm51",
     "asin": "B0DDXVKM51",
     "title": "Homematic IP Heizkörperthermostat Flex",
@@ -155,7 +197,8 @@
     "price": 19.98,
     "checkedAt": "2026-12-05T00:38:36.000Z",
     "image": "https://m.media-amazon.com/images/P/B0D11SQXX4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T07:45:23.021Z"
   },
   {
     "id": "auto-b0fdkr293g",
@@ -1195,17 +1238,6 @@
     "telegramPostedAt": "2026-12-04T09:45:25.133Z"
   },
   {
-    "id": "auto-b0ck2h6vvr",
-    "asin": "B0CK2H6VVR",
-    "title": "PLAYMOBIL My Life 71536 Spielwarenladen mit Gamingecke & Fotowand",
-    "category": "Gaming",
-    "price": 15.99,
-    "checkedAt": "2026-12-04T07:39:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CK2H6VVR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T09:01:29.414Z"
-  },
-  {
     "id": "auto-b0gxzmw88y",
     "asin": "B0GXZMW88Y",
     "title": "Samsung OLED S85H 4K 55 Zoll (138 cm), UHD Fernseher, Smart AI TV",
@@ -1272,16 +1304,5 @@
     "image": "https://static.mydealz.de/threads/raw/0hyfK/2888851_1/re/768x768/qt/55/2888851_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-04T08:02:48.683Z"
-  },
-  {
-    "id": "auto-b0dt4xstrw",
-    "asin": "B0DT4XSTRW",
-    "title": "Dyson Supersonic HD07 Straight+Wavy Haartrockner, Nachtblau/Kupfer, …",
-    "category": "Haushalt",
-    "price": 225,
-    "checkedAt": "2026-12-04T07:32:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DT4XSTRW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T07:48:13.775Z"
   }
 ]
