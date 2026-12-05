@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b00xilaiwi",
+    "asin": "B00XILAIWI",
+    "title": "Prime: 2 x Joy Division cheap - hier: Unknown Pleasures [Vinyl LP]",
+    "category": "Tech",
+    "price": 18.39,
+    "checkedAt": "2026-12-05T21:08:09.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00XILAIWI.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T21:16:53.095Z"
+  },
+  {
     "id": "auto-b07fsrb4l4",
     "asin": "B07FSRB4L4",
     "title": "System of a Down - Mezmerize [Vinyl LP] /",
@@ -1566,27 +1577,5 @@
     "image": "https://static.mydealz.de/threads/raw/KaFtp/2889345_1/re/768x768/qt/55/2889345_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-04T21:31:37.401Z"
-  },
-  {
-    "id": "auto-b09b14lpn3",
-    "asin": "B09B14LPN3",
-    "title": "Sonos Beam (Gen 2) The Smart Soundbar for TV, Music and More",
-    "category": "TV & Heimkino",
-    "price": 279.2,
-    "checkedAt": "2026-12-04T21:07:16.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09B14LPN3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T21:17:01.718Z"
-  },
-  {
-    "id": "auto-b0gk9rfvkx",
-    "asin": "B0GK9RFVKX",
-    "title": "Sonos Play - Streaming Mobile Speaker in Weiß",
-    "category": "Audio",
-    "price": 223.2,
-    "checkedAt": "2026-12-04T21:11:06.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GK9RFVKX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T21:16:56.419Z"
   }
 ]
