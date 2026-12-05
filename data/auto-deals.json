@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b07yyk13lf",
+    "asin": "B07YYK13LF",
+    "title": "SANDISK Ultra Dual Drive GO 64GB",
+    "category": "Tech",
+    "price": 13.1,
+    "checkedAt": "2026-12-05T09:24:10.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07YYK13LF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T09:29:52.070Z"
+  },
+  {
+    "id": "auto-b0g6lsnf4f",
+    "asin": "B0G6LSNF4F",
+    "title": "Pragmata | Playstation 5 | Disc",
+    "category": "Gaming",
+    "price": 40.14,
+    "checkedAt": "2026-12-05T09:28:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G6LSNF4F.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T09:29:46.957Z"
+  },
+  {
     "id": "auto-b0f5wmskk4",
     "asin": "B0F5WMSKK4",
     "title": "Cyberpunk 2077 Ultimate Edition Nintendo Switch 2 Amazon Prime 12,59 …",
@@ -333,7 +355,8 @@
     "price": 36.99,
     "checkedAt": "2026-12-05T01:01:40.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DTMX997Y.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T09:29:41.788Z"
   },
   {
     "id": "auto-b0d11sqxx4",
