@@ -1,5 +1,63 @@
 [
   {
+    "id": "auto-b0c5jp8jpk",
+    "asin": "B0C5JP8JPK",
+    "title": "Hama USB-Hub Ultra Slim mit 4× USB-A 3.2 (5 Gbit/s), USB-C-Adapter & …",
+    "category": "Tech",
+    "price": 13.87,
+    "checkedAt": "2026-12-05T11:33:32.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C5JP8JPK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T11:43:52.020Z"
+  },
+  {
+    "id": "auto-b078k5k75w",
+    "asin": "B078K5K75W",
+    "title": "Makita DRT50ZJX2 Multifunktionsfräse 18V",
+    "category": "Werkzeug",
+    "price": 204.53,
+    "checkedAt": "2026-12-05T11:36:09.000Z",
+    "image": "https://m.media-amazon.com/images/P/B078K5K75W.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T11:43:46.599Z"
+  },
+  {
+    "id": "auto-b0dttq84t5",
+    "asin": "B0DTTQ84T5",
+    "title": "Gillette Fusion 5 Pro Glide Ersatzkingen 16 St.",
+    "category": "Tech",
+    "price": 40.89,
+    "checkedAt": "2026-12-05T11:37:23.000Z",
+    "image": "https://static.mydealz.de/threads/raw/yOeHa/2889670_1/re/768x768/qt/55/2889670_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T11:43:41.283Z"
+  },
+  {
+    "id": "auto-b0dgtwvmdz",
+    "asin": "B0DGTWVMDZ",
+    "title": "Beko BBIS17300BCS Einbau-Backofen",
+    "category": "Tech",
+    "price": 247.14,
+    "oldPrice": 331.72,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-05T11:30:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DGTWVMDZ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T11:43:34.426Z"
+  },
+  {
+    "id": "queue-b07wsvhpdp",
+    "asin": "B07WSVHPDP",
+    "title": "Homematic IP Heizkörperthermostat Basic",
+    "subtitle": "Smartes Heizkörperthermostat zum Heizkosten sparen, per Klick-Coupon reduziert.",
+    "category": "Smart Home",
+    "price": 23.9,
+    "checkedAt": "2026-12-05T06:07:32.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07WSVHPDP.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T11:43:11.415Z"
+  },
+  {
     "id": "auto-b09g2rmpss",
     "asin": "B09G2RMPSS",
     "title": "Einhell Akku-Autokompressor CE-CC 18 Li-Solo",
@@ -1414,17 +1472,6 @@
     "telegramPostedAt": "2026-12-04T12:42:28.934Z"
   },
   {
-    "id": "auto-b0dcjmn7q9",
-    "asin": "B0DCJMN7Q9",
-    "title": "Netflix-Serie Squid Game Young-Hee Puppenspiel, rotes & grünes Licht, …",
-    "category": "Spielzeug & LEGO",
-    "price": 17.05,
-    "checkedAt": "2026-12-04T11:40:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DCJMN7Q9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T12:27:42.841Z"
-  },
-  {
     "id": "auto-b0gytbfyl1",
     "asin": "B0GYTBFYL1",
     "title": "The Blood of Dawnwalker Collector Edition - PC",
@@ -1456,18 +1503,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FPGS4TZL.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-04T12:12:52.784Z"
-  },
-  {
-    "id": "auto-b07nwvwkrg",
-    "asin": "B07NWVWKRG",
-    "title": "Amazon Basics AA-Akkus 2400 mAh – 16er-Pack",
-    "category": "Tech",
-    "price": 12.47,
-    "oldPrice": 23.39,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-04T11:37:02.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07NWVWKRG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T11:43:45.638Z"
   }
 ]
