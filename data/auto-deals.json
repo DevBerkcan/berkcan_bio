@@ -1,5 +1,57 @@
 [
   {
+    "id": "auto-b0ccz26b5v",
+    "asin": "B0CCZ26B5V",
+    "title": "Bose QuietComfort Kabellose Kopfhörer mit Mikrofon und …",
+    "category": "Audio",
+    "price": 151.96,
+    "checkedAt": "2026-12-05T09:31:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CCZ26B5V.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b08tsf3mrg",
+    "asin": "B08TSF3MRG",
+    "title": "Philips Steamer 3000 Serie, Weiß, 1000 W",
+    "category": "Tech",
+    "price": 26.39,
+    "checkedAt": "2026-12-05T09:33:58.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08TSF3MRG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0chmmmn28",
+    "asin": "B0CHMMMN28",
+    "title": "Philips Shaver Series 3000 S3342/13 Rasierer",
+    "category": "Beauty & Pflege",
+    "price": 49.99,
+    "checkedAt": "2026-12-05T09:37:32.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CHMMMN28.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0f9yncch8",
+    "asin": "B0F9YNCCH8",
+    "title": "Philips Evnia 27M2N3200NF 27 Zoll Monitor IPS, Full-HD, 144 Hz …",
+    "category": "Computer",
+    "price": 79,
+    "checkedAt": "2026-12-05T09:41:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F9YNCCH8.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T09:44:43.013Z"
+  },
+  {
+    "id": "auto-b0c5hqvmqs",
+    "asin": "B0C5HQVMQS",
+    "title": "Powerbar - PowerGel Multiflavour Box - 12x41g - High Carb Energie Gele …",
+    "category": "Sport & Outdoor",
+    "price": 15.85,
+    "checkedAt": "2026-12-05T09:43:14.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C5HQVMQS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T09:44:37.616Z"
+  },
+  {
     "id": "auto-b07yyk13lf",
     "asin": "B07YYK13LF",
     "title": "SANDISK Ultra Dual Drive GO 64GB",
@@ -387,7 +439,8 @@
     "price": 295.2,
     "checkedAt": "2026-12-05T00:15:17.000Z",
     "image": "https://m.media-amazon.com/images/P/B0F2TT8Q7M.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T09:44:32.233Z"
   },
   {
     "id": "auto-b071kbx7cm",
@@ -1381,18 +1434,5 @@
     "image": "https://m.media-amazon.com/images/P/B0874V8THD.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-04T10:14:44.139Z"
-  },
-  {
-    "id": "auto-b00eupldny",
-    "asin": "B00EUPLDNY",
-    "title": "1 kg Lavazza Caffè Crema e Gusto Tradizione Italiana",
-    "subtitle": "🔥 345° bei mydealz",
-    "category": "Tech",
-    "price": 12.18,
-    "checkedAt": "2026-12-04T09:32:56.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00EUPLDNY.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 345,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T09:45:25.133Z"
   }
 ]
