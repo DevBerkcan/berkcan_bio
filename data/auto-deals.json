@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0h8pvj23x",
+    "asin": "B0H8PVJ23X",
+    "title": "BlueBrixx-Pro 109630 - GTK Boxer Bundeswehr",
+    "category": "Spielzeug & LEGO",
+    "price": 33.95,
+    "checkedAt": "2026-12-05T16:35:34.000Z",
+    "image": "https://static.mydealz.de/threads/raw/yUvaj/2889804_1/re/768x768/qt/55/2889804_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T18:06:37.692Z"
+  },
+  {
     "id": "auto-b0b69gtlvn",
     "asin": "B0B69GTLVN",
     "title": "Zertifiziert und generalüberholt Der schnurlose Luna-Controller",
@@ -40,7 +51,8 @@
     "price": 13,
     "checkedAt": "2026-12-05T16:36:25.000Z",
     "image": "https://m.media-amazon.com/images/P/B0C65LZ6F2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T18:06:31.329Z"
   },
   {
     "id": "auto-b06xytlwn5",
@@ -1672,16 +1684,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GF2NZBQ8.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-04T18:35:17.525Z"
-  },
-  {
-    "id": "auto-b0dsjsy432",
-    "asin": "B0DSJSY432",
-    "title": "Sterntaler Winter-Strickmütze Beanie Gr 47 bis 55 in 4 Farben",
-    "category": "Tech",
-    "price": 8.49,
-    "checkedAt": "2026-12-04T18:00:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DSJSY432.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T18:05:51.473Z"
   }
 ]
