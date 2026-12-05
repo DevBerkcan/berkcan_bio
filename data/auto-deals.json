@@ -18,7 +18,8 @@
     "price": 12.79,
     "checkedAt": "2026-12-05T12:17:35.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DYG77RQC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T14:26:02.595Z"
   },
   {
     "id": "auto-b0dcggcrhq",
@@ -28,7 +29,8 @@
     "price": 59.29,
     "checkedAt": "2026-12-05T13:15:15.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DCGGCRHQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T14:25:58.153Z"
   },
   {
     "id": "auto-b000h2bc4e",
@@ -1554,16 +1556,5 @@
     "temperature": 102,
     "source": "auto",
     "telegramPostedAt": "2026-12-04T15:39:25.073Z"
-  },
-  {
-    "id": "auto-b072dwd13h",
-    "asin": "B072DWD13H",
-    "title": "Preisfehler 0,20€ + 6,90€ Versand - SPAX Montagekoffer L-Boxx Mini - …",
-    "category": "Mode & Reise",
-    "price": 7.1,
-    "checkedAt": "2026-12-04T14:11:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B072DWD13H.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T14:26:01.977Z"
   }
 ]
