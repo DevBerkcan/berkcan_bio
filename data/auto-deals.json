@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0fyflvmml",
+    "asin": "B0FYFLVMML",
+    "title": "Resident Evil Requiem - PlayStation 5 Amazon Prime 11,82 €-Coupon …",
+    "category": "Gaming",
+    "price": 47.63,
+    "checkedAt": "2026-12-05T10:07:36.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FYFLVMML.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T10:14:13.332Z"
+  },
+  {
     "id": "auto-b003875faw",
     "asin": "B003875FAW",
     "title": "DYMO Prägeband 3D schwarz, blau, rot für Junior & Omega …",
@@ -442,7 +453,8 @@
     "price": 263.96,
     "checkedAt": "2026-12-05T00:42:32.000Z",
     "image": "https://m.media-amazon.com/images/P/B0FDKR293G.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T10:14:07.851Z"
   },
   {
     "id": "auto-b0f2tt8q7m",
@@ -1225,17 +1237,6 @@
     "telegramPostedAt": "2026-12-04T12:42:28.934Z"
   },
   {
-    "id": "auto-b0cq8cr1px",
-    "asin": "B0CQ8CR1PX",
-    "title": "Ravensburger Puzzle Challenge: Pokémon - 1000 Teile Puzzle für …",
-    "category": "Spielzeug & LEGO",
-    "price": 6.99,
-    "checkedAt": "2026-12-04T10:01:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CQ8CR1PX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T12:27:48.339Z"
-  },
-  {
     "id": "auto-b0dcjmn7q9",
     "asin": "B0DCJMN7Q9",
     "title": "Netflix-Serie Squid Game Young-Hee Puppenspiel, rotes & grünes Licht, …",
@@ -1436,16 +1437,5 @@
     "image": "https://static.mydealz.de/threads/raw/ENL2n/2888961_1/re/768x768/qt/55/2888961_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-04T10:29:26.065Z"
-  },
-  {
-    "id": "auto-b0874v8thd",
-    "asin": "B0874V8THD",
-    "title": "UNDER ARMOUR HeatGear Armour langarm Funktionsshirt Hybrid 21,66€ …",
-    "category": "Tech",
-    "price": 21.66,
-    "checkedAt": "2026-12-04T10:11:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0874V8THD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T10:14:44.139Z"
   }
 ]
