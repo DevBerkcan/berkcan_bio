@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0bs9v6bgs",
+    "asin": "B0BS9V6BGS",
+    "title": "KOSMOS Ubongo! Junior – rasantes Legespiel für Kinder",
+    "category": "Spielzeug & LEGO",
+    "price": 13,
+    "oldPrice": 17.94,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-05T14:11:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BS9V6BGS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T15:39:21.397Z"
+  },
+  {
     "id": "auto-b0cst4cyvh",
     "asin": "B0CST4CYVH",
     "title": "LISEN Tablet-Ständer aus Metall – 360° drehbar & faltbar, für iPad, …",
@@ -1578,29 +1591,5 @@
     "image": "https://m.media-amazon.com/images/P/B077ZKKBFM.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-04T16:08:40.644Z"
-  },
-  {
-    "id": "auto-b0fhwzwwyw",
-    "asin": "B0FHWZWWYW",
-    "title": "Lübzer Schwarzbier, Kasten Mehrweg (20 x 0,5 L), Kasten Schwarzbier …",
-    "category": "Lebensmittel & Drinks",
-    "price": 9.99,
-    "checkedAt": "2026-12-04T15:38:52.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FHWZWWYW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T15:39:30.505Z"
-  },
-  {
-    "id": "auto-b0fb989wn8",
-    "asin": "B0FB989WN8",
-    "title": "Akko TAC75 HE Gaming-Tastatur 75%, Hall-Effect-Switches, Rapid …",
-    "subtitle": "🔥 102° bei mydealz",
-    "category": "Computer",
-    "price": 50.86,
-    "checkedAt": "2026-12-04T15:31:03.000Z",
-    "image": "https://static.mydealz.de/threads/raw/V5agj/2876944_1/re/768x768/qt/55/2876944_1.jpg",
-    "temperature": 102,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T15:39:25.073Z"
   }
 ]
