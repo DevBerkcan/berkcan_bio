@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b09wzlky2j",
+    "asin": "B09WZLKY2J",
+    "title": "Grand Theft Auto V",
+    "category": "Tech",
+    "price": 14.99,
+    "checkedAt": "2026-12-05T23:08:50.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09WZLKY2J.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T23:13:52.299Z"
+  },
+  {
+    "id": "auto-b0gqhg7rbb",
+    "asin": "B0GQHG7RBB",
+    "title": "Starfield – Standard Edition",
+    "category": "Gaming",
+    "price": 32.25,
+    "checkedAt": "2026-12-05T23:11:40.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GQHG7RBB.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T23:13:47.078Z"
+  },
+  {
     "id": "auto-b0gqj3j6y4",
     "asin": "B0GQJ3J6Y4",
     "title": "TP-Link Deco X1500-5G WLAN Router",
@@ -1433,38 +1455,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FHX22KCX.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-04T23:30:19.127Z"
-  },
-  {
-    "id": "auto-b0fjxwlv4p",
-    "asin": "B0FJXWLV4P",
-    "title": "Battlefield 6",
-    "category": "Tech",
-    "price": 16.06,
-    "checkedAt": "2026-12-04T23:00:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FJXWLV4P.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T23:15:15.542Z"
-  },
-  {
-    "id": "auto-b08ldfg96j",
-    "asin": "B08LDFG96J",
-    "title": "Bauknecht BFP 5O41 PLT X, freistehender Geschirrspüler, 60 cm, 14 …",
-    "category": "Küche",
-    "price": 374.1,
-    "checkedAt": "2026-12-04T23:03:57.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08LDFG96J.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T23:15:10.537Z"
-  },
-  {
-    "id": "auto-b0f3jmmcbn",
-    "asin": "B0F3JMMCBN",
-    "title": "Pokémon Sammelkartenspiel: Super-Premium-Kollektion Prismatische …",
-    "category": "Spielzeug & LEGO",
-    "price": 104.99,
-    "checkedAt": "2026-12-04T23:00:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F3JMMCBN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T23:00:24.144Z"
   }
 ]
