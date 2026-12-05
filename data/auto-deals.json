@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b01hsi7sxs",
+    "asin": "B01HSI7SXS",
+    "title": "Prime: Depeche Mode - Ultra Vinyl LP",
+    "category": "Tech",
+    "price": 19.99,
+    "checkedAt": "2026-12-05T21:16:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01HSI7SXS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T21:31:42.309Z"
+  },
+  {
+    "id": "auto-b00dy1y22y",
+    "asin": "B00DY1Y22Y",
+    "title": "STANLEY Multi-Schraubendreher, 34-tlg. Set, STHT0-70885",
+    "subtitle": "🔥 154° bei mydealz",
+    "category": "Tech",
+    "price": 7.39,
+    "checkedAt": "2026-12-05T21:21:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00DY1Y22Y.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 154,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T21:31:35.939Z"
+  },
+  {
     "id": "auto-b00xilaiwi",
     "asin": "B00XILAIWI",
     "title": "Prime: 2 x Joy Division cheap - hier: Unknown Pleasures [Vinyl LP]",
@@ -477,18 +501,6 @@
     "image": "https://m.media-amazon.com/images/P/B00DS0ZSFQ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-05T13:12:24.009Z"
-  },
-  {
-    "id": "queue-b09nrf6638",
-    "asin": "B09NRF6638",
-    "title": "LG GSXV90MCDE Side-by-Side Kühlschrank 635 L",
-    "subtitle": "InstaView, Door-in-Door, Craft Ice und Wasserspender auf 635 Litern.",
-    "category": "Haushalt",
-    "price": 1299,
-    "checkedAt": "2026-12-04T21:28:53.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09NRF6638.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T13:12:07.231Z"
   },
   {
     "id": "auto-b086wz8bp9",
@@ -1544,38 +1556,5 @@
     "image": "https://m.media-amazon.com/images/P/B0BN4ML7NS.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-04T22:01:41.089Z"
-  },
-  {
-    "id": "auto-b093346f69",
-    "asin": "B093346F69",
-    "title": "Belkin AirTag Hülle mit Schlaufe [Prime & Sparabo]",
-    "category": "Tech",
-    "price": 7.59,
-    "checkedAt": "2026-12-04T21:24:12.000Z",
-    "image": "https://m.media-amazon.com/images/P/B093346F69.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T21:46:36.424Z"
-  },
-  {
-    "id": "auto-b0bf7md3ts",
-    "asin": "B0BF7MD3TS",
-    "title": "Sonos Sub Mini in Schwarz durch Coupon",
-    "category": "Audio",
-    "price": 319.2,
-    "checkedAt": "2026-12-04T21:17:17.000Z",
-    "image": "https://static.mydealz.de/threads/raw/uIQjZ/2889344_1/re/768x768/qt/55/2889344_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T21:31:43.629Z"
-  },
-  {
-    "id": "auto-b0883kjxwd",
-    "asin": "B0883KJXWD",
-    "title": "Sonos Five WLAN Speaker Five White",
-    "category": "Audio",
-    "price": 383.2,
-    "checkedAt": "2026-12-04T21:18:25.000Z",
-    "image": "https://static.mydealz.de/threads/raw/KaFtp/2889345_1/re/768x768/qt/55/2889345_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T21:31:37.401Z"
   }
 ]
