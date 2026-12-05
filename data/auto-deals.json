@@ -1,5 +1,36 @@
 [
   {
+    "id": "auto-b0fqp8lh6d",
+    "asin": "B0FQP8LH6D",
+    "title": "Homematic IP Fußbodenheizungscontroller 8 Kanäle, motorisch",
+    "category": "Gaming",
+    "price": 119.71,
+    "checkedAt": "2026-12-05T07:04:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FQP8LH6D.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b018vonypy",
+    "asin": "B018VONYPY",
+    "title": "Hama PC Lautsprecher, aktive Boxen, USB 3.0, 3,5 mm Klinke, 3 W",
+    "category": "Audio",
+    "price": 7.87,
+    "checkedAt": "2026-12-05T07:04:37.000Z",
+    "image": "https://m.media-amazon.com/images/P/B018VONYPY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0dkp75trq",
+    "asin": "B0DKP75TRQ",
+    "title": "Homematic IP Smart Home Heizkörperthermostat Pure",
+    "category": "Smart Home",
+    "price": 47.66,
+    "checkedAt": "2026-12-05T07:08:45.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DKP75TRQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T07:15:55.918Z"
+  },
+  {
     "id": "auto-b07yv6dkjk",
     "asin": "B07YV6DKJK",
     "title": "G.SKILL F4-3200C16D-32GIS Aegis DDR4 32GB PC 3200 CL16 KIT",
@@ -1248,41 +1279,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DXN3CD7K.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-04T07:33:20.438Z"
-  },
-  {
-    "id": "queue-b019lzbyl8",
-    "asin": "B019LZBYL8",
-    "title": "Brennenstuhl Garant S 4 Kabeltrommel 25 m, IP44",
-    "subtitle": "Stahltrommel mit 25 m Gummikabel, 4 Steckdosen und IP44 für den Einsatz im Freien.",
-    "category": "Werkzeug",
-    "price": 57.23,
-    "checkedAt": "2026-12-04T07:08:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B019LZBYL8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T07:32:53.372Z"
-  },
-  {
-    "id": "auto-b0fvs4bdq7",
-    "asin": "B0FVS4BDQ7",
-    "title": "Adidas Socken white/olive strata/Khaki Six/maroon",
-    "category": "Tech",
-    "price": 8.99,
-    "checkedAt": "2026-12-04T07:14:40.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FVS4BDQ7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T07:18:16.545Z"
-  },
-  {
-    "id": "queue-b092hgcqxw",
-    "asin": "B092HGCQXW",
-    "title": "GreedFall Gold Edition (PS5, Disc)",
-    "subtitle": "Komplettes Rollenspiel inkl. Erweiterung „The de Vespe Conspiracy“.",
-    "category": "Gaming",
-    "price": 16.97,
-    "checkedAt": "2026-12-04T07:09:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B092HGCQXW.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 104,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T07:17:57.270Z"
   }
 ]
