@@ -1601,42 +1601,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DZN7R5MV.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-04T20:03:15.243Z"
-  },
-  {
-    "id": "auto-b0cgjvlf9q",
-    "asin": "B0CGJVLF9Q",
-    "title": "Pink Floyd - The Dark Side of the Moon Vinyl",
-    "category": "Tech",
-    "price": 26.39,
-    "checkedAt": "2026-12-04T19:10:31.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CGJVLF9Q.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T19:19:27.942Z"
-  },
-  {
-    "id": "auto-b07xtw88sm",
-    "asin": "B07XTW88SM",
-    "title": "KS Tools 897.7215 - Werkstattwagen",
-    "subtitle": "🔥 100° bei mydealz",
-    "category": "Tech",
-    "price": 542.15,
-    "checkedAt": "2026-12-04T19:11:33.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07XTW88SM.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 100,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T19:19:22.666Z"
-  },
-  {
-    "id": "auto-b08h96w864",
-    "asin": "B08H96W864",
-    "title": "PlayStation 5 Medienfernbedienung PS5 Fernbedienung",
-    "subtitle": "🔥 374° bei mydealz",
-    "category": "Gaming",
-    "price": 15.99,
-    "checkedAt": "2026-12-04T19:14:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08H96W864.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 374,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T19:19:17.230Z"
   }
 ]
