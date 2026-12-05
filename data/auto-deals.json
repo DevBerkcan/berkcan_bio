@@ -1,5 +1,55 @@
 [
   {
+    "id": "auto-b09g2rmpss",
+    "asin": "B09G2RMPSS",
+    "title": "Einhell Akku-Autokompressor CE-CC 18 Li-Solo",
+    "category": "Werkzeug",
+    "price": 35.91,
+    "checkedAt": "2026-12-05T11:12:30.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09G2RMPSS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T11:28:48.194Z"
+  },
+  {
+    "id": "auto-b0dfhcly41",
+    "asin": "B0DFHCLY41",
+    "title": "SteelSeries Apex Pro TKL Gen 3 Tastatur in Schwarz & Weiß Amazon/MMS",
+    "category": "Computer",
+    "price": 149,
+    "oldPrice": 182.9,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-05T11:16:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DFHCLY41.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T11:28:41.860Z"
+  },
+  {
+    "id": "auto-b0dfyc77y2",
+    "asin": "B0DFYC77Y2",
+    "title": "GLORIOUS GMMK 3 65% Barebones – anpassbares mechanisches Tastatur-Kit",
+    "category": "Computer",
+    "price": 12.9,
+    "oldPrice": 17.86,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-05T11:21:21.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DFYC77Y2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T11:28:36.396Z"
+  },
+  {
+    "id": "queue-b0gr1jjrnt",
+    "asin": "B0GR1JJRNT",
+    "title": "Apple MacBook Air M5 15 Zoll, 16 GB RAM, 1 TB SSD",
+    "subtitle": "M5-Chip, großes 15-Zoll-Display und 1 TB Speicher – Gutschein für Silber.",
+    "category": "Computer",
+    "price": 1515.43,
+    "checkedAt": "2026-12-05T10:24:16.000Z",
+    "image": "https://static.mydealz.de/threads/raw/QWOmi/2889580_1/re/768x768/qt/55/2889580_1.jpg",
+    "temperature": 140,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T11:28:17.467Z"
+  },
+  {
     "id": "auto-b0f99vb275",
     "asin": "B0F99VB275",
     "title": "Tomb Raider IV-VI Remastered Starring Lara Croft ~ 18,70€ für Nintendo …",
@@ -1419,38 +1469,5 @@
     "image": "https://m.media-amazon.com/images/P/B07NWVWKRG.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-04T11:43:45.638Z"
-  },
-  {
-    "id": "auto-b07grczwvr",
-    "asin": "B07GRCZWVR",
-    "title": "Naturino Cocoon Nappa für Mädchen",
-    "category": "Mode & Reise",
-    "price": 40.23,
-    "checkedAt": "2026-12-04T11:14:11.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07GRCZWVR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T11:29:01.521Z"
-  },
-  {
-    "id": "auto-b0dbrllx5c",
-    "asin": "B0DBRLLX5C",
-    "title": "Dakine 365 Pack 21L Tagesrucksack & Schulrucksack",
-    "category": "Sport & Outdoor",
-    "price": 20.83,
-    "checkedAt": "2026-12-04T11:14:30.000Z",
-    "image": "https://static.mydealz.de/threads/raw/IPXsT/2889004_1/re/768x768/qt/55/2889004_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T11:28:56.238Z"
-  },
-  {
-    "id": "auto-b0gzkfnz93",
-    "asin": "B0GZKFNZ93",
-    "title": "Shark DePuffi Instant Hot + Cold Kontrasttherapie-Gerät, 6 Stufen",
-    "category": "Tech",
-    "price": 99.99,
-    "checkedAt": "2026-12-04T11:22:50.000Z",
-    "image": "https://static.mydealz.de/threads/raw/cIR3t/2889008_1/re/768x768/qt/55/2889008_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T11:28:49.699Z"
   }
 ]
