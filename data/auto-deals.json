@@ -1,5 +1,28 @@
 [
   {
+    "id": "auto-b09qmbn72m",
+    "asin": "B09QMBN72M",
+    "title": "BOSS Herren 3-Pack T Flex Tapered-Fit T-Shirt aus wasserabweisendem …",
+    "category": "Mode & Reise",
+    "price": 20.95,
+    "checkedAt": "2026-12-05T12:02:49.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09QMBN72M.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T12:13:21.835Z"
+  },
+  {
+    "id": "queue-b0d8bswnbd",
+    "asin": "B0D8BSWNBD",
+    "title": "Bose Smart Soundbar mit Coupon",
+    "subtitle": "Kompakte smarte Soundbar von Bose, aktuell mit Coupon erhältlich.",
+    "category": "TV & Heimkino",
+    "price": 263.96,
+    "checkedAt": "2026-12-05T09:12:34.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D8BSWNBD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T12:13:04.785Z"
+  },
+  {
     "id": "auto-b0cy2qs5s8",
     "asin": "B0CY2QS5S8",
     "title": "Torabhaig Cnoc Na Mòine Chapter No. 3 Single Malt Scotch Whisky 0,7l …",
@@ -1497,38 +1520,5 @@
     "image": "https://static.mydealz.de/threads/raw/I5fCk/2889064_1/re/768x768/qt/55/2889064_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-04T12:42:28.934Z"
-  },
-  {
-    "id": "auto-b0gytbfyl1",
-    "asin": "B0GYTBFYL1",
-    "title": "The Blood of Dawnwalker Collector Edition - PC",
-    "category": "Tech",
-    "price": 139,
-    "checkedAt": "2026-12-04T12:00:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GYTBFYL1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T12:13:06.901Z"
-  },
-  {
-    "id": "auto-b0gk8rzm8q",
-    "asin": "B0GK8RZM8Q",
-    "title": "KitchenAid Classic 4,3L Küchenmaschine, 10 Stufen, Sanftanlauf, …",
-    "category": "Küche",
-    "price": 349,
-    "checkedAt": "2026-12-04T12:03:36.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GK8RZM8Q.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T12:13:01.747Z"
-  },
-  {
-    "id": "auto-b0fpgs4tzl",
-    "asin": "B0FPGS4TZL",
-    "title": "Stanley 1913 Quencher H2.0 FlowState Trinkbecher 0.89L - Azure, …",
-    "category": "Tech",
-    "price": 25,
-    "checkedAt": "2026-12-04T12:06:43.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPGS4TZL.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T12:12:52.784Z"
   }
 ]
