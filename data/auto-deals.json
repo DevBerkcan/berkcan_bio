@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b07fsrb4l4",
+    "asin": "B07FSRB4L4",
+    "title": "System of a Down - Mezmerize [Vinyl LP] /",
+    "category": "Tech",
+    "price": 17.59,
+    "checkedAt": "2026-12-05T20:56:56.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07FSRB4L4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T21:02:15.550Z"
+  },
+  {
+    "id": "auto-b00004wnfz",
+    "asin": "B00004WNFZ",
+    "title": "Prime: Portishead - Dummy Vinyl LP",
+    "category": "Tech",
+    "price": 17.59,
+    "checkedAt": "2026-12-05T20:58:50.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00004WNFZ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T21:02:09.795Z"
+  },
+  {
     "id": "auto-b0g3b69ph7",
     "asin": "B0G3B69PH7",
     "title": "Wizard 30-Jahre-Edition Kartenspiel",
@@ -1513,30 +1535,6 @@
     "telegramPostedAt": "2026-12-04T22:01:41.089Z"
   },
   {
-    "id": "auto-b09171y3rv",
-    "asin": "B09171Y3RV",
-    "title": "Kosmos Die drei ??? Detektiv-Koffer (Art.-Nr. 630555)",
-    "category": "Mode & Reise",
-    "price": 24.4,
-    "oldPrice": 39.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-04T20:53:25.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09171Y3RV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T22:01:35.375Z"
-  },
-  {
-    "id": "auto-b0844r1xz7",
-    "asin": "B0844R1XZ7",
-    "title": "Tonie Fünf Freunde und die doppelte Erfindung",
-    "category": "Spielzeug & LEGO",
-    "price": 16.99,
-    "checkedAt": "2026-12-04T20:52:49.000Z",
-    "image": "https://static.mydealz.de/threads/raw/VPj1z/2889322_1/re/768x768/qt/55/2889322_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T21:46:43.174Z"
-  },
-  {
     "id": "auto-b093346f69",
     "asin": "B093346F69",
     "title": "Belkin AirTag Hülle mit Schlaufe [Prime & Sparabo]",
@@ -1590,40 +1588,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GK9RFVKX.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-04T21:16:56.419Z"
-  },
-  {
-    "id": "auto-b0chry437c",
-    "asin": "B0CHRY437C",
-    "title": "Fissler, Original-Profi Collection Pfannenset 2-teilig Amazon",
-    "category": "Küche",
-    "price": 92.98,
-    "checkedAt": "2026-12-04T20:47:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CHRY437C.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T21:02:10.205Z"
-  },
-  {
-    "id": "auto-b0gk9whmkp",
-    "asin": "B0GK9WHMKP",
-    "title": "Sonos Era 100 SL schwarz mit Coupon",
-    "category": "Audio",
-    "price": 127.2,
-    "checkedAt": "2026-12-04T20:57:25.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GK9WHMKP.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T21:02:04.797Z"
-  },
-  {
-    "id": "auto-b0dj9h1k74",
-    "asin": "B0DJ9H1K74",
-    "title": "Sonos Arc Ultra",
-    "subtitle": "🔥 184° bei mydealz",
-    "category": "Audio",
-    "price": 679.2,
-    "checkedAt": "2026-12-04T20:55:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DJ9H1K74.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 184,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T21:01:59.081Z"
   }
 ]
