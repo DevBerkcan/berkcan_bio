@@ -1,5 +1,39 @@
 [
   {
+    "id": "auto-b0bp8d29wb",
+    "asin": "B0BP8D29WB",
+    "title": "Adidas Crew Unisex Socken 3 Paar - Gr. 37-45 - 75% Baumwolle",
+    "category": "Tech",
+    "price": 5.99,
+    "checkedAt": "2026-12-05T12:30:07.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BP8D29WB.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T12:43:08.936Z"
+  },
+  {
+    "id": "auto-b0dqv3lcz1",
+    "asin": "B0DQV3LCZ1",
+    "title": "Bosch PRO Akku-Winkelschleifer GWS 18V-8",
+    "category": "Werkzeug",
+    "price": 91.65,
+    "checkedAt": "2026-12-05T12:30:47.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DQV3LCZ1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T12:43:03.549Z"
+  },
+  {
+    "id": "queue-b0hd1kymwn",
+    "asin": "B0HD1KYMWN",
+    "title": "Homematic IP Wandthermostat",
+    "subtitle": "Smartes Wandthermostat für die Heizungssteuerung, mit Gutschein reduziert.",
+    "category": "Smart Home",
+    "price": 39.97,
+    "checkedAt": "2026-12-05T04:52:59.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HD1KYMWN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T12:42:44.475Z"
+  },
+  {
     "id": "auto-b085hkpcyv",
     "asin": "B085HKPCYV",
     "title": "bruder 62104 - bworld John Deere Rasentraktor mit Anhänger & Gärtner",
@@ -1566,16 +1600,5 @@
     "image": "https://m.media-amazon.com/images/P/B0F1YCJ7BQ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-04T12:57:09.831Z"
-  },
-  {
-    "id": "auto-b0gv1ln76x",
-    "asin": "B0GV1LN76X",
-    "title": "adidas Unisex Real Madrid Heimrucksack",
-    "category": "Sport & Outdoor",
-    "price": 24.72,
-    "checkedAt": "2026-12-04T12:40:40.000Z",
-    "image": "https://static.mydealz.de/threads/raw/I5fCk/2889064_1/re/768x768/qt/55/2889064_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T12:42:28.934Z"
   }
 ]
