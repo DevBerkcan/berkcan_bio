@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b07ysnbqx2",
+    "asin": "B07YSNBQX2",
+    "title": "Corona Extra Premium Lager Dosenbier, EINWEG, Internationales Lager …",
+    "category": "Lebensmittel & Drinks",
+    "price": 10.94,
+    "checkedAt": "2026-12-05T20:32:12.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07YSNBQX2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T20:32:53.622Z"
+  },
+  {
     "id": "auto-b0gj4t4s7k",
     "asin": "B0GJ4T4S7K",
     "title": "Braun Rasierer Herren elektrisch Series 9 PRO+ - 9617si - Silber",
@@ -1526,17 +1537,6 @@
     "telegramPostedAt": "2026-12-04T21:46:36.424Z"
   },
   {
-    "id": "auto-b0fpxflnr7",
-    "asin": "B0FPXFLNR7",
-    "title": "LEGO Botanicals Schaukelnde Pflanzen 11506",
-    "category": "Spielzeug & LEGO",
-    "price": 13.29,
-    "checkedAt": "2026-12-04T20:21:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPXFLNR7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T21:31:56.297Z"
-  },
-  {
     "id": "auto-b0ggsn9tb3",
     "asin": "B0GGSN9TB3",
     "title": "LEGO Technic Ducati Desmo450 MX Factory Motorrad 42238",
@@ -1625,16 +1625,5 @@
     "temperature": 184,
     "source": "auto",
     "telegramPostedAt": "2026-12-04T21:01:59.081Z"
-  },
-  {
-    "id": "auto-b0dmp1kpz9",
-    "asin": "B0DMP1KPZ9",
-    "title": "Nikon Z50II Body - APS-C",
-    "category": "Tech",
-    "price": 719.2,
-    "checkedAt": "2026-12-04T20:24:07.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DMP1KPZ9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T20:32:44.368Z"
   }
 ]
