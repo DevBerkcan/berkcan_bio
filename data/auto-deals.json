@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b01mqecr9r",
+    "asin": "B01MQECR9R",
+    "title": "Homematic IP Temperatur- und Luftfeuchtigkeitssensor – innen ohne …",
+    "category": "Tech",
+    "price": 26.07,
+    "checkedAt": "2026-12-05T05:40:26.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01MQECR9R.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0b9hld439",
     "asin": "B0B9HLD439",
     "title": "Alone in the Dark - PlayStation 5",
@@ -1257,16 +1267,5 @@
     "image": "https://m.media-amazon.com/images/P/B09W8KQ782.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-04T06:34:15.491Z"
-  },
-  {
-    "id": "auto-b0gxztvxcy",
-    "asin": "B0GXZTVXCY",
-    "title": "Samsung GQ65S85H 65\" OLED S85H",
-    "category": "Tech",
-    "price": 999,
-    "checkedAt": "2026-12-04T05:45:53.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GXZTVXCY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T06:19:30.324Z"
   }
 ]
