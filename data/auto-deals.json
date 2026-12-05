@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b07rjz5f1y",
+    "asin": "B07RJZ5F1Y",
+    "title": "Homematic IP stellmotor FalMot Fußbodenheizung",
+    "category": "Tech",
+    "price": 12.7,
+    "checkedAt": "2026-12-05T10:40:48.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07RJZ5F1Y.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T10:43:54.659Z"
+  },
+  {
+    "id": "auto-b0dg36t62w",
+    "asin": "B0DG36T62W",
+    "title": "Tullamore Dew Geschenkset mit Longdrink-Glas 40% 0.7l, Irish Whiskey – …",
+    "category": "Lebensmittel & Drinks",
+    "price": 12.99,
+    "checkedAt": "2026-12-05T10:42:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DG36T62W.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T10:43:49.518Z"
+  },
+  {
     "id": "auto-b0fsd5wgk7",
     "asin": "B0FSD5WGK7",
     "title": "Avatar: Frontiers of Pandora - From the Ashes Edition PlayStation 5 - …",
@@ -7,7 +29,8 @@
     "price": 19.99,
     "checkedAt": "2026-12-05T10:18:47.000Z",
     "image": "https://m.media-amazon.com/images/P/B0FSD5WGK7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T10:43:59.748Z"
   },
   {
     "id": "auto-b0fdkwfkjn",
@@ -1409,27 +1432,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DH4Z9FSB.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-04T10:59:10.628Z"
-  },
-  {
-    "id": "auto-b0dtbstnhw",
-    "asin": "B0DTBSTNHW",
-    "title": "Philips Sonicare 5300 HX7101/04 Schallzahnbürste inkl. 3 …",
-    "category": "Beauty & Pflege",
-    "price": 69.99,
-    "checkedAt": "2026-12-04T10:41:39.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DTBSTNHW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T10:44:27.962Z"
-  },
-  {
-    "id": "auto-b0fyqlkml6",
-    "asin": "B0FYQLKML6",
-    "title": "Fjällräven Hoja Bike Frame Fold Bag - Rahmentasche Fahrrad, Gravel, …",
-    "category": "Sport & Outdoor",
-    "price": 33.89,
-    "checkedAt": "2026-12-04T10:28:39.000Z",
-    "image": "https://static.mydealz.de/threads/raw/ENL2n/2888961_1/re/768x768/qt/55/2888961_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T10:29:26.065Z"
   }
 ]
