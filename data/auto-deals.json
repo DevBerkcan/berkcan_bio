@@ -1,5 +1,17 @@
 [
   {
+    "id": "auto-b06xy8bynw",
+    "asin": "B06XY8BYNW",
+    "title": "HmIP / Homematic IP: Rollladenaktor HmIP-FROLL Unterputz UP",
+    "category": "Tech",
+    "price": 39.8,
+    "oldPrice": 49.95,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-05T05:52:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B06XY8BYNW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b01mqecr9r",
     "asin": "B01MQECR9R",
     "title": "Homematic IP Temperatur- und Luftfeuchtigkeitssensor – innen ohne …",
@@ -39,7 +51,8 @@
     "checkedAt": "2026-12-05T01:24:07.000Z",
     "image": "https://m.media-amazon.com/images/P/B0G1MK2KDG.03._SCLZZZZZZZ_SX500_.jpg",
     "temperature": 510,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T06:02:46.977Z"
   },
   {
     "id": "auto-b0dtmx997y",
