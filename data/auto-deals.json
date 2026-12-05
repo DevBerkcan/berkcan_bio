@@ -1,5 +1,37 @@
 [
   {
+    "id": "auto-b0fpxh49ff",
+    "asin": "B0FPXH49FF",
+    "title": "LEGO Marvel S.H.I.E.L.D.-Helicarrier 76354 - 6 Minifiguren inkl. …",
+    "category": "Spielzeug & LEGO",
+    "price": 217.66,
+    "checkedAt": "2026-12-05T06:30:11.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXH49FF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0d47vw64n",
+    "asin": "B0D47VW64N",
+    "title": "Assassin's Creed Shadows PlayStation 5 Amazon Prime 5,82 €-Coupon …",
+    "category": "Gaming",
+    "price": 23.27,
+    "checkedAt": "2026-12-05T08:39:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D47VW64N.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T08:45:14.020Z"
+  },
+  {
+    "id": "auto-b0dznrm5jc",
+    "asin": "B0DZNRM5JC",
+    "title": "Einhell Teleskop Akku-Astschere GP-LS 18/28 Li T BL-Solo PXC",
+    "category": "Werkzeug",
+    "price": 120.66,
+    "checkedAt": "2026-12-05T08:43:42.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DZNRM5JC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T08:45:08.335Z"
+  },
+  {
     "id": "auto-b00gto63s4",
     "asin": "B00GTO63S4",
     "title": "Rolly Toys Set Traktor Junior John Deere , Traktor für 3 bis …",
@@ -94,7 +126,8 @@
     "price": 133.37,
     "checkedAt": "2026-12-05T07:40:33.000Z",
     "image": "https://m.media-amazon.com/images/P/B0CQTJCF6F.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T08:45:22.552Z"
   },
   {
     "id": "auto-b00zvuzvfi",
@@ -1335,38 +1368,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GXZMW88Y.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-04T09:01:22.079Z"
-  },
-  {
-    "id": "auto-b0fy76yn4g",
-    "asin": "B0FY76YN4G",
-    "title": "Vanessa Mai - Christmas in this Room - Vinyl mit Adventskalender - …",
-    "category": "Tech",
-    "price": 6.06,
-    "checkedAt": "2026-12-04T08:39:33.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FY76YN4G.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T08:46:41.100Z"
-  },
-  {
-    "id": "auto-b0fbgbzw7w",
-    "asin": "B0FBGBZW7W",
-    "title": "Osmo Nano Beidseitig Magnetische Kugelgelenk-Adapterhalterung |",
-    "category": "Tech",
-    "price": 20.9,
-    "checkedAt": "2026-12-04T08:40:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FBGBZW7W.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T08:46:35.779Z"
-  },
-  {
-    "id": "auto-b01my20yan",
-    "asin": "B01MY20YAN",
-    "title": "Brennenstuhl versenkbarer Kabelturm Tower Power Tischsteckdosenleiste …",
-    "category": "Smart Home",
-    "price": 18.23,
-    "checkedAt": "2026-12-04T08:44:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01MY20YAN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T08:46:30.654Z"
   }
 ]
