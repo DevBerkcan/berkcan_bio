@@ -38,7 +38,8 @@
     "price": 8,
     "checkedAt": "2026-12-05T13:20:36.000Z",
     "image": "https://m.media-amazon.com/images/P/B000H2BC4E.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T14:11:17.142Z"
   },
   {
     "id": "auto-b01b02rcti",
@@ -1553,17 +1554,6 @@
     "temperature": 102,
     "source": "auto",
     "telegramPostedAt": "2026-12-04T15:39:25.073Z"
-  },
-  {
-    "id": "auto-b0fmxzdmnb",
-    "asin": "B0FMXZDMNB",
-    "title": "Winning Moves Monopoly Ulm / Neu-Ulm - 2-6 Spieler 8+ Jahren - Deutsch …",
-    "category": "Spielzeug & LEGO",
-    "price": 26.24,
-    "checkedAt": "2026-12-04T14:06:55.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FMXZDMNB.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T15:24:45.566Z"
   },
   {
     "id": "auto-b072dwd13h",
