@@ -1,5 +1,28 @@
 [
   {
+    "id": "auto-b00ds0zsfq",
+    "asin": "B00DS0ZSFQ",
+    "title": "SHIMANO SPD-SL PD-R550",
+    "category": "Tech",
+    "price": 42.99,
+    "checkedAt": "2026-12-05T13:04:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00DS0ZSFQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T13:12:24.009Z"
+  },
+  {
+    "id": "queue-b09nrf6638",
+    "asin": "B09NRF6638",
+    "title": "LG GSXV90MCDE Side-by-Side Kühlschrank 635 L",
+    "subtitle": "InstaView, Door-in-Door, Craft Ice und Wasserspender auf 635 Litern.",
+    "category": "Haushalt",
+    "price": 1299,
+    "checkedAt": "2026-12-04T21:28:53.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09NRF6638.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T13:12:07.231Z"
+  },
+  {
     "id": "auto-b086wz8bp9",
     "asin": "B086WZ8BP9",
     "title": "Beurer TL 45 Perfect Day Tageslichtlampe",
