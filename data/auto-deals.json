@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0h4z2xr1s",
+    "asin": "B0H4Z2XR1S",
+    "title": "Onimusha Way of the Sword Nintendo Switch 2 Amazon Prime 11,41 …",
+    "category": "Gaming",
+    "price": 45.66,
+    "checkedAt": "2026-12-05T08:58:47.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H4Z2XR1S.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T09:00:11.307Z"
+  },
+  {
     "id": "auto-b0fpxh49ff",
     "asin": "B0FPXH49FF",
     "title": "LEGO Marvel S.H.I.E.L.D.-Helicarrier 76354 - 6 Minifiguren inkl. …",
@@ -1335,17 +1346,6 @@
     "telegramPostedAt": "2026-12-04T10:14:44.139Z"
   },
   {
-    "id": "auto-b0blyf7rx4",
-    "asin": "B0BLYF7RX4",
-    "title": "KOSMOS EXIT Kids – Das Spiel",
-    "category": "Spielzeug & LEGO",
-    "price": 8.54,
-    "checkedAt": "2026-12-04T08:47:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BLYF7RX4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T09:45:30.363Z"
-  },
-  {
     "id": "auto-b00eupldny",
     "asin": "B00EUPLDNY",
     "title": "1 kg Lavazza Caffè Crema e Gusto Tradizione Italiana",
@@ -1357,16 +1357,5 @@
     "temperature": 345,
     "source": "auto",
     "telegramPostedAt": "2026-12-04T09:45:25.133Z"
-  },
-  {
-    "id": "auto-b0gxzmw88y",
-    "asin": "B0GXZMW88Y",
-    "title": "Samsung OLED S85H 4K 55 Zoll (138 cm), UHD Fernseher, Smart AI TV",
-    "category": "TV & Heimkino",
-    "price": 899,
-    "checkedAt": "2026-12-04T08:52:53.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GXZMW88Y.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T09:01:22.079Z"
   }
 ]
