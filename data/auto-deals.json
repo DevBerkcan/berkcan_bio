@@ -1,5 +1,41 @@
 [
   {
+    "id": "auto-b0f99vb275",
+    "asin": "B0F99VB275",
+    "title": "Tomb Raider IV-VI Remastered Starring Lara Croft ~ 18,70€ für Nintendo …",
+    "category": "Gaming",
+    "price": 18.7,
+    "checkedAt": "2026-12-05T11:05:07.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F99VB275.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T11:13:37.920Z"
+  },
+  {
+    "id": "auto-b098k41cvj",
+    "asin": "B098K41CVJ",
+    "title": "Braun Series 9 Pro 9477cc Elektrorasierer inkl. PowerCase & …",
+    "category": "Beauty & Pflege",
+    "price": 279.99,
+    "oldPrice": 337.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-05T11:12:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B098K41CVJ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T11:13:32.719Z"
+  },
+  {
+    "id": "queue-b0ccz26b5v",
+    "asin": "B0CCZ26B5V",
+    "title": "Bose QuietComfort Over-Ear Kopfhörer mit Noise-Cancelling",
+    "subtitle": "Kabellose Over-Ear-Kopfhörer mit ANC und Mikrofon, in Schwarz oder Weiß.",
+    "category": "Audio",
+    "price": 151.96,
+    "checkedAt": "2026-12-05T09:31:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CCZ26B5V.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T11:13:09.456Z"
+  },
+  {
     "id": "auto-b0gzl2qt3v",
     "asin": "B0GZL2QT3V",
     "title": "MARSUPILAMI 2 - SALSA PALOMBIA PS5 / Nintendo Switch",
@@ -9,7 +45,8 @@
     "checkedAt": "2026-12-05T10:56:27.000Z",
     "image": "https://m.media-amazon.com/images/P/B0GZL2QT3V.03._SCLZZZZZZZ_SX500_.jpg",
     "temperature": 211,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T11:13:27.409Z"
   },
   {
     "id": "auto-b0fpxf7tzv",
@@ -132,16 +169,6 @@
     "telegramPostedAt": "2026-12-05T09:59:23.828Z"
   },
   {
-    "id": "auto-b0ccz26b5v",
-    "asin": "B0CCZ26B5V",
-    "title": "Bose QuietComfort Kabellose Kopfhörer mit Mikrofon und …",
-    "category": "Audio",
-    "price": 151.96,
-    "checkedAt": "2026-12-05T09:31:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CCZ26B5V.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
     "id": "auto-b08tsf3mrg",
     "asin": "B08TSF3MRG",
     "title": "Philips Steamer 3000 Serie, Weiß, 1000 W",
@@ -237,7 +264,8 @@
     "price": 217.66,
     "checkedAt": "2026-12-05T06:30:11.000Z",
     "image": "https://m.media-amazon.com/images/P/B0FPXH49FF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T11:13:46.976Z"
   },
   {
     "id": "auto-b0d47vw64n",
@@ -269,7 +297,8 @@
     "price": 138.99,
     "checkedAt": "2026-12-05T07:27:25.000Z",
     "image": "https://static.mydealz.de/threads/raw/LyUPW/2889489_1/re/768x768/qt/55/2889489_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T11:13:42.719Z"
   },
   {
     "id": "auto-b0fy6qh12d",
@@ -585,7 +614,8 @@
     "price": 23.74,
     "checkedAt": "2026-12-05T00:08:21.000Z",
     "image": "https://m.media-amazon.com/images/P/B071KBX7CM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T11:13:51.119Z"
   },
   {
     "id": "auto-b0h1xf9xd6",
@@ -1288,19 +1318,6 @@
     "image": "https://static.mydealz.de/threads/raw/iJjad/2889090_1/re/768x768/qt/55/2889090_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-04T13:26:53.588Z"
-  },
-  {
-    "id": "auto-b0ftx2gx3n",
-    "asin": "B0FTX2GX3N",
-    "title": "LEGO Große Weihnachtsmann-Minifigur (40820)",
-    "category": "Spielzeug & LEGO",
-    "price": 39.99,
-    "oldPrice": 59.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-04T11:02:19.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FTX2GX3N.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T13:12:12.194Z"
   },
   {
     "id": "auto-b0bcf8pv6x",
