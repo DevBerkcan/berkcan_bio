@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0gxw9c8qc",
+    "asin": "B0GXW9C8QC",
+    "title": "Bose QuietComfort Kopfhörer (2. Gen.) – Kabellose Over-Ear-Kopfhörer, …",
+    "category": "Audio",
+    "price": 239.96,
+    "checkedAt": "2026-12-05T07:50:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GXW9C8QC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T08:00:24.382Z"
+  },
+  {
     "id": "auto-b0cqtjcf6f",
     "asin": "B0CQTJCF6F",
     "title": "Kärcher Dampfreiniger SC 3 Deluxe",
@@ -17,7 +28,8 @@
     "price": 23.98,
     "checkedAt": "2026-12-05T07:41:32.000Z",
     "image": "https://m.media-amazon.com/images/P/B00ZVUZVFI.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T08:00:35.090Z"
   },
   {
     "id": "auto-b0dsldxm6f",
@@ -1280,29 +1292,5 @@
     "image": "https://m.media-amazon.com/images/P/B01MY20YAN.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-04T08:46:30.654Z"
-  },
-  {
-    "id": "auto-b0cr9z6476",
-    "asin": "B0CR9Z6476",
-    "title": "Miracase für iPhone 14 Hülle mit Magsafe-2 9H+ Panzerglas-schwarz",
-    "category": "Smartphone & Tablet",
-    "price": 15.98,
-    "checkedAt": "2026-12-04T07:52:19.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CR9Z6476.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T08:02:53.861Z"
-  },
-  {
-    "id": "auto-b0gff8ky1z",
-    "asin": "B0GFF8KY1Z",
-    "title": "SCUF Valor Pro Wireless – Xbox/PC-Controller",
-    "category": "Gaming",
-    "price": 147.99,
-    "oldPrice": 179.76,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-04T07:54:34.000Z",
-    "image": "https://static.mydealz.de/threads/raw/0hyfK/2888851_1/re/768x768/qt/55/2888851_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T08:02:48.683Z"
   }
 ]
