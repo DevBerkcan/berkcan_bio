@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b07yv6dkjk",
+    "asin": "B07YV6DKJK",
+    "title": "G.SKILL F4-3200C16D-32GIS Aegis DDR4 32GB PC 3200 CL16 KIT",
+    "category": "Computer",
+    "price": 203.78,
+    "checkedAt": "2026-12-05T06:54:10.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07YV6DKJK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T07:01:19.574Z"
+  },
+  {
     "id": "auto-b00hhierfw",
     "asin": "B00HHIERFW",
     "title": "Brennenstuhl Premium-Line, Steckdosenleiste 6-Fach für die …",
@@ -1273,16 +1284,5 @@
     "temperature": 104,
     "source": "auto",
     "telegramPostedAt": "2026-12-04T07:17:57.270Z"
-  },
-  {
-    "id": "auto-b0hcnn7g87",
-    "asin": "B0HCNN7G87",
-    "title": "LISEN 136W 3-in-1 Zigarettenanzünder-Schnellladegerät",
-    "category": "Zubehör & Laden",
-    "price": 9.99,
-    "checkedAt": "2026-12-04T06:58:14.000Z",
-    "image": "https://static.mydealz.de/threads/raw/9F5XA/2888819_1/re/768x768/qt/55/2888819_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T07:03:35.452Z"
   }
 ]
