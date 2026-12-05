@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b00hhierfw",
+    "asin": "B00HHIERFW",
+    "title": "Brennenstuhl Premium-Line, Steckdosenleiste 6-Fach für die …",
+    "subtitle": "🔥 1154° bei mydealz",
+    "category": "Smart Home",
+    "price": 10.86,
+    "checkedAt": "2026-12-05T06:28:19.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00HHIERFW.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 1154,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T06:32:03.411Z"
+  },
+  {
     "id": "auto-b06xy8bynw",
     "asin": "B06XY8BYNW",
     "title": "HmIP / Homematic IP: Rollladenaktor HmIP-FROLL Unterputz UP",
@@ -1270,16 +1283,5 @@
     "image": "https://static.mydealz.de/threads/raw/9F5XA/2888819_1/re/768x768/qt/55/2888819_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-04T07:03:35.452Z"
-  },
-  {
-    "id": "auto-b09w8kq782",
-    "asin": "B09W8KQ782",
-    "title": "Kindle Scribe 1. Generation – 2022 - mit 10,2-Zoll-Paperwhite-Display …",
-    "category": "Amazon-Geräte",
-    "price": 187.99,
-    "checkedAt": "2026-12-04T06:23:02.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09W8KQ782.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T06:34:15.491Z"
   }
 ]
