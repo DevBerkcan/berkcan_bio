@@ -1,5 +1,61 @@
 [
   {
+    "id": "auto-b085hkpcyv",
+    "asin": "B085HKPCYV",
+    "title": "bruder 62104 - bworld John Deere Rasentraktor mit Anhänger & Gärtner",
+    "category": "Spielzeug & LEGO",
+    "price": 20.29,
+    "checkedAt": "2026-12-05T11:38:11.000Z",
+    "image": "https://m.media-amazon.com/images/P/B085HKPCYV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T12:28:19.675Z"
+  },
+  {
+    "id": "auto-b07yyjrxqr",
+    "asin": "B07YYJRXQR",
+    "title": "USB-Stick SANDISK 128 GB Ultra Dual Drive GO, USB-C & USB-A , bis zu …",
+    "category": "Computer",
+    "price": 19.46,
+    "checkedAt": "2026-12-05T12:13:20.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07YYJRXQR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T12:28:14.473Z"
+  },
+  {
+    "id": "auto-b06xb9xs7t",
+    "asin": "B06XB9XS7T",
+    "title": "Philips Handmixer 5000 Serie HR3741/00, 450 W, 5 Stufen + Turbo",
+    "category": "Küche",
+    "price": 19.93,
+    "checkedAt": "2026-12-05T12:20:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B06XB9XS7T.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T12:28:09.242Z"
+  },
+  {
+    "id": "auto-b0gxfhx51r",
+    "asin": "B0GXFHX51R",
+    "title": "Bosch Professional 12V System Akku-Bohrschrauber GSR 12V-32 + 2x 3,0 …",
+    "category": "Werkzeug",
+    "price": 163.17,
+    "checkedAt": "2026-12-05T12:26:13.000Z",
+    "image": "https://static.mydealz.de/threads/raw/0IW6T/2889710_1/re/768x768/qt/55/2889710_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T12:28:03.549Z"
+  },
+  {
+    "id": "queue-b0ddtpcyjq",
+    "asin": "B0DDTPCYJQ",
+    "title": "AEG 6000 SenseCook Einbaubackofen mit SteamCrisp",
+    "subtitle": "WLAN-fähiger Einbaubackofen mit Dampffunktion und Pyrolyse-Selbstreinigung.",
+    "category": "Haushalt",
+    "price": 582.46,
+    "checkedAt": "2026-12-05T06:31:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DDTPCYJQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T12:27:48.605Z"
+  },
+  {
     "id": "auto-b09qmbn72m",
     "asin": "B09QMBN72M",
     "title": "BOSS Herren 3-Pack T Flex Tapered-Fit T-Shirt aus wasserabweisendem …",
@@ -727,7 +783,8 @@
     "price": 21.58,
     "checkedAt": "2026-12-05T01:14:27.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DP1JZ6DT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T12:28:24.014Z"
   },
   {
     "id": "auto-b0g1mk2kdg",
