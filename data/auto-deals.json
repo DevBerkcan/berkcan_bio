@@ -1,5 +1,54 @@
 [
   {
+    "id": "auto-b0cy2qs5s8",
+    "asin": "B0CY2QS5S8",
+    "title": "Torabhaig Cnoc Na Mòine Chapter No. 3 Single Malt Scotch Whisky 0,7l …",
+    "category": "Lebensmittel & Drinks",
+    "price": 42.29,
+    "checkedAt": "2026-12-05T11:52:11.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CY2QS5S8.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T11:58:44.740Z"
+  },
+  {
+    "id": "auto-b0dm6cd8ng",
+    "asin": "B0DM6CD8NG",
+    "title": "Acer Nitro XV272U W2 Gaming Monitor – 27 Zoll (68,6 cm), WQHD …",
+    "category": "Computer",
+    "price": 168.2,
+    "oldPrice": 249,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-05T11:44:50.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DM6CD8NG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T11:58:38.809Z"
+  },
+  {
+    "id": "auto-b0hd1cd11m",
+    "asin": "B0HD1CD11M",
+    "title": "The Walking Dead: Streets of Survival Deluxe Edition",
+    "category": "Tech",
+    "price": 20,
+    "oldPrice": 29.95,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-05T11:44:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HD1CD11M.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T11:58:33.381Z"
+  },
+  {
+    "id": "queue-b071kbx7cm",
+    "asin": "B071KBX7CM",
+    "title": "Metroid Prime 4: Beyond (Nintendo Switch)",
+    "subtitle": "Physisches Modul des neuen Metroid-Abenteuers für die Nintendo Switch.",
+    "category": "Gaming",
+    "price": 23.74,
+    "checkedAt": "2026-12-05T00:08:21.000Z",
+    "image": "https://m.media-amazon.com/images/P/B071KBX7CM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-05T11:58:14.500Z"
+  },
+  {
     "id": "auto-b0c5jp8jpk",
     "asin": "B0C5JP8JPK",
     "title": "Hama USB-Hub Ultra Slim mit 4× USB-A 3.2 (5 Gbit/s), USB-C-Adapter & …",
@@ -715,17 +764,6 @@
     "telegramPostedAt": "2026-12-05T09:44:32.233Z"
   },
   {
-    "id": "auto-b071kbx7cm",
-    "asin": "B071KBX7CM",
-    "title": "Metroid Prime 4: Beyond",
-    "category": "Tech",
-    "price": 23.74,
-    "checkedAt": "2026-12-05T00:08:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B071KBX7CM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T11:13:51.119Z"
-  },
-  {
     "id": "auto-b0h1xf9xd6",
     "asin": "B0H1XF9XD6",
     "title": "STAR WARS Zero Company",
@@ -1426,17 +1464,6 @@
     "image": "https://static.mydealz.de/threads/raw/iJjad/2889090_1/re/768x768/qt/55/2889090_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-04T13:26:53.588Z"
-  },
-  {
-    "id": "auto-b0bcf8pv6x",
-    "asin": "B0BCF8PV6X",
-    "title": "Ravensburger 27460 - Disney Labyrinth - Der Familienspiel-Klassiker …",
-    "category": "Spielzeug & LEGO",
-    "price": 17.5,
-    "checkedAt": "2026-12-04T11:53:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BCF8PV6X.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T12:57:20.524Z"
   },
   {
     "id": "auto-b0dkfg8kzp",
