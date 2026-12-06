@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0cg1m7dtl",
+    "asin": "B0CG1M7DTL",
+    "title": "Axus AXD55 Digitalpiano, 88 gewichtete Hammertasten und Sustainpedal",
+    "category": "Tech",
+    "price": 95.11,
+    "checkedAt": "2026-12-06T10:24:52.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CG1M7DTL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T10:40:09.441Z"
+  },
+  {
+    "id": "auto-b0d6mw98tk",
+    "asin": "B0D6MW98TK",
+    "title": "Fireshine Games Balatro Special Edition - [Nintendo Switch]",
+    "category": "Gaming",
+    "price": 18.99,
+    "checkedAt": "2026-12-06T10:35:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D6MW98TK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T10:40:04.171Z"
+  },
+  {
     "id": "auto-b0cj7x1799",
     "asin": "B0CJ7X1799",
     "title": "Arcade1Up Time Crisis Deluxe Machine",
@@ -1001,44 +1023,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DG36T62W.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-05T10:43:49.518Z"
-  },
-  {
-    "id": "auto-b0fdkwfkjn",
-    "asin": "B0FDKWFKJN",
-    "title": "Borderlands 4",
-    "subtitle": "🔥 290° bei mydealz",
-    "category": "Tech",
-    "price": 14.39,
-    "checkedAt": "2026-12-05T10:27:53.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FDKWFKJN.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 290,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T10:29:04.738Z"
-  },
-  {
-    "id": "auto-b0b24smfxk",
-    "asin": "B0B24SMFXK",
-    "title": "uvex urban Planet LED Fahrradhelm – City-Helm mit LED-Rücklicht in 3 …",
-    "category": "Sport & Outdoor",
-    "price": 63,
-    "oldPrice": 79.98,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-05T10:25:20.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0B24SMFXK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T10:29:00.357Z"
-  },
-  {
-    "id": "auto-b0gxzhzd2z",
-    "asin": "B0GXZHZD2Z",
-    "title": "Samsung Mini LED M80H 4K UHD Fernseher (55\", 75\", 85\") – 144 Hz, Mini …",
-    "category": "TV & Heimkino",
-    "price": 479,
-    "oldPrice": 1049,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-05T10:26:11.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GXZHZD2Z.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T10:28:51.111Z"
   }
 ]
