@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0fc311597",
+    "asin": "B0FC311597",
+    "title": "Anno 117: Pax Romana ~ 24,95€",
+    "category": "Bücher & Filme",
+    "price": 24.95,
+    "checkedAt": "2026-12-06T12:28:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FC311597.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T12:37:09.145Z"
+  },
+  {
     "id": "auto-b097767glr",
     "asin": "B097767GLR",
     "title": "Crocs Brooklyn Buckle Low Wedge Damen Plateau-Pantoletten",
@@ -810,38 +821,5 @@
     "image": "https://m.media-amazon.com/images/P/B086WZ8BP9.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-05T12:57:45.892Z"
-  },
-  {
-    "id": "auto-b0bp8d29wb",
-    "asin": "B0BP8D29WB",
-    "title": "Adidas Crew Unisex Socken 3 Paar - Gr. 37-45 - 75% Baumwolle",
-    "category": "Tech",
-    "price": 5.99,
-    "checkedAt": "2026-12-05T12:30:07.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BP8D29WB.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T12:43:08.936Z"
-  },
-  {
-    "id": "auto-b0dqv3lcz1",
-    "asin": "B0DQV3LCZ1",
-    "title": "Bosch PRO Akku-Winkelschleifer GWS 18V-8",
-    "category": "Werkzeug",
-    "price": 91.65,
-    "checkedAt": "2026-12-05T12:30:47.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DQV3LCZ1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T12:43:03.549Z"
-  },
-  {
-    "id": "auto-b0gxfhx51r",
-    "asin": "B0GXFHX51R",
-    "title": "Bosch Professional 12V System Akku-Bohrschrauber GSR 12V-32 + 2x 3,0 …",
-    "category": "Werkzeug",
-    "price": 163.17,
-    "checkedAt": "2026-12-05T12:26:13.000Z",
-    "image": "https://static.mydealz.de/threads/raw/0IW6T/2889710_1/re/768x768/qt/55/2889710_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T12:28:03.549Z"
   }
 ]
