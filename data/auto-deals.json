@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b01mubnpyp",
+    "asin": "B01MUBNPYP",
+    "title": "Super Mario Odyssey - Nintendo Switch - USK - Prime / Otto UP",
+    "category": "Gaming",
+    "price": 44.95,
+    "checkedAt": "2026-12-06T08:12:39.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01MUBNPYP.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T08:28:22.995Z"
+  },
+  {
+    "id": "auto-b0gwmwc94l",
+    "asin": "B0GWMWC94L",
+    "title": "Sharknado – More Sharks, More Nado! – 10th Anniversary Edition - 4K …",
+    "category": "Tech",
+    "price": 12.5,
+    "checkedAt": "2026-12-06T08:18:32.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GWMWC94L.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T08:28:17.793Z"
+  },
+  {
     "id": "auto-b0chrn9758",
     "asin": "B0CHRN9758",
     "title": "STONE REEF Innensechskantschlüssel Set 13 tlg 1,27-10 mm Kugelkopf …",
@@ -101,7 +123,8 @@
     "oldPriceLabel": "Vergleichspreis",
     "checkedAt": "2026-12-06T01:32:33.000Z",
     "image": "https://m.media-amazon.com/images/P/B000066JCX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T08:28:12.458Z"
   },
   {
     "id": "auto-b09wzlky2j",
