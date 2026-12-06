@@ -709,18 +709,6 @@
     "telegramPostedAt": "2026-12-05T11:58:33.381Z"
   },
   {
-    "id": "queue-b071kbx7cm",
-    "asin": "B071KBX7CM",
-    "title": "Metroid Prime 4: Beyond (Nintendo Switch)",
-    "subtitle": "Physisches Modul des neuen Metroid-Abenteuers für die Nintendo Switch.",
-    "category": "Gaming",
-    "price": 23.74,
-    "checkedAt": "2026-12-05T00:08:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B071KBX7CM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T11:58:14.500Z"
-  },
-  {
     "id": "auto-b0c5jp8jpk",
     "asin": "B0C5JP8JPK",
     "title": "Hama USB-Hub Ultra Slim mit 4× USB-A 3.2 (5 Gbit/s), USB-C-Adapter & …",
@@ -1411,16 +1399,5 @@
     "image": "https://m.media-amazon.com/images/P/B0F2TT8Q7M.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-05T09:44:32.233Z"
-  },
-  {
-    "id": "auto-b0h1xf9xd6",
-    "asin": "B0H1XF9XD6",
-    "title": "STAR WARS Zero Company",
-    "category": "Tech",
-    "price": 31.99,
-    "checkedAt": "2026-12-04T23:57:17.000Z",
-    "image": "https://static.mydealz.de/threads/raw/yOofw/2889417_1/re/768x768/qt/55/2889417_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-04T23:59:48.007Z"
   }
 ]
