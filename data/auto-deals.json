@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b0dclkzyfr",
+    "asin": "B0DCLKZYFR",
+    "title": "GoPro Makroobjektiv-Mod (HERO13 Black) – Offizielles GoPro-Zubehör",
+    "category": "Foto & Video",
+    "price": 87,
+    "checkedAt": "2026-12-06T05:38:46.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DCLKZYFR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b07rpvqy62",
     "asin": "B07RPVQY62",
     "title": "TP-Link LS105G 5-Ports Gigabit Netzwerk Switch",
@@ -29,7 +39,8 @@
     "oldPriceLabel": "Vergleichspreis",
     "checkedAt": "2026-12-06T01:57:24.000Z",
     "image": "https://m.media-amazon.com/images/P/B0GTS4DDV8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T06:01:33.692Z"
   },
   {
     "id": "auto-b000066jcx",
@@ -1328,18 +1339,5 @@
     "temperature": 1154,
     "source": "auto",
     "telegramPostedAt": "2026-12-05T06:32:03.411Z"
-  },
-  {
-    "id": "auto-b06xy8bynw",
-    "asin": "B06XY8BYNW",
-    "title": "HmIP / Homematic IP: Rollladenaktor HmIP-FROLL Unterputz UP",
-    "category": "Tech",
-    "price": 39.8,
-    "oldPrice": 49.95,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-05T05:52:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B06XY8BYNW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T06:17:23.243Z"
   }
 ]
