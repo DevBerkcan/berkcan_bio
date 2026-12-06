@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0ggsvm789",
+    "asin": "B0GGSVM789",
+    "title": "LEGO Speed Champions BMW M3 (E30) 77263",
+    "category": "Spielzeug & LEGO",
+    "price": 18.2,
+    "checkedAt": "2026-12-06T10:33:39.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GGSVM789.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T11:38:48.730Z"
+  },
+  {
     "id": "auto-b0d83c6h8p",
     "asin": "B0D83C6H8P",
     "title": "Scheppach TB99 Werkzeugkoffer gefüllt 90-tlg Werkzeug Set",
@@ -821,17 +832,6 @@
     "telegramPostedAt": "2026-12-05T12:43:03.549Z"
   },
   {
-    "id": "auto-b085hkpcyv",
-    "asin": "B085HKPCYV",
-    "title": "bruder 62104 - bworld John Deere Rasentraktor mit Anhänger & Gärtner",
-    "category": "Spielzeug & LEGO",
-    "price": 20.29,
-    "checkedAt": "2026-12-05T11:38:11.000Z",
-    "image": "https://m.media-amazon.com/images/P/B085HKPCYV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T12:28:19.675Z"
-  },
-  {
     "id": "auto-b07yyjrxqr",
     "asin": "B07YYJRXQR",
     "title": "USB-Stick SANDISK 128 GB Ultra Dual Drive GO, USB-C & USB-A , bis zu …",
@@ -911,51 +911,5 @@
     "image": "https://m.media-amazon.com/images/P/B0HD1CD11M.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-05T11:58:33.381Z"
-  },
-  {
-    "id": "auto-b0c5jp8jpk",
-    "asin": "B0C5JP8JPK",
-    "title": "Hama USB-Hub Ultra Slim mit 4× USB-A 3.2 (5 Gbit/s), USB-C-Adapter & …",
-    "category": "Tech",
-    "price": 13.87,
-    "checkedAt": "2026-12-05T11:33:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C5JP8JPK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T11:43:52.020Z"
-  },
-  {
-    "id": "auto-b078k5k75w",
-    "asin": "B078K5K75W",
-    "title": "Makita DRT50ZJX2 Multifunktionsfräse 18V",
-    "category": "Werkzeug",
-    "price": 204.53,
-    "checkedAt": "2026-12-05T11:36:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B078K5K75W.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T11:43:46.599Z"
-  },
-  {
-    "id": "auto-b0dttq84t5",
-    "asin": "B0DTTQ84T5",
-    "title": "Gillette Fusion 5 Pro Glide Ersatzkingen 16 St.",
-    "category": "Tech",
-    "price": 40.89,
-    "checkedAt": "2026-12-05T11:37:23.000Z",
-    "image": "https://static.mydealz.de/threads/raw/yOeHa/2889670_1/re/768x768/qt/55/2889670_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T11:43:41.283Z"
-  },
-  {
-    "id": "auto-b0dgtwvmdz",
-    "asin": "B0DGTWVMDZ",
-    "title": "Beko BBIS17300BCS Einbau-Backofen",
-    "category": "Tech",
-    "price": 247.14,
-    "oldPrice": 331.72,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-05T11:30:31.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DGTWVMDZ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T11:43:34.426Z"
   }
 ]
