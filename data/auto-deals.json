@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b000ktavge",
+    "asin": "B000KTAVGE",
+    "title": "PiCK UP! Original Thekenaufsteller per Spar-Abo",
+    "category": "Lebensmittel & Drinks",
+    "price": 9.07,
+    "oldPrice": 14.94,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-06T09:10:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000KTAVGE.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T09:12:10.319Z"
+  },
+  {
     "id": "auto-b01mubnpyp",
     "asin": "B01MUBNPYP",
     "title": "Super Mario Odyssey - Nintendo Switch - USK - Prime / Otto UP",
@@ -1117,27 +1130,5 @@
     "image": "https://m.media-amazon.com/images/P/B0G6LSNF4F.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-05T09:29:46.957Z"
-  },
-  {
-    "id": "auto-b0f5wmskk4",
-    "asin": "B0F5WMSKK4",
-    "title": "Cyberpunk 2077 Ultimate Edition Nintendo Switch 2 Amazon Prime 12,59 …",
-    "category": "Gaming",
-    "price": 50.36,
-    "checkedAt": "2026-12-05T09:11:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F5WMSKK4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T09:14:58.517Z"
-  },
-  {
-    "id": "auto-b0h4z2xr1s",
-    "asin": "B0H4Z2XR1S",
-    "title": "Onimusha Way of the Sword Nintendo Switch 2 Amazon Prime 11,41 …",
-    "category": "Gaming",
-    "price": 45.66,
-    "checkedAt": "2026-12-05T08:58:47.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H4Z2XR1S.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T09:00:11.307Z"
   }
 ]
