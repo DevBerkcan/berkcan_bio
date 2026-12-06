@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0d7h9fsbs",
+    "asin": "B0D7H9FSBS",
+    "title": "Einhell Original Stativ 85-170 cm, 5/8\" Stativgewinde inkl 1/4\" …",
+    "category": "Werkzeug",
+    "price": 31.99,
+    "checkedAt": "2026-12-06T06:02:55.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D7H9FSBS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T06:16:23.106Z"
+  },
+  {
     "id": "auto-b0dclkzyfr",
     "asin": "B0DCLKZYFR",
     "title": "GoPro Makroobjektiv-Mod (HERO13 Black) – Offizielles GoPro-Zubehör",
@@ -7,7 +18,8 @@
     "price": 87,
     "checkedAt": "2026-12-06T05:38:46.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DCLKZYFR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T06:16:27.787Z"
   },
   {
     "id": "auto-b07rpvqy62",
@@ -17,7 +29,8 @@
     "price": 14,
     "checkedAt": "2026-12-06T05:29:13.000Z",
     "image": "https://m.media-amazon.com/images/P/B07RPVQY62.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T06:16:32.193Z"
   },
   {
     "id": "auto-b0gh45cjgj",
@@ -796,18 +809,6 @@
     "image": "https://m.media-amazon.com/images/P/B0DGTWVMDZ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-05T11:43:34.426Z"
-  },
-  {
-    "id": "queue-b07wsvhpdp",
-    "asin": "B07WSVHPDP",
-    "title": "Homematic IP Heizkörperthermostat Basic",
-    "subtitle": "Smartes Heizkörperthermostat zum Heizkosten sparen, per Klick-Coupon reduziert.",
-    "category": "Smart Home",
-    "price": 23.9,
-    "checkedAt": "2026-12-05T06:07:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07WSVHPDP.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T11:43:11.415Z"
   },
   {
     "id": "auto-b09g2rmpss",
