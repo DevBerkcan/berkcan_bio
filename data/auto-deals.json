@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0d2593yz2",
+    "asin": "B0D2593YZ2",
+    "title": "Contour Unimouse Ergonomische Maus",
+    "category": "Computer",
+    "price": 75,
+    "checkedAt": "2026-12-06T10:41:34.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D2593YZ2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T10:54:45.325Z"
+  },
+  {
     "id": "auto-b0cg1m7dtl",
     "asin": "B0CG1M7DTL",
     "title": "Axus AXD55 Digitalpiano, 88 gewichtete Hammertasten und Sustainpedal",
@@ -988,40 +999,5 @@
     "image": "https://m.media-amazon.com/images/P/B098K41CVJ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-05T11:13:32.719Z"
-  },
-  {
-    "id": "auto-b0fldpjqlf",
-    "asin": "B0FLDPJQLF",
-    "title": "STANLEY 1913 IceFlow Bottle Twist Flip 0,71 l",
-    "category": "Tech",
-    "price": 22.5,
-    "oldPrice": 44.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-05T10:48:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FLDPJQLF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T10:58:34.454Z"
-  },
-  {
-    "id": "auto-b07rjz5f1y",
-    "asin": "B07RJZ5F1Y",
-    "title": "Homematic IP stellmotor FalMot Fußbodenheizung",
-    "category": "Tech",
-    "price": 12.7,
-    "checkedAt": "2026-12-05T10:40:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07RJZ5F1Y.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T10:43:54.659Z"
-  },
-  {
-    "id": "auto-b0dg36t62w",
-    "asin": "B0DG36T62W",
-    "title": "Tullamore Dew Geschenkset mit Longdrink-Glas 40% 0.7l, Irish Whiskey – …",
-    "category": "Lebensmittel & Drinks",
-    "price": 12.99,
-    "checkedAt": "2026-12-05T10:42:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DG36T62W.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T10:43:49.518Z"
   }
 ]
