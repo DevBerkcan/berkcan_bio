@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0dswf1g8v",
+    "asin": "B0DSWF1G8V",
+    "title": "CATAN Seefahrer Erweiterung zu dem Brettspiel Catan - Das Spiel …",
+    "category": "Spielzeug & LEGO",
+    "price": 19.99,
+    "checkedAt": "2026-12-06T18:15:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DSWF1G8V.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T19:40:43.026Z"
+  },
+  {
     "id": "auto-b0dq1bmjvg",
     "asin": "B0DQ1BMJVG",
     "title": "Preisfehler - SCOOPER Energy 1x Spicy Cherry Xtra Strong",
@@ -573,27 +584,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GJ4T4S7K.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-05T19:48:58.248Z"
-  },
-  {
-    "id": "auto-b0bg9h4pvj",
-    "asin": "B0BG9H4PVJ",
-    "title": "Game of Thrones Herren-Adventskalender – 12 Paar Socken",
-    "category": "Tech",
-    "price": 14.99,
-    "checkedAt": "2026-12-05T19:29:08.000Z",
-    "image": "https://static.mydealz.de/threads/raw/2qQho/2889884_1/re/768x768/qt/55/2889884_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T19:34:04.893Z"
-  },
-  {
-    "id": "auto-b0fpm96l6g",
-    "asin": "B0FPM96L6G",
-    "title": "PHILIPS Multigroom Series 7000 All-in-One 16-teiliger Barttrimmer und …",
-    "category": "Tech",
-    "price": 54.99,
-    "checkedAt": "2026-12-05T19:32:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPM96L6G.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T19:33:58.648Z"
   }
 ]
