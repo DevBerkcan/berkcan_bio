@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0dp583wnm",
+    "asin": "B0DP583WNM",
+    "title": "Instant Pot Vortex Dual Heißluftfritteuse, 2 × 4 l, schwarz",
+    "category": "Küche",
+    "price": 69.99,
+    "checkedAt": "2026-12-06T07:47:06.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DP583WNM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T07:58:57.397Z"
+  },
+  {
+    "id": "auto-b0fgxyp5fq",
+    "asin": "B0FGXYP5FQ",
+    "title": "Rieker Damen 54000 Sneaker Low Farbe blau",
+    "category": "Mode & Reise",
+    "price": 28.67,
+    "checkedAt": "2026-12-06T07:51:54.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FGXYP5FQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T07:58:33.335Z"
+  },
+  {
     "id": "auto-b0d7h9fsbs",
     "asin": "B0D7H9FSBS",
     "title": "Einhell Original Stativ 85-170 cm, 5/8\" Stativgewinde inkl 1/4\" …",
@@ -1169,16 +1191,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GK9XS5JR.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-05T08:15:13.872Z"
-  },
-  {
-    "id": "auto-b0gxw9c8qc",
-    "asin": "B0GXW9C8QC",
-    "title": "Bose QuietComfort Kopfhörer (2. Gen.) – Kabellose Over-Ear-Kopfhörer, …",
-    "category": "Audio",
-    "price": 239.96,
-    "checkedAt": "2026-12-05T07:50:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GXW9C8QC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T08:00:24.382Z"
   }
 ]
