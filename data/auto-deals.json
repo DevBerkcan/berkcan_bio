@@ -40,7 +40,8 @@
     "price": 26,
     "checkedAt": "2026-12-06T05:21:35.000Z",
     "image": "https://m.media-amazon.com/images/P/B0GH45CJGJ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T06:31:08.832Z"
   },
   {
     "id": "auto-b0gts4ddv8",
@@ -1094,17 +1095,6 @@
     "telegramPostedAt": "2026-12-05T09:00:11.307Z"
   },
   {
-    "id": "auto-b0fpxh49ff",
-    "asin": "B0FPXH49FF",
-    "title": "LEGO Marvel S.H.I.E.L.D.-Helicarrier 76354 - 6 Minifiguren inkl. …",
-    "category": "Spielzeug & LEGO",
-    "price": 217.66,
-    "checkedAt": "2026-12-05T06:30:11.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPXH49FF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T11:13:46.976Z"
-  },
-  {
     "id": "auto-b0d47vw64n",
     "asin": "B0D47VW64N",
     "title": "Assassin's Creed Shadows PlayStation 5 Amazon Prime 5,82 €-Coupon …",
@@ -1327,18 +1317,5 @@
     "image": "https://m.media-amazon.com/images/P/B07YV6DKJK.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-05T07:01:19.574Z"
-  },
-  {
-    "id": "auto-b00hhierfw",
-    "asin": "B00HHIERFW",
-    "title": "Brennenstuhl Premium-Line, Steckdosenleiste 6-Fach für die …",
-    "subtitle": "🔥 1154° bei mydealz",
-    "category": "Smart Home",
-    "price": 10.86,
-    "checkedAt": "2026-12-05T06:28:19.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00HHIERFW.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 1154,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T06:32:03.411Z"
   }
 ]
