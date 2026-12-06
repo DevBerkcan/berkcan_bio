@@ -1,14 +1,28 @@
 [
   {
-    "id": "auto-b000vj8h7i",
+    "id": "auto-b0ffnttdlk",
+    "asin": "B0FFNTTDLK",
+    "title": "LEGO Schwebender Baby-Elefant 40814 Bausatz für Erwachsene",
+    "category": "Spielzeug & LEGO",
+    "price": 20.99,
+    "oldPrice": 29.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-06T09:13:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FFNTTDLK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T09:56:12.468Z"
+  },
+  {
+    "id": "queue-b000vj8h7i",
     "asin": "B000VJ8H7I",
     "title": "Bodum Kenya French Press Kaffeebereiter",
-    "category": "Tech",
+    "subtitle": "Vollmundiger Kaffee ganz ohne Papierfilter oder Plastikkapseln.",
+    "category": "Haushalt",
     "price": 8.2,
     "checkedAt": "2026-12-06T09:30:09.000Z",
     "image": "https://m.media-amazon.com/images/P/B000VJ8H7I.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
-    "telegramPostedAt": "2026-12-06T09:41:33.436Z"
+    "telegramPostedAt": "2026-12-06T09:55:51.291Z"
   },
   {
     "id": "auto-b0fjfk5s8p",
@@ -1063,38 +1077,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FYFLVMML.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-05T10:14:13.332Z"
-  },
-  {
-    "id": "auto-b003875faw",
-    "asin": "B003875FAW",
-    "title": "DYMO Prägeband 3D schwarz, blau, rot für Junior & Omega …",
-    "category": "Tech",
-    "price": 5.29,
-    "checkedAt": "2026-12-05T09:52:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B003875FAW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T09:59:23.828Z"
-  },
-  {
-    "id": "auto-b0f9yncch8",
-    "asin": "B0F9YNCCH8",
-    "title": "Philips Evnia 27M2N3200NF 27 Zoll Monitor IPS, Full-HD, 144 Hz …",
-    "category": "Computer",
-    "price": 79,
-    "checkedAt": "2026-12-05T09:41:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F9YNCCH8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T09:44:43.013Z"
-  },
-  {
-    "id": "auto-b0c5hqvmqs",
-    "asin": "B0C5HQVMQS",
-    "title": "Powerbar - PowerGel Multiflavour Box - 12x41g - High Carb Energie Gele …",
-    "category": "Sport & Outdoor",
-    "price": 15.85,
-    "checkedAt": "2026-12-05T09:43:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C5HQVMQS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T09:44:37.616Z"
   }
 ]
