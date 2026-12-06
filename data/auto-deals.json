@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0hrzs437c",
+    "asin": "B0HRZS437C",
+    "title": "Pokémon-Sammelkartenspiel: Deckbau-Kollektion Pokemon",
+    "category": "Spielzeug & LEGO",
+    "price": 10.99,
+    "checkedAt": "2026-12-06T11:54:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HRZS437C.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T13:35:35.189Z"
+  },
+  {
     "id": "auto-b0b9142j5l",
     "asin": "B0B9142J5L",
     "title": "CLIF BAR Chocolate Almond Fudge 12x68g",
@@ -748,17 +759,6 @@
     "telegramPostedAt": "2026-12-05T15:10:04.752Z"
   },
   {
-    "id": "auto-b0916yhdxz",
-    "asin": "B0916YHDXZ",
-    "title": "KOSMOS EXIT – Die Rückkehr in die verlassene Hütte",
-    "category": "Spielzeug & LEGO",
-    "price": 8.99,
-    "checkedAt": "2026-12-05T13:24:56.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0916YHDXZ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T14:55:27.496Z"
-  },
-  {
     "id": "auto-b0hpmlkzf4",
     "asin": "B0HPMLKZF4",
     "title": "TaraCarpet Kurzflor Teppich rutschfest & weich Dunkelgrün 120x160 cm – …",
@@ -779,27 +779,5 @@
     "image": "https://m.media-amazon.com/images/P/B0H8Y56KYR.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-05T13:41:58.834Z"
-  },
-  {
-    "id": "auto-b01b02rcti",
-    "asin": "B01B02RCTI",
-    "title": "Engelbert Strauss Workertasche e.s.motion, Größe one size, …",
-    "category": "Tech",
-    "price": 16.54,
-    "checkedAt": "2026-12-05T13:20:44.000Z",
-    "image": "https://static.mydealz.de/threads/raw/mqehP/2889733_1/re/768x768/qt/55/2889733_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T13:56:36.702Z"
-  },
-  {
-    "id": "auto-b0f2nf4ryh",
-    "asin": "B0F2NF4RYH",
-    "title": "REV AquaForm SPARSET - 10x Ausschalter - Wechselschalter, IP44, grau …",
-    "category": "Tech",
-    "price": 15.89,
-    "checkedAt": "2026-12-05T13:25:45.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F2NF4RYH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T13:27:08.038Z"
   }
 ]
