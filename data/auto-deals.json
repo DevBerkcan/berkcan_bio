@@ -1105,17 +1105,6 @@
     "telegramPostedAt": "2026-12-05T08:45:08.335Z"
   },
   {
-    "id": "auto-b00gto63s4",
-    "asin": "B00GTO63S4",
-    "title": "Rolly Toys Set Traktor Junior John Deere , Traktor für 3 bis …",
-    "category": "Spielzeug & LEGO",
-    "price": 138.99,
-    "checkedAt": "2026-12-05T07:27:25.000Z",
-    "image": "https://static.mydealz.de/threads/raw/LyUPW/2889489_1/re/768x768/qt/55/2889489_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T11:13:42.719Z"
-  },
-  {
     "id": "auto-b0fy6qh12d",
     "asin": "B0FY6QH12D",
     "title": "3x Homematic IP Heizkörperthermostat, Smart Home",
@@ -1235,31 +1224,5 @@
     "image": "https://m.media-amazon.com/images/P/B0H4P4PSY6.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-05T07:45:40.557Z"
-  },
-  {
-    "id": "auto-b0ddxvkm51",
-    "asin": "B0DDXVKM51",
-    "title": "Homematic IP Heizkörperthermostat Flex",
-    "category": "Smart Home",
-    "price": 55.96,
-    "oldPrice": 69.95,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-05T07:18:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DDXVKM51.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T07:30:43.207Z"
-  },
-  {
-    "id": "auto-b08wr8nfx8",
-    "asin": "B08WR8NFX8",
-    "title": "Homematic IP Heizkörperthermostat Evo Silber",
-    "category": "Smart Home",
-    "price": 63.96,
-    "oldPrice": 79.95,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-05T07:22:40.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08WR8NFX8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T07:30:37.568Z"
   }
 ]
