@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0dqvt49gj",
+    "asin": "B0DQVT49GJ",
+    "title": "PLAYMOBIL | Adventskalendar | Horses of Waterfall | Weihnachtsbacken …",
+    "category": "Spielzeug & LEGO",
+    "price": 15.99,
+    "checkedAt": "2026-12-06T18:25:06.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DQVT49GJ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T20:10:19.438Z"
+  },
+  {
+    "id": "auto-b0gfxfksr1",
+    "asin": "B0GFXFKSR1",
+    "title": "ASUS Prime 750W Gold Black Edition – vollmodulares ATX-3.1-Netzteil …",
+    "category": "Zubehör & Laden",
+    "price": 70.81,
+    "checkedAt": "2026-12-06T19:53:54.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GFXFKSR1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T20:10:12.988Z"
+  },
+  {
+    "id": "auto-b01a9hc69g",
+    "asin": "B01A9HC69G",
+    "title": "Logitech M171 kabellose Computermaus fürPC Mac, Laptop, 2.4 GHz mit …",
+    "subtitle": "🔥 104° bei mydealz",
+    "category": "Computer",
+    "price": 7.99,
+    "checkedAt": "2026-12-06T20:00:43.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01A9HC69G.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 104,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T20:10:07.559Z"
+  },
+  {
     "id": "auto-b0hp9w4dmb",
     "asin": "B0HP9W4DMB",
     "title": "FLEXISPOT OS4 XXL-Chefsessel in Schwarz oder Braun mit dynamischer …",
