@@ -1,5 +1,39 @@
 [
   {
+    "id": "auto-b000vj8h7i",
+    "asin": "B000VJ8H7I",
+    "title": "Bodum Kenya French Press Kaffeebereiter",
+    "category": "Tech",
+    "price": 8.2,
+    "checkedAt": "2026-12-06T09:30:09.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000VJ8H7I.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T09:41:33.436Z"
+  },
+  {
+    "id": "auto-b0fjfk5s8p",
+    "asin": "B0FJFK5S8P",
+    "title": "BOSS Anett SM Flap Wallet Geldbörse",
+    "category": "Mode & Reise",
+    "price": 14.8,
+    "checkedAt": "2026-12-06T09:31:16.000Z",
+    "image": "https://static.mydealz.de/threads/raw/HOdmn/2890142_1/re/768x768/qt/55/2890142_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T09:41:27.918Z"
+  },
+  {
+    "id": "queue-b0hdfby5c5",
+    "asin": "B0HDFBY5C5",
+    "title": "Captiva R10-4001 Gaming-PC Ryzen 7 9850X3D RTX 5080",
+    "subtitle": "High-End-Setup mit 64 GB DDR5, 2 TB SSD und MSI 850-W-Netzteil.",
+    "category": "Computer",
+    "price": 3599,
+    "checkedAt": "2026-12-05T16:42:29.000Z",
+    "image": "https://static.mydealz.de/threads/raw/V673O/2889812_1/re/768x768/qt/55/2889812_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T09:41:10.713Z"
+  },
+  {
     "id": "auto-b000ktavge",
     "asin": "B000KTAVGE",
     "title": "PiCK UP! Original Thekenaufsteller per Spar-Abo",
@@ -922,18 +956,6 @@
     "telegramPostedAt": "2026-12-05T11:13:32.719Z"
   },
   {
-    "id": "queue-b0ccz26b5v",
-    "asin": "B0CCZ26B5V",
-    "title": "Bose QuietComfort Over-Ear Kopfhörer mit Noise-Cancelling",
-    "subtitle": "Kabellose Over-Ear-Kopfhörer mit ANC und Mikrofon, in Schwarz oder Weiß.",
-    "category": "Audio",
-    "price": 151.96,
-    "checkedAt": "2026-12-05T09:31:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CCZ26B5V.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T11:13:09.456Z"
-  },
-  {
     "id": "auto-b0fpxf7tzv",
     "asin": "B0FPXF7TZV",
     "title": "LEGO Botanicals Blühender Kaktus (11509) – Deko-Kunstpflanze mit 2 …",
@@ -1054,28 +1076,6 @@
     "telegramPostedAt": "2026-12-05T09:59:23.828Z"
   },
   {
-    "id": "auto-b08tsf3mrg",
-    "asin": "B08TSF3MRG",
-    "title": "Philips Steamer 3000 Serie, Weiß, 1000 W",
-    "category": "Tech",
-    "price": 26.39,
-    "checkedAt": "2026-12-05T09:33:58.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08TSF3MRG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T09:59:32.600Z"
-  },
-  {
-    "id": "auto-b0chmmmn28",
-    "asin": "B0CHMMMN28",
-    "title": "Philips Shaver Series 3000 S3342/13 Rasierer",
-    "category": "Beauty & Pflege",
-    "price": 49.99,
-    "checkedAt": "2026-12-05T09:37:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CHMMMN28.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T09:59:28.274Z"
-  },
-  {
     "id": "auto-b0f9yncch8",
     "asin": "B0F9YNCCH8",
     "title": "Philips Evnia 27M2N3200NF 27 Zoll Monitor IPS, Full-HD, 144 Hz …",
@@ -1096,16 +1096,5 @@
     "image": "https://m.media-amazon.com/images/P/B0C5HQVMQS.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-05T09:44:37.616Z"
-  },
-  {
-    "id": "auto-b0g6lsnf4f",
-    "asin": "B0G6LSNF4F",
-    "title": "Pragmata | Playstation 5 | Disc",
-    "category": "Gaming",
-    "price": 40.14,
-    "checkedAt": "2026-12-05T09:28:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G6LSNF4F.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T09:29:46.957Z"
   }
 ]
