@@ -194,18 +194,6 @@
     "telegramPostedAt": "2026-12-06T09:41:27.918Z"
   },
   {
-    "id": "queue-b0hdfby5c5",
-    "asin": "B0HDFBY5C5",
-    "title": "Captiva R10-4001 Gaming-PC Ryzen 7 9850X3D RTX 5080",
-    "subtitle": "High-End-Setup mit 64 GB DDR5, 2 TB SSD und MSI 850-W-Netzteil.",
-    "category": "Computer",
-    "price": 3599,
-    "checkedAt": "2026-12-05T16:42:29.000Z",
-    "image": "https://static.mydealz.de/threads/raw/V673O/2889812_1/re/768x768/qt/55/2889812_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T09:41:10.713Z"
-  },
-  {
     "id": "auto-b000ktavge",
     "asin": "B000KTAVGE",
     "title": "PiCK UP! Original Thekenaufsteller per Spar-Abo",
@@ -515,17 +503,6 @@
     "telegramPostedAt": "2026-12-05T19:33:53.107Z"
   },
   {
-    "id": "auto-b0h8pvj23x",
-    "asin": "B0H8PVJ23X",
-    "title": "BlueBrixx-Pro 109630 - GTK Boxer Bundeswehr",
-    "category": "Spielzeug & LEGO",
-    "price": 33.95,
-    "checkedAt": "2026-12-05T16:35:34.000Z",
-    "image": "https://static.mydealz.de/threads/raw/yUvaj/2889804_1/re/768x768/qt/55/2889804_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T18:06:37.692Z"
-  },
-  {
     "id": "auto-b0b69gtlvn",
     "asin": "B0B69GTLVN",
     "title": "Zertifiziert und generalüberholt Der schnurlose Luna-Controller",
@@ -557,16 +534,5 @@
     "image": "https://m.media-amazon.com/images/P/B09259J1K8.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-05T17:08:01.278Z"
-  },
-  {
-    "id": "auto-b0c65lz6f2",
-    "asin": "B0C65LZ6F2",
-    "title": "Sesamstraße Kinderspielesammlung – 5 Spiele, ab 4 Jahren",
-    "category": "Spielzeug & LEGO",
-    "price": 13,
-    "checkedAt": "2026-12-05T16:36:25.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C65LZ6F2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T18:06:31.329Z"
   }
 ]
