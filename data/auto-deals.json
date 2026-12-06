@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0hp9w4dmb",
+    "asin": "B0HP9W4DMB",
+    "title": "FLEXISPOT OS4 XXL-Chefsessel in Schwarz oder Braun mit dynamischer …",
+    "category": "Tech",
+    "price": 239.99,
+    "oldPrice": 279.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-06T19:40:34.000Z",
+    "image": "https://static.mydealz.de/threads/raw/Lf2Cv/2890415_1/re/768x768/qt/55/2890415_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T19:55:27.334Z"
+  },
+  {
     "id": "auto-b0dswf1g8v",
     "asin": "B0DSWF1G8V",
     "title": "CATAN Seefahrer Erweiterung zu dem Brettspiel Catan - Das Spiel …",
@@ -573,16 +586,5 @@
     "image": "https://m.media-amazon.com/images/P/B07YSNBQX2.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-05T20:32:53.622Z"
-  },
-  {
-    "id": "auto-b0gj4t4s7k",
-    "asin": "B0GJ4T4S7K",
-    "title": "Braun Rasierer Herren elektrisch Series 9 PRO+ - 9617si - Silber",
-    "category": "Beauty & Pflege",
-    "price": 249.99,
-    "checkedAt": "2026-12-05T19:44:47.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GJ4T4S7K.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T19:48:58.248Z"
   }
 ]
