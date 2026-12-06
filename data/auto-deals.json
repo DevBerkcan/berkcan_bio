@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0fg839v16",
+    "asin": "B0FG839V16",
+    "title": "4 Ersatzbürsten Beurer SC Premium Whiten Bürstenköpfe für elektrische …",
+    "category": "Tech",
+    "price": 6.75,
+    "checkedAt": "2026-12-06T10:58:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FG839V16.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T11:09:31.571Z"
+  },
+  {
+    "id": "auto-b0fk4hm645",
+    "asin": "B0FK4HM645",
+    "title": "HUAWEI Watch GT 6 Pro Smartwatch, GPS Sportuhr mit EKG, 46mm, Schwarz",
+    "category": "Smartphone & Tablet",
+    "price": 239,
+    "checkedAt": "2026-12-06T11:00:59.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FK4HM645.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-06T11:09:25.515Z"
+  },
+  {
     "id": "auto-b0d2593yz2",
     "asin": "B0D2593YZ2",
     "title": "Contour Unimouse Ergonomische Maus",
@@ -744,19 +766,6 @@
     "telegramPostedAt": "2026-12-05T13:27:08.038Z"
   },
   {
-    "id": "queue-b0gzl2qt3v",
-    "asin": "B0GZL2QT3V",
-    "title": "Marsupilami 2: Salsa Palombia (Nintendo Switch)",
-    "subtitle": "Farbenfrohes Jump-n-Run mit dem Marsupilami für die Nintendo Switch.",
-    "category": "Gaming",
-    "price": 19.99,
-    "checkedAt": "2026-12-05T10:56:27.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GZL2QT3V.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 231,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T13:26:48.210Z"
-  },
-  {
     "id": "auto-b00ds0zsfq",
     "asin": "B00DS0ZSFQ",
     "title": "SHIMANO SPD-SL PD-R550",
@@ -777,18 +786,6 @@
     "image": "https://m.media-amazon.com/images/P/B086WZ8BP9.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-05T12:57:45.892Z"
-  },
-  {
-    "id": "queue-b0f99vb275",
-    "asin": "B0F99VB275",
-    "title": "Tomb Raider IV–VI Remastered (Nintendo Switch)",
-    "subtitle": "Drei klassische Tomb-Raider-Teile remastered, als physische Version.",
-    "category": "Gaming",
-    "price": 18.7,
-    "checkedAt": "2026-12-05T11:05:07.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F99VB275.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T12:57:29.772Z"
   },
   {
     "id": "auto-b0bp8d29wb",
