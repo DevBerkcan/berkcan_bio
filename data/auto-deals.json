@@ -553,29 +553,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GQJ3J6Y4.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-05T22:30:06.658Z"
-  },
-  {
-    "id": "auto-b01hsi7sxs",
-    "asin": "B01HSI7SXS",
-    "title": "Prime: Depeche Mode - Ultra Vinyl LP",
-    "category": "Tech",
-    "price": 19.99,
-    "checkedAt": "2026-12-05T21:16:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01HSI7SXS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T21:31:42.309Z"
-  },
-  {
-    "id": "auto-b00dy1y22y",
-    "asin": "B00DY1Y22Y",
-    "title": "STANLEY Multi-Schraubendreher, 34-tlg. Set, STHT0-70885",
-    "subtitle": "🔥 154° bei mydealz",
-    "category": "Tech",
-    "price": 7.39,
-    "checkedAt": "2026-12-05T21:21:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00DY1Y22Y.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 154,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-05T21:31:35.939Z"
   }
 ]
