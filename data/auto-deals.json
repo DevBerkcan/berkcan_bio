@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b08wlxqtgl",
+    "asin": "B08WLXQTGL",
+    "title": "tesapack 6 Rollen Papierklebeband",
+    "category": "Tech",
+    "price": 7.25,
+    "checkedAt": "2026-12-07T14:32:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08WLXQTGL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b00cp2szz8",
+    "asin": "B00CP2SZZ8",
+    "title": "LICO Bioline Herren-Pantoletten – Hausschuhe, Kork/Kautschuk-Fußbett, …",
+    "category": "Mode & Reise",
+    "price": 17.22,
+    "checkedAt": "2026-12-07T14:41:50.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00CP2SZZ8.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0gqzmfz3j",
+    "asin": "B0GQZMFZ3J",
+    "title": "WOLFANG Mini WLAN-Überwachungskamera |",
+    "category": "Smart Home",
+    "price": 11.99,
+    "oldPrice": 17.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-07T14:33:07.000Z",
+    "image": "https://static.mydealz.de/threads/raw/BxLCQ/2890963_1/re/768x768/qt/55/2890963_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T14:47:51.653Z"
+  },
+  {
     "id": "auto-b0dcg837sm",
     "asin": "B0DCG837SM",
     "title": "Cat Quest: The Fur-tastic Trilogy - Nintendo Switch",
@@ -139,7 +172,8 @@
     "price": 12.99,
     "checkedAt": "2026-12-07T13:19:47.000Z",
     "image": "https://m.media-amazon.com/images/P/B07HPJLZB2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T14:48:00.560Z"
   },
   {
     "id": "auto-b0h5m5k1q1",
@@ -1076,7 +1110,8 @@
     "price": 58.55,
     "checkedAt": "2026-12-07T09:25:38.000Z",
     "image": "https://m.media-amazon.com/images/P/B0CX2117XB.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T14:47:56.303Z"
   },
   {
     "id": "auto-b0bdm172ym",
