@@ -1,5 +1,57 @@
 [
   {
+    "id": "auto-b0czs31b7j",
+    "asin": "B0CZS31B7J",
+    "title": "DENKRIESEN Supermallows Kartenspiel",
+    "category": "Spielzeug & LEGO",
+    "price": 6.99,
+    "checkedAt": "2026-12-07T14:11:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CZS31B7J.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b095xjcd6t",
+    "asin": "B095XJCD6T",
+    "title": "Kidrobot Sonic the Hedgehog „HugMe“ – 40 cm großes Kuscheltier mit …",
+    "category": "Spielzeug & LEGO",
+    "price": 17.76,
+    "checkedAt": "2026-12-07T14:22:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B095XJCD6T.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0cp31t5m6",
+    "asin": "B0CP31T5M6",
+    "title": "Amazon Kindle 16 GB (Version 2024) - Zustand \"gut\"",
+    "category": "Amazon-Geräte",
+    "price": 81.59,
+    "checkedAt": "2026-12-07T15:04:36.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CP31T5M6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0bp8b9nm2",
+    "asin": "B0BP8B9NM2",
+    "title": "Adidas Unisex Linear Crew Cushioned Socks / Socken – 3er-Pack, …",
+    "category": "Audio",
+    "price": 5.99,
+    "checkedAt": "2026-12-07T15:11:09.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BP8B9NM2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0g4wnshhr",
+    "asin": "B0G4WNSHHR",
+    "title": "Levi's Herren Levis Hm Polo Polohemd Shirt - Größe S+L+XL - Farbe …",
+    "subtitle": "🔥 111° bei mydealz",
+    "category": "Tech",
+    "price": 17.52,
+    "checkedAt": "2026-12-07T15:08:31.000Z",
+    "image": "https://static.mydealz.de/threads/raw/dfvc1/2880457_1/re/768x768/qt/55/2880457_1.jpg",
+    "temperature": 111,
+    "source": "auto"
+  },
+  {
     "id": "auto-b08wlxqtgl",
     "asin": "B08WLXQTGL",
     "title": "tesapack 6 Rollen Papierklebeband",
@@ -162,7 +214,8 @@
     "price": 13.71,
     "checkedAt": "2026-12-07T13:18:47.000Z",
     "image": "https://static.mydealz.de/threads/raw/ucm3S/2890906_1/re/768x768/qt/55/2890906_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T15:17:37.400Z"
   },
   {
     "id": "auto-b07hpjlzb2",
@@ -584,7 +637,8 @@
     "price": 69.99,
     "checkedAt": "2026-12-07T12:15:44.000Z",
     "image": "https://static.mydealz.de/threads/raw/AyscJ/2890849_1/re/768x768/qt/55/2890849_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T15:17:42.506Z"
   },
   {
     "id": "auto-b0hb5sx3q6",
