@@ -1,5 +1,82 @@
 [
   {
+    "id": "auto-b0f9fddc5r",
+    "asin": "B0F9FDDC5R",
+    "title": "NICI MagNICI Sternschnuppe + MOLANG 5cm - weiß - Kuscheltier + Magnet …",
+    "category": "Spielzeug & LEGO",
+    "price": 5.5,
+    "checkedAt": "2026-12-07T12:35:10.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F9FDDC5R.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b001ckvcju",
+    "asin": "B001CKVCJU",
+    "title": "Tefal Glasdeckel 28 cm",
+    "category": "Tech",
+    "price": 13.17,
+    "checkedAt": "2026-12-07T13:02:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B001CKVCJU.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0f711ggsw",
+    "asin": "B0F711GGSW",
+    "title": "Fjällräven KAJKA X-LÄTT 45 S/M",
+    "category": "Tech",
+    "price": 130.8,
+    "checkedAt": "2026-12-07T13:05:07.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F711GGSW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b01n6eixew",
+    "asin": "B01N6EIXEW",
+    "title": "SONGMICS Schmuckschrank mit Spiegel, 360° Drehbar, 3 Ablagen, …",
+    "category": "Tech",
+    "price": 79.99,
+    "checkedAt": "2026-12-07T13:11:00.000Z",
+    "image": "https://static.mydealz.de/threads/raw/MiE2s/2890899_1/re/768x768/qt/55/2890899_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0h8s3dj7g",
+    "asin": "B0H8S3DJ7G",
+    "title": "EZVIZ 3K-Panorama-Akkukamera + Solarpanel CB30 Dual Kit",
+    "subtitle": "🔥 217° bei mydealz",
+    "category": "Foto & Video",
+    "price": 99.99,
+    "checkedAt": "2026-12-07T13:13:29.000Z",
+    "image": "https://static.mydealz.de/threads/raw/P40i7/2859461_1/re/768x768/qt/55/2859461_1.jpg",
+    "temperature": 217,
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0gtr9m5n9",
+    "asin": "B0GTR9M5N9",
+    "title": "Bosch Flexxo Serie 4 BKH4WN28 – kabelloser 2-in-1 Akku-Staubsauger",
+    "category": "Haushalt",
+    "price": 168.99,
+    "oldPrice": 250.05,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-07T13:14:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GTR9M5N9.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b09bmxpt3b",
+    "asin": "B09BMXPT3B",
+    "title": "Polk Audio Monitor XT30 Center Lautsprecher, Hi-Res Zertifiziert, …",
+    "category": "Computer",
+    "price": 115,
+    "oldPrice": 199,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-07T13:11:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09BMXPT3B.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T13:19:30.314Z"
+  },
+  {
     "id": "auto-b09t3tc78s",
     "asin": "B09T3TC78S",
     "title": "Bosch kabelloser Akku-Staubsauger Unlimited 7, incl. Wechselakku, …",
