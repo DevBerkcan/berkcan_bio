@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0cqntk1t1",
+    "asin": "B0CQNTK1T1",
+    "title": "Reolink RLK8-800V4 4K PoE Überwachungskamerasystem",
+    "category": "Smart Home",
+    "price": 649.98,
+    "checkedAt": "2026-12-07T17:12:16.000Z",
+    "image": "https://static.mydealz.de/threads/raw/IT5p5/2891052_1/re/768x768/qt/55/2891052_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T17:17:16.431Z"
+  },
+  {
     "id": "auto-b0ch92yy9f",
     "asin": "B0CH92YY9F",
     "title": "S..Oliver Kuschelsoft Decke 150x200 cm, versch. Farben",
@@ -245,7 +256,8 @@
     "price": 6.99,
     "checkedAt": "2026-12-07T13:28:43.000Z",
     "image": "https://m.media-amazon.com/images/P/B0CPFJ2JCG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T17:17:25.774Z"
   },
   {
     "id": "auto-b000g03s94",
@@ -266,7 +278,8 @@
     "price": 466.8,
     "checkedAt": "2026-12-07T14:04:58.000Z",
     "image": "https://m.media-amazon.com/images/P/B0GL1MX4N2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T17:17:21.116Z"
   },
   {
     "id": "auto-b0dgq7nht2",
@@ -287,7 +300,8 @@
     "price": 5.99,
     "checkedAt": "2026-12-07T13:12:58.000Z",
     "image": "https://m.media-amazon.com/images/P/B006TZF4I8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T17:17:35.157Z"
   },
   {
     "id": "auto-b0fbry5kkv",
@@ -373,7 +387,8 @@
     "price": 17.69,
     "checkedAt": "2026-12-07T13:28:33.000Z",
     "image": "https://static.mydealz.de/threads/raw/HfOnh/2890916_1/re/768x768/qt/55/2890916_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T17:17:30.663Z"
   },
   {
     "id": "auto-b0f9fddc5r",
@@ -383,7 +398,8 @@
     "price": 5.5,
     "checkedAt": "2026-12-07T12:35:10.000Z",
     "image": "https://m.media-amazon.com/images/P/B0F9FDDC5R.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T17:17:39.602Z"
   },
   {
     "id": "auto-b001ckvcju",
@@ -2228,17 +2244,6 @@
     "telegramPostedAt": "2026-12-06T18:12:28.347Z"
   },
   {
-    "id": "auto-b0g7lfzsfg",
-    "asin": "B0G7LFZSFG",
-    "title": "Playmobil 72225 Adventskalender Dino-Expedition, 24‑Tage‑Abenteuer mit …",
-    "category": "Spielzeug & LEGO",
-    "price": 15,
-    "checkedAt": "2026-12-06T17:14:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G7LFZSFG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T17:28:48.574Z"
-  },
-  {
     "id": "auto-b017lx1t58",
     "asin": "B017LX1T58",
     "title": "Braun PT5010 Präzisionstrimmer & Barttrimmer (Schwarz)",
@@ -2263,27 +2268,5 @@
     "image": "https://m.media-amazon.com/images/P/B09C5T88N3.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-06T17:28:36.489Z"
-  },
-  {
-    "id": "auto-b0dpxplbck",
-    "asin": "B0DPXPLBCK",
-    "title": "100 Kaffeekapseln by Amazon Ristretto Intenso, Nespresso-kompatibel, …",
-    "category": "Küche",
-    "price": 12.43,
-    "checkedAt": "2026-12-06T17:05:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DPXPLBCK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T17:14:01.693Z"
-  },
-  {
-    "id": "auto-b0fnkls6dc",
-    "asin": "B0FNKLS6DC",
-    "title": "Michael Jackson - Bad [Vinyl Schallplatte]",
-    "category": "Tech",
-    "price": 15.17,
-    "checkedAt": "2026-12-06T17:07:49.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FNKLS6DC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T17:13:56.274Z"
   }
 ]
