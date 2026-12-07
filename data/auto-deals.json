@@ -1,5 +1,25 @@
 [
   {
+    "id": "auto-b006tzf4i8",
+    "asin": "B006TZF4I8",
+    "title": "Ravensburger Echoes Die Tänzerin, Kartenspiel, Rätselspiel |",
+    "category": "Spielzeug & LEGO",
+    "price": 5.99,
+    "checkedAt": "2026-12-07T13:12:58.000Z",
+    "image": "https://m.media-amazon.com/images/P/B006TZF4I8.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0fbry5kkv",
+    "asin": "B0FBRY5KKV",
+    "title": "X-Sense Smart WLAN-Rauchmelder XS0E-iR |",
+    "category": "Tech",
+    "price": 29.99,
+    "checkedAt": "2026-12-07T13:49:35.000Z",
+    "image": "https://static.mydealz.de/threads/raw/jZe7y/2890926_1/re/768x768/qt/55/2890926_1.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0g2lv9hxw",
     "asin": "B0G2LV9HXW",
     "title": "Anker Nano Hub Kompakter 6-in-1 USB-C Hub mit 85W PD-Ladefunktion 4K",
@@ -97,7 +117,8 @@
     "price": 130.8,
     "checkedAt": "2026-12-07T13:05:07.000Z",
     "image": "https://m.media-amazon.com/images/P/B0F711GGSW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T14:03:32.717Z"
   },
   {
     "id": "auto-b01n6eixew",
