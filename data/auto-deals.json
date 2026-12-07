@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b07lb7tbrb",
+    "asin": "B07LB7TBRB",
+    "title": "NirvanaShape Hygienisches Yoga-Handtuch rutschfest mit …",
+    "category": "Sport & Outdoor",
+    "price": 22.6,
+    "checkedAt": "2026-12-07T16:05:20.000Z",
+    "image": "https://static.mydealz.de/threads/raw/3Pi6N/2891013_1/re/768x768/qt/55/2891013_1.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0dswt13w8",
     "asin": "B0DSWT13W8",
     "title": "GUND Flora Plüschhase mit Guck-Guck-Funktion, Babyspielzeug ab 10 …",
@@ -191,7 +201,8 @@
     "oldPriceLabel": "Vergleichspreis",
     "checkedAt": "2026-12-07T14:20:54.000Z",
     "image": "https://m.media-amazon.com/images/P/B0GKGK6NLG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T16:17:09.535Z"
   },
   {
     "id": "auto-b0cpfj2jcg",
@@ -295,7 +306,8 @@
     "price": 119,
     "checkedAt": "2026-12-07T13:22:01.000Z",
     "image": "https://m.media-amazon.com/images/P/B0H5M5K1Q1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T16:17:01.459Z"
   },
   {
     "id": "auto-b0h4hrm4td",
@@ -2235,16 +2247,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FNKLS6DC.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-06T17:13:56.274Z"
-  },
-  {
-    "id": "auto-b01fy4xdly",
-    "asin": "B01FY4XDLY",
-    "title": "Alpro Haferdrink Original Natur – 8x1L – Vegan – mit Calcium",
-    "category": "Tech",
-    "price": 11.32,
-    "checkedAt": "2026-12-06T16:02:45.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01FY4XDLY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T16:15:44.250Z"
   }
 ]
