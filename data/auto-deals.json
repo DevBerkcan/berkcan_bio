@@ -1,5 +1,101 @@
 [
   {
+    "id": "auto-b09j18yjdb",
+    "asin": "B09J18YJDB",
+    "title": "Best Body Vital Drink ZEROP 500 ml – zuckerfrei, ergibt 40 L",
+    "category": "Tech",
+    "price": 5.03,
+    "checkedAt": "2026-12-07T12:24:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09J18YJDB.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0czy23dyb",
+    "asin": "B0CZY23DYB",
+    "title": "Ninja Double Stack XL Heißluftfritteuse - 9,5 L, 6-in-1 - …",
+    "category": "Küche",
+    "price": 169.99,
+    "checkedAt": "2026-12-07T12:25:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CZY23DYB.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b09m6s4nnn",
+    "asin": "B09M6S4NNN",
+    "title": "Prime - FJbottle Trinkflasche Edelstahl 1L, 800ml, 600ml, 400ml Kinder …",
+    "category": "Haushalt",
+    "price": 14.39,
+    "checkedAt": "2026-12-07T12:27:17.000Z",
+    "image": "https://static.mydealz.de/threads/raw/uPFh1/2890858_1/re/768x768/qt/55/2890858_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0cwlhskyc",
+    "asin": "B0CWLHSKYC",
+    "title": "Aqara Hub M3",
+    "category": "Tech",
+    "price": 109.99,
+    "checkedAt": "2026-12-07T12:29:14.000Z",
+    "image": "https://static.mydealz.de/threads/raw/aKdrg/2890860_1/re/768x768/qt/55/2890860_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0c2rsjhs6",
+    "asin": "B0C2RSJHS6",
+    "title": "Prime",
+    "category": "Tech",
+    "price": 44.99,
+    "checkedAt": "2026-12-07T12:30:08.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C2RSJHS6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0hfmzhcf6",
+    "asin": "B0HFMZHCF6",
+    "title": "Prime - SONGMICS Handgepäck Rucksack, backpack, 40 x 30 x 20 cm, 24 L …",
+    "category": "Sport & Outdoor",
+    "price": 14.99,
+    "checkedAt": "2026-12-07T12:33:13.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HFMZHCF6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0fg7jfdn8",
+    "asin": "B0FG7JFDN8",
+    "title": "UGREEN Bluetooth 5.4 Transmitter – Flugzeug-Adapter, 2 …",
+    "category": "Tech",
+    "price": 16.98,
+    "checkedAt": "2026-12-07T12:33:38.000Z",
+    "image": "https://static.mydealz.de/threads/raw/yBId9/2890864_1/re/768x768/qt/55/2890864_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0dvsj2z8p",
+    "asin": "B0DVSJ2Z8P",
+    "title": "Amazon Basics Dampfbügeleisen mit Antihaft-Sohle",
+    "category": "Haushalt",
+    "price": 14.87,
+    "oldPrice": 20.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-07T12:29:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DVSJ2Z8P.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T12:35:08.931Z"
+  },
+  {
+    "id": "auto-b0fj8x8d1r",
+    "asin": "B0FJ8X8D1R",
+    "title": "Philips Hue Essential Smart LED A60 Lampe, E27, 4er Pack White and …",
+    "subtitle": "🔥 332° bei mydealz",
+    "category": "Smart Home",
+    "price": 44.99,
+    "checkedAt": "2026-12-07T12:29:52.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FJ8X8D1R.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 332,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T12:35:03.324Z"
+  },
+  {
     "id": "auto-b01hry7k3g",
     "asin": "B01HRY7K3G",
     "title": "Noch mal Würfelspiel",
@@ -111,7 +207,8 @@
     "checkedAt": "2026-12-07T12:06:15.000Z",
     "image": "https://m.media-amazon.com/images/P/B0F5B2D2YY.03._SCLZZZZZZZ_SX500_.jpg",
     "temperature": 323,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T12:34:53.854Z"
   },
   {
     "id": "auto-b07b35pcf6",
@@ -1641,16 +1738,5 @@
     "image": "https://m.media-amazon.com/images/P/B0B9142J5L.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-06T12:51:57.324Z"
-  },
-  {
-    "id": "auto-b0fc311597",
-    "asin": "B0FC311597",
-    "title": "Anno 117: Pax Romana ~ 24,95€",
-    "category": "Bücher & Filme",
-    "price": 24.95,
-    "checkedAt": "2026-12-06T12:28:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FC311597.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T12:37:09.145Z"
   }
 ]
