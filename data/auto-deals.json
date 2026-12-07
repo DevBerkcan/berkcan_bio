@@ -1,5 +1,47 @@
 [
   {
+    "id": "auto-b0f4f5q3cb",
+    "asin": "B0F4F5Q3CB",
+    "title": "Just One - kooperatives Partyspiel für 3-7 Spieler & ab 8 Jahren",
+    "category": "Spielzeug & LEGO",
+    "price": 13.17,
+    "checkedAt": "2026-12-07T09:33:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F4F5Q3CB.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b073xpd4nn",
+    "asin": "B073XPD4NN",
+    "title": "Amazon Baumwoll-Flanellhemd M",
+    "category": "Tech",
+    "price": 5.44,
+    "checkedAt": "2026-12-07T10:40:39.000Z",
+    "image": "https://static.mydealz.de/threads/raw/9tYpL/2890762_1/re/768x768/qt/55/2890762_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b08blssnzh",
+    "asin": "B08BLSSNZH",
+    "title": "DANISH ENDURANCE Merino Wintermütze – Grobstrick, 55 % Merinowolle,",
+    "category": "Tech",
+    "price": 25.95,
+    "checkedAt": "2026-12-07T10:47:28.000Z",
+    "image": "https://static.mydealz.de/threads/raw/2TQD1/2890767_1/re/768x768/qt/55/2890767_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "queue-b00efez0ra",
+    "asin": "B00EFEZ0RA",
+    "title": "Severin HM 3820 Handmixer 300 W",
+    "subtitle": "5 Stufen plus Turbo, Rührbesen und Knethaken aus Edelstahl.",
+    "category": "Küche",
+    "price": 13.23,
+    "checkedAt": "2026-12-07T06:31:52.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00EFEZ0RA.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T10:50:03.779Z"
+  },
+  {
     "id": "auto-b079zs6dr2",
     "asin": "B079ZS6DR2",
     "title": "Yaheetech 15/20/25/30kg Hanteln Set 2er verstellbare Kurzhanteln …",
@@ -298,7 +340,8 @@
     "price": 32.19,
     "checkedAt": "2026-12-07T09:33:19.000Z",
     "image": "https://m.media-amazon.com/images/P/B076QDSYCH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T10:50:15.752Z"
   },
   {
     "id": "queue-b0bpdnk3h6",
@@ -363,7 +406,8 @@
     "price": 178.53,
     "checkedAt": "2026-12-07T08:55:30.000Z",
     "image": "https://static.mydealz.de/threads/raw/FhWf5/2890654_1/re/768x768/qt/55/2890654_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T10:50:20.663Z"
   },
   {
     "id": "auto-b09ftbmdzn",
@@ -701,16 +745,6 @@
     "price": 5.65,
     "checkedAt": "2026-12-07T06:49:51.000Z",
     "image": "https://m.media-amazon.com/images/P/B01CR1L1GQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b00efez0ra",
-    "asin": "B00EFEZ0RA",
-    "title": "Severin HM 3820 Handmixer",
-    "category": "Küche",
-    "price": 13.23,
-    "checkedAt": "2026-12-07T06:31:52.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00EFEZ0RA.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto"
   },
   {
@@ -1372,27 +1406,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FK4HM645.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-06T11:09:25.515Z"
-  },
-  {
-    "id": "auto-b0d2593yz2",
-    "asin": "B0D2593YZ2",
-    "title": "Contour Unimouse Ergonomische Maus",
-    "category": "Computer",
-    "price": 75,
-    "checkedAt": "2026-12-06T10:41:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D2593YZ2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T10:54:45.325Z"
-  },
-  {
-    "id": "auto-b0d6mw98tk",
-    "asin": "B0D6MW98TK",
-    "title": "Fireshine Games Balatro Special Edition - [Nintendo Switch]",
-    "category": "Gaming",
-    "price": 18.99,
-    "checkedAt": "2026-12-06T10:35:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D6MW98TK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T10:40:04.171Z"
   }
 ]
