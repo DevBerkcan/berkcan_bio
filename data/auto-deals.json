@@ -1,5 +1,100 @@
 [
   {
+    "id": "auto-b07b35pcf6",
+    "asin": "B07B35PCF6",
+    "title": "Paladone Super Mario Lampe Pilz / Mushroom Icon Light - Figurenlicht …",
+    "category": "Licht & Garten",
+    "price": 7.74,
+    "checkedAt": "2026-12-06T10:00:24.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07B35PCF6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b07gjhqnvc",
+    "asin": "B07GJHQNVC",
+    "title": "Schmidt Spiele 49189 Kinderspiele Klassiker – Große Spielesammlung",
+    "category": "Spielzeug & LEGO",
+    "price": 11.09,
+    "checkedAt": "2026-12-07T07:12:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07GJHQNVC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0dqvgd538",
+    "asin": "B0DQVGD538",
+    "title": "Flip 7",
+    "category": "Spielzeug & LEGO",
+    "price": 8.99,
+    "checkedAt": "2026-12-07T07:26:11.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DQVGD538.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b084jtldgf",
+    "asin": "B084JTLDGF",
+    "title": "Amando Perez Endless Summer Eau de Parfum 50ml - Sommerduft Unisex 12% …",
+    "category": "Beauty & Pflege",
+    "price": 15.29,
+    "checkedAt": "2026-12-07T08:12:24.000Z",
+    "image": "https://static.mydealz.de/threads/raw/APNny/2890617_1/re/768x768/qt/55/2890617_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0dv5rwk4h",
+    "asin": "B0DV5RWK4H",
+    "title": "Twelve South ButterFly SE – faltbares 2-in-1 Qi2-Ladegerät für iPhone …",
+    "category": "Smartphone & Tablet",
+    "price": 39.99,
+    "checkedAt": "2026-12-07T08:13:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DV5RWK4H.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b07bhlzv1z",
+    "asin": "B07BHLZV1Z",
+    "title": "glastal Doppelwandige Latte Macchiato Gläser 2er Set",
+    "category": "Tech",
+    "price": 11.89,
+    "checkedAt": "2026-12-07T08:15:48.000Z",
+    "image": "https://static.mydealz.de/threads/raw/zWTwB/2890621_1/re/768x768/qt/55/2890621_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b09kxtcmsc",
+    "asin": "B09KXTCMSC",
+    "title": "SONOFF Zigbee 3.0 USB Dongle Plus (ZBDongle-P) – Home Assistant, …",
+    "category": "Smart Home",
+    "price": 21.17,
+    "checkedAt": "2026-12-07T08:20:13.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09KXTCMSC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0f8r76ps7",
+    "asin": "B0F8R76PS7",
+    "title": "Paladone Princess Peach Thermoeffekt-Tasse 300 ml",
+    "subtitle": "🔥 315° bei mydealz",
+    "category": "Tech",
+    "price": 9.68,
+    "checkedAt": "2026-12-07T08:12:55.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F8R76PS7.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 315,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T08:21:41.855Z"
+  },
+  {
+    "id": "queue-b0dj71kzxf",
+    "asin": "B0DJ71KZXF",
+    "title": "Cosori CAF-R903 Airfryer 8,5 L mit 2 Kammern",
+    "subtitle": "Heißluftfritteuse mit zwei Kammern, Testsieger bei Stiftung Warentest.",
+    "category": "Küche",
+    "price": 99.98,
+    "checkedAt": "2026-12-07T06:40:21.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DJ71KZXF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T08:21:25.965Z"
+  },
+  {
     "id": "auto-b0gvbhwtrh",
     "asin": "B0GVBHWTRH",
     "title": "Zalando Gutscheine (15-150€) 15% reduziert",
@@ -159,17 +254,6 @@
     "telegramPostedAt": "2026-12-07T07:37:20.598Z"
   },
   {
-    "id": "auto-b0dj71kzxf",
-    "asin": "B0DJ71KZXF",
-    "title": "Cosori Airfryer",
-    "category": "Küche",
-    "price": 99.98,
-    "checkedAt": "2026-12-07T06:40:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DJ71KZXF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T07:37:16.171Z"
-  },
-  {
     "id": "auto-b0fl76hlmp",
     "asin": "B0FL76HLMP",
     "title": "UGREEN AX1800 WiFi 6 WLAN Stick für PC – USB 3.0, Dual Band (2,4/5 …",
@@ -207,7 +291,8 @@
     "price": 19.99,
     "checkedAt": "2026-12-07T06:27:26.000Z",
     "image": "https://static.mydealz.de/threads/raw/NuwX7/2890537_1/re/768x768/qt/55/2890537_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T08:21:47.164Z"
   },
   {
     "id": "auto-b00efez0ra",
@@ -1012,27 +1097,5 @@
     "image": "https://m.media-amazon.com/images/P/B000KTAVGE.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-06T09:12:10.319Z"
-  },
-  {
-    "id": "auto-b01mubnpyp",
-    "asin": "B01MUBNPYP",
-    "title": "Super Mario Odyssey - Nintendo Switch - USK - Prime / Otto UP",
-    "category": "Gaming",
-    "price": 44.95,
-    "checkedAt": "2026-12-06T08:12:39.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01MUBNPYP.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T08:28:22.995Z"
-  },
-  {
-    "id": "auto-b0gwmwc94l",
-    "asin": "B0GWMWC94L",
-    "title": "Sharknado – More Sharks, More Nado! – 10th Anniversary Edition - 4K …",
-    "category": "Tech",
-    "price": 12.5,
-    "checkedAt": "2026-12-06T08:18:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GWMWC94L.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T08:28:17.793Z"
   }
 ]
