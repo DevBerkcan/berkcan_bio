@@ -1,5 +1,39 @@
 [
   {
+    "id": "auto-b079zs6dr2",
+    "asin": "B079ZS6DR2",
+    "title": "Yaheetech 15/20/25/30kg Hanteln Set 2er verstellbare Kurzhanteln …",
+    "category": "Sport & Outdoor",
+    "price": 29.91,
+    "checkedAt": "2026-12-07T10:24:40.000Z",
+    "image": "https://static.mydealz.de/threads/raw/8q6wJ/2890753_1/re/768x768/qt/55/2890753_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T10:35:36.830Z"
+  },
+  {
+    "id": "auto-b09l4xn5ct",
+    "asin": "B09L4XN5CT",
+    "title": "UGREEN HDMI 2.1 Kabel zertifiziert 8K60Hz 4K120Hz 2M 48Gbps VRR ALLM …",
+    "category": "Tech",
+    "price": 10.44,
+    "checkedAt": "2026-12-07T10:34:07.000Z",
+    "image": "https://static.mydealz.de/threads/raw/kORkZ/2890758_1/re/768x768/qt/55/2890758_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T10:35:31.170Z"
+  },
+  {
+    "id": "queue-b09phtwn6b",
+    "asin": "B09PHTWN6B",
+    "title": "Amazon Basics by SKIL Akku-Schraubendreher 3,6 V",
+    "subtitle": "Bis 300 U/min, mit 10-teiligem Bit-Set und USB-Ladekabel.",
+    "category": "Werkzeug",
+    "price": 14.33,
+    "checkedAt": "2026-12-07T00:11:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09PHTWN6B.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T10:35:17.142Z"
+  },
+  {
     "id": "auto-b0f3xmyw6s",
     "asin": "B0F3XMYW6S",
     "title": "Porsche 911 Boxermotor, Bausatz",
@@ -37,7 +71,8 @@
     "price": 11.99,
     "checkedAt": "2026-12-07T10:13:10.000Z",
     "image": "https://m.media-amazon.com/images/P/B0FC32VZZW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T10:35:41.152Z"
   },
   {
     "id": "auto-b0dxdvlv4w",
@@ -955,17 +990,6 @@
     "telegramPostedAt": "2026-12-07T06:52:46.045Z"
   },
   {
-    "id": "auto-b09phtwn6b",
-    "asin": "B09PHTWN6B",
-    "title": "Amazon Basics by SKIL, Akku-Schraubendreher, wiederaufladbar, 3,6 V …",
-    "category": "Tech",
-    "price": 14.33,
-    "checkedAt": "2026-12-07T00:11:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09PHTWN6B.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T09:06:14.956Z"
-  },
-  {
     "id": "auto-b0dqbx8888",
     "asin": "B0DQBX8888",
     "title": "PAW Patrol Chase RC-Polizeiauto (25 cm) mit Fernbedienung und Licht, …",
@@ -1317,17 +1341,6 @@
     "telegramPostedAt": "2026-12-06T12:22:27.091Z"
   },
   {
-    "id": "auto-b0ggsvm789",
-    "asin": "B0GGSVM789",
-    "title": "LEGO Speed Champions BMW M3 (E30) 77263",
-    "category": "Spielzeug & LEGO",
-    "price": 18.2,
-    "checkedAt": "2026-12-06T10:33:39.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GGSVM789.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T11:38:48.730Z"
-  },
-  {
     "id": "auto-b0d83c6h8p",
     "asin": "B0D83C6H8P",
     "title": "Scheppach TB99 Werkzeugkoffer gefüllt 90-tlg Werkzeug Set",
@@ -1370,17 +1383,6 @@
     "image": "https://m.media-amazon.com/images/P/B0D2593YZ2.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-06T10:54:45.325Z"
-  },
-  {
-    "id": "auto-b0cg1m7dtl",
-    "asin": "B0CG1M7DTL",
-    "title": "Axus AXD55 Digitalpiano, 88 gewichtete Hammertasten und Sustainpedal",
-    "category": "Tech",
-    "price": 95.11,
-    "checkedAt": "2026-12-06T10:24:52.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CG1M7DTL.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T10:40:09.441Z"
   },
   {
     "id": "auto-b0d6mw98tk",
