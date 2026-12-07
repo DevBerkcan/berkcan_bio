@@ -1,5 +1,57 @@
 [
   {
+    "id": "auto-b0dcg837sm",
+    "asin": "B0DCG837SM",
+    "title": "Cat Quest: The Fur-tastic Trilogy - Nintendo Switch",
+    "category": "Gaming",
+    "price": 25.02,
+    "checkedAt": "2026-12-07T14:18:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DCG837SM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b08jvgcxsx",
+    "asin": "B08JVGCXSX",
+    "title": "SPRINGLANE Doppelwaffeleisen \"Wanda\"",
+    "category": "Küche",
+    "price": 79.99,
+    "checkedAt": "2026-12-07T14:19:56.000Z",
+    "image": "https://static.mydealz.de/threads/raw/a4oyZ/2890950_1/re/768x768/qt/55/2890950_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b08clk9zw5",
+    "asin": "B08CLK9ZW5",
+    "title": "Scheppach Handrührwerk PM1400 Rührwerk mit 1400W Leistung & 590mm …",
+    "category": "Tech",
+    "price": 59.49,
+    "checkedAt": "2026-12-07T14:24:18.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08CLK9ZW5.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0h9lr2j4m",
+    "asin": "B0H9LR2J4M",
+    "title": "ECOVACS WINBOT W2S PRO OMNI Care Kit Fensterputzroboter mit Station",
+    "category": "Tech",
+    "price": 499,
+    "checkedAt": "2026-12-07T14:31:27.000Z",
+    "image": "https://static.mydealz.de/threads/raw/JgPfV/2890960_1/re/768x768/qt/55/2890960_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0gkgk6nlg",
+    "asin": "B0GKGK6NLG",
+    "title": "The Last Case of John Morley – Deluxe Edition für PS5",
+    "category": "Gaming",
+    "price": 24.99,
+    "oldPrice": 29.85,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-07T14:20:54.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GKGK6NLG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0cpfj2jcg",
     "asin": "B0CPFJ2JCG",
     "title": "Ravensburger Puzzle Der Zauberschüler Harry Potter - 1000 Teile Puzzle …",
@@ -147,7 +199,8 @@
     "price": 13.17,
     "checkedAt": "2026-12-07T13:02:29.000Z",
     "image": "https://m.media-amazon.com/images/P/B001CKVCJU.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T14:33:00.956Z"
   },
   {
     "id": "auto-b0f711ggsw",
@@ -227,7 +280,8 @@
     "price": 37.9,
     "checkedAt": "2026-12-07T12:56:58.000Z",
     "image": "https://static.mydealz.de/threads/raw/9vnOq/2890885_1/re/768x768/qt/55/2890885_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T14:32:56.498Z"
   },
   {
     "id": "auto-b09m8jsdmz",
@@ -366,7 +420,8 @@
     "price": 14.99,
     "checkedAt": "2026-12-07T12:33:13.000Z",
     "image": "https://m.media-amazon.com/images/P/B0HFMZHCF6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T14:33:09.459Z"
   },
   {
     "id": "auto-b0fg7jfdn8",
