@@ -1,5 +1,39 @@
 [
   {
+    "id": "auto-b0h8t3f66p",
+    "asin": "B0H8T3F66P",
+    "title": "Pokemon Sammelkartenspiel 30 Jahre Jubiläum",
+    "category": "Spielzeug & LEGO",
+    "price": 49.99,
+    "checkedAt": "2026-12-07T18:05:11.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H8T3F66P.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b09xhmjn4f",
+    "asin": "B09XHMJN4F",
+    "title": "VULKKANO SUB8 Aktiver Subwoofer 8 Zoll, 80W RMS, 30Hz-250Hz",
+    "category": "Tech",
+    "price": 89.99,
+    "checkedAt": "2026-12-07T18:54:11.000Z",
+    "image": "https://static.mydealz.de/threads/raw/EKBYG/2891120_1/re/768x768/qt/55/2891120_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T19:02:12.404Z"
+  },
+  {
+    "id": "auto-b0d66tfzks",
+    "asin": "B0D66TFZKS",
+    "title": "VASAGLE Nachttisch Snapsemble, mit 1 Schublade Beistelltisch, …",
+    "subtitle": "🔥 160° bei mydealz",
+    "category": "Tech",
+    "price": 19.23,
+    "checkedAt": "2026-12-07T18:54:46.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D66TFZKS.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 160,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T19:02:02.535Z"
+  },
+  {
     "id": "auto-b00gmtquu2",
     "asin": "B00GMTQUU2",
     "title": "SKS GERMANY TOPCAGE verstellbarer Flaschenhalter für Fahrräder",
@@ -7,7 +41,8 @@
     "price": 5.95,
     "checkedAt": "2026-12-07T18:39:58.000Z",
     "image": "https://m.media-amazon.com/images/P/B00GMTQUU2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T19:02:17.351Z"
   },
   {
     "id": "auto-b0c3rl7h9y",
@@ -2361,53 +2396,5 @@
     "image": "https://static.mydealz.de/threads/raw/4GIlz/2890399_1/re/768x768/qt/55/2890399_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-06T19:11:26.284Z"
-  },
-  {
-    "id": "auto-b00dznagye",
-    "asin": "B00DZNAGYE",
-    "title": "Victorinox Huntsman & Classic SD - Schweizer Taschenmesser",
-    "category": "Küche",
-    "price": 28.45,
-    "oldPrice": 33.95,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-06T18:56:38.000Z",
-    "image": "https://static.mydealz.de/threads/raw/RCBYw/2890398_1/re/768x768/qt/55/2890398_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T19:11:19.758Z"
-  },
-  {
-    "id": "auto-b0ggt2c7vq",
-    "asin": "B0GGT2C7VQ",
-    "title": "Verbatim Mini GaN Charger 140W Display 3X USB-C USB-A Schnellladegerät",
-    "category": "Zubehör & Laden",
-    "price": 41.99,
-    "checkedAt": "2026-12-06T18:48:23.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GGT2C7VQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T18:56:41.481Z"
-  },
-  {
-    "id": "auto-b0bwkbkd9s",
-    "asin": "B0BWKBKD9S",
-    "title": "Philips Series 7000 elektrischer Rasierer für Männer– nass & trocken, …",
-    "category": "Beauty & Pflege",
-    "price": 109.22,
-    "checkedAt": "2026-12-06T18:54:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BWKBKD9S.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T18:56:35.829Z"
-  },
-  {
-    "id": "auto-b00008w62f",
-    "asin": "B00008W62F",
-    "title": "EMSA SENATOR ISOLIERFLASCHE",
-    "subtitle": "🔥 215° bei mydealz",
-    "category": "Tech",
-    "price": 11.9,
-    "checkedAt": "2026-12-06T18:54:20.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00008W62F.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 215,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T18:56:29.682Z"
   }
 ]
