@@ -1,5 +1,25 @@
 [
   {
+    "id": "auto-b0h1rvdsgp",
+    "asin": "B0H1RVDSGP",
+    "title": "roborock Qrevo Edge 2 Flow Saugroboter mit Wischwalze, 35.000 Pa …",
+    "category": "Haushalt",
+    "price": 599.99,
+    "checkedAt": "2026-12-07T06:08:40.000Z",
+    "image": "https://static.mydealz.de/threads/raw/fe2jW/2890559_1/re/768x768/qt/55/2890559_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0029vzp1c",
+    "asin": "B0029VZP1C",
+    "title": "Westmark Fett-Trenn-Kanne, 5 Jahre Garantie, Füllvolumen: 1 Liter, …",
+    "category": "Tech",
+    "price": 9.5,
+    "checkedAt": "2026-12-07T06:14:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0029VZP1C.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0g2c2lhf3",
     "asin": "B0G2C2LHF3",
     "title": "UGREEN Hi-Res Bluetooth 6.0 Adapter/ Empfänger LDAC 3,5mm AUX 10m für …",
@@ -122,7 +142,8 @@
     "checkedAt": "2026-12-07T05:15:34.000Z",
     "image": "https://static.mydealz.de/threads/raw/Z4jp7/2846558_1/re/768x768/qt/55/2846558_1.jpg",
     "temperature": 1545,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T06:23:13.053Z"
   },
   {
     "id": "auto-b0dl4k742y",
@@ -134,7 +155,8 @@
     "checkedAt": "2026-12-07T05:16:13.000Z",
     "image": "https://static.mydealz.de/threads/raw/6Bo0I/2849019_1/re/768x768/qt/55/2849019_1.jpg",
     "temperature": 2260,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T06:23:07.947Z"
   },
   {
     "id": "auto-b0gxkxqmnw",
