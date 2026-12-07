@@ -1,5 +1,25 @@
 [
   {
+    "id": "auto-b0cbrpg9bn",
+    "asin": "B0CBRPG9BN",
+    "title": "GoveeLife WLAN Thermo-Hygrometer (Innen)",
+    "category": "Tech",
+    "price": 19.99,
+    "checkedAt": "2026-12-07T06:27:26.000Z",
+    "image": "https://static.mydealz.de/threads/raw/NuwX7/2890537_1/re/768x768/qt/55/2890537_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b00efez0ra",
+    "asin": "B00EFEZ0RA",
+    "title": "Severin HM 3820 Handmixer",
+    "category": "Küche",
+    "price": 13.23,
+    "checkedAt": "2026-12-07T06:31:52.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00EFEZ0RA.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0h1rvdsgp",
     "asin": "B0H1RVDSGP",
     "title": "roborock Qrevo Edge 2 Flow Saugroboter mit Wischwalze, 35.000 Pa …",
@@ -53,7 +73,8 @@
     "checkedAt": "2026-12-07T05:53:41.000Z",
     "image": "https://static.mydealz.de/threads/raw/UvXwB/2874124_1/re/768x768/qt/55/2874124_1.jpg",
     "temperature": 694,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T06:37:53.695Z"
   },
   {
     "id": "auto-b09q6bj742",
@@ -96,7 +117,8 @@
     "price": 12.98,
     "checkedAt": "2026-12-07T05:53:04.000Z",
     "image": "https://static.mydealz.de/threads/raw/IOLY3/2882749_1/re/768x768/qt/55/2882749_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T06:37:58.413Z"
   },
   {
     "id": "auto-b0h9lzmk94",
