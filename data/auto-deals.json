@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0h7k2nzj5",
+    "asin": "B0H7K2NZJ5",
+    "title": "Bosch Heißluftfritteuse, Serie 4, Flexschublade, MAFD490B0",
+    "category": "Küche",
+    "price": 149.99,
+    "checkedAt": "2026-12-07T09:17:32.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H7K2NZJ5.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b09wyx3fpn",
+    "asin": "B09WYX3FPN",
+    "title": "VAUDE Helm-Unterziehmütze Bike Warm Cap, winddicht Gr M",
+    "category": "Tech",
+    "price": 11.9,
+    "checkedAt": "2026-12-07T09:17:37.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09WYX3FPN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T09:21:12.135Z"
+  },
+  {
+    "id": "queue-b0cb1f69zk",
+    "asin": "B0CB1F69ZK",
+    "title": "INIU 100W GaN USB-C Ladegerät, 3 Ports",
+    "subtitle": "Kompaktes GaN-Netzteil mit drei Ports, 100-W-USB-C-Kabel inklusive.",
+    "category": "Zubehör & Laden",
+    "price": 15.29,
+    "checkedAt": "2026-12-07T03:52:32.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CB1F69ZK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T09:20:51.061Z"
+  },
+  {
     "id": "auto-b0gh5qmcjg",
     "asin": "B0GH5QMCJG",
     "title": "UGREEN Nexode Air 65W 2-Port USB-C Ladegerät",
@@ -177,7 +210,8 @@
     "price": 21.17,
     "checkedAt": "2026-12-07T08:20:13.000Z",
     "image": "https://m.media-amazon.com/images/P/B09KXTCMSC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T09:21:06.918Z"
   },
   {
     "id": "auto-b0f8r76ps7",
@@ -571,16 +605,6 @@
     "image": "https://m.media-amazon.com/images/P/B000NI6O0O.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T07:07:52.097Z"
-  },
-  {
-    "id": "auto-b0cb1f69zk",
-    "asin": "B0CB1F69ZK",
-    "title": "INIU USB-C 100W 3-Port GaN Schnellladegerät",
-    "category": "Zubehör & Laden",
-    "price": 15.29,
-    "checkedAt": "2026-12-07T03:52:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CB1F69ZK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
   },
   {
     "id": "auto-b08c7bbbdq",
@@ -1143,19 +1167,6 @@
     "telegramPostedAt": "2026-12-06T10:10:52.482Z"
   },
   {
-    "id": "auto-b0ffnttdlk",
-    "asin": "B0FFNTTDLK",
-    "title": "LEGO Schwebender Baby-Elefant 40814 Bausatz für Erwachsene",
-    "category": "Spielzeug & LEGO",
-    "price": 20.99,
-    "oldPrice": 29.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-06T09:13:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FFNTTDLK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T09:56:12.468Z"
-  },
-  {
     "id": "queue-b000vj8h7i",
     "asin": "B000VJ8H7I",
     "title": "Bodum Kenya French Press Kaffeebereiter",
@@ -1177,18 +1188,5 @@
     "image": "https://static.mydealz.de/threads/raw/HOdmn/2890142_1/re/768x768/qt/55/2890142_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-06T09:41:27.918Z"
-  },
-  {
-    "id": "auto-b000ktavge",
-    "asin": "B000KTAVGE",
-    "title": "PiCK UP! Original Thekenaufsteller per Spar-Abo",
-    "category": "Lebensmittel & Drinks",
-    "price": 9.07,
-    "oldPrice": 14.94,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-06T09:10:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000KTAVGE.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T09:12:10.319Z"
   }
 ]
