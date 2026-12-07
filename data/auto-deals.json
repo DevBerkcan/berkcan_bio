@@ -1,5 +1,54 @@
 [
   {
+    "id": "auto-b0g2c2lhf3",
+    "asin": "B0G2C2LHF3",
+    "title": "UGREEN Hi-Res Bluetooth 6.0 Adapter/ Empfänger LDAC 3,5mm AUX 10m für …",
+    "subtitle": "🔥 136° bei mydealz",
+    "category": "Tech",
+    "price": 16.61,
+    "checkedAt": "2026-12-07T05:56:18.000Z",
+    "image": "https://static.mydealz.de/threads/raw/aY8uj/2849318_1/re/768x768/qt/55/2849318_1.jpg",
+    "temperature": 136,
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0f4qh9f1q",
+    "asin": "B0F4QH9F1Q",
+    "title": "Anker Solix Y-Kabel 2er Pack inkl Versand Verkabelung Solarpanels BKW …",
+    "subtitle": "🔥 145° bei mydealz",
+    "category": "Tech",
+    "price": 15,
+    "checkedAt": "2026-12-07T05:54:51.000Z",
+    "image": "https://static.mydealz.de/threads/raw/WNU8q/2867798_1/re/768x768/qt/55/2867798_1.jpg",
+    "temperature": 145,
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0dzp21rxy",
+    "asin": "B0DZP21RXY",
+    "title": "UGREEN 40 Gbps USB‑C Kabel 240 W PD3.1 4K/8K Video Schnellladen …",
+    "subtitle": "🔥 694° bei mydealz",
+    "category": "Tech",
+    "price": 11.46,
+    "checkedAt": "2026-12-07T05:53:41.000Z",
+    "image": "https://static.mydealz.de/threads/raw/UvXwB/2874124_1/re/768x768/qt/55/2874124_1.jpg",
+    "temperature": 694,
+    "source": "auto"
+  },
+  {
+    "id": "auto-b09q6bj742",
+    "asin": "B09Q6BJ742",
+    "title": "Anker 100W USB C Ladegerät 736 Charger (Nano II) Schnellladegerät …",
+    "subtitle": "🔥 2021° bei mydealz",
+    "category": "Zubehör & Laden",
+    "price": 22.98,
+    "checkedAt": "2026-12-07T05:55:32.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09Q6BJ742.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 2021,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T06:08:11.786Z"
+  },
+  {
     "id": "auto-b0fk23bys2",
     "asin": "B0FK23BYS2",
     "title": "Hot Wheels Premium Fast & Furious 1969 Ford Mustang Boss 302 1:64",
@@ -779,16 +828,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FGXYP5FQ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-06T07:58:33.335Z"
-  },
-  {
-    "id": "auto-b0d7h9fsbs",
-    "asin": "B0D7H9FSBS",
-    "title": "Einhell Original Stativ 85-170 cm, 5/8\" Stativgewinde inkl 1/4\" …",
-    "category": "Werkzeug",
-    "price": 31.99,
-    "checkedAt": "2026-12-06T06:02:55.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D7H9FSBS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T06:16:23.106Z"
   }
 ]
