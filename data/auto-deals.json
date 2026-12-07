@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b071jm699p",
+    "asin": "B071JM699P",
+    "title": "Amazon Basics Bleistifte HB - Vorgespitzt mit Radiergummi - 150er-Pack",
+    "category": "Tech",
+    "price": 11.66,
+    "checkedAt": "2026-12-07T07:02:32.000Z",
+    "image": "https://m.media-amazon.com/images/P/B071JM699P.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0dj71kzxf",
     "asin": "B0DJ71KZXF",
     "title": "Cosori Airfryer",
@@ -102,7 +112,8 @@
     "checkedAt": "2026-12-07T05:54:51.000Z",
     "image": "https://static.mydealz.de/threads/raw/WNU8q/2867798_1/re/768x768/qt/55/2867798_1.jpg",
     "temperature": 145,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T07:07:47.679Z"
   },
   {
     "id": "auto-b0dzp21rxy",
@@ -231,7 +242,8 @@
     "oldPriceLabel": "Vergleichspreis",
     "checkedAt": "2026-12-07T00:44:00.000Z",
     "image": "https://static.mydealz.de/threads/raw/GRURP/2890512_1/re/768x768/qt/55/2890512_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T07:07:43.159Z"
   },
   {
     "id": "auto-b000ni6o0o",
@@ -241,7 +253,8 @@
     "price": 13.98,
     "checkedAt": "2026-12-07T04:48:34.000Z",
     "image": "https://m.media-amazon.com/images/P/B000NI6O0O.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T07:07:52.097Z"
   },
   {
     "id": "auto-b0cb1f69zk",
