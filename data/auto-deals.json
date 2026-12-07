@@ -1,5 +1,65 @@
 [
   {
+    "id": "auto-b08b8wr27g",
+    "asin": "B08B8WR27G",
+    "title": "s.Oliver Doublesoft Kuscheldecke 150x200cm",
+    "subtitle": "🔥 468° bei mydealz",
+    "category": "Tech",
+    "price": 24.99,
+    "checkedAt": "2026-12-07T05:11:26.000Z",
+    "image": "https://static.mydealz.de/threads/raw/0f65r/2872696_1/re/768x768/qt/55/2872696_1.jpg",
+    "temperature": 468,
+    "source": "auto"
+  },
+  {
+    "id": "auto-b019eeuq2o",
+    "asin": "B019EEUQ2O",
+    "title": "18tlg Amazon Basics Geschirrset für 6 Personen - Porzellan, …",
+    "subtitle": "🔥 537° bei mydealz",
+    "category": "Küche",
+    "price": 29.24,
+    "checkedAt": "2026-12-07T05:12:48.000Z",
+    "image": "https://m.media-amazon.com/images/P/B019EEUQ2O.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 537,
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0gwm3l4bg",
+    "asin": "B0GWM3L4BG",
+    "title": "SwitchBot KI Art Frame 7,3\" mit Farb-E-Ink-Display",
+    "subtitle": "🔥 1545° bei mydealz",
+    "category": "Tech",
+    "price": 109.99,
+    "checkedAt": "2026-12-07T05:15:34.000Z",
+    "image": "https://static.mydealz.de/threads/raw/Z4jp7/2846558_1/re/768x768/qt/55/2846558_1.jpg",
+    "temperature": 1545,
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0dl4k742y",
+    "asin": "B0DL4K742Y",
+    "title": "Solarway 1000 W Solarmodule",
+    "subtitle": "🔥 2260° bei mydealz",
+    "category": "Tech",
+    "price": 178.49,
+    "checkedAt": "2026-12-07T05:16:13.000Z",
+    "image": "https://static.mydealz.de/threads/raw/6Bo0I/2849019_1/re/768x768/qt/55/2849019_1.jpg",
+    "temperature": 2260,
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0gxkxqmnw",
+    "asin": "B0GXKXQMNW",
+    "title": "tonies Cuddle Tonie – Disney Micky Maus",
+    "category": "Computer",
+    "price": 14.24,
+    "oldPrice": 29.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-07T00:44:00.000Z",
+    "image": "https://static.mydealz.de/threads/raw/GRURP/2890512_1/re/768x768/qt/55/2890512_1.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b000ni6o0o",
     "asin": "B000NI6O0O",
     "title": "KNIPEX Schaltschrankschlüssel der Standard 13,98€ / KNIPEX Profi-Key …",
@@ -712,16 +772,5 @@
     "image": "https://m.media-amazon.com/images/P/B07RPVQY62.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-06T06:16:32.193Z"
-  },
-  {
-    "id": "auto-b0gh45cjgj",
-    "asin": "B0GH45CJGJ",
-    "title": "Thule Side Frames Set Seitenrahmen Für Tour Rack",
-    "category": "Tech",
-    "price": 26,
-    "checkedAt": "2026-12-06T05:21:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GH45CJGJ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T06:31:08.832Z"
   }
 ]
