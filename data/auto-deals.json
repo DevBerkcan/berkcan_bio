@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0h98y7fcy",
+    "asin": "B0H98Y7FCY",
+    "title": "ECOVACS X12S OMNICYCLONE Care kit Saugroboter mit Wischfunktion, 53AW …",
+    "category": "Haushalt",
+    "price": 799,
+    "checkedAt": "2026-12-07T10:02:18.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H98Y7FCY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "queue-b0dpq6g71q",
+    "asin": "B0DPQ6G71Q",
+    "title": "Cosori Turbo Tower Pro Airfryer 10,8 L, 2630 W",
+    "subtitle": "Dual Blaze Tech und PFAS-freie Keramikbeschichtung.",
+    "category": "Küche",
+    "price": 219.99,
+    "checkedAt": "2026-12-07T06:48:21.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DPQ6G71Q.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T10:05:20.883Z"
+  },
+  {
     "id": "auto-b0fpxdyg89",
     "asin": "B0FPXDYG89",
     "title": "LEGO Disney Ferkels Geburtstagsspaß 43305 Spielzeug ab 9 J., Mädchen & …",
@@ -238,7 +260,8 @@
     "price": 5.95,
     "checkedAt": "2026-12-07T08:57:10.000Z",
     "image": "https://static.mydealz.de/threads/raw/2HTaO/2890657_1/re/768x768/qt/55/2890657_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T10:05:38.783Z"
   },
   {
     "id": "auto-b01nceilhk",
@@ -306,7 +329,8 @@
     "price": 42.74,
     "checkedAt": "2026-12-07T08:31:56.000Z",
     "image": "https://static.mydealz.de/threads/raw/B3s0i/2890632_1/re/768x768/qt/55/2890632_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T10:05:45.768Z"
   },
   {
     "id": "queue-b0hfk5l746",
@@ -319,16 +343,6 @@
     "image": "https://m.media-amazon.com/images/P/B0HFK5L746.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T08:36:14.271Z"
-  },
-  {
-    "id": "auto-b07b35pcf6",
-    "asin": "B07B35PCF6",
-    "title": "Paladone Super Mario Lampe Pilz / Mushroom Icon Light - Figurenlicht …",
-    "category": "Licht & Garten",
-    "price": 7.74,
-    "checkedAt": "2026-12-06T10:00:24.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07B35PCF6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
   },
   {
     "id": "auto-b07gjhqnvc",
@@ -565,16 +579,6 @@
     "image": "https://m.media-amazon.com/images/P/B071JM699P.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T07:37:20.598Z"
-  },
-  {
-    "id": "auto-b0dpq6g71q",
-    "asin": "B0DPQ6G71Q",
-    "title": "Cosori Airfryer, Turbo Tower Pro, 10,8L Dual Blaze Tech PFAS-freie …",
-    "category": "Küche",
-    "price": 219.99,
-    "checkedAt": "2026-12-07T06:48:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DPQ6G71Q.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
   },
   {
     "id": "auto-b01cr1l1gq",
