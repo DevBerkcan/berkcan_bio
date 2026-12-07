@@ -1,5 +1,28 @@
 [
   {
+    "id": "auto-b0h45s7p7p",
+    "asin": "B0H45S7P7P",
+    "title": "UGREEN NASync US2000 72W NAS-USV – 6.000mAh, App-Steuerung, …",
+    "category": "Computer",
+    "price": 59.99,
+    "checkedAt": "2026-12-07T08:40:21.000Z",
+    "image": "https://static.mydealz.de/threads/raw/pCllw/2890641_1/re/768x768/qt/55/2890641_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "queue-b0h7k3wg8j",
+    "asin": "B0H7K3WG8J",
+    "title": "Needit Drive One Pro mit CarPlay & Android Auto",
+    "subtitle": "Verkehrsassistent mit Farbdisplay und 160 Stunden Akkulaufzeit.",
+    "category": "Tech",
+    "price": 49.99,
+    "oldPrice": 89.95,
+    "checkedAt": "2026-12-07T06:36:40.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H7K3WG8J.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T08:50:54.413Z"
+  },
+  {
     "id": "auto-b0fj1p52ny",
     "asin": "B0FJ1P52NY",
     "title": "UGREEN LAN Switch 16 Port 1000 Mbit/s Netzwerk Switch Gigabit …",
@@ -162,7 +185,8 @@
     "price": 19.99,
     "checkedAt": "2026-12-07T07:42:55.000Z",
     "image": "https://static.mydealz.de/threads/raw/1332u/2890597_1/re/768x768/qt/55/2890597_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T08:51:09.464Z"
   },
   {
     "id": "auto-b09b8rf4py",
@@ -173,19 +197,6 @@
     "checkedAt": "2026-12-07T07:45:59.000Z",
     "image": "https://m.media-amazon.com/images/P/B09B8RF4PY.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto"
-  },
-  {
-    "id": "auto-b0h7k3wg8j",
-    "asin": "B0H7K3WG8J",
-    "title": "Needit Drive One Pro Verkehrsassistent mit Farbdisplay, Apple CarPlay …",
-    "category": "Smartphone & Tablet",
-    "price": 49.99,
-    "oldPrice": 89.95,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-07T06:36:40.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H7K3WG8J.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T07:52:06.810Z"
   },
   {
     "id": "queue-b0h636rgdd",
@@ -336,7 +347,8 @@
     "price": 9.5,
     "checkedAt": "2026-12-07T06:14:35.000Z",
     "image": "https://m.media-amazon.com/images/P/B0029VZP1C.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T08:51:18.300Z"
   },
   {
     "id": "auto-b0g2c2lhf3",
@@ -533,7 +545,8 @@
     "price": 19.99,
     "checkedAt": "2026-12-07T02:04:26.000Z",
     "image": "https://m.media-amazon.com/images/P/B0HFJTB23C.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T08:51:13.862Z"
   },
   {
     "id": "auto-b016nagoyg",
