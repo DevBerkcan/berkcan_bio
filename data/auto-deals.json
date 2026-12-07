@@ -1,5 +1,48 @@
 [
   {
+    "id": "auto-b0dhsf1pw6",
+    "asin": "B0DHSF1PW6",
+    "title": "LEGO Speed Champions BWT Alpine F1 Team A524 Rennauto 77248",
+    "category": "Spielzeug & LEGO",
+    "price": 14.99,
+    "checkedAt": "2026-12-07T10:51:46.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DHSF1PW6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0723bhkvr",
+    "asin": "B0723BHKVR",
+    "title": "187 - Eine tödliche Zahl (4K Blu-ray)",
+    "category": "Bücher & Filme",
+    "price": 12.47,
+    "checkedAt": "2026-12-07T11:46:26.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0723BHKVR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T11:50:36.087Z"
+  },
+  {
+    "id": "auto-b0hczp5l3r",
+    "asin": "B0HCZP5L3R",
+    "title": "The Walking Dead Streets of Survival (PS5)",
+    "category": "Gaming",
+    "price": 19.99,
+    "checkedAt": "2026-12-07T11:47:07.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HCZP5L3R.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T11:50:30.718Z"
+  },
+  {
+    "id": "auto-b0cmzfg2hc",
+    "asin": "B0CMZFG2HC",
+    "title": "Journey: Greatest Hits (Remastered) (180g) auf 2 LPs",
+    "category": "Tech",
+    "price": 26.39,
+    "checkedAt": "2026-12-07T11:48:16.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CMZFG2HC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T11:50:25.559Z"
+  },
+  {
     "id": "auto-b0g62sn141",
     "asin": "B0G62SN141",
     "title": "ECOVACS GOAT A1600 LiDAR PRO Mähroboter ohne Begrenzungskabel 1600 m²",
@@ -1434,19 +1477,6 @@
     "image": "https://m.media-amazon.com/images/P/B0B9142J5L.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-06T12:51:57.324Z"
-  },
-  {
-    "id": "auto-b097y5vcg4",
-    "asin": "B097Y5VCG4",
-    "title": "Schmidt Spielesammlung mit 300 Spielmöglichkeiten",
-    "category": "Spielzeug & LEGO",
-    "price": 15.99,
-    "oldPrice": 29.98,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-06T11:49:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B097Y5VCG4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T12:51:51.984Z"
   },
   {
     "id": "auto-b0fc311597",
