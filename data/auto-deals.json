@@ -1,5 +1,77 @@
 [
   {
+    "id": "auto-b0811kf1ml",
+    "asin": "B0811KF1ML",
+    "title": "Comfee RCT210DS3EU(E) Kühl-Gefrierkombination, 204 L, EEK D, 39 dB, …",
+    "category": "Tech",
+    "price": 244.89,
+    "checkedAt": "2026-12-07T09:22:48.000Z",
+    "image": "https://static.mydealz.de/threads/raw/otGoy/2890685_1/re/768x768/qt/55/2890685_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0cx2117xb",
+    "asin": "B0CX2117XB",
+    "title": "Acer PM161QB1 mobiler 15,6-Zoll-Monitor",
+    "category": "Computer",
+    "price": 58.55,
+    "checkedAt": "2026-12-07T09:25:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CX2117XB.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0bdm172ym",
+    "asin": "B0BDM172YM",
+    "title": "WORKPRO Spitzzange 195 mm – Cr-V Stahl, Drahtschneider, …",
+    "category": "Werkzeug",
+    "price": 10.99,
+    "checkedAt": "2026-12-07T09:26:50.000Z",
+    "image": "https://static.mydealz.de/threads/raw/MnwAW/2890690_1/re/768x768/qt/55/2890690_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0byzp8nk2",
+    "asin": "B0BYZP8NK2",
+    "title": "SONOFF SNZB-02D Zigbee Temperatur- und Feuchtigkeitssensor mit Display",
+    "category": "Tech",
+    "price": 10.71,
+    "checkedAt": "2026-12-07T09:27:05.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BYZP8NK2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0dsjpfxpw",
+    "asin": "B0DSJPFXPW",
+    "title": "Kyocera ECOSYS PA2101cx A4-Farblaserdrucker",
+    "category": "Computer",
+    "price": 167.03,
+    "checkedAt": "2026-12-07T09:28:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DSJPFXPW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b076qdsych",
+    "asin": "B076QDSYCH",
+    "title": "Amazon Basic Kettlebell - 16kg",
+    "category": "Tech",
+    "price": 32.19,
+    "checkedAt": "2026-12-07T09:33:19.000Z",
+    "image": "https://m.media-amazon.com/images/P/B076QDSYCH.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "queue-b0bpdnk3h6",
+    "asin": "B0BPDNK3H6",
+    "title": "Amazon Echo Hub Smart-Home-Panel (generalüberholt)",
+    "subtitle": "Alexa-Bedienpanel mit Display zur Steuerung von Smart-Home-Geräten.",
+    "category": "Smart Home",
+    "price": 71.99,
+    "checkedAt": "2026-12-06T19:28:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BPDNK3H6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T09:35:36.642Z"
+  },
+  {
     "id": "auto-b0h7k2nzj5",
     "asin": "B0H7K2NZJ5",
     "title": "Bosch Heißluftfritteuse, Serie 4, Flexschublade, MAFD490B0",
@@ -295,7 +367,8 @@
     "price": 34.99,
     "checkedAt": "2026-12-07T07:45:59.000Z",
     "image": "https://m.media-amazon.com/images/P/B09B8RF4PY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T09:35:52.225Z"
   },
   {
     "id": "queue-b0h636rgdd",
@@ -1165,28 +1238,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CJ7X1799.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-06T10:10:52.482Z"
-  },
-  {
-    "id": "queue-b000vj8h7i",
-    "asin": "B000VJ8H7I",
-    "title": "Bodum Kenya French Press Kaffeebereiter",
-    "subtitle": "Vollmundiger Kaffee ganz ohne Papierfilter oder Plastikkapseln.",
-    "category": "Haushalt",
-    "price": 8.2,
-    "checkedAt": "2026-12-06T09:30:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000VJ8H7I.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T09:55:51.291Z"
-  },
-  {
-    "id": "auto-b0fjfk5s8p",
-    "asin": "B0FJFK5S8P",
-    "title": "BOSS Anett SM Flap Wallet Geldbörse",
-    "category": "Mode & Reise",
-    "price": 14.8,
-    "checkedAt": "2026-12-06T09:31:16.000Z",
-    "image": "https://static.mydealz.de/threads/raw/HOdmn/2890142_1/re/768x768/qt/55/2890142_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T09:41:27.918Z"
   }
 ]
