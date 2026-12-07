@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b087cn5lr7",
+    "asin": "B087CN5LR7",
+    "title": "Bosch Home & Garden Einzelne SystemBox Grösse M",
+    "category": "Tech",
+    "price": 22,
+    "checkedAt": "2026-12-07T17:57:10.000Z",
+    "image": "https://m.media-amazon.com/images/P/B087CN5LR7.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T18:02:20.059Z"
+  },
+  {
+    "id": "auto-b0dklfhzdh",
+    "asin": "B0DKLFHZDH",
+    "title": "Amazon Echo Dot Max (neueste Generation)",
+    "category": "Amazon-Geräte",
+    "price": 54.99,
+    "checkedAt": "2026-12-07T17:58:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DKLFHZDH.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T18:02:13.063Z"
+  },
+  {
     "id": "auto-b0dsllgmxr",
     "asin": "B0DSLLGMXR",
     "title": "Pura Vida - Flora und Fauna in Costa Rica - Ein kniffliges Plättchen …",
@@ -43,7 +65,8 @@
     "price": 5.96,
     "checkedAt": "2026-12-07T17:20:20.000Z",
     "image": "https://m.media-amazon.com/images/P/B002N6UHM0.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T18:02:06.164Z"
   },
   {
     "id": "auto-b0d7r147wt",
@@ -2324,16 +2347,5 @@
     "temperature": 215,
     "source": "auto",
     "telegramPostedAt": "2026-12-06T18:56:29.682Z"
-  },
-  {
-    "id": "auto-b000002otk",
-    "asin": "B000002OTK",
-    "title": "Pulp Fiction (Back-To-Black-Serie) [Vinyl LP]",
-    "category": "Tech",
-    "price": 17.59,
-    "checkedAt": "2026-12-06T17:58:24.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000002OTK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T18:12:28.347Z"
   }
 ]
