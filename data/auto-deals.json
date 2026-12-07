@@ -1,5 +1,45 @@
 [
   {
+    "id": "auto-b0cpfj2jcg",
+    "asin": "B0CPFJ2JCG",
+    "title": "Ravensburger Puzzle Der Zauberschüler Harry Potter - 1000 Teile Puzzle …",
+    "category": "Spielzeug & LEGO",
+    "price": 6.99,
+    "checkedAt": "2026-12-07T13:28:43.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CPFJ2JCG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b000g03s94",
+    "asin": "B000G03S94",
+    "title": "Prime: Muse Black Holes and Revelations [Vinyl LP]",
+    "category": "Tech",
+    "price": 14.99,
+    "checkedAt": "2026-12-07T14:03:47.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000G03S94.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0gl1mx4n2",
+    "asin": "B0GL1MX4N2",
+    "title": "DJI Osmo 360 II Standard Combo",
+    "category": "Foto & Video",
+    "price": 466.8,
+    "checkedAt": "2026-12-07T14:04:58.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GL1MX4N2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0dgq7nht2",
+    "asin": "B0DGQ7NHT2",
+    "title": "ASUS ROG Strix X870E-E Gaming WiFi Mainboard",
+    "category": "Computer",
+    "price": 339.9,
+    "checkedAt": "2026-12-07T14:10:36.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DGQ7NHT2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b006tzf4i8",
     "asin": "B006TZF4I8",
     "title": "Ravensburger Echoes Die Tänzerin, Kartenspiel, Rätselspiel |",
@@ -1001,7 +1041,8 @@
     "price": 10.71,
     "checkedAt": "2026-12-07T09:27:05.000Z",
     "image": "https://m.media-amazon.com/images/P/B0BYZP8NK2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T14:18:14.404Z"
   },
   {
     "id": "auto-b0dsjpfxpw",
