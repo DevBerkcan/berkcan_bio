@@ -1,5 +1,60 @@
 [
   {
+    "id": "auto-b09t3tc78s",
+    "asin": "B09T3TC78S",
+    "title": "Bosch kabelloser Akku-Staubsauger Unlimited 7, incl. Wechselakku, …",
+    "category": "Haushalt",
+    "price": 219.99,
+    "checkedAt": "2026-12-07T12:50:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09T3TC78S.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0g6z148ch",
+    "asin": "B0G6Z148CH",
+    "title": "Thermalright Aqua Elite 360 V5 ARGB Black AIO CPU-Kühler, 360 mm , 3x …",
+    "category": "Tech",
+    "price": 37.9,
+    "checkedAt": "2026-12-07T12:56:58.000Z",
+    "image": "https://static.mydealz.de/threads/raw/9vnOq/2890885_1/re/768x768/qt/55/2890885_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b09m8jsdmz",
+    "asin": "B09M8JSDMZ",
+    "title": "GAUDER Magnetetiketten beschreibbar für Whiteboard, Tafel und …",
+    "category": "Tech",
+    "price": 5.94,
+    "checkedAt": "2026-12-07T13:01:05.000Z",
+    "image": "https://static.mydealz.de/threads/raw/b3vIO/2890891_1/re/768x768/qt/55/2890891_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b09pdfwfjj",
+    "asin": "B09PDFWFJJ",
+    "title": "EZVIZ CP4 WLAN Türspion-Kamera mit 4,3\" Touchscreen, 2MP/1080p, 166° …",
+    "category": "Foto & Video",
+    "price": 108.29,
+    "checkedAt": "2026-12-07T13:01:39.000Z",
+    "image": "https://static.mydealz.de/threads/raw/bvvL2/2890892_1/re/768x768/qt/55/2890892_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0dky1hnpv",
+    "asin": "B0DKY1HNPV",
+    "title": "Super Mario World – 35 Jahre Retro-Nostalgie: Die komplette …",
+    "subtitle": "🔥 271° bei mydealz",
+    "category": "Tech",
+    "price": 13.97,
+    "oldPrice": 19.97,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-07T12:57:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DKY1HNPV.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 271,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T13:04:47.023Z"
+  },
+  {
     "id": "auto-b0bv2ln21h",
     "asin": "B0BV2LN21H",
     "title": "Solarway Balkonkraftwerk 800W / 1000Wp",
