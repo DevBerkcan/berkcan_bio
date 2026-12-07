@@ -1,5 +1,37 @@
 [
   {
+    "id": "auto-b0bf4l2fdy",
+    "asin": "B0BF4L2FDY",
+    "title": "Assassin's Creed Mirage PlayStation 5 - Uncut",
+    "category": "Gaming",
+    "price": 14.77,
+    "checkedAt": "2026-12-06T20:15:40.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BF4L2FDY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0fcs8j29x",
+    "asin": "B0FCS8J29X",
+    "title": "Reebok 5er Pack Boxershorts, Farbe Schwarz in Größe S, M und L |",
+    "category": "Tech",
+    "price": 11.62,
+    "checkedAt": "2026-12-07T07:34:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FCS8J29X.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "queue-b0gc5r69cm",
+    "asin": "B0GC5R69CM",
+    "title": "Edifier M90 Aktive Regallautsprecher Bluetooth/HDMI",
+    "subtitle": "100 W RMS, Hi-Res, HDMI- und Toslink-Eingang plus App-EQ.",
+    "category": "Audio",
+    "price": 219.99,
+    "checkedAt": "2026-12-07T00:16:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GC5R69CM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T07:36:59.887Z"
+  },
+  {
     "id": "auto-b0fmkkxwqw",
     "asin": "B0FMKKXWQW",
     "title": "tigertones Duo Prepaid-Zugang für Tigerbox (12 Monate)",
@@ -40,7 +72,8 @@
     "price": 11.66,
     "checkedAt": "2026-12-07T07:02:32.000Z",
     "image": "https://m.media-amazon.com/images/P/B071JM699P.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T07:37:20.598Z"
   },
   {
     "id": "auto-b0dj71kzxf",
@@ -50,7 +83,8 @@
     "price": 99.98,
     "checkedAt": "2026-12-07T06:40:21.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DJ71KZXF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T07:37:16.171Z"
   },
   {
     "id": "auto-b0fl76hlmp",
