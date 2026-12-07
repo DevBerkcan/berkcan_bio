@@ -1,5 +1,45 @@
 [
   {
+    "id": "auto-b0dj71kzxf",
+    "asin": "B0DJ71KZXF",
+    "title": "Cosori Airfryer",
+    "category": "Küche",
+    "price": 99.98,
+    "checkedAt": "2026-12-07T06:40:21.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DJ71KZXF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0fl76hlmp",
+    "asin": "B0FL76HLMP",
+    "title": "UGREEN AX1800 WiFi 6 WLAN Stick für PC – USB 3.0, Dual Band (2,4/5 …",
+    "category": "Tech",
+    "price": 14.97,
+    "checkedAt": "2026-12-07T06:43:12.000Z",
+    "image": "https://static.mydealz.de/threads/raw/EneWP/2890575_1/re/768x768/qt/55/2890575_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0dpq6g71q",
+    "asin": "B0DPQ6G71Q",
+    "title": "Cosori Airfryer, Turbo Tower Pro, 10,8L Dual Blaze Tech PFAS-freie …",
+    "category": "Küche",
+    "price": 219.99,
+    "checkedAt": "2026-12-07T06:48:21.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DPQ6G71Q.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b01cr1l1gq",
+    "asin": "B01CR1L1GQ",
+    "title": "KESPER | Tranchierbrett mit Saftrille, Akazienholz, 32 x 21 cm | 28180",
+    "category": "Tech",
+    "price": 5.65,
+    "checkedAt": "2026-12-07T06:49:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01CR1L1GQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0cbrpg9bn",
     "asin": "B0CBRPG9BN",
     "title": "GoveeLife WLAN Thermo-Hygrometer (Innen)",
@@ -49,7 +89,8 @@
     "checkedAt": "2026-12-07T05:56:18.000Z",
     "image": "https://static.mydealz.de/threads/raw/aY8uj/2849318_1/re/768x768/qt/55/2849318_1.jpg",
     "temperature": 136,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T06:52:41.767Z"
   },
   {
     "id": "auto-b0f4qh9f1q",
@@ -294,7 +335,8 @@
     "price": 9.99,
     "checkedAt": "2026-12-07T00:04:49.000Z",
     "image": "https://static.mydealz.de/threads/raw/LFBBY/2890499_1/re/768x768/qt/55/2890499_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T06:52:51.121Z"
   },
   {
     "id": "auto-b003ufdspq",
@@ -304,7 +346,8 @@
     "price": 47.43,
     "checkedAt": "2026-12-07T00:10:42.000Z",
     "image": "https://m.media-amazon.com/images/P/B003UFDSPQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T06:52:46.045Z"
   },
   {
     "id": "auto-b09phtwn6b",
