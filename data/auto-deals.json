@@ -1,5 +1,43 @@
 [
   {
+    "id": "auto-b0gvbhwtrh",
+    "asin": "B0GVBHWTRH",
+    "title": "Zalando Gutscheine (15-150€) 15% reduziert",
+    "subtitle": "🔥 614° bei mydealz",
+    "category": "Tech",
+    "price": 42.5,
+    "checkedAt": "2026-12-07T07:53:12.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GVBHWTRH.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 614,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T08:07:00.316Z"
+  },
+  {
+    "id": "auto-b0fsy2kv99",
+    "asin": "B0FSY2KV99",
+    "title": "zB. Fashion-Geschenkkarte Zalando, H&M, Nike, Adidas - Uber, …",
+    "subtitle": "🔥 5887° bei mydealz",
+    "category": "Tech",
+    "price": 21.25,
+    "checkedAt": "2026-12-07T08:02:24.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FSY2KV99.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 5887,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T08:06:51.427Z"
+  },
+  {
+    "id": "queue-b0c2s2j7jp",
+    "asin": "B0C2S2J7JP",
+    "title": "Amazon Echo Spot (2024) Smart-Wecker mit Alexa",
+    "subtitle": "Kompakter Alexa-Wecker mit Display, alle Farben verfügbar.",
+    "category": "Amazon-Geräte",
+    "price": 44.99,
+    "checkedAt": "2026-12-07T04:43:14.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C2S2J7JP.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T08:06:37.355Z"
+  },
+  {
     "id": "auto-b0f47vtb29",
     "asin": "B0F47VTB29",
     "title": "UGREEN DP+USB C Switch 2 In 1 Out DP1.4 8K60Hz 4K240Hz Dp/USB-C MacOs …",
@@ -996,29 +1034,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GWMWC94L.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-06T08:28:17.793Z"
-  },
-  {
-    "id": "auto-b0chrn9758",
-    "asin": "B0CHRN9758",
-    "title": "STONE REEF Innensechskantschlüssel Set 13 tlg 1,27-10 mm Kugelkopf …",
-    "category": "Tech",
-    "price": 9.49,
-    "oldPrice": 14.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-06T08:01:13.000Z",
-    "image": "https://static.mydealz.de/threads/raw/1XiKi/2890080_1/re/768x768/qt/55/2890080_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T08:13:31.156Z"
-  },
-  {
-    "id": "auto-b0fgxyp5fq",
-    "asin": "B0FGXYP5FQ",
-    "title": "Rieker Damen 54000 Sneaker Low Farbe blau",
-    "category": "Mode & Reise",
-    "price": 28.67,
-    "checkedAt": "2026-12-06T07:51:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FGXYP5FQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T07:58:33.335Z"
   }
 ]
