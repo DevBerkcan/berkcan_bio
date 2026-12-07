@@ -1,5 +1,145 @@
 [
   {
+    "id": "auto-b01hry7k3g",
+    "asin": "B01HRY7K3G",
+    "title": "Noch mal Würfelspiel",
+    "category": "Spielzeug & LEGO",
+    "price": 5.57,
+    "checkedAt": "2026-12-07T11:46:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01HRY7K3G.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0fdgy6xvf",
+    "asin": "B0FDGY6XVF",
+    "title": "Tommy Hilfiger Crossbody Bag Daily – Creme - Handtasche",
+    "category": "Beauty & Pflege",
+    "price": 52,
+    "checkedAt": "2026-12-07T12:05:10.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FDGY6XVF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0f6yxh5sp",
+    "asin": "B0F6YXH5SP",
+    "title": "PUMA LIGA Cap in Schwarz |",
+    "category": "Tech",
+    "price": 7.25,
+    "checkedAt": "2026-12-07T12:09:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F6YXH5SP.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0f457mqcq",
+    "asin": "B0F457MQCQ",
+    "title": "Xiaomi TV F 65 Zoll 2025, 4K UHD, Smart TV, Fire OS8, HDR10, …",
+    "category": "TV & Heimkino",
+    "price": 359,
+    "checkedAt": "2026-12-07T12:09:46.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F457MQCQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0hhfnbw1r",
+    "asin": "B0HHFNBW1R",
+    "title": "Ninja MultiPot XL 12-in-1-Multikocher mit Dualzone - Slow Cooker - …",
+    "category": "Tech",
+    "price": 199.99,
+    "checkedAt": "2026-12-07T12:10:10.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HHFNBW1R.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0ggj1yxcw",
+    "asin": "B0GGJ1YXCW",
+    "title": "Motorola Sound Flow PANTONE Carbon Lautsprecher",
+    "category": "Audio",
+    "price": 49.99,
+    "checkedAt": "2026-12-07T12:12:51.000Z",
+    "image": "https://static.mydealz.de/threads/raw/jWpXl/2862352_1/re/768x768/qt/55/2862352_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0dhzpr16v",
+    "asin": "B0DHZPR16V",
+    "title": "Philips Sonicare S2 Sensitive Ersatzbürsten",
+    "category": "Beauty & Pflege",
+    "price": 20.63,
+    "checkedAt": "2026-12-07T12:13:07.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DHZPR16V.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0hfp18ykp",
+    "asin": "B0HFP18YKP",
+    "title": "Garmin fenix 9 51mm Kieselgrau/Titan mit Silikon-Armband",
+    "category": "Tech",
+    "price": 813.1,
+    "checkedAt": "2026-12-07T12:14:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HFP18YKP.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0f29dtjy7",
+    "asin": "B0F29DTJY7",
+    "title": "Aqara Smart Lock U200 Lite – Smartes Türschloss, Matter over Thread, …",
+    "category": "Tech",
+    "price": 69.99,
+    "checkedAt": "2026-12-07T12:15:44.000Z",
+    "image": "https://static.mydealz.de/threads/raw/AyscJ/2890849_1/re/768x768/qt/55/2890849_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0hb5sx3q6",
+    "asin": "B0HB5SX3Q6",
+    "title": "TechniSat AUDIOMASTER RLS 1 Aktivlautsprecher",
+    "subtitle": "🔥 102° bei mydealz",
+    "category": "Audio",
+    "price": 75.72,
+    "checkedAt": "2026-12-07T12:12:08.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HB5SX3Q6.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 102,
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0f5b2d2yy",
+    "asin": "B0F5B2D2YY",
+    "title": "CMF by Nothing Buds Pro 2 In-Ears mit ANC in 4 Farben",
+    "subtitle": "🔥 323° bei mydealz",
+    "category": "Audio",
+    "price": 36.95,
+    "checkedAt": "2026-12-07T12:06:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F5B2D2YY.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 323,
+    "source": "auto"
+  },
+  {
+    "id": "auto-b07b35pcf6",
+    "asin": "B07B35PCF6",
+    "title": "Paladone Super Mario Lampe Pilz / Mushroom Icon Light - Figurenlicht …",
+    "subtitle": "🔥 733° bei mydealz",
+    "category": "Tech",
+    "price": 6.6,
+    "checkedAt": "2026-12-07T12:05:12.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07B35PCF6.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 733,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T12:20:08.349Z"
+  },
+  {
+    "id": "auto-b0fwrmt92h",
+    "asin": "B0FWRMT92H",
+    "title": "AEG Serie 6000 Waschmaschine LR6AMZ49FL",
+    "category": "Haushalt",
+    "price": 479,
+    "oldPrice": 824,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-07T12:12:56.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FWRMT92H.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T12:20:03.502Z"
+  },
+  {
     "id": "auto-b0bvng2z9t",
     "asin": "B0BVNG2Z9T",
     "title": "Polaroid Now Gen 2 Sofortbildkamera - Blau, Keine Filme",
@@ -1512,18 +1652,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FC311597.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-06T12:37:09.145Z"
-  },
-  {
-    "id": "auto-b097767glr",
-    "asin": "B097767GLR",
-    "title": "Crocs Brooklyn Buckle Low Wedge Damen Plateau-Pantoletten",
-    "category": "Tech",
-    "price": 22,
-    "oldPrice": 59.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-06T12:11:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B097767GLR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T12:22:27.091Z"
   }
 ]
