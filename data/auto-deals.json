@@ -1,5 +1,65 @@
 [
   {
+    "id": "auto-b0gy91p8zt",
+    "asin": "B0GY91P8ZT",
+    "title": "UGREEN MagSafe Magnetischer Handy-Ring, Fingerhalter und Ständer …",
+    "category": "Smartphone & Tablet",
+    "price": 13.71,
+    "checkedAt": "2026-12-07T13:18:47.000Z",
+    "image": "https://static.mydealz.de/threads/raw/ucm3S/2890906_1/re/768x768/qt/55/2890906_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b07hpjlzb2",
+    "asin": "B07HPJLZB2",
+    "title": "Bosch Kaffeemühle TSM6A011W, Edelstahl-Schlagmesser, …",
+    "category": "Küche",
+    "price": 12.99,
+    "checkedAt": "2026-12-07T13:19:47.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07HPJLZB2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0h5m5k1q1",
+    "asin": "B0H5M5K1Q1",
+    "title": "GIGABYTE G27Q20T 27 Zoll WQHD IPS Monitor",
+    "category": "Computer",
+    "price": 119,
+    "checkedAt": "2026-12-07T13:22:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H5M5K1Q1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0h4hrm4td",
+    "asin": "B0H4HRM4TD",
+    "title": "Lenovo Legion 34W-2c 34 Zoll UWQHD VA Monitor",
+    "category": "Computer",
+    "price": 229,
+    "checkedAt": "2026-12-07T13:26:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H4HRM4TD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b084b9c169",
+    "asin": "B084B9C169",
+    "title": "1 kg Lavazza Espresso Barista Intenso Kaffeebohnen",
+    "category": "Küche",
+    "price": 14.02,
+    "checkedAt": "2026-12-07T13:27:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B084B9C169.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0f6l1rxgz",
+    "asin": "B0F6L1RXGZ",
+    "title": "eSUN PLA Basic Filament 1.75mm, Orange, 2KG",
+    "category": "Tech",
+    "price": 17.69,
+    "checkedAt": "2026-12-07T13:28:33.000Z",
+    "image": "https://static.mydealz.de/threads/raw/HfOnh/2890916_1/re/768x768/qt/55/2890916_1.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0f9fddc5r",
     "asin": "B0F9FDDC5R",
     "title": "NICI MagNICI Sternschnuppe + MOLANG 5cm - weiß - Kuscheltier + Magnet …",
@@ -61,7 +121,8 @@
     "oldPriceLabel": "Vergleichspreis",
     "checkedAt": "2026-12-07T13:14:33.000Z",
     "image": "https://m.media-amazon.com/images/P/B0GTR9M5N9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T13:34:12.856Z"
   },
   {
     "id": "auto-b09bmxpt3b",
