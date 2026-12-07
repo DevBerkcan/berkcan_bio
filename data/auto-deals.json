@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0fh257nrl",
+    "asin": "B0FH257NRL",
+    "title": "Philips Hue Devote Slim Deckenleuchte, S, 291 mm Rund, Weiß White and …",
+    "category": "Smart Home",
+    "price": 59.99,
+    "checkedAt": "2026-12-07T11:03:43.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FH257NRL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T11:20:50.342Z"
+  },
+  {
+    "id": "auto-b0bkgzzp2p",
+    "asin": "B0BKGZZP2P",
+    "title": "FRITZ!Repeater 3000 AX Amazon oder Ebay 150,99€ von Fritz",
+    "category": "Tech",
+    "price": 149.99,
+    "checkedAt": "2026-12-07T11:16:36.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BKGZZP2P.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T11:20:45.795Z"
+  },
+  {
+    "id": "auto-b075mhc1rz",
+    "asin": "B075MHC1RZ",
+    "title": "Manfrotto Virtual Reality Carbon Boom Large - Arbeitshöhe 470 cm max. …",
+    "category": "Tech",
+    "price": 399,
+    "checkedAt": "2026-12-07T11:17:48.000Z",
+    "image": "https://m.media-amazon.com/images/P/B075MHC1RZ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T11:20:40.346Z"
+  },
+  {
     "id": "auto-b0fbgf84zj",
     "asin": "B0FBGF84ZJ",
     "title": "Hitster Platinum Edition mit Lautsprecher",
@@ -129,7 +162,8 @@
     "price": 113.05,
     "checkedAt": "2026-12-07T09:45:35.000Z",
     "image": "https://m.media-amazon.com/images/P/B0F3XMYW6S.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T11:20:59.149Z"
   },
   {
     "id": "auto-b0btt4fhj5",
@@ -209,7 +243,8 @@
     "price": 799,
     "checkedAt": "2026-12-07T10:02:18.000Z",
     "image": "https://m.media-amazon.com/images/P/B0H98Y7FCY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T11:20:54.797Z"
   },
   {
     "id": "queue-b0dpq6g71q",
@@ -579,7 +614,8 @@
     "price": 15.29,
     "checkedAt": "2026-12-07T08:12:24.000Z",
     "image": "https://static.mydealz.de/threads/raw/APNny/2890617_1/re/768x768/qt/55/2890617_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T11:20:34.921Z"
   },
   {
     "id": "auto-b0dv5rwk4h",
@@ -1423,16 +1459,5 @@
     "image": "https://m.media-amazon.com/images/P/B097767GLR.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-06T12:22:27.091Z"
-  },
-  {
-    "id": "auto-b0d83c6h8p",
-    "asin": "B0D83C6H8P",
-    "title": "Scheppach TB99 Werkzeugkoffer gefüllt 90-tlg Werkzeug Set",
-    "category": "Werkzeug",
-    "price": 42,
-    "checkedAt": "2026-12-06T11:13:06.000Z",
-    "image": "https://static.mydealz.de/threads/raw/qTfeI/2890203_1/re/768x768/qt/55/2890203_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T11:24:09.071Z"
   }
 ]
