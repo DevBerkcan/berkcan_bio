@@ -1,5 +1,61 @@
 [
   {
+    "id": "auto-b002n6uhm0",
+    "asin": "B002N6UHM0",
+    "title": "Brennenstuhl Eco-Line Steckdosenleiste 6-fach",
+    "category": "Smart Home",
+    "price": 5.96,
+    "checkedAt": "2026-12-07T17:20:20.000Z",
+    "image": "https://m.media-amazon.com/images/P/B002N6UHM0.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0d7r147wt",
+    "asin": "B0D7R147WT",
+    "title": "Farscape - Verschollen im All: Komplettbox - Blu-ray",
+    "category": "Bücher & Filme",
+    "price": 89.84,
+    "checkedAt": "2026-12-07T17:26:24.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D7R147WT.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0c4svnkl2",
+    "asin": "B0C4SVNKL2",
+    "title": "Bloodsport - Eine wahre Geschichte - im 2-Disc Limited SteelBook mit …",
+    "category": "Bücher & Filme",
+    "price": 26.2,
+    "checkedAt": "2026-12-07T17:32:06.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C4SVNKL2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0gsgvr56c",
+    "asin": "B0GSGVR56C",
+    "title": "PLAYMOBIL Christmas Weihnachtskugel Klassik mit Weihnachtsmann",
+    "category": "Spielzeug & LEGO",
+    "price": 6.99,
+    "oldPrice": 9.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-07T17:20:58.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GSGVR56C.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T17:32:29.258Z"
+  },
+  {
+    "id": "auto-b0g7lgdm7g",
+    "asin": "B0G7LGDM7G",
+    "title": "PLAYMOBIL Monster High Klassenzimmer (72145), 48 Teile, mit Spectra …",
+    "category": "Spielzeug & LEGO",
+    "price": 20.59,
+    "oldPrice": 44.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-07T17:30:45.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G7LGDM7G.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T17:32:23.412Z"
+  },
+  {
     "id": "auto-b0cqntk1t1",
     "asin": "B0CQNTK1T1",
     "title": "Reolink RLK8-800V4 4K PoE Überwachungskamerasystem",
@@ -2242,31 +2298,5 @@
     "image": "https://m.media-amazon.com/images/P/B000002OTK.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-06T18:12:28.347Z"
-  },
-  {
-    "id": "auto-b017lx1t58",
-    "asin": "B017LX1T58",
-    "title": "Braun PT5010 Präzisionstrimmer & Barttrimmer (Schwarz)",
-    "category": "Tech",
-    "price": 12.59,
-    "oldPrice": 19.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-06T17:25:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B017LX1T58.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T17:28:41.615Z"
-  },
-  {
-    "id": "auto-b09c5t88n3",
-    "asin": "B09C5T88N3",
-    "title": "hohes C Milder Apfel 100% Saft (6 x 1L PET-Flaschen)",
-    "category": "Tech",
-    "price": 10.65,
-    "oldPrice": 17.34,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-06T17:19:05.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09C5T88N3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T17:28:36.489Z"
   }
 ]
