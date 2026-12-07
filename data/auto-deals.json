@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b001q8wlie",
+    "asin": "B001Q8WLIE",
+    "title": "Westmark Salatschleuder Fortuna – 5 l, Ø 26 cm, BPA-frei",
+    "category": "Tech",
+    "price": 12.79,
+    "checkedAt": "2026-12-07T01:46:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B001Q8WLIE.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b07hjcmyvh",
     "asin": "B07HJCMYVH",
     "title": "Alessi MJ16 12 Il Vecchio E Il Mare Dekokugel, Porzellan",
@@ -661,18 +671,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GH45CJGJ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-06T06:31:08.832Z"
-  },
-  {
-    "id": "auto-b0gts4ddv8",
-    "asin": "B0GTS4DDV8",
-    "title": "Vanilla Ninja - Blue Tattoo - Grey Vinyl |",
-    "category": "Tech",
-    "price": 19.99,
-    "oldPrice": 29.98,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-06T01:57:24.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GTS4DDV8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T06:01:33.692Z"
   }
 ]
