@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-b0fk23bys2",
+    "asin": "B0FK23BYS2",
+    "title": "Hot Wheels Premium Fast & Furious 1969 Ford Mustang Boss 302 1:64",
+    "category": "Spielzeug & LEGO",
+    "price": 8,
+    "checkedAt": "2026-12-07T02:29:37.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FK23BYS2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0dpq55rvs",
+    "asin": "B0DPQ55RVS",
+    "title": "Cosori Airfryer, 10,8L Turbo Tower Pro Smart",
+    "category": "Küche",
+    "price": 225.98,
+    "checkedAt": "2026-12-07T05:49:11.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DPQ55RVS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0dszvjnm1",
+    "asin": "B0DSZVJNM1",
+    "title": "Baseus Smooth Writing 3 Stylus Stift iPad 2018-2025 32 Anpassb.Tasten …",
+    "category": "Smartphone & Tablet",
+    "price": 12.98,
+    "checkedAt": "2026-12-07T05:53:04.000Z",
+    "image": "https://static.mydealz.de/threads/raw/IOLY3/2882749_1/re/768x768/qt/55/2882749_1.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0h9lzmk94",
     "asin": "B0H9LZMK94",
     "title": "cotsoco Nackenmassagegerät mit Wärme & 3D-Shiatsu",
@@ -760,16 +790,5 @@
     "image": "https://m.media-amazon.com/images/P/B0D7H9FSBS.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-06T06:16:23.106Z"
-  },
-  {
-    "id": "auto-b0dclkzyfr",
-    "asin": "B0DCLKZYFR",
-    "title": "GoPro Makroobjektiv-Mod (HERO13 Black) – Offizielles GoPro-Zubehör",
-    "category": "Foto & Video",
-    "price": 87,
-    "checkedAt": "2026-12-06T05:38:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DCLKZYFR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T06:16:27.787Z"
   }
 ]
