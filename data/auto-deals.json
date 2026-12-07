@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b07hjcmyvh",
+    "asin": "B07HJCMYVH",
+    "title": "Alessi MJ16 12 Il Vecchio E Il Mare Dekokugel, Porzellan",
+    "category": "Tech",
+    "price": 34,
+    "checkedAt": "2026-12-07T01:25:55.000Z",
+    "image": "https://static.mydealz.de/threads/raw/SjlzR/2890523_1/re/768x768/qt/55/2890523_1.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b00bs5wmxy",
     "asin": "B00BS5WMXY",
     "title": "Spirella Handtuchhaken Haken Selbstklebend Bad und Küche …",
@@ -664,18 +674,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GTS4DDV8.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-06T06:01:33.692Z"
-  },
-  {
-    "id": "auto-b000066jcx",
-    "asin": "B000066JCX",
-    "title": "Eminem - The Eminem Show - 180g Limited Edition, 2LP Vinyl |",
-    "category": "Tech",
-    "price": 22.39,
-    "oldPrice": 29.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-06T01:32:33.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000066JCX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T08:28:12.458Z"
   }
 ]
