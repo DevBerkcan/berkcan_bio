@@ -1,5 +1,83 @@
 [
   {
+    "id": "auto-b0f3xmyw6s",
+    "asin": "B0F3XMYW6S",
+    "title": "Porsche 911 Boxermotor, Bausatz",
+    "category": "Spielzeug & LEGO",
+    "price": 113.05,
+    "checkedAt": "2026-12-07T09:45:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F3XMYW6S.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0btt4fhj5",
+    "asin": "B0BTT4FHJ5",
+    "title": "Mepal - Müslibecher Ellipse - 500 ml - Nordic sage",
+    "category": "Werkzeug",
+    "price": 11.8,
+    "checkedAt": "2026-12-07T10:06:54.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BTT4FHJ5.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b01gnexvlg",
+    "asin": "B01GNEXVLG",
+    "title": "Antonio Rossi 12er-Pack Herren-Boxershorts – Baumwolle, …",
+    "category": "Tech",
+    "price": 28.9,
+    "checkedAt": "2026-12-07T10:12:13.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01GNEXVLG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0fc32vzzw",
+    "asin": "B0FC32VZZW",
+    "title": "Prime: SBS Mehrfachsteckdose/Netzteil 20W USB-C USB-A, Schuko …",
+    "category": "Smart Home",
+    "price": 11.99,
+    "checkedAt": "2026-12-07T10:13:10.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FC32VZZW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0dxdvlv4w",
+    "asin": "B0DXDVLV4W",
+    "title": "UGREEN 6er-Set magnetische, selbstklebende Kabelhalter für Kabel bis …",
+    "subtitle": "🔥 1957° bei mydealz",
+    "category": "Tech",
+    "price": 5.76,
+    "checkedAt": "2026-12-07T10:06:17.000Z",
+    "image": "https://static.mydealz.de/threads/raw/0Suty/2842149_1/re/768x768/qt/55/2842149_1.jpg",
+    "temperature": 1957,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T10:20:43.199Z"
+  },
+  {
+    "id": "auto-b0dmtvgzl3",
+    "asin": "B0DMTVGZL3",
+    "title": "RING Intercom Audio & VIdeo Weihnachts-Sale",
+    "category": "Amazon-Geräte",
+    "price": 47.99,
+    "oldPrice": 157.98,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-07T10:12:27.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DMTVGZL3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T10:20:36.562Z"
+  },
+  {
+    "id": "queue-b0cbrpg9bn",
+    "asin": "B0CBRPG9BN",
+    "title": "GoveeLife WLAN Thermo-Hygrometer mit E-Ink",
+    "subtitle": "Taupunkt/VPD, App-Alarme, Datenspeicherung und Fernkontrolle.",
+    "category": "Smart Home",
+    "price": 19.99,
+    "checkedAt": "2026-12-07T06:27:26.000Z",
+    "image": "https://static.mydealz.de/threads/raw/NuwX7/2890537_1/re/768x768/qt/55/2890537_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T10:20:20.529Z"
+  },
+  {
     "id": "auto-b0h98y7fcy",
     "asin": "B0H98Y7FCY",
     "title": "ECOVACS X12S OMNICYCLONE Care kit Saugroboter mit Wischfunktion, 53AW …",
@@ -589,17 +667,6 @@
     "checkedAt": "2026-12-07T06:49:51.000Z",
     "image": "https://m.media-amazon.com/images/P/B01CR1L1GQ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto"
-  },
-  {
-    "id": "auto-b0cbrpg9bn",
-    "asin": "B0CBRPG9BN",
-    "title": "GoveeLife WLAN Thermo-Hygrometer (Innen)",
-    "category": "Tech",
-    "price": 19.99,
-    "checkedAt": "2026-12-07T06:27:26.000Z",
-    "image": "https://static.mydealz.de/threads/raw/NuwX7/2890537_1/re/768x768/qt/55/2890537_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T08:21:47.164Z"
   },
   {
     "id": "auto-b00efez0ra",
@@ -1325,16 +1392,5 @@
     "image": "https://m.media-amazon.com/images/P/B0D6MW98TK.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-06T10:40:04.171Z"
-  },
-  {
-    "id": "auto-b0cj7x1799",
-    "asin": "B0CJ7X1799",
-    "title": "Arcade1Up Time Crisis Deluxe Machine",
-    "category": "Tech",
-    "price": 476.9,
-    "checkedAt": "2026-12-06T10:07:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CJ7X1799.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T10:10:52.482Z"
   }
 ]
