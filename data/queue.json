@@ -1,1 +1,129 @@
-[]
+[
+  {
+    "asin": "B0GC5R69CM",
+    "title": "Edifier M90 Aktive Regallautsprecher Bluetooth/HDMI",
+    "price": 219.99,
+    "note": "100 W RMS, Hi-Res, HDMI- und Toslink-Eingang plus App-EQ.",
+    "category": "Audio",
+    "image": "https://static.mydealz.de/threads/raw/YeNGs/2890505_1/re/768x768/qt/55/2890505_1.jpg",
+    "addedAt": "2026-12-07T00:16:02.000Z"
+  },
+  {
+    "asin": "B0H636RGDD",
+    "title": "Google Pixel Watch 5 LTE (41 mm)",
+    "price": 349,
+    "note": "Smartwatch mit LTE, alle Farben; 45-mm-Version ebenfalls im Angebot.",
+    "category": "Tech",
+    "image": "https://static.mydealz.de/threads/raw/48rNP/2890534_1/re/768x768/qt/55/2890534_1.jpg",
+    "addedAt": "2026-12-07T03:34:30.000Z"
+  },
+  {
+    "asin": "B0C2S2J7JP",
+    "title": "Amazon Echo Spot (2024) Smart-Wecker mit Alexa",
+    "price": 44.99,
+    "note": "Kompakter Alexa-Wecker mit Display, alle Farben verfügbar.",
+    "category": "Smart Home",
+    "image": "https://static.mydealz.de/threads/raw/CQq76/2890539_1/re/768x768/qt/55/2890539_1.jpg",
+    "addedAt": "2026-12-07T04:43:14.000Z"
+  },
+  {
+    "asin": "B0DJ71KZXF",
+    "title": "Cosori CAF-R903 Airfryer 8,5 L mit 2 Kammern",
+    "price": 99.98,
+    "note": "Heißluftfritteuse mit zwei Kammern, Testsieger bei Stiftung Warentest.",
+    "category": "Haushalt",
+    "image": "https://static.mydealz.de/threads/raw/MMQvz/2890573_1/re/768x768/qt/55/2890573_1.jpg",
+    "addedAt": "2026-12-07T06:40:21.000Z"
+  },
+  {
+    "asin": "B0HFK5L746",
+    "title": "Belkin SoundForm Dot ANC In-Ear-Kopfhörer",
+    "price": 19.99,
+    "note": "Kabellose Kopfhörer mit Noise Cancelling, in 4 Farben erhältlich.",
+    "category": "Audio",
+    "image": "https://static.mydealz.de/threads/raw/lo6gF/2890525_1/re/768x768/qt/55/2890525_1.jpg",
+    "addedAt": "2026-12-07T02:04:26.000Z"
+  },
+  {
+    "asin": "B0H7K3WG8J",
+    "title": "Needit Drive One Pro mit CarPlay & Android Auto",
+    "price": 49.99,
+    "oldPrice": 89.95,
+    "note": "Verkehrsassistent mit Farbdisplay und 160 Stunden Akkulaufzeit.",
+    "category": "Tech",
+    "image": "https://static.mydealz.de/threads/raw/7gWk6/2890570_1/re/768x768/qt/55/2890570_1.jpg",
+    "addedAt": "2026-12-07T06:36:40.000Z"
+  },
+  {
+    "asin": "B0FL76HLMP",
+    "title": "UGREEN AX1800 WiFi-6-USB-Stick für PC",
+    "price": 14.97,
+    "note": "Dual Band, USB 3.0, MU-MIMO und WPA3 für Windows 10/11.",
+    "category": "Computer",
+    "image": "https://static.mydealz.de/threads/raw/EneWP/2890575_1/re/768x768/qt/55/2890575_1.jpg",
+    "addedAt": "2026-12-07T06:43:12.000Z"
+  },
+  {
+    "asin": "B0CB1F69ZK",
+    "title": "INIU 100W GaN USB-C Ladegerät, 3 Ports",
+    "price": 15.29,
+    "note": "Kompaktes GaN-Netzteil mit drei Ports, 100-W-USB-C-Kabel inklusive.",
+    "category": "Tech",
+    "image": "https://static.mydealz.de/threads/raw/q7GgZ/2888788_1/re/768x768/qt/55/2888788_1.jpg",
+    "addedAt": "2026-12-07T03:52:32.000Z"
+  },
+  {
+    "asin": "B0BPDNK3H6",
+    "title": "Amazon Echo Hub Smart-Home-Panel (generalüberholt)",
+    "price": 71.99,
+    "note": "Alexa-Bedienpanel mit Display zur Steuerung von Smart-Home-Geräten.",
+    "category": "Smart Home",
+    "image": "https://static.mydealz.de/threads/raw/0uRkL/2890406_1/re/768x768/qt/55/2890406_1.jpg",
+    "addedAt": "2026-12-06T19:28:17.000Z"
+  },
+  {
+    "asin": "B0DT9Q59FD",
+    "title": "Wiha Essential Inbus-Stiftschlüssel-Set 14-tlg.",
+    "price": 9.99,
+    "note": "Markenwerkzeug von Wiha für Heimwerker, 14 Inbusschlüssel.",
+    "category": "Werkzeug",
+    "image": "https://static.mydealz.de/threads/raw/qk4BF/2875980_1/re/768x768/qt/55/2875980_1.jpg",
+    "addedAt": "2026-12-07T00:01:06.000Z"
+  },
+  {
+    "asin": "B0DPQ6G71Q",
+    "title": "Cosori Turbo Tower Pro Airfryer 10,8 L, 2630 W",
+    "price": 219.99,
+    "note": "Dual Blaze Tech und PFAS-freie Keramikbeschichtung.",
+    "category": "Haushalt",
+    "image": "https://static.mydealz.de/threads/raw/Uu5vi/2890577_1/re/768x768/qt/55/2890577_1.jpg",
+    "addedAt": "2026-12-07T06:48:21.000Z"
+  },
+  {
+    "asin": "B0CBRPG9BN",
+    "title": "GoveeLife WLAN Thermo-Hygrometer mit E-Ink",
+    "price": 19.99,
+    "note": "Taupunkt/VPD, App-Alarme, Datenspeicherung und Fernkontrolle.",
+    "category": "Smart Home",
+    "image": "https://static.mydealz.de/threads/raw/NuwX7/2890537_1/re/768x768/qt/55/2890537_1.jpg",
+    "addedAt": "2026-12-07T06:27:26.000Z"
+  },
+  {
+    "asin": "B09PHTWN6B",
+    "title": "Amazon Basics by SKIL Akku-Schraubendreher 3,6 V",
+    "price": 14.33,
+    "note": "Bis 300 U/min, mit 10-teiligem Bit-Set und USB-Ladekabel.",
+    "category": "Werkzeug",
+    "image": "https://static.mydealz.de/threads/raw/eESo5/2890502_1/re/768x768/qt/55/2890502_1.jpg",
+    "addedAt": "2026-12-07T00:11:35.000Z"
+  },
+  {
+    "asin": "B00EFEZ0RA",
+    "title": "Severin HM 3820 Handmixer 300 W",
+    "price": 13.23,
+    "note": "5 Stufen plus Turbo, Rührbesen und Knethaken aus Edelstahl.",
+    "category": "Haushalt",
+    "image": "https://static.mydealz.de/threads/raw/Arezf/2890568_1/re/768x768/qt/55/2890568_1.jpg",
+    "addedAt": "2026-12-07T06:31:52.000Z"
+  }
+]

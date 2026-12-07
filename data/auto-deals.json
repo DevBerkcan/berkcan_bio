@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0fmkkxwqw",
+    "asin": "B0FMKKXWQW",
+    "title": "tigertones Duo Prepaid-Zugang für Tigerbox (12 Monate)",
+    "category": "Tech",
+    "price": 96.04,
+    "checkedAt": "2026-12-07T07:10:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FMKKXWQW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b07vsv1346",
+    "asin": "B07VSV1346",
+    "title": "Amazon Basics AA-Alkali-Batterien Industriequalität",
+    "category": "Tech",
+    "price": 25.06,
+    "checkedAt": "2026-12-07T07:17:59.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07VSV1346.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T07:22:33.608Z"
+  },
+  {
+    "id": "queue-b0h1rvdsgp",
+    "asin": "B0H1RVDSGP",
+    "title": "Roborock Qrevo Edge 2 Flow Saug-/Wischroboter",
+    "subtitle": "35.000 Pa Saugkraft und Wischwalze, inklusive Zubehör.",
+    "category": "Haushalt",
+    "price": 599.99,
+    "checkedAt": "2026-12-07T06:08:40.000Z",
+    "image": "https://static.mydealz.de/threads/raw/fe2jW/2890559_1/re/768x768/qt/55/2890559_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-07T07:22:17.027Z"
+  },
+  {
     "id": "auto-b071jm699p",
     "asin": "B071JM699P",
     "title": "Amazon Basics Bleistifte HB - Vorgespitzt mit Radiergummi - 150er-Pack",
@@ -67,16 +100,6 @@
     "price": 13.23,
     "checkedAt": "2026-12-07T06:31:52.000Z",
     "image": "https://m.media-amazon.com/images/P/B00EFEZ0RA.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b0h1rvdsgp",
-    "asin": "B0H1RVDSGP",
-    "title": "roborock Qrevo Edge 2 Flow Saugroboter mit Wischwalze, 35.000 Pa …",
-    "category": "Haushalt",
-    "price": 599.99,
-    "checkedAt": "2026-12-07T06:08:40.000Z",
-    "image": "https://static.mydealz.de/threads/raw/fe2jW/2890559_1/re/768x768/qt/55/2890559_1.jpg",
     "source": "auto"
   },
   {
