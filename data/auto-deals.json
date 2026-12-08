@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b07bt89gtp",
+    "asin": "B07BT89GTP",
+    "title": "LEGO Icons Der Herr der Ringe: Minas Tirith 11377",
+    "category": "Spielzeug & LEGO",
+    "price": 551.99,
+    "checkedAt": "2026-12-08T15:59:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07BT89GTP.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T17:02:51.323Z"
+  },
+  {
+    "id": "auto-b0cjvngmfl",
+    "asin": "B0CJVNGMFL",
+    "title": "Ninja Foodi FlexDrawer Heißluftfritteuse, 10,4 L, Dual Zone, …",
+    "category": "Küche",
+    "price": 169.99,
+    "checkedAt": "2026-12-08T16:58:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CJVNGMFL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T17:02:39.250Z"
+  },
+  {
     "id": "auto-b09xr4lrrm",
     "asin": "B09XR4LRRM",
     "title": "Jumbo Party & Co. Family Multi-Test-Brettspiel",
@@ -1504,29 +1526,5 @@
     "image": "https://static.mydealz.de/threads/raw/IT5p5/2891052_1/re/768x768/qt/55/2891052_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T17:17:16.431Z"
-  },
-  {
-    "id": "auto-b0ch92yy9f",
-    "asin": "B0CH92YY9F",
-    "title": "S..Oliver Kuschelsoft Decke 150x200 cm, versch. Farben",
-    "category": "Tech",
-    "price": 19.99,
-    "checkedAt": "2026-12-07T16:52:57.000Z",
-    "image": "https://static.mydealz.de/threads/raw/E64fc/2891042_1/re/768x768/qt/55/2891042_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T17:02:02.710Z"
-  },
-  {
-    "id": "auto-b07wwlmdz1",
-    "asin": "B07WWLMDZ1",
-    "title": "Bosch DesignLine Wasserkocher TWK3P420, 1,7 Liter, 2400 Watt, …",
-    "category": "Küche",
-    "price": 28.99,
-    "oldPrice": 38.23,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-07T16:56:28.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07WWLMDZ1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T17:01:43.516Z"
   }
 ]
