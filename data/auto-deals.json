@@ -1941,18 +1941,6 @@
     "telegramPostedAt": "2026-12-07T08:06:51.427Z"
   },
   {
-    "id": "queue-b0c2s2j7jp",
-    "asin": "B0C2S2J7JP",
-    "title": "Amazon Echo Spot (2024) Smart-Wecker mit Alexa",
-    "subtitle": "Kompakter Alexa-Wecker mit Display, alle Farben verfügbar.",
-    "category": "Amazon-Geräte",
-    "price": 44.99,
-    "checkedAt": "2026-12-07T04:43:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C2S2J7JP.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T08:06:37.355Z"
-  },
-  {
     "id": "auto-b0f47vtb29",
     "asin": "B0F47VTB29",
     "title": "UGREEN DP+USB C Switch 2 In 1 Out DP1.4 8K60Hz 4K240Hz Dp/USB-C MacOs …",
@@ -2183,16 +2171,5 @@
     "temperature": 2260,
     "source": "auto",
     "telegramPostedAt": "2026-12-07T06:23:07.947Z"
-  },
-  {
-    "id": "auto-b000ni6o0o",
-    "asin": "B000NI6O0O",
-    "title": "KNIPEX Schaltschrankschlüssel der Standard 13,98€ / KNIPEX Profi-Key …",
-    "category": "Werkzeug",
-    "price": 13.98,
-    "checkedAt": "2026-12-07T04:48:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000NI6O0O.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T07:07:52.097Z"
   }
 ]
