@@ -1,5 +1,159 @@
 [
   {
+    "id": "auto-b0brqrdhfn",
+    "asin": "B0BRQRDHFN",
+    "title": "Nintendo Super Mario Plüschfigur Mario XXL",
+    "category": "Gaming",
+    "price": 29.99,
+    "checkedAt": "2026-12-07T18:30:20.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BRQRDHFN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0dwdz44tk",
+    "asin": "B0DWDZ44TK",
+    "title": "LEGO Creator 3in1 Wilde Tiere: Tropischer Tukan 31173",
+    "category": "Spielzeug & LEGO",
+    "price": 9.76,
+    "checkedAt": "2026-12-07T18:59:48.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DWDZ44TK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0gx24xxhw",
+    "asin": "B0GX24XXHW",
+    "title": "Dreame Pocket Neo 2 in der Farbe Grau …",
+    "category": "Beauty & Pflege",
+    "price": 68.22,
+    "checkedAt": "2026-12-07T19:05:26.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GX24XXHW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b094jhy55s",
+    "asin": "B094JHY55S",
+    "title": "Amazon Prime - Tragbarer Fleckenreiniger und Staubsauger",
+    "category": "Haushalt",
+    "price": 36.47,
+    "checkedAt": "2026-12-07T19:40:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B094JHY55S.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0dw4g95gg",
+    "asin": "B0DW4G95GG",
+    "title": "Grafikkarte AMD XFX Mercury Radeon RX 9070 XT OC Gaming Edition 16GB",
+    "category": "Computer",
+    "price": 869.99,
+    "checkedAt": "2026-12-07T23:27:03.000Z",
+    "image": "https://static.mydealz.de/threads/raw/D77ux/2891213_1/re/768x768/qt/55/2891213_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b00m1q4cog",
+    "asin": "B00M1Q4COG",
+    "title": "Siemens Staubsauger mit Beutel synchropower VS06B112A, …",
+    "category": "Haushalt",
+    "price": 64.99,
+    "checkedAt": "2026-12-07T23:51:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00M1Q4COG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b008bfyd0o",
+    "asin": "B008BFYD0O",
+    "title": "COCK - Instant Tom Yum Garnele Paste, scharf & sauer, 900 GR",
+    "category": "Tech",
+    "price": 5.69,
+    "checkedAt": "2026-12-08T04:07:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B008BFYD0O.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0bsh7khk5",
+    "asin": "B0BSH7KHK5",
+    "title": "ASUS ROG Strix B850-G Gaming WiFi mATX Mainboard Sockel AMD AM5",
+    "category": "Computer",
+    "price": 177.99,
+    "oldPrice": 220.09,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-07T19:58:50.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BSH7KHK5.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b00fmf3r76",
+    "asin": "B00FMF3R76",
+    "title": "Prime: Massive Attack Mezzanine [Vinyl LP]",
+    "subtitle": "🔥 153° bei mydealz",
+    "category": "Tech",
+    "price": 20.39,
+    "checkedAt": "2026-12-08T00:04:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00FMF3R76.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 153,
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0djr4x7ck",
+    "asin": "B0DJR4X7CK",
+    "title": "Mechanische Tastatur - RK Royal Kludge S98DE",
+    "subtitle": "🔥 160° bei mydealz",
+    "category": "Computer",
+    "price": 63.59,
+    "checkedAt": "2026-12-07T22:17:59.000Z",
+    "image": "https://static.mydealz.de/threads/raw/lUwDN/2891169_1/re/768x768/qt/55/2891169_1.jpg",
+    "temperature": 160,
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0h2gtzxf5",
+    "asin": "B0H2GTZXF5",
+    "title": "XFX Swift AMD Radeon RX 9070GRE Triple Fan Gaming Edition mit 12 GB …",
+    "subtitle": "🔥 164° bei mydealz",
+    "category": "Computer",
+    "price": 639.99,
+    "checkedAt": "2026-12-07T23:22:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H2GTZXF5.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 164,
+    "source": "auto"
+  },
+  {
+    "id": "auto-b076qdsyc7",
+    "asin": "B076QDSYC7",
+    "title": "Amazon Basics Kettlebell 12Kg Gusseisen",
+    "subtitle": "🔥 176° bei mydealz",
+    "category": "Tech",
+    "price": 26.48,
+    "checkedAt": "2026-12-07T22:29:20.000Z",
+    "image": "https://m.media-amazon.com/images/P/B076QDSYC7.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 176,
+    "source": "auto"
+  },
+  {
+    "id": "auto-b07v844yr8",
+    "asin": "B07V844YR8",
+    "title": "Amazon Basics Innensechskantschlüssel-Set 36-teilig, …",
+    "subtitle": "🔥 225° bei mydealz",
+    "category": "Tech",
+    "price": 8.85,
+    "checkedAt": "2026-12-07T21:59:36.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07V844YR8.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 225,
+    "source": "auto"
+  },
+  {
+    "id": "auto-b06xfs8nfb",
+    "asin": "B06XFS8NFB",
+    "title": "Yankee Candle – Christmas Magic",
+    "subtitle": "🔥 266° bei mydealz",
+    "category": "Tech",
+    "price": 18.99,
+    "checkedAt": "2026-12-07T23:27:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B06XFS8NFB.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 266,
+    "source": "auto"
+  },
+  {
     "id": "auto-b0h8t3f66p",
     "asin": "B0H8T3F66P",
     "title": "Pokemon Sammelkartenspiel 30 Jahre Jubiläum",
@@ -1286,18 +1440,6 @@
     "telegramPostedAt": "2026-12-07T10:35:31.170Z"
   },
   {
-    "id": "queue-b09phtwn6b",
-    "asin": "B09PHTWN6B",
-    "title": "Amazon Basics by SKIL Akku-Schraubendreher 3,6 V",
-    "subtitle": "Bis 300 U/min, mit 10-teiligem Bit-Set und USB-Ladekabel.",
-    "category": "Werkzeug",
-    "price": 14.33,
-    "checkedAt": "2026-12-07T00:11:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09PHTWN6B.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T10:35:17.142Z"
-  },
-  {
     "id": "auto-b0f3xmyw6s",
     "asin": "B0F3XMYW6S",
     "title": "Porsche 911 Boxermotor, Bausatz",
@@ -1499,18 +1641,6 @@
     "telegramPostedAt": "2026-12-07T09:50:42.824Z"
   },
   {
-    "id": "queue-b0dt9q59fd",
-    "asin": "B0DT9Q59FD",
-    "title": "Wiha Essential Inbus-Stiftschlüssel-Set 14-tlg.",
-    "subtitle": "Markenwerkzeug von Wiha für Heimwerker, 14 Inbusschlüssel.",
-    "category": "Werkzeug",
-    "price": 9.99,
-    "checkedAt": "2026-12-07T00:01:06.000Z",
-    "image": "https://static.mydealz.de/threads/raw/qk4BF/2875980_1/re/768x768/qt/55/2875980_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T09:50:27.230Z"
-  },
-  {
     "id": "auto-b0811kf1ml",
     "asin": "B0811KF1ML",
     "title": "Comfee RCT210DS3EU(E) Kühl-Gefrierkombination, 204 L, EEK D, 39 dB, …",
@@ -1575,18 +1705,6 @@
     "telegramPostedAt": "2026-12-07T10:50:15.752Z"
   },
   {
-    "id": "queue-b0bpdnk3h6",
-    "asin": "B0BPDNK3H6",
-    "title": "Amazon Echo Hub Smart-Home-Panel (generalüberholt)",
-    "subtitle": "Alexa-Bedienpanel mit Display zur Steuerung von Smart-Home-Geräten.",
-    "category": "Smart Home",
-    "price": 71.99,
-    "checkedAt": "2026-12-06T19:28:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BPDNK3H6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T09:35:36.642Z"
-  },
-  {
     "id": "auto-b0h7k2nzj5",
     "asin": "B0H7K2NZJ5",
     "title": "Bosch Heißluftfritteuse, Serie 4, Flexschublade, MAFD490B0",
@@ -1606,18 +1724,6 @@
     "image": "https://m.media-amazon.com/images/P/B09WYX3FPN.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T09:21:12.135Z"
-  },
-  {
-    "id": "queue-b0cb1f69zk",
-    "asin": "B0CB1F69ZK",
-    "title": "INIU 100W GaN USB-C Ladegerät, 3 Ports",
-    "subtitle": "Kompaktes GaN-Netzteil mit drei Ports, 100-W-USB-C-Kabel inklusive.",
-    "category": "Zubehör & Laden",
-    "price": 15.29,
-    "checkedAt": "2026-12-07T03:52:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CB1F69ZK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T09:20:51.061Z"
   },
   {
     "id": "auto-b0gh5qmcjg",
@@ -1720,18 +1826,6 @@
     "image": "https://static.mydealz.de/threads/raw/B3s0i/2890632_1/re/768x768/qt/55/2890632_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T10:05:45.768Z"
-  },
-  {
-    "id": "queue-b0hfk5l746",
-    "asin": "B0HFK5L746",
-    "title": "Belkin SoundForm Dot ANC In-Ear-Kopfhörer",
-    "subtitle": "Kabellose Kopfhörer mit Noise Cancelling, in 4 Farben erhältlich.",
-    "category": "Audio",
-    "price": 19.99,
-    "checkedAt": "2026-12-07T02:04:26.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HFK5L746.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T08:36:14.271Z"
   },
   {
     "id": "auto-b07gjhqnvc",
@@ -1881,28 +1975,6 @@
     "telegramPostedAt": "2026-12-07T09:35:52.225Z"
   },
   {
-    "id": "queue-b0h636rgdd",
-    "asin": "B0H636RGDD",
-    "title": "Google Pixel Watch 5 LTE (41 mm)",
-    "subtitle": "Smartwatch mit LTE, alle Farben; 45-mm-Version ebenfalls im Angebot.",
-    "category": "Tech",
-    "price": 349,
-    "checkedAt": "2026-12-07T03:34:30.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H636RGDD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T07:51:44.451Z"
-  },
-  {
-    "id": "auto-b0bf4l2fdy",
-    "asin": "B0BF4L2FDY",
-    "title": "Assassin's Creed Mirage PlayStation 5 - Uncut",
-    "category": "Gaming",
-    "price": 14.77,
-    "checkedAt": "2026-12-06T20:15:40.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BF4L2FDY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
     "id": "auto-b0fcs8j29x",
     "asin": "B0FCS8J29X",
     "title": "Reebok 5er Pack Boxershorts, Farbe Schwarz in Größe S, M und L |",
@@ -1912,18 +1984,6 @@
     "image": "https://m.media-amazon.com/images/P/B0FCS8J29X.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T08:36:26.925Z"
-  },
-  {
-    "id": "queue-b0gc5r69cm",
-    "asin": "B0GC5R69CM",
-    "title": "Edifier M90 Aktive Regallautsprecher Bluetooth/HDMI",
-    "subtitle": "100 W RMS, Hi-Res, HDMI- und Toslink-Eingang plus App-EQ.",
-    "category": "Audio",
-    "price": 219.99,
-    "checkedAt": "2026-12-07T00:16:02.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GC5R69CM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T07:36:59.887Z"
   },
   {
     "id": "auto-b0fmkkxwqw",
@@ -2044,16 +2104,6 @@
     "telegramPostedAt": "2026-12-07T06:08:11.786Z"
   },
   {
-    "id": "auto-b0fk23bys2",
-    "asin": "B0FK23BYS2",
-    "title": "Hot Wheels Premium Fast & Furious 1969 Ford Mustang Boss 302 1:64",
-    "category": "Spielzeug & LEGO",
-    "price": 8,
-    "checkedAt": "2026-12-07T02:29:37.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FK23BYS2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
     "id": "auto-b0dpq55rvs",
     "asin": "B0DPQ55RVS",
     "title": "Cosori Airfryer, 10,8L Turbo Tower Pro Smart",
@@ -2135,19 +2185,6 @@
     "telegramPostedAt": "2026-12-07T06:23:07.947Z"
   },
   {
-    "id": "auto-b0gxkxqmnw",
-    "asin": "B0GXKXQMNW",
-    "title": "tonies Cuddle Tonie – Disney Micky Maus",
-    "category": "Computer",
-    "price": 14.24,
-    "oldPrice": 29.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-07T00:44:00.000Z",
-    "image": "https://static.mydealz.de/threads/raw/GRURP/2890512_1/re/768x768/qt/55/2890512_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T07:07:43.159Z"
-  },
-  {
     "id": "auto-b000ni6o0o",
     "asin": "B000NI6O0O",
     "title": "KNIPEX Schaltschrankschlüssel der Standard 13,98€ / KNIPEX Profi-Key …",
@@ -2157,244 +2194,5 @@
     "image": "https://m.media-amazon.com/images/P/B000NI6O0O.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T07:07:52.097Z"
-  },
-  {
-    "id": "auto-b08c7bbbdq",
-    "asin": "B08C7BBBDQ",
-    "title": "Multilind DermaCare Protect Pflegecreme 100 ml",
-    "category": "Beauty & Pflege",
-    "price": 11,
-    "checkedAt": "2026-12-07T02:15:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08C7BBBDQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b0hfjtb23c",
-    "asin": "B0HFJTB23C",
-    "title": "Belkin SoundForm Dot Noise Cancelling Kopfhörer Kabellos, ANC, in 4 …",
-    "category": "Audio",
-    "price": 19.99,
-    "checkedAt": "2026-12-07T02:04:26.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HFJTB23C.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T08:51:13.862Z"
-  },
-  {
-    "id": "auto-b016nagoyg",
-    "asin": "B016NAGOYG",
-    "title": "Twinzee Premium Schnittschutzhandschuhe – Stufe E (EN 388), für Küche …",
-    "subtitle": "🔥 107° bei mydealz",
-    "category": "Mode & Reise",
-    "price": 7.99,
-    "checkedAt": "2026-12-07T02:00:21.000Z",
-    "image": "https://static.mydealz.de/threads/raw/GaPWZ/2882557_1/re/768x768/qt/55/2882557_1.jpg",
-    "temperature": 107,
-    "source": "auto"
-  },
-  {
-    "id": "auto-b001q8wlie",
-    "asin": "B001Q8WLIE",
-    "title": "Westmark Salatschleuder Fortuna – 5 l, Ø 26 cm, BPA-frei",
-    "category": "Tech",
-    "price": 12.79,
-    "checkedAt": "2026-12-07T01:46:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B001Q8WLIE.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T07:52:11.344Z"
-  },
-  {
-    "id": "auto-b07hjcmyvh",
-    "asin": "B07HJCMYVH",
-    "title": "Alessi MJ16 12 Il Vecchio E Il Mare Dekokugel, Porzellan",
-    "category": "Tech",
-    "price": 34,
-    "checkedAt": "2026-12-07T01:25:55.000Z",
-    "image": "https://static.mydealz.de/threads/raw/SjlzR/2890523_1/re/768x768/qt/55/2890523_1.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b00bs5wmxy",
-    "asin": "B00BS5WMXY",
-    "title": "Spirella Handtuchhaken Haken Selbstklebend Bad und Küche …",
-    "category": "Tech",
-    "price": 9,
-    "checkedAt": "2026-12-07T01:01:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00BS5WMXY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b07c5vmjpw",
-    "asin": "B07C5VMJPW",
-    "title": "CeraVe Feuchtigkeitscreme 177 ml für Körper & Gesicht",
-    "subtitle": "🔥 106° bei mydealz",
-    "category": "Beauty & Pflege",
-    "price": 7.18,
-    "checkedAt": "2026-12-07T00:33:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07C5VMJPW.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 106,
-    "source": "auto"
-  },
-  {
-    "id": "auto-b0csknxs2d",
-    "asin": "B0CSKNXS2D",
-    "title": "Sammeldeal Wiha: Essential Feinmechaniker Schraubendreher Set 9,99€ …",
-    "category": "Tech",
-    "price": 9.99,
-    "checkedAt": "2026-12-07T00:04:49.000Z",
-    "image": "https://static.mydealz.de/threads/raw/LFBBY/2890499_1/re/768x768/qt/55/2890499_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T06:52:51.121Z"
-  },
-  {
-    "id": "auto-b003ufdspq",
-    "asin": "B003UFDSPQ",
-    "title": "Terra Creta Olivenöl 5l",
-    "category": "Tech",
-    "price": 47.43,
-    "checkedAt": "2026-12-07T00:10:42.000Z",
-    "image": "https://m.media-amazon.com/images/P/B003UFDSPQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T06:52:46.045Z"
-  },
-  {
-    "id": "auto-b0dqbx8888",
-    "asin": "B0DQBX8888",
-    "title": "PAW Patrol Chase RC-Polizeiauto (25 cm) mit Fernbedienung und Licht, …",
-    "category": "Spielzeug & LEGO",
-    "price": 10.16,
-    "checkedAt": "2026-12-06T22:49:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DQBX8888.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b093zxc8t2",
-    "asin": "B093ZXC8T2",
-    "title": "Wiha zai Hause 4V Akkuschrauber Set mit 4 Bits und USB C Ladekabel, …",
-    "subtitle": "🔥 225° bei mydealz",
-    "category": "Werkzeug",
-    "price": 17.99,
-    "checkedAt": "2026-12-06T23:36:30.000Z",
-    "image": "https://static.mydealz.de/threads/raw/XoiCC/2874203_1/re/768x768/qt/55/2874203_1.jpg",
-    "temperature": 225,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T23:49:25.269Z"
-  },
-  {
-    "id": "auto-b07ts45nk2",
-    "asin": "B07TS45NK2",
-    "title": "Zündapp BL-90 Fahrradschloss beleuchtet Kettenschloss Zahlenschloss …",
-    "category": "Sport & Outdoor",
-    "price": 5.9,
-    "checkedAt": "2026-12-06T23:29:38.000Z",
-    "image": "https://static.mydealz.de/threads/raw/Ujwm3/2890484_1/re/768x768/qt/55/2890484_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T23:34:45.870Z"
-  },
-  {
-    "id": "auto-b06xfq664s",
-    "asin": "B06XFQ664S",
-    "title": "ocher für Camping, tragbar, 1,2 l, ultraleicht, aus eloxiertem …",
-    "category": "Sport & Outdoor",
-    "price": 9.89,
-    "checkedAt": "2026-12-06T23:31:04.000Z",
-    "image": "https://static.mydealz.de/threads/raw/hqPIy/2890486_1/re/768x768/qt/55/2890486_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T23:34:39.658Z"
-  },
-  {
-    "id": "auto-b084dh8dv1",
-    "asin": "B084DH8DV1",
-    "title": "Ravensburger Nobody is perfect – Das kreative Partyspiel",
-    "category": "Spielzeug & LEGO",
-    "price": 29.99,
-    "oldPrice": 34.98,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-06T22:02:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B084DH8DV1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T23:20:03.823Z"
-  },
-  {
-    "id": "auto-b0dslk2p4j",
-    "asin": "B0DSLK2P4J",
-    "title": "roborock Saros Z70 – Saugroboter mit Wischfunktion und …",
-    "subtitle": "🔥 1875° bei mydealz",
-    "category": "Haushalt",
-    "price": 599,
-    "checkedAt": "2026-12-06T23:02:59.000Z",
-    "image": "https://static.mydealz.de/threads/raw/iJevO/2868388_1/re/768x768/qt/55/2868388_1.jpg",
-    "temperature": 1875,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T23:05:21.454Z"
-  },
-  {
-    "id": "auto-b0dplbjvqq",
-    "asin": "B0DPLBJVQQ",
-    "title": "Hasbro Gaming – Risiko (Brettspiel)",
-    "category": "Gaming",
-    "price": 29.99,
-    "checkedAt": "2026-12-06T22:39:20.000Z",
-    "image": "https://static.mydealz.de/threads/raw/kT0wt/2890461_1/re/768x768/qt/55/2890461_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T22:50:38.207Z"
-  },
-  {
-    "id": "auto-b097pznrj7",
-    "asin": "B097PZNRJ7",
-    "title": "Deuter Phone Bag 0.7 Fahrrad-Rahmentasche – 0,7L, Smartphone-Fenster, …",
-    "category": "Smartphone & Tablet",
-    "price": 19.99,
-    "checkedAt": "2026-12-06T21:51:33.000Z",
-    "image": "https://m.media-amazon.com/images/P/B097PZNRJ7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T21:52:18.690Z"
-  },
-  {
-    "id": "auto-b0gfxfksr1",
-    "asin": "B0GFXFKSR1",
-    "title": "ASUS Prime 750W Gold Black Edition – vollmodulares ATX-3.1-Netzteil …",
-    "category": "Zubehör & Laden",
-    "price": 70.81,
-    "checkedAt": "2026-12-06T19:53:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GFXFKSR1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T20:10:12.988Z"
-  },
-  {
-    "id": "auto-b01a9hc69g",
-    "asin": "B01A9HC69G",
-    "title": "Logitech M171 kabellose Computermaus fürPC Mac, Laptop, 2.4 GHz mit …",
-    "subtitle": "🔥 104° bei mydealz",
-    "category": "Computer",
-    "price": 7.99,
-    "checkedAt": "2026-12-06T20:00:43.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01A9HC69G.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 104,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T20:10:07.559Z"
-  },
-  {
-    "id": "auto-b0hp9w4dmb",
-    "asin": "B0HP9W4DMB",
-    "title": "FLEXISPOT OS4 XXL-Chefsessel in Schwarz oder Braun mit dynamischer …",
-    "category": "Tech",
-    "price": 239.99,
-    "oldPrice": 279.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-06T19:40:34.000Z",
-    "image": "https://static.mydealz.de/threads/raw/Lf2Cv/2890415_1/re/768x768/qt/55/2890415_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T19:55:27.334Z"
-  },
-  {
-    "id": "auto-b0dq1bmjvg",
-    "asin": "B0DQ1BMJVG",
-    "title": "Preisfehler - SCOOPER Energy 1x Spicy Cherry Xtra Strong",
-    "category": "Tech",
-    "price": 7.79,
-    "checkedAt": "2026-12-06T19:08:04.000Z",
-    "image": "https://static.mydealz.de/threads/raw/4GIlz/2890399_1/re/768x768/qt/55/2890399_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-06T19:11:26.284Z"
   }
 ]
