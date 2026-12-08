@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0gy47plfq",
+    "asin": "B0GY47PLFQ",
+    "title": "NICI Kuscheltier Otter Ophelio mit Fisch",
+    "category": "Spielzeug & LEGO",
+    "price": 14.99,
+    "oldPrice": 27.48,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-08T12:43:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GY47PLFQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T14:05:27.578Z"
+  },
+  {
     "id": "auto-b0h763cv2v",
     "asin": "B0H763CV2V",
     "title": "Bodum Bistro Wasserkocher 1.0 Liter mit Temperatureinstellung …",
@@ -17,7 +30,8 @@
     "price": 22.58,
     "checkedAt": "2026-12-08T13:28:55.000Z",
     "image": "https://static.mydealz.de/threads/raw/ESWOa/2891554_1/re/768x768/qt/55/2891554_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T14:05:35.953Z"
   },
   {
     "id": "auto-b0fw2m4byk",
@@ -1494,28 +1508,6 @@
     "image": "https://m.media-amazon.com/images/P/B0GKGK6NLG.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T16:17:09.535Z"
-  },
-  {
-    "id": "auto-b000g03s94",
-    "asin": "B000G03S94",
-    "title": "Prime: Muse Black Holes and Revelations [Vinyl LP]",
-    "category": "Tech",
-    "price": 14.99,
-    "checkedAt": "2026-12-07T14:03:47.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000G03S94.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T15:32:43.650Z"
-  },
-  {
-    "id": "auto-b0gl1mx4n2",
-    "asin": "B0GL1MX4N2",
-    "title": "DJI Osmo 360 II Standard Combo",
-    "category": "Foto & Video",
-    "price": 466.8,
-    "checkedAt": "2026-12-07T14:04:58.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GL1MX4N2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T17:17:21.116Z"
   },
   {
     "id": "auto-b0dgq7nht2",
