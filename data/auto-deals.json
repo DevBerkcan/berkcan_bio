@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0dcp7h3q5",
+    "asin": "B0DCP7H3Q5",
+    "title": "Xbox Series X wieder",
+    "category": "Gaming",
+    "price": 749.99,
+    "checkedAt": "2026-12-08T12:40:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DCP7H3Q5.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T12:52:03.323Z"
+  },
+  {
+    "id": "auto-b0f5gfly4y",
+    "asin": "B0F5GFLY4Y",
+    "title": "Nanoleaf Matter Neon Rope Streifen 5M",
+    "category": "Tech",
+    "price": 62.99,
+    "checkedAt": "2026-12-08T12:42:44.000Z",
+    "image": "https://static.mydealz.de/threads/raw/4py61/2891525_1/re/768x768/qt/55/2891525_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T12:51:57.214Z"
+  },
+  {
+    "id": "auto-b0hk3hzrd1",
+    "asin": "B0HK3HZRD1",
+    "title": "BACARDÍ Pina Colada RTD Cocktail in der Dose, 10 Vol.-%, 12 x 33 cl …",
+    "subtitle": "🔥 221° bei mydealz",
+    "category": "Tech",
+    "price": 5.78,
+    "checkedAt": "2026-12-08T12:43:26.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HK3HZRD1.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 221,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T12:51:50.767Z"
+  },
+  {
     "id": "auto-b0gxlj9n66",
     "asin": "B0GXLJ9N66",
     "title": "Meta Glasses (Brille), Adventurer AI Glasses Standard, Schwarz, …",
@@ -1596,17 +1631,6 @@
     "telegramPostedAt": "2026-12-07T13:19:30.314Z"
   },
   {
-    "id": "auto-b09t3tc78s",
-    "asin": "B09T3TC78S",
-    "title": "Bosch kabelloser Akku-Staubsauger Unlimited 7, incl. Wechselakku, …",
-    "category": "Haushalt",
-    "price": 219.99,
-    "checkedAt": "2026-12-07T12:50:31.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09T3TC78S.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T15:02:45.753Z"
-  },
-  {
     "id": "auto-b0g6z148ch",
     "asin": "B0G6Z148CH",
     "title": "Thermalright Aqua Elite 360 V5 ARGB Black AIO CPU-Kühler, 360 mm , 3x …",
@@ -1653,36 +1677,5 @@
     "temperature": 271,
     "source": "auto",
     "telegramPostedAt": "2026-12-07T13:04:47.023Z"
-  },
-  {
-    "id": "auto-b0bv2ln21h",
-    "asin": "B0BV2LN21H",
-    "title": "Solarway Balkonkraftwerk 800W / 1000Wp",
-    "category": "Tech",
-    "price": 239.99,
-    "checkedAt": "2026-12-07T12:45:02.000Z",
-    "image": "https://static.mydealz.de/threads/raw/Kq2NN/2890876_1/re/768x768/qt/55/2890876_1.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b004d37z6c",
-    "asin": "B004D37Z6C",
-    "title": "Amazon - WMF Palermo Besteck-Set 30-teilig für 6 Personen",
-    "category": "Tech",
-    "price": 62.99,
-    "checkedAt": "2026-12-07T12:45:50.000Z",
-    "image": "https://m.media-amazon.com/images/P/B004D37Z6C.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b0g2t5j493",
-    "asin": "B0G2T5J493",
-    "title": "FRITZ!Smart Thermo 302 Amazon oder Ebay 45,99€ von Fritz",
-    "category": "Tech",
-    "price": 44.99,
-    "checkedAt": "2026-12-07T12:46:52.000Z",
-    "image": "https://static.mydealz.de/threads/raw/3019y/2890880_1/re/768x768/qt/55/2890880_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T12:50:07.561Z"
   }
 ]
