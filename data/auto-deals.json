@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0bq775rlf",
+    "asin": "B0BQ775RLF",
+    "title": "Ron Centenario Tasting Set (Rum) - 5x 50ml 40% Vol.",
+    "category": "Tech",
+    "price": 14.9,
+    "checkedAt": "2026-12-08T11:37:45.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BQ775RLF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T11:52:13.479Z"
+  },
+  {
+    "id": "auto-b0114881a2",
+    "asin": "B0114881A2",
+    "title": "Westmark 29092270 Sparschäler Gallant, PP/TPE/Edelstahl, …",
+    "category": "Tech",
+    "price": 7.5,
+    "checkedAt": "2026-12-08T11:49:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0114881A2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T11:52:07.887Z"
+  },
+  {
     "id": "auto-b0h3v883t8",
     "asin": "B0H3V883T8",
     "title": "Heizlüfter 2000W 40dB mit Überhitzungs- & Kippschutz",
@@ -1661,16 +1683,6 @@
     "telegramPostedAt": "2026-12-07T12:35:03.324Z"
   },
   {
-    "id": "auto-b01hry7k3g",
-    "asin": "B01HRY7K3G",
-    "title": "Noch mal Würfelspiel",
-    "category": "Spielzeug & LEGO",
-    "price": 5.57,
-    "checkedAt": "2026-12-07T11:46:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01HRY7K3G.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
     "id": "auto-b0fdgy6xvf",
     "asin": "B0FDGY6XVF",
     "title": "Tommy Hilfiger Crossbody Bag Daily – Creme - Handtasche",
@@ -1819,38 +1831,5 @@
     "temperature": 826,
     "source": "auto",
     "telegramPostedAt": "2026-12-07T12:05:11.903Z"
-  },
-  {
-    "id": "auto-b0723bhkvr",
-    "asin": "B0723BHKVR",
-    "title": "187 - Eine tödliche Zahl (4K Blu-ray)",
-    "category": "Bücher & Filme",
-    "price": 12.47,
-    "checkedAt": "2026-12-07T11:46:26.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0723BHKVR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T11:50:36.087Z"
-  },
-  {
-    "id": "auto-b0hczp5l3r",
-    "asin": "B0HCZP5L3R",
-    "title": "The Walking Dead Streets of Survival (PS5)",
-    "category": "Gaming",
-    "price": 19.99,
-    "checkedAt": "2026-12-07T11:47:07.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HCZP5L3R.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T11:50:30.718Z"
-  },
-  {
-    "id": "auto-b0cmzfg2hc",
-    "asin": "B0CMZFG2HC",
-    "title": "Journey: Greatest Hits (Remastered) (180g) auf 2 LPs",
-    "category": "Tech",
-    "price": 26.39,
-    "checkedAt": "2026-12-07T11:48:16.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CMZFG2HC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T11:50:25.559Z"
   }
 ]
