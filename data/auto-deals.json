@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0hjrp776j",
+    "asin": "B0HJRP776J",
+    "title": "Gutscheingold Kids",
+    "category": "Spielzeug & LEGO",
+    "price": 127.5,
+    "checkedAt": "2026-12-07T23:11:40.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HJRP776J.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0b4dm5v19",
+    "asin": "B0B4DM5V19",
+    "title": "siku 1926 Geldtransporter Rheinmetall Survivor Spielzeug-Auto",
+    "category": "Spielzeug & LEGO",
+    "price": 8,
+    "checkedAt": "2026-12-08T05:02:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0B4DM5V19.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0gsh43xc3",
+    "asin": "B0GSH43XC3",
+    "title": "PLAYMOBIL Christmas Weihnachtskugeln – 5 verschiedene …",
+    "category": "Spielzeug & LEGO",
+    "price": 6.99,
+    "oldPrice": 49.95,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-08T06:41:59.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GSH43XC3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T06:55:29.807Z"
+  },
+  {
     "id": "auto-b0h8ppndzj",
     "asin": "B0H8PPNDZJ",
     "title": "Einhell Akku-Bohrschrauber TE-CD 18/50 Li - Solo",
@@ -55,7 +88,8 @@
     "price": 39.97,
     "checkedAt": "2026-12-08T05:49:16.000Z",
     "image": "https://m.media-amazon.com/images/P/B07BCCGZHF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T06:55:34.148Z"
   },
   {
     "id": "auto-b0gqcnjcpr",
@@ -1597,18 +1631,6 @@
     "telegramPostedAt": "2026-12-07T11:20:54.797Z"
   },
   {
-    "id": "queue-b0dpq6g71q",
-    "asin": "B0DPQ6G71Q",
-    "title": "Cosori Turbo Tower Pro Airfryer 10,8 L, 2630 W",
-    "subtitle": "Dual Blaze Tech und PFAS-freie Keramikbeschichtung.",
-    "category": "Küche",
-    "price": 219.99,
-    "checkedAt": "2026-12-07T06:48:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DPQ6G71Q.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T10:05:20.883Z"
-  },
-  {
     "id": "auto-b0fpxdyg89",
     "asin": "B0FPXDYG89",
     "title": "LEGO Disney Ferkels Geburtstagsspaß 43305 Spielzeug ab 9 J., Mädchen & …",
@@ -1846,18 +1868,6 @@
     "telegramPostedAt": "2026-12-07T09:06:10.611Z"
   },
   {
-    "id": "queue-b0fl76hlmp",
-    "asin": "B0FL76HLMP",
-    "title": "UGREEN AX1800 WiFi-6-USB-Stick für PC",
-    "subtitle": "Dual Band, USB 3.0, MU-MIMO und WPA3 für Windows 10/11.",
-    "category": "Computer",
-    "price": 14.97,
-    "checkedAt": "2026-12-07T06:43:12.000Z",
-    "image": "https://static.mydealz.de/threads/raw/EneWP/2890575_1/re/768x768/qt/55/2890575_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T09:05:50.106Z"
-  },
-  {
     "id": "auto-b0h45s7p7p",
     "asin": "B0H45S7P7P",
     "title": "UGREEN NASync US2000 72W NAS-USV – 6.000mAh, App-Steuerung, …",
@@ -2045,15 +2055,5 @@
     "image": "https://m.media-amazon.com/images/P/B071JM699P.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T07:37:20.598Z"
-  },
-  {
-    "id": "auto-b01cr1l1gq",
-    "asin": "B01CR1L1GQ",
-    "title": "KESPER | Tranchierbrett mit Saftrille, Akazienholz, 32 x 21 cm | 28180",
-    "category": "Tech",
-    "price": 5.65,
-    "checkedAt": "2026-12-07T06:49:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01CR1L1GQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
   }
 ]
