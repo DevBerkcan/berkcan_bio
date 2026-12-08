@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0fgy86wsp",
+    "asin": "B0FGY86WSP",
+    "title": "LOGITECH K980 Signature Slim Solar+ (Bluetooth)",
+    "category": "Tech",
+    "price": 47.54,
+    "checkedAt": "2026-12-08T18:50:10.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FGY86WSP.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T19:00:30.688Z"
+  },
+  {
+    "id": "auto-b0fcxlhxj4",
+    "asin": "B0FCXLHXJ4",
+    "title": "EcoFlow Powerbank 25000mAh 2x140W USB-C Ports und 170W Max!! USB-C + …",
+    "category": "Zubehör & Laden",
+    "price": 49.99,
+    "checkedAt": "2026-12-08T18:57:26.000Z",
+    "image": "https://static.mydealz.de/threads/raw/RvvMH/2891744_1/re/768x768/qt/55/2891744_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T19:00:24.268Z"
+  },
+  {
     "id": "auto-b00o498poq",
     "asin": "B00O498POQ",
     "title": "Eko CS-5 White 3/4-Konzertgitarre für den Einstieg mit Tragetasche",
@@ -1256,17 +1278,6 @@
     "telegramPostedAt": "2026-12-08T06:11:00.609Z"
   },
   {
-    "id": "auto-b0dwdz44tk",
-    "asin": "B0DWDZ44TK",
-    "title": "LEGO Creator 3in1 Wilde Tiere: Tropischer Tukan 31173",
-    "category": "Spielzeug & LEGO",
-    "price": 9.76,
-    "checkedAt": "2026-12-07T18:59:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DWDZ44TK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T11:07:09.173Z"
-  },
-  {
     "id": "auto-b0gx24xxhw",
     "asin": "B0GX24XXHW",
     "title": "Dreame Pocket Neo 2 in der Farbe Grau …",
@@ -1411,29 +1422,5 @@
     "temperature": 266,
     "source": "auto",
     "telegramPostedAt": "2026-12-08T06:10:55.563Z"
-  },
-  {
-    "id": "auto-b09xhmjn4f",
-    "asin": "B09XHMJN4F",
-    "title": "VULKKANO SUB8 Aktiver Subwoofer 8 Zoll, 80W RMS, 30Hz-250Hz",
-    "category": "Tech",
-    "price": 89.99,
-    "checkedAt": "2026-12-07T18:54:11.000Z",
-    "image": "https://static.mydealz.de/threads/raw/EKBYG/2891120_1/re/768x768/qt/55/2891120_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T19:02:12.404Z"
-  },
-  {
-    "id": "auto-b0d66tfzks",
-    "asin": "B0D66TFZKS",
-    "title": "VASAGLE Nachttisch Snapsemble, mit 1 Schublade Beistelltisch, …",
-    "subtitle": "🔥 160° bei mydealz",
-    "category": "Tech",
-    "price": 19.23,
-    "checkedAt": "2026-12-07T18:54:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D66TFZKS.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 160,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T19:02:02.535Z"
   }
 ]
