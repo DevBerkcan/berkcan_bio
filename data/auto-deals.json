@@ -1,5 +1,49 @@
 [
   {
+    "id": "auto-b0gkgn7chm",
+    "asin": "B0GKGN7CHM",
+    "title": "ASUS TUF Gaming B850-PRO WIFI7 W NEO Mainboard",
+    "category": "Computer",
+    "price": 189,
+    "checkedAt": "2026-12-08T07:42:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GKGN7CHM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0h4vkfr75",
+    "asin": "B0H4VKFR75",
+    "title": "Hello Kitty Party Land Launch Edition - Nintendo Switch 1 & 2",
+    "category": "Gaming",
+    "price": 34.99,
+    "checkedAt": "2026-12-08T07:48:13.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H4VKFR75.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0brtc2bgz",
+    "asin": "B0BRTC2BGZ",
+    "title": "Angeln Angelrolle - Abu Garcia Revo X Spinnangelrolle SP30 3000er",
+    "category": "Tech",
+    "price": 67.56,
+    "checkedAt": "2026-12-08T07:50:27.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BRTC2BGZ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T07:54:42.981Z"
+  },
+  {
+    "id": "auto-b09w8s7vxh",
+    "asin": "B09W8S7VXH",
+    "title": "Tefal Jamie Oliver Kochmesser 20 cm (K2670155)",
+    "category": "Küche",
+    "price": 19.99,
+    "oldPrice": 30.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-08T07:45:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09W8S7VXH.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T07:54:36.116Z"
+  },
+  {
     "id": "auto-b09m2y2wz7",
     "asin": "B09M2Y2WZ7",
     "title": "Tenda TEM2008D 8-Port 2,5-Gbit-Switch – lüfterlos, Metallgehäuse, 40 …",
@@ -1986,19 +2030,6 @@
     "telegramPostedAt": "2026-12-07T08:21:41.855Z"
   },
   {
-    "id": "auto-b0gvbhwtrh",
-    "asin": "B0GVBHWTRH",
-    "title": "Zalando Gutscheine (15-150€) 15% reduziert",
-    "subtitle": "🔥 614° bei mydealz",
-    "category": "Tech",
-    "price": 42.5,
-    "checkedAt": "2026-12-07T07:53:12.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GVBHWTRH.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 614,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T08:07:00.316Z"
-  },
-  {
     "id": "auto-b0fsy2kv99",
     "asin": "B0FSY2KV99",
     "title": "zB. Fashion-Geschenkkarte Zalando, H&M, Nike, Adidas - Uber, …",
@@ -2010,27 +2041,5 @@
     "temperature": 5887,
     "source": "auto",
     "telegramPostedAt": "2026-12-07T08:06:51.427Z"
-  },
-  {
-    "id": "auto-b0f47vtb29",
-    "asin": "B0F47VTB29",
-    "title": "UGREEN DP+USB C Switch 2 In 1 Out DP1.4 8K60Hz 4K240Hz Dp/USB-C MacOs …",
-    "category": "Gaming",
-    "price": 19.99,
-    "checkedAt": "2026-12-07T07:42:55.000Z",
-    "image": "https://static.mydealz.de/threads/raw/1332u/2890597_1/re/768x768/qt/55/2890597_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T08:51:09.464Z"
-  },
-  {
-    "id": "auto-b09b8rf4py",
-    "asin": "B09B8RF4PY",
-    "title": "Amazon Echo Dot (5. Gen. 2022) – WLAN & Bluetooth, satter Klang, …",
-    "category": "Amazon-Geräte",
-    "price": 34.99,
-    "checkedAt": "2026-12-07T07:45:59.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09B8RF4PY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T09:35:52.225Z"
   }
 ]
