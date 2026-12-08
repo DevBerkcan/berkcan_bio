@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0gj2yq4pt",
+    "asin": "B0GJ2YQ4PT",
+    "title": "Amazon Basics Handtuch-Set, 100% Baumwolle, farbecht, 40,6 x 66,0 cm, …",
+    "category": "Tech",
+    "price": 13.27,
+    "checkedAt": "2026-12-08T14:13:39.000Z",
+    "image": "https://static.mydealz.de/threads/raw/2FtUH/2891576_1/re/768x768/qt/55/2891576_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T14:20:22.638Z"
+  },
+  {
     "id": "auto-b0gy47plfq",
     "asin": "B0GY47PLFQ",
     "title": "NICI Kuscheltier Otter Ophelio mit Fisch",
@@ -20,7 +31,8 @@
     "price": 116.29,
     "checkedAt": "2026-12-08T13:22:09.000Z",
     "image": "https://m.media-amazon.com/images/P/B0H763CV2V.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T14:20:29.818Z"
   },
   {
     "id": "auto-b0gydbqn6z",
@@ -1363,17 +1375,6 @@
     "telegramPostedAt": "2026-12-07T15:32:34.131Z"
   },
   {
-    "id": "auto-b0czs31b7j",
-    "asin": "B0CZS31B7J",
-    "title": "DENKRIESEN Supermallows Kartenspiel",
-    "category": "Spielzeug & LEGO",
-    "price": 6.99,
-    "checkedAt": "2026-12-07T14:11:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CZS31B7J.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T17:02:39.150Z"
-  },
-  {
     "id": "auto-b095xjcd6t",
     "asin": "B095XJCD6T",
     "title": "Kidrobot Sonic the Hedgehog „HugMe“ – 40 cm großes Kuscheltier mit …",
@@ -1454,17 +1455,6 @@
     "telegramPostedAt": "2026-12-07T14:47:51.653Z"
   },
   {
-    "id": "auto-b0dcg837sm",
-    "asin": "B0DCG837SM",
-    "title": "Cat Quest: The Fur-tastic Trilogy - Nintendo Switch",
-    "category": "Gaming",
-    "price": 25.02,
-    "checkedAt": "2026-12-07T14:18:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DCG837SM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T15:47:15.573Z"
-  },
-  {
     "id": "auto-b08jvgcxsx",
     "asin": "B08JVGCXSX",
     "title": "SPRINGLANE Doppelwaffeleisen \"Wanda\"",
@@ -1508,16 +1498,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GKGK6NLG.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T16:17:09.535Z"
-  },
-  {
-    "id": "auto-b0dgq7nht2",
-    "asin": "B0DGQ7NHT2",
-    "title": "ASUS ROG Strix X870E-E Gaming WiFi Mainboard",
-    "category": "Computer",
-    "price": 339.9,
-    "checkedAt": "2026-12-07T14:10:36.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DGQ7NHT2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T16:02:16.296Z"
   }
 ]
