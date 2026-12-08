@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0h8ppndzj",
+    "asin": "B0H8PPNDZJ",
+    "title": "Einhell Akku-Bohrschrauber TE-CD 18/50 Li - Solo",
+    "category": "Werkzeug",
+    "price": 60.47,
+    "checkedAt": "2026-12-08T06:27:20.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H8PPNDZJ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T06:40:46.114Z"
+  },
+  {
     "id": "auto-b0crdt4f7f",
     "asin": "B0CRDT4F7F",
     "title": "Coway Airmega 100 Luftreiniger",
@@ -33,7 +44,8 @@
     "price": 49,
     "checkedAt": "2026-12-08T05:50:13.000Z",
     "image": "https://m.media-amazon.com/images/P/B09L3NP12K.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T06:40:50.429Z"
   },
   {
     "id": "auto-b07bccgzhf",
@@ -162,7 +174,8 @@
     "oldPriceLabel": "Vergleichspreis",
     "checkedAt": "2026-12-07T19:58:50.000Z",
     "image": "https://m.media-amazon.com/images/P/B0BSH7KHK5.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T06:40:37.114Z"
   },
   {
     "id": "auto-b00fmf3r76",
@@ -1482,18 +1495,6 @@
     "telegramPostedAt": "2026-12-07T11:05:41.139Z"
   },
   {
-    "id": "queue-b00efez0ra",
-    "asin": "B00EFEZ0RA",
-    "title": "Severin HM 3820 Handmixer 300 W",
-    "subtitle": "5 Stufen plus Turbo, Rührbesen und Knethaken aus Edelstahl.",
-    "category": "Küche",
-    "price": 13.23,
-    "checkedAt": "2026-12-07T06:31:52.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00EFEZ0RA.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T10:50:03.779Z"
-  },
-  {
     "id": "auto-b079zs6dr2",
     "asin": "B079ZS6DR2",
     "title": "Yaheetech 15/20/25/30kg Hanteln Set 2er verstellbare Kurzhanteln …",
@@ -1583,18 +1584,6 @@
     "image": "https://m.media-amazon.com/images/P/B0DMTVGZL3.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T10:20:36.562Z"
-  },
-  {
-    "id": "queue-b0cbrpg9bn",
-    "asin": "B0CBRPG9BN",
-    "title": "GoveeLife WLAN Thermo-Hygrometer mit E-Ink",
-    "subtitle": "Taupunkt/VPD, App-Alarme, Datenspeicherung und Fernkontrolle.",
-    "category": "Smart Home",
-    "price": 19.99,
-    "checkedAt": "2026-12-07T06:27:26.000Z",
-    "image": "https://static.mydealz.de/threads/raw/NuwX7/2890537_1/re/768x768/qt/55/2890537_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T10:20:20.529Z"
   },
   {
     "id": "auto-b0h98y7fcy",
@@ -1880,19 +1869,6 @@
     "telegramPostedAt": "2026-12-07T15:32:39.198Z"
   },
   {
-    "id": "queue-b0h7k3wg8j",
-    "asin": "B0H7K3WG8J",
-    "title": "Needit Drive One Pro mit CarPlay & Android Auto",
-    "subtitle": "Verkehrsassistent mit Farbdisplay und 160 Stunden Akkulaufzeit.",
-    "category": "Tech",
-    "price": 49.99,
-    "oldPrice": 89.95,
-    "checkedAt": "2026-12-07T06:36:40.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H7K3WG8J.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T08:50:54.413Z"
-  },
-  {
     "id": "auto-b0fj1p52ny",
     "asin": "B0FJ1P52NY",
     "title": "UGREEN LAN Switch 16 Port 1000 Mbit/s Netzwerk Switch Gigabit …",
@@ -1977,18 +1953,6 @@
     "temperature": 315,
     "source": "auto",
     "telegramPostedAt": "2026-12-07T08:21:41.855Z"
-  },
-  {
-    "id": "queue-b0dj71kzxf",
-    "asin": "B0DJ71KZXF",
-    "title": "Cosori CAF-R903 Airfryer 8,5 L mit 2 Kammern",
-    "subtitle": "Heißluftfritteuse mit zwei Kammern, Testsieger bei Stiftung Warentest.",
-    "category": "Küche",
-    "price": 99.98,
-    "checkedAt": "2026-12-07T06:40:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DJ71KZXF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T08:21:25.965Z"
   },
   {
     "id": "auto-b0gvbhwtrh",
