@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b09l3np12k",
+    "asin": "B09L3NP12K",
+    "title": "Geschichten aus der Gruft - Die komplette Serie - 93 Episoden UNCUT …",
+    "category": "Tech",
+    "price": 49,
+    "checkedAt": "2026-12-08T05:50:13.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09L3NP12K.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b07bccgzhf",
     "asin": "B07BCCGZHF",
     "title": "Kickers - Gesamtausgabe + OVA - [ Blu-ray]",
@@ -19,7 +29,8 @@
     "oldPriceLabel": "Vergleichspreis",
     "checkedAt": "2026-12-08T05:52:59.000Z",
     "image": "https://m.media-amazon.com/images/P/B0GQCNJCPR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T06:10:48.905Z"
   },
   {
     "id": "auto-b0g4cjpb9y",
@@ -41,7 +52,8 @@
     "checkedAt": "2026-12-08T05:08:51.000Z",
     "image": "https://static.mydealz.de/threads/raw/6Gmqw/2872406_1/re/768x768/qt/55/2872406_1.jpg",
     "temperature": 174,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T06:11:00.609Z"
   },
   {
     "id": "auto-b0brqrdhfn",
@@ -135,7 +147,8 @@
     "checkedAt": "2026-12-08T00:04:51.000Z",
     "image": "https://m.media-amazon.com/images/P/B00FMF3R76.03._SCLZZZZZZZ_SX500_.jpg",
     "temperature": 153,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T06:11:10.849Z"
   },
   {
     "id": "auto-b0djr4x7ck",
@@ -159,7 +172,8 @@
     "checkedAt": "2026-12-07T23:22:31.000Z",
     "image": "https://m.media-amazon.com/images/P/B0H2GTZXF5.03._SCLZZZZZZZ_SX500_.jpg",
     "temperature": 164,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T06:11:05.046Z"
   },
   {
     "id": "auto-b076qdsyc7",
@@ -195,7 +209,8 @@
     "checkedAt": "2026-12-07T23:27:22.000Z",
     "image": "https://m.media-amazon.com/images/P/B06XFS8NFB.03._SCLZZZZZZZ_SX500_.jpg",
     "temperature": 266,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T06:10:55.563Z"
   },
   {
     "id": "auto-b0h8t3f66p",
@@ -2030,18 +2045,6 @@
     "telegramPostedAt": "2026-12-07T07:22:33.608Z"
   },
   {
-    "id": "queue-b0h1rvdsgp",
-    "asin": "B0H1RVDSGP",
-    "title": "Roborock Qrevo Edge 2 Flow Saug-/Wischroboter",
-    "subtitle": "35.000 Pa Saugkraft und Wischwalze, inklusive Zubehör.",
-    "category": "Haushalt",
-    "price": 599.99,
-    "checkedAt": "2026-12-07T06:08:40.000Z",
-    "image": "https://static.mydealz.de/threads/raw/fe2jW/2890559_1/re/768x768/qt/55/2890559_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T07:22:17.027Z"
-  },
-  {
     "id": "auto-b071jm699p",
     "asin": "B071JM699P",
     "title": "Amazon Basics Bleistifte HB - Vorgespitzt mit Radiergummi - 150er-Pack",
@@ -2072,18 +2075,5 @@
     "image": "https://m.media-amazon.com/images/P/B0029VZP1C.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T08:51:18.300Z"
-  },
-  {
-    "id": "auto-b0g2c2lhf3",
-    "asin": "B0G2C2LHF3",
-    "title": "UGREEN Hi-Res Bluetooth 6.0 Adapter/ Empfänger LDAC 3,5mm AUX 10m für …",
-    "subtitle": "🔥 136° bei mydealz",
-    "category": "Tech",
-    "price": 16.61,
-    "checkedAt": "2026-12-07T05:56:18.000Z",
-    "image": "https://static.mydealz.de/threads/raw/aY8uj/2849318_1/re/768x768/qt/55/2849318_1.jpg",
-    "temperature": 136,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T06:52:41.767Z"
   }
 ]
