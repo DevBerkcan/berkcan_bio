@@ -1,5 +1,49 @@
 [
   {
+    "id": "auto-b0fhhw99yk",
+    "asin": "B0FHHW99YK",
+    "title": "FanttikRide N7 Pro Kinder Elektroauto ab 3 Jahren",
+    "category": "Spielzeug & LEGO",
+    "price": 85.99,
+    "checkedAt": "2026-12-08T13:33:26.000Z",
+    "image": "https://static.mydealz.de/threads/raw/01pjc/2891557_1/re/768x768/qt/55/2891557_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T14:50:06.140Z"
+  },
+  {
+    "id": "auto-b0gjtbplgm",
+    "asin": "B0GJTBPLGM",
+    "title": "POC Obex Contour Ski- und Snowboardhelm mit Mips, Hydrogen White, M–L",
+    "category": "Tech",
+    "price": 90.68,
+    "checkedAt": "2026-12-08T14:35:46.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GJTBPLGM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T14:49:59.549Z"
+  },
+  {
+    "id": "auto-b01m13pgm0",
+    "asin": "B01M13PGM0",
+    "title": "GSW Profi Jumbotopf mit Glasdeckel, 20 Liter, 30 cm, Edelstahl, …",
+    "category": "Tech",
+    "price": 26.99,
+    "checkedAt": "2026-12-08T14:43:10.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01M13PGM0.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T14:49:54.301Z"
+  },
+  {
+    "id": "auto-b08w299vlt",
+    "asin": "B08W299VLT",
+    "title": "UGREEN CAT 8 LAN Kabel 40Gbps Netzwerkkabel Ethernet Kabel",
+    "category": "Tech",
+    "price": 5.99,
+    "checkedAt": "2026-12-08T14:43:33.000Z",
+    "image": "https://static.mydealz.de/threads/raw/UvVfb/2891599_1/re/768x768/qt/55/2891599_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T14:49:48.822Z"
+  },
+  {
     "id": "auto-b0fp1cfpkq",
     "asin": "B0FP1CFPKQ",
     "title": "Aqara Motion Sensor P1 Doppelpack",
@@ -1418,16 +1462,5 @@
     "temperature": 111,
     "source": "auto",
     "telegramPostedAt": "2026-12-07T15:47:28.202Z"
-  },
-  {
-    "id": "auto-b00cp2szz8",
-    "asin": "B00CP2SZZ8",
-    "title": "LICO Bioline Herren-Pantoletten – Hausschuhe, Kork/Kautschuk-Fußbett, …",
-    "category": "Mode & Reise",
-    "price": 17.22,
-    "checkedAt": "2026-12-07T14:41:50.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00CP2SZZ8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T16:02:20.721Z"
   }
 ]
