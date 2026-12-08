@@ -1,5 +1,49 @@
 [
   {
+    "id": "auto-b0cf2t7gvj",
+    "asin": "B0CF2T7GVJ",
+    "title": "Bosch MyMoment TWK2M163 kabelloser Wasserkocher – Schwarz matt",
+    "category": "Küche",
+    "price": 29.99,
+    "checkedAt": "2026-12-08T15:49:05.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CF2T7GVJ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T16:03:52.133Z"
+  },
+  {
+    "id": "auto-b07c3nfcyc",
+    "asin": "B07C3NFCYC",
+    "title": "Amazon Basics Beutelloser Staubsauger 700 Watt, 1,5l, Schwarz/Blau",
+    "category": "Haushalt",
+    "price": 35.71,
+    "checkedAt": "2026-12-08T15:53:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07C3NFCYC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T16:03:46.836Z"
+  },
+  {
+    "id": "auto-b0155og8lk",
+    "asin": "B0155OG8LK",
+    "title": "Yankee Candle Christmas Cookie",
+    "category": "Tech",
+    "price": 18.99,
+    "checkedAt": "2026-12-08T15:54:37.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0155OG8LK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T16:03:41.725Z"
+  },
+  {
+    "id": "auto-b0fdg5rxpc",
+    "asin": "B0FDG5RXPC",
+    "title": "Bruno Marc Herren Dress Casual Formelle Chukka Stiefel Gr. 41 - 47",
+    "category": "Tech",
+    "price": 33.79,
+    "checkedAt": "2026-12-08T15:55:53.000Z",
+    "image": "https://static.mydealz.de/threads/raw/gAVzD/2891647_1/re/768x768/qt/55/2891647_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T16:03:36.428Z"
+  },
+  {
     "id": "auto-b0g5wq1n37",
     "asin": "B0G5WQ1N37",
     "title": "ECOVACS GOAT O600 RTK Mähroboter ohne Begrenzungskabel, 600 m²",
@@ -1451,27 +1495,5 @@
     "image": "https://static.mydealz.de/threads/raw/3Pi6N/2891013_1/re/768x768/qt/55/2891013_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T16:32:10.198Z"
-  },
-  {
-    "id": "auto-b0h7snqtgm",
-    "asin": "B0H7SNQTGM",
-    "title": "Bosch Heißluftfritteuse, Airfryer Serie 2, 4L Volumen, MAF24AB0, …",
-    "category": "Küche",
-    "price": 67.99,
-    "checkedAt": "2026-12-07T15:55:27.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H7SNQTGM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T16:47:01.714Z"
-  },
-  {
-    "id": "auto-b0f9jvzvsk",
-    "asin": "B0F9JVZVSK",
-    "title": "TechniSat Viola 200 in Weiß und Schwarz – tragbares DAB+ und UKW-Radio …",
-    "category": "Tech",
-    "price": 19,
-    "checkedAt": "2026-12-07T15:56:13.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F9JVZVSK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T16:46:56.756Z"
   }
 ]
