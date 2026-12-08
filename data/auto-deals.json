@@ -1,5 +1,64 @@
 [
   {
+    "id": "auto-b0bfqx38n1",
+    "asin": "B0BFQX38N1",
+    "title": "Wera 05057473001 Kraftform Kompakt 400 RA Imperial Set 1, …",
+    "category": "Werkzeug",
+    "price": 79.6,
+    "checkedAt": "2026-12-08T23:46:34.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BFQX38N1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T23:54:40.859Z"
+  },
+  {
+    "id": "auto-b0bc98pp7s",
+    "asin": "B0BC98PP7S",
+    "title": "Bosch PRO GSB 18V-45 Akku Schlagbohrschrauber",
+    "category": "Werkzeug",
+    "price": 68.04,
+    "checkedAt": "2026-12-08T23:48:47.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BC98PP7S.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T23:54:35.008Z"
+  },
+  {
+    "id": "auto-b002e2k2e6",
+    "asin": "B002E2K2E6",
+    "title": "Jameson Blended Irish Whiskey (Whisky) Literflasche",
+    "category": "Lebensmittel & Drinks",
+    "price": 15.77,
+    "checkedAt": "2026-12-08T23:53:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B002E2K2E6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T23:54:26.034Z"
+  },
+  {
+    "id": "auto-b005mqnx2y",
+    "asin": "B005MQNX2Y",
+    "title": "JOOP! Homme EdT",
+    "category": "Tech",
+    "price": 18.99,
+    "oldPrice": 25.59,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-08T23:43:30.000Z",
+    "image": "https://m.media-amazon.com/images/P/B005MQNX2Y.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T23:54:20.540Z"
+  },
+  {
+    "id": "auto-b0gmhcmvcp",
+    "asin": "B0GMHCMVCP",
+    "title": "5er-Pack Philips OneBlade Original 360-Klingen, für alle OneBlade und …",
+    "category": "Tech",
+    "price": 32.89,
+    "oldPrice": 49.05,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-08T23:51:13.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GMHCMVCP.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T23:54:15.085Z"
+  },
+  {
     "id": "auto-b00ixl998c",
     "asin": "B00IXL998C",
     "title": "Redbreast 12 Jahre Single Pot Still Irish Whiskey (Whisky)",
@@ -1604,17 +1663,6 @@
     "temperature": 174,
     "source": "auto",
     "telegramPostedAt": "2026-12-08T06:11:00.609Z"
-  },
-  {
-    "id": "auto-b00m1q4cog",
-    "asin": "B00M1Q4COG",
-    "title": "Siemens Staubsauger mit Beutel synchropower VS06B112A, …",
-    "category": "Haushalt",
-    "price": 64.99,
-    "checkedAt": "2026-12-07T23:51:31.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00M1Q4COG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T06:26:06.355Z"
   },
   {
     "id": "auto-b008bfyd0o",
