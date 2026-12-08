@@ -1408,19 +1408,6 @@
     "telegramPostedAt": "2026-12-07T18:17:17.360Z"
   },
   {
-    "id": "auto-b0btk56dkv",
-    "asin": "B0BTK56DKV",
-    "title": "PLAYMOBIL Princess Magic Himmlische Pyjamaparty (71362), 56 Teile, ab …",
-    "category": "Spielzeug & LEGO",
-    "price": 8.99,
-    "oldPrice": 19.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-07T17:34:36.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BTK56DKV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T18:17:10.858Z"
-  },
-  {
     "id": "auto-b087cn5lr7",
     "asin": "B087CN5LR7",
     "title": "Bosch Home & Garden Einzelne SystemBox Grösse M",
@@ -1441,29 +1428,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DKLFHZDH.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T18:02:13.063Z"
-  },
-  {
-    "id": "auto-b0dqd457kx",
-    "asin": "B0DQD457KX",
-    "title": "INIU Ultra Mini Powerbank (Blau 30,77€) 10000mAh 45W Schnellladen mit …",
-    "subtitle": "🔥 373° bei mydealz",
-    "category": "Zubehör & Laden",
-    "price": 32.26,
-    "checkedAt": "2026-12-07T17:37:37.000Z",
-    "image": "https://static.mydealz.de/threads/raw/jcOJR/2883446_1/re/768x768/qt/55/2883446_1.jpg",
-    "temperature": 373,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T17:47:13.165Z"
-  },
-  {
-    "id": "auto-b0c4svnkl2",
-    "asin": "B0C4SVNKL2",
-    "title": "Bloodsport - Eine wahre Geschichte - im 2-Disc Limited SteelBook mit …",
-    "category": "Bücher & Filme",
-    "price": 26.2,
-    "checkedAt": "2026-12-07T17:32:06.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C4SVNKL2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T17:47:23.595Z"
   }
 ]
