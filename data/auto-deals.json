@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b089ktwm77",
+    "asin": "B089KTWM77",
+    "title": "Girmi IM46 Küchenmaschine 8 L, 1400 W (1800 W max.), Anthrazitgrau - …",
+    "category": "Küche",
+    "price": 99.99,
+    "checkedAt": "2026-12-08T19:35:58.000Z",
+    "image": "https://m.media-amazon.com/images/P/B089KTWM77.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T19:44:47.917Z"
+  },
+  {
+    "id": "auto-b083ymh99l",
+    "asin": "B083YMH99L",
+    "title": "KOSMOS Elektro & Co. – Experimentierkasten",
+    "category": "Spielzeug & LEGO",
+    "price": 24.8,
+    "oldPrice": 34.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-08T18:12:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B083YMH99L.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T19:44:42.523Z"
+  },
+  {
+    "id": "auto-b0cf2s646p",
+    "asin": "B0CF2S646P",
+    "title": "Bosch MyMoment TWK2M161 Wasserkocher",
+    "category": "Küche",
+    "price": 27.99,
+    "oldPrice": 42.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-08T19:30:49.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CF2S646P.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T19:44:37.038Z"
+  },
+  {
     "id": "auto-b000p255vm",
     "asin": "B000P255VM",
     "title": "Joop! Jump 100ml homme/men",
@@ -1309,17 +1346,6 @@
     "temperature": 174,
     "source": "auto",
     "telegramPostedAt": "2026-12-08T06:11:00.609Z"
-  },
-  {
-    "id": "auto-b094jhy55s",
-    "asin": "B094JHY55S",
-    "title": "Amazon Prime - Tragbarer Fleckenreiniger und Staubsauger",
-    "category": "Haushalt",
-    "price": 36.47,
-    "checkedAt": "2026-12-07T19:40:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B094JHY55S.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T11:06:59.960Z"
   },
   {
     "id": "auto-b0dw4g95gg",
