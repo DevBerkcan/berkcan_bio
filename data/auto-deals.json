@@ -1443,19 +1443,6 @@
     "telegramPostedAt": "2026-12-07T18:02:13.063Z"
   },
   {
-    "id": "auto-b0gsh3qwl1",
-    "asin": "B0GSH3QWL1",
-    "title": "PLAYMOBIL Christmas Weihnachtskugel Spielzeugentwickler mit …",
-    "category": "Spielzeug & LEGO",
-    "price": 6.99,
-    "oldPrice": 9.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-07T17:26:19.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GSH3QWL1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T17:47:18.892Z"
-  },
-  {
     "id": "auto-b0dqd457kx",
     "asin": "B0DQD457KX",
     "title": "INIU Ultra Mini Powerbank (Blau 30,77€) 10000mAh 45W Schnellladen mit …",
@@ -1469,28 +1456,6 @@
     "telegramPostedAt": "2026-12-07T17:47:13.165Z"
   },
   {
-    "id": "auto-b002n6uhm0",
-    "asin": "B002N6UHM0",
-    "title": "Brennenstuhl Eco-Line Steckdosenleiste 6-fach",
-    "category": "Smart Home",
-    "price": 5.96,
-    "checkedAt": "2026-12-07T17:20:20.000Z",
-    "image": "https://m.media-amazon.com/images/P/B002N6UHM0.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T18:02:06.164Z"
-  },
-  {
-    "id": "auto-b0d7r147wt",
-    "asin": "B0D7R147WT",
-    "title": "Farscape - Verschollen im All: Komplettbox - Blu-ray",
-    "category": "Bücher & Filme",
-    "price": 89.84,
-    "checkedAt": "2026-12-07T17:26:24.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D7R147WT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T18:17:21.582Z"
-  },
-  {
     "id": "auto-b0c4svnkl2",
     "asin": "B0C4SVNKL2",
     "title": "Bloodsport - Eine wahre Geschichte - im 2-Disc Limited SteelBook mit …",
@@ -1500,31 +1465,5 @@
     "image": "https://m.media-amazon.com/images/P/B0C4SVNKL2.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T17:47:23.595Z"
-  },
-  {
-    "id": "auto-b0gsgvr56c",
-    "asin": "B0GSGVR56C",
-    "title": "PLAYMOBIL Christmas Weihnachtskugel Klassik mit Weihnachtsmann",
-    "category": "Spielzeug & LEGO",
-    "price": 6.99,
-    "oldPrice": 9.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-07T17:20:58.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GSGVR56C.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T17:32:29.258Z"
-  },
-  {
-    "id": "auto-b0g7lgdm7g",
-    "asin": "B0G7LGDM7G",
-    "title": "PLAYMOBIL Monster High Klassenzimmer (72145), 48 Teile, mit Spectra …",
-    "category": "Spielzeug & LEGO",
-    "price": 20.59,
-    "oldPrice": 44.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-07T17:30:45.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G7LGDM7G.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T17:32:23.412Z"
   }
 ]
