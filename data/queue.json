@@ -1,1 +1,74 @@
-[]
+[
+  {
+    "asin": "B0F457MQCQ",
+    "title": "Xiaomi TV F 65 Zoll 4K UHD Smart TV (2025)",
+    "price": 359,
+    "note": "65 Zoll 4K mit HDR10 und Fire OS 8 – großes Bild fürs Wohnzimmer.",
+    "category": "TV",
+    "image": "https://static.mydealz.de/threads/raw/uqt1U/2890838_1/re/768x768/qt/55/2890838_1.jpg",
+    "addedAt": "2026-12-07T12:09:46.000Z"
+  },
+  {
+    "asin": "B0GGJ1YXCW",
+    "title": "Motorola Sound Flow PANTONE Lautsprecher Carbon",
+    "price": 49.99,
+    "note": "30 W Peak, streamt per AirPlay 2, Google Cast und Spotify Connect.",
+    "category": "Audio",
+    "image": "https://static.mydealz.de/threads/raw/jWpXl/2862352_1/re/768x768/qt/55/2862352_1.jpg",
+    "addedAt": "2026-12-07T12:12:51.000Z"
+  },
+  {
+    "asin": "B01NCEILHK",
+    "title": "Kopp 2-poliger Spannungsprüfer 6–400 V, CAT III",
+    "price": 10.16,
+    "note": "8-stufige LED-Anzeige und thermischer Überlastschutz.",
+    "category": "Werkzeug",
+    "image": "https://static.mydealz.de/threads/raw/Q9pd9/2890663_1/re/768x768/qt/55/2890663_1.jpg",
+    "addedAt": "2026-12-07T09:02:09.000Z"
+  },
+  {
+    "asin": "B0F2FL996D",
+    "title": "Twinkly Strings HD RGB+W Lichterkette, 700 LEDs",
+    "price": 126.99,
+    "note": "Smarte RGB+W-Lichterkette mit 700 LEDs für Baum oder Deko.",
+    "category": "Smart Home",
+    "image": "https://static.mydealz.de/threads/raw/Cehpf/2891310_1/re/768x768/qt/55/2891310_1.jpg",
+    "addedAt": "2026-12-08T07:53:14.000Z"
+  },
+  {
+    "asin": "B0H4VKFR75",
+    "title": "Hello Kitty Party Land Launch Edition (Switch 1 & 2)",
+    "price": 34.99,
+    "note": "Partyspiel als Launch Edition, läuft auf Switch 1 und Switch 2.",
+    "category": "Gaming",
+    "image": "https://static.mydealz.de/threads/raw/mcgJt/2891305_1/re/768x768/qt/55/2891305_1.jpg",
+    "addedAt": "2026-12-08T07:48:13.000Z"
+  },
+  {
+    "asin": "B0811KF1ML",
+    "title": "Comfee RCT210DS3EU(E) Kühl-Gefrierkombi 204 L",
+    "price": 244.89,
+    "note": "204 Liter, Inverter-Kompressor und leise 39 dB, in Silber.",
+    "category": "Haushalt",
+    "image": "https://static.mydealz.de/threads/raw/otGoy/2890685_1/re/768x768/qt/55/2890685_1.jpg",
+    "addedAt": "2026-12-07T09:22:48.000Z"
+  },
+  {
+    "asin": "B0HHMXVMFY",
+    "title": "Xiaomi 18 Pro Max 12/256 GB Blue",
+    "price": 1359.9,
+    "note": "Flaggschiff mit Rückseiten-Display und Unter-Display-Kamera.",
+    "category": "Smartphone",
+    "image": "https://static.mydealz.de/threads/raw/DC8oq/2890851_1/re/768x768/qt/55/2890851_1.jpg",
+    "addedAt": "2026-12-07T12:18:56.000Z"
+  },
+  {
+    "asin": "B0BDM172YM",
+    "title": "WORKPRO Spitzzange 195 mm Cr-V mit Abisolierfunktion",
+    "price": 10.99,
+    "note": "Cr-V-Stahl, Drahtschneider und Abisolierer für 1,3–2,6 mm.",
+    "category": "Werkzeug",
+    "image": "https://static.mydealz.de/threads/raw/MnwAW/2890690_1/re/768x768/qt/55/2890690_1.jpg",
+    "addedAt": "2026-12-07T09:26:50.000Z"
+  }
+]
