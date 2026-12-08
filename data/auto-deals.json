@@ -17,7 +17,8 @@
     "price": 8,
     "checkedAt": "2026-12-08T05:02:29.000Z",
     "image": "https://m.media-amazon.com/images/P/B0B4DM5V19.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T07:10:15.022Z"
   },
   {
     "id": "auto-b0gsh43xc3",
@@ -175,7 +176,8 @@
     "price": 869.99,
     "checkedAt": "2026-12-07T23:27:03.000Z",
     "image": "https://static.mydealz.de/threads/raw/D77ux/2891213_1/re/768x768/qt/55/2891213_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T07:10:24.247Z"
   },
   {
     "id": "auto-b00m1q4cog",
@@ -196,7 +198,8 @@
     "price": 5.69,
     "checkedAt": "2026-12-08T04:07:33.000Z",
     "image": "https://m.media-amazon.com/images/P/B008BFYD0O.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T07:10:19.585Z"
   },
   {
     "id": "auto-b0bsh7khk5",
@@ -2044,16 +2047,5 @@
     "image": "https://m.media-amazon.com/images/P/B07VSV1346.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T07:22:33.608Z"
-  },
-  {
-    "id": "auto-b071jm699p",
-    "asin": "B071JM699P",
-    "title": "Amazon Basics Bleistifte HB - Vorgespitzt mit Radiergummi - 150er-Pack",
-    "category": "Tech",
-    "price": 11.66,
-    "checkedAt": "2026-12-07T07:02:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B071JM699P.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T07:37:20.598Z"
   }
 ]
