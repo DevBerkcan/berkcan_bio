@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b001l68yza",
+    "asin": "B001L68YZA",
+    "title": "Lindt Weihnachts-Marzipan Selection 175 g",
+    "category": "Tech",
+    "price": 11.99,
+    "checkedAt": "2026-12-08T21:42:27.000Z",
+    "image": "https://m.media-amazon.com/images/P/B001L68YZA.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T21:56:57.892Z"
+  },
+  {
+    "id": "auto-b08h99bpjn",
+    "asin": "B08H99BPJN",
+    "title": "Playstation Sony PS5 DualSense Wireless Controller Weiß",
+    "category": "Gaming",
+    "price": 57.99,
+    "checkedAt": "2026-12-08T21:44:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08H99BPJN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T21:56:46.516Z"
+  },
+  {
     "id": "auto-b07fmr96tw",
     "asin": "B07FMR96TW",
     "title": "Lindt Lindor 2kg im SparAbo",
