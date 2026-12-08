@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0cxsygpgf",
+    "asin": "B0CXSYGPGF",
+    "title": "EMEET NOVA 4K Webcam mit PDAF Autofokus",
+    "category": "Computer",
+    "price": 39.99,
+    "checkedAt": "2026-12-08T11:07:54.000Z",
+    "image": "https://static.mydealz.de/threads/raw/xL4LC/2891450_1/re/768x768/qt/55/2891450_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T11:22:20.428Z"
+  },
+  {
+    "id": "auto-b0dwxk17nn",
+    "asin": "B0DWXK17NN",
+    "title": "Razer Basilisk V3 Pro 35K Phantom Green Edition - Anpassbare kabellose …",
+    "category": "Tech",
+    "price": 102.19,
+    "checkedAt": "2026-12-08T11:10:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DWXK17NN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T11:22:13.887Z"
+  },
+  {
+    "id": "auto-b0dp5fbv4p",
+    "asin": "B0DP5FBV4P",
+    "title": "ASUS ROG Strix B850-A Gaming WiFi Mainboard Sockel AMD AM5",
+    "category": "Computer",
+    "price": 189.9,
+    "checkedAt": "2026-12-08T11:17:24.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DP5FBV4P.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T11:22:08.239Z"
+  },
+  {
     "id": "auto-b0hgmjnj35",
     "asin": "B0HGMJNJ35",
     "title": "JUSKYS Rollator Vital – Petrol, bis 130kg belastbar, 6-fach …",
@@ -1786,27 +1819,5 @@
     "image": "https://static.mydealz.de/threads/raw/pxLKd/2890799_1/re/768x768/qt/55/2890799_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T11:35:38.947Z"
-  },
-  {
-    "id": "auto-b0bkgzzp2p",
-    "asin": "B0BKGZZP2P",
-    "title": "FRITZ!Repeater 3000 AX Amazon oder Ebay 150,99€ von Fritz",
-    "category": "Tech",
-    "price": 149.99,
-    "checkedAt": "2026-12-07T11:16:36.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BKGZZP2P.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T11:20:45.795Z"
-  },
-  {
-    "id": "auto-b075mhc1rz",
-    "asin": "B075MHC1RZ",
-    "title": "Manfrotto Virtual Reality Carbon Boom Large - Arbeitshöhe 470 cm max. …",
-    "category": "Tech",
-    "price": 399,
-    "checkedAt": "2026-12-07T11:17:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B075MHC1RZ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T11:20:40.346Z"
   }
 ]
