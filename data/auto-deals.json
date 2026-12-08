@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b09411bwrv",
+    "asin": "B09411BWRV",
+    "title": "Wiha zai Hause Micro Bit Set mit ESD-Feinmechanik-Schraubendreher, …",
+    "category": "Tech",
+    "price": 19.99,
+    "checkedAt": "2026-12-08T15:28:43.000Z",
+    "image": "https://static.mydealz.de/threads/raw/Kbzxo/2891632_1/re/768x768/qt/55/2891632_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T15:34:20.403Z"
+  },
+  {
     "id": "auto-b0h4knczdn",
     "asin": "B0H4KNCZDN",
     "title": "TOCOL für iPhone 18 Pro Hülle, Kompatibel mit MagSafe, Burgundy",
@@ -1451,18 +1462,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GHQ2BPYJ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T17:02:11.757Z"
-  },
-  {
-    "id": "auto-b0brjx56bl",
-    "asin": "B0BRJX56BL",
-    "title": "10x Paar Arbeitshandschuhe TK Gruppe - Extra Power Grip -",
-    "subtitle": "🔥 655° bei mydealz",
-    "category": "Mode & Reise",
-    "price": 8.48,
-    "checkedAt": "2026-12-07T15:20:14.000Z",
-    "image": "https://static.mydealz.de/threads/raw/Kn2AJ/2870836_1/re/768x768/qt/55/2870836_1.jpg",
-    "temperature": 655,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T15:32:34.131Z"
   }
 ]
