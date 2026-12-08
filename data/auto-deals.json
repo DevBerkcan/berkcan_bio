@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b091fny41q",
+    "asin": "B091FNY41Q",
+    "title": "Simba Disney Comic Mickey Mouse (35 cm) – Sammler-Plüschfigur Nr. 2 …",
+    "category": "Computer",
+    "price": 13.59,
+    "checkedAt": "2026-12-08T07:30:40.000Z",
+    "image": "https://m.media-amazon.com/images/P/B091FNY41Q.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T08:24:20.350Z"
+  },
+  {
+    "id": "auto-b0g64ztdqd",
+    "asin": "B0G64ZTDQD",
+    "title": "UGREEN FineTrack Mini 2 Tracker für Apple Find My (nur iOS), 4 Pack …",
+    "subtitle": "🔥 425° bei mydealz",
+    "category": "Tech",
+    "price": 19.99,
+    "checkedAt": "2026-12-08T08:20:48.000Z",
+    "image": "https://static.mydealz.de/threads/raw/EBN4T/2869550_1/re/768x768/qt/55/2869550_1.jpg",
+    "temperature": 425,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T08:24:14.972Z"
+  },
+  {
     "id": "auto-b0dglwkw1k",
     "asin": "B0DGLWKW1K",
     "title": "Game Factory Neuland",
@@ -1326,16 +1350,6 @@
     "source": "auto"
   },
   {
-    "id": "auto-b0f457mqcq",
-    "asin": "B0F457MQCQ",
-    "title": "Xiaomi TV F 65 Zoll 2025, 4K UHD, Smart TV, Fire OS8, HDR10, …",
-    "category": "TV & Heimkino",
-    "price": 359,
-    "checkedAt": "2026-12-07T12:09:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F457MQCQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
     "id": "auto-b0hhfnbw1r",
     "asin": "B0HHFNBW1R",
     "title": "Ninja MultiPot XL 12-in-1-Multikocher mit Dualzone - Slow Cooker - …",
@@ -1997,60 +2011,5 @@
     "image": "https://static.mydealz.de/threads/raw/B3s0i/2890632_1/re/768x768/qt/55/2890632_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T10:05:45.768Z"
-  },
-  {
-    "id": "auto-b084jtldgf",
-    "asin": "B084JTLDGF",
-    "title": "Amando Perez Endless Summer Eau de Parfum 50ml - Sommerduft Unisex 12% …",
-    "category": "Beauty & Pflege",
-    "price": 15.29,
-    "checkedAt": "2026-12-07T08:12:24.000Z",
-    "image": "https://static.mydealz.de/threads/raw/APNny/2890617_1/re/768x768/qt/55/2890617_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T11:20:34.921Z"
-  },
-  {
-    "id": "auto-b0dv5rwk4h",
-    "asin": "B0DV5RWK4H",
-    "title": "Twelve South ButterFly SE – faltbares 2-in-1 Qi2-Ladegerät für iPhone …",
-    "category": "Smartphone & Tablet",
-    "price": 39.99,
-    "checkedAt": "2026-12-07T08:13:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DV5RWK4H.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b07bhlzv1z",
-    "asin": "B07BHLZV1Z",
-    "title": "glastal Doppelwandige Latte Macchiato Gläser 2er Set",
-    "category": "Tech",
-    "price": 11.89,
-    "checkedAt": "2026-12-07T08:15:48.000Z",
-    "image": "https://static.mydealz.de/threads/raw/zWTwB/2890621_1/re/768x768/qt/55/2890621_1.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b09kxtcmsc",
-    "asin": "B09KXTCMSC",
-    "title": "SONOFF Zigbee 3.0 USB Dongle Plus (ZBDongle-P) – Home Assistant, …",
-    "category": "Smart Home",
-    "price": 21.17,
-    "checkedAt": "2026-12-07T08:20:13.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09KXTCMSC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T09:21:06.918Z"
-  },
-  {
-    "id": "auto-b0f8r76ps7",
-    "asin": "B0F8R76PS7",
-    "title": "Paladone Princess Peach Thermoeffekt-Tasse 300 ml",
-    "subtitle": "🔥 315° bei mydealz",
-    "category": "Tech",
-    "price": 9.68,
-    "checkedAt": "2026-12-07T08:12:55.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F8R76PS7.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 315,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T08:21:41.855Z"
   }
 ]
