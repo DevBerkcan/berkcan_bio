@@ -1,5 +1,31 @@
 [
   {
+    "id": "auto-b0d817k9tl",
+    "asin": "B0D817K9TL",
+    "title": "Eve Weather (Matter) – Smarte Wetterstation",
+    "category": "Tech",
+    "price": 49.99,
+    "oldPrice": 55,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-08T17:58:58.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D817K9TL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T18:01:10.787Z"
+  },
+  {
+    "id": "auto-b0dg5qlwp6",
+    "asin": "B0DG5QLWP6",
+    "title": "SwitchBot Luftreiniger – CADR 400 m³/h",
+    "category": "Haushalt",
+    "price": 99.99,
+    "oldPrice": 239.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-08T17:54:30.000Z",
+    "image": "https://static.mydealz.de/threads/raw/HZ4SD/2891714_1/re/768x768/qt/55/2891714_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T18:01:05.280Z"
+  },
+  {
     "id": "auto-b09s6cx3m2",
     "asin": "B09S6CX3M2",
     "title": "Christiane F. - Wir Kinder vom Bahnhof Zoo - 4K Blu-ray + Blu",
@@ -1362,19 +1388,6 @@
     "telegramPostedAt": "2026-12-07T18:47:24.303Z"
   },
   {
-    "id": "auto-b0dqvpb7qt",
-    "asin": "B0DQVPB7QT",
-    "title": "PLAYMOBIL Dinos Triceratops mit Jungtier (71821), 29 Teile, ab 4 …",
-    "category": "Spielzeug & LEGO",
-    "price": 20.95,
-    "oldPrice": 34.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-07T17:53:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DQVPB7QT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T18:47:18.893Z"
-  },
-  {
     "id": "auto-b0dyk9lk3d",
     "asin": "B0DYK9LK3D",
     "title": "Bosch Heißluftfritteuse Serie 6 XXL Airfryer MAF671B0 – Schwarz",
@@ -1406,27 +1419,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DHXGQX8V.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T18:17:17.360Z"
-  },
-  {
-    "id": "auto-b087cn5lr7",
-    "asin": "B087CN5LR7",
-    "title": "Bosch Home & Garden Einzelne SystemBox Grösse M",
-    "category": "Tech",
-    "price": 22,
-    "checkedAt": "2026-12-07T17:57:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B087CN5LR7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T18:02:20.059Z"
-  },
-  {
-    "id": "auto-b0dklfhzdh",
-    "asin": "B0DKLFHZDH",
-    "title": "Amazon Echo Dot Max (neueste Generation)",
-    "category": "Amazon-Geräte",
-    "price": 54.99,
-    "checkedAt": "2026-12-07T17:58:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DKLFHZDH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T18:02:13.063Z"
   }
 ]
