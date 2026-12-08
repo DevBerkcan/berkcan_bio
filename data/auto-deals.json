@@ -42,7 +42,8 @@
     "price": 127.5,
     "checkedAt": "2026-12-07T23:11:40.000Z",
     "image": "https://m.media-amazon.com/images/P/B0HJRP776J.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T07:39:48.255Z"
   },
   {
     "id": "auto-b0b4dm5v19",
@@ -272,7 +273,8 @@
     "checkedAt": "2026-12-07T22:17:59.000Z",
     "image": "https://static.mydealz.de/threads/raw/lUwDN/2891169_1/re/768x768/qt/55/2891169_1.jpg",
     "temperature": 160,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T07:39:57.393Z"
   },
   {
     "id": "auto-b0h2gtzxf5",
@@ -297,7 +299,8 @@
     "checkedAt": "2026-12-07T22:29:20.000Z",
     "image": "https://m.media-amazon.com/images/P/B076QDSYC7.03._SCLZZZZZZZ_SX500_.jpg",
     "temperature": 176,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T07:39:52.608Z"
   },
   {
     "id": "auto-b07v844yr8",
@@ -1928,16 +1931,6 @@
     "telegramPostedAt": "2026-12-07T10:05:45.768Z"
   },
   {
-    "id": "auto-b0dqvgd538",
-    "asin": "B0DQVGD538",
-    "title": "Flip 7",
-    "category": "Spielzeug & LEGO",
-    "price": 8.99,
-    "checkedAt": "2026-12-07T07:26:11.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DQVGD538.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
     "id": "auto-b084jtldgf",
     "asin": "B084JTLDGF",
     "title": "Amando Perez Endless Summer Eau de Parfum 50ml - Sommerduft Unisex 12% …",
@@ -2039,16 +2032,5 @@
     "image": "https://m.media-amazon.com/images/P/B09B8RF4PY.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T09:35:52.225Z"
-  },
-  {
-    "id": "auto-b0fcs8j29x",
-    "asin": "B0FCS8J29X",
-    "title": "Reebok 5er Pack Boxershorts, Farbe Schwarz in Größe S, M und L |",
-    "category": "Tech",
-    "price": 11.62,
-    "checkedAt": "2026-12-07T07:34:31.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FCS8J29X.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T08:36:26.925Z"
   }
 ]
