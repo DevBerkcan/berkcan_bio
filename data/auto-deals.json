@@ -1,5 +1,28 @@
 [
   {
+    "id": "auto-b0df7wq3k3",
+    "asin": "B0DF7WQ3K3",
+    "title": "Sid Meier's Civilization VII - Playstation 5",
+    "category": "Gaming",
+    "price": 15.82,
+    "checkedAt": "2026-12-08T08:45:47.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DF7WQ3K3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0gj2xst7q",
+    "asin": "B0GJ2XST7Q",
+    "title": "Amazon Basics Badetuch-Set",
+    "subtitle": "🔥 101° bei mydealz",
+    "category": "Tech",
+    "price": 17.65,
+    "checkedAt": "2026-12-08T08:46:31.000Z",
+    "image": "https://static.mydealz.de/threads/raw/VLHey/2891183_1/re/768x768/qt/55/2891183_1.jpg",
+    "temperature": 101,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T08:53:46.559Z"
+  },
+  {
     "id": "auto-b0bsxfmzyw",
     "asin": "B0BSXFMZYW",
     "title": "Schmidt Spiele 42546 Sorgenfresser, Ernie aus der Sesamstrasse, …",
@@ -1998,26 +2021,5 @@
     "image": "https://static.mydealz.de/threads/raw/2HTaO/2890657_1/re/768x768/qt/55/2890657_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T10:05:38.783Z"
-  },
-  {
-    "id": "auto-b01nceilhk",
-    "asin": "B01NCEILHK",
-    "title": "Kopp – 2-poliger Spannungsprüfer, 6–400 V, 8 LED-Anzeige, CAT III, …",
-    "category": "Tech",
-    "price": 10.16,
-    "checkedAt": "2026-12-07T09:02:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01NCEILHK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b0h45s7p7p",
-    "asin": "B0H45S7P7P",
-    "title": "UGREEN NASync US2000 72W NAS-USV – 6.000mAh, App-Steuerung, …",
-    "category": "Computer",
-    "price": 59.99,
-    "checkedAt": "2026-12-07T08:40:21.000Z",
-    "image": "https://static.mydealz.de/threads/raw/pCllw/2890641_1/re/768x768/qt/55/2890641_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T15:32:39.198Z"
   }
 ]
