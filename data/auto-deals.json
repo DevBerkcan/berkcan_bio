@@ -1,5 +1,30 @@
 [
   {
+    "id": "auto-b0dln4rlqf",
+    "asin": "B0DLN4RLQF",
+    "title": "UGREEN HDMI Switch 3 in 1 Out 4K",
+    "subtitle": "🔥 1086° bei mydealz",
+    "category": "Tech",
+    "price": 15.28,
+    "checkedAt": "2026-12-08T09:02:39.000Z",
+    "image": "https://static.mydealz.de/threads/raw/hZYJp/2856051_1/re/768x768/qt/55/2856051_1.jpg",
+    "temperature": 1086,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T09:08:27.083Z"
+  },
+  {
+    "id": "queue-b0f2fl996d",
+    "asin": "B0F2FL996D",
+    "title": "Twinkly Strings HD RGB+W Lichterkette, 700 LEDs",
+    "subtitle": "Smarte RGB+W-Lichterkette mit 700 LEDs für Baum oder Deko.",
+    "category": "Licht & Garten",
+    "price": 126.99,
+    "checkedAt": "2026-12-08T07:53:14.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F2FL996D.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T09:08:10.018Z"
+  },
+  {
     "id": "auto-b0df7wq3k3",
     "asin": "B0DF7WQ3K3",
     "title": "Sid Meier's Civilization VII - Playstation 5",
@@ -7,7 +32,8 @@
     "price": 15.82,
     "checkedAt": "2026-12-08T08:45:47.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DF7WQ3K3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T09:08:31.444Z"
   },
   {
     "id": "auto-b0gj2xst7q",
@@ -1989,37 +2015,5 @@
     "image": "https://m.media-amazon.com/images/P/B09WYX3FPN.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T09:21:12.135Z"
-  },
-  {
-    "id": "auto-b0gh5qmcjg",
-    "asin": "B0GH5QMCJG",
-    "title": "UGREEN Nexode Air 65W 2-Port USB-C Ladegerät",
-    "category": "Zubehör & Laden",
-    "price": 26.99,
-    "checkedAt": "2026-12-07T08:54:20.000Z",
-    "image": "https://static.mydealz.de/threads/raw/YvSg3/2890651_1/re/768x768/qt/55/2890651_1.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b0dw3zxlp1",
-    "asin": "B0DW3ZXLP1",
-    "title": "2x 500W Solakon JA Solar JAM60D41 Solarmodule",
-    "category": "Tech",
-    "price": 178.53,
-    "checkedAt": "2026-12-07T08:55:30.000Z",
-    "image": "https://static.mydealz.de/threads/raw/FhWf5/2890654_1/re/768x768/qt/55/2890654_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T10:50:20.663Z"
-  },
-  {
-    "id": "auto-b09ftbmdzn",
-    "asin": "B09FTBMDZN",
-    "title": "Amazon Kinder Poloshirts",
-    "category": "Tech",
-    "price": 5.95,
-    "checkedAt": "2026-12-07T08:57:10.000Z",
-    "image": "https://static.mydealz.de/threads/raw/2HTaO/2890657_1/re/768x768/qt/55/2890657_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T10:05:38.783Z"
   }
 ]
