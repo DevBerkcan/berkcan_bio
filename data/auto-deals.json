@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0b8qc25sp",
+    "asin": "B0B8QC25SP",
+    "title": "SteelSeries Arctis Nova 1P Gaming-Headset in Schwarz mit 3,5-mm-Klinke …",
+    "category": "Gaming",
+    "price": 31.93,
+    "checkedAt": "2026-12-08T18:25:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0B8QC25SP.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T18:30:48.288Z"
+  },
+  {
     "id": "auto-b07pzdvxll",
     "asin": "B07PZDVXLL",
     "title": "Eve Energy Strip – smarte Dreifach-Steckdosenleiste mit …",
@@ -1212,17 +1223,6 @@
     "telegramPostedAt": "2026-12-08T06:11:00.609Z"
   },
   {
-    "id": "auto-b0brqrdhfn",
-    "asin": "B0BRQRDHFN",
-    "title": "Nintendo Super Mario Plüschfigur Mario XXL",
-    "category": "Gaming",
-    "price": 29.99,
-    "checkedAt": "2026-12-07T18:30:20.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BRQRDHFN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T11:07:13.529Z"
-  },
-  {
     "id": "auto-b0dwdz44tk",
     "asin": "B0DWDZ44TK",
     "title": "LEGO Creator 3in1 Wilde Tiere: Tropischer Tukan 31173",
@@ -1426,27 +1426,5 @@
     "temperature": 335,
     "source": "auto",
     "telegramPostedAt": "2026-12-07T18:47:24.303Z"
-  },
-  {
-    "id": "auto-b0dyk9lk3d",
-    "asin": "B0DYK9LK3D",
-    "title": "Bosch Heißluftfritteuse Serie 6 XXL Airfryer MAF671B0 – Schwarz",
-    "category": "Küche",
-    "price": 99,
-    "checkedAt": "2026-12-07T18:17:40.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DYK9LK3D.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T18:32:33.283Z"
-  },
-  {
-    "id": "auto-b08xz6pj4b",
-    "asin": "B08XZ6PJ4B",
-    "title": "Dr. Wack - F100 Bio Trocken Schmierstoff - 100 ml Kettenöl + Schutz …",
-    "category": "Tech",
-    "price": 11.95,
-    "checkedAt": "2026-12-07T18:28:15.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08XZ6PJ4B.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T18:32:27.570Z"
   }
 ]
