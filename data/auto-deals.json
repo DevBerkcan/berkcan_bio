@@ -1,5 +1,47 @@
 [
   {
+    "id": "auto-b0bsxfmzyw",
+    "asin": "B0BSXFMZYW",
+    "title": "Schmidt Spiele 42546 Sorgenfresser, Ernie aus der Sesamstrasse, …",
+    "category": "Spielzeug & LEGO",
+    "price": 17.99,
+    "checkedAt": "2026-12-08T08:01:08.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BSXFMZYW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0843r4q1g",
+    "asin": "B0843R4Q1G",
+    "title": "Armani Exchange Goldfarbene Herrenuhr, Quarz- Chronographenwerk und …",
+    "category": "Tech",
+    "price": 71.19,
+    "checkedAt": "2026-12-08T08:27:38.000Z",
+    "image": "https://static.mydealz.de/threads/raw/AwKEK/2891340_1/re/768x768/qt/55/2891340_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0039iabf4",
+    "asin": "B0039IABF4",
+    "title": "Manfrotto 035 Super Clamp Universalklemme",
+    "category": "Tech",
+    "price": 14.99,
+    "checkedAt": "2026-12-08T08:34:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0039IABF4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T08:39:02.453Z"
+  },
+  {
+    "id": "auto-b08c34l9x2",
+    "asin": "B08C34L9X2",
+    "title": "Vacmaster VQ1530SFDC 3in1 Nass- und Trockensauger …",
+    "category": "Haushalt",
+    "price": 53.59,
+    "checkedAt": "2026-12-08T08:37:42.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08C34L9X2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T08:38:57.355Z"
+  },
+  {
     "id": "auto-b091fny41q",
     "asin": "B091FNY41Q",
     "title": "Simba Disney Comic Mickey Mouse (35 cm) – Sammler-Plüschfigur Nr. 2 …",
@@ -1360,16 +1402,6 @@
     "source": "auto"
   },
   {
-    "id": "auto-b0ggj1yxcw",
-    "asin": "B0GGJ1YXCW",
-    "title": "Motorola Sound Flow PANTONE Carbon Lautsprecher",
-    "category": "Audio",
-    "price": 49.99,
-    "checkedAt": "2026-12-07T12:12:51.000Z",
-    "image": "https://static.mydealz.de/threads/raw/jWpXl/2862352_1/re/768x768/qt/55/2862352_1.jpg",
-    "source": "auto"
-  },
-  {
     "id": "auto-b0dhzpr16v",
     "asin": "B0DHZPR16V",
     "title": "Philips Sonicare S2 Sensitive Ersatzbürsten",
@@ -1978,19 +2010,6 @@
     "source": "auto"
   },
   {
-    "id": "auto-b0cdc9q9pm",
-    "asin": "B0CDC9Q9PM",
-    "title": "JAMARA 402151 Porsche 911 GT2 RS Clubsport 25 1:24 2,4GHz – …",
-    "category": "Spielzeug & LEGO",
-    "price": 13.99,
-    "oldPrice": 21,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-07T08:36:52.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CDC9Q9PM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T09:06:10.611Z"
-  },
-  {
     "id": "auto-b0h45s7p7p",
     "asin": "B0H45S7P7P",
     "title": "UGREEN NASync US2000 72W NAS-USV – 6.000mAh, App-Steuerung, …",
@@ -2000,16 +2019,5 @@
     "image": "https://static.mydealz.de/threads/raw/pCllw/2890641_1/re/768x768/qt/55/2890641_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T15:32:39.198Z"
-  },
-  {
-    "id": "auto-b0fj1p52ny",
-    "asin": "B0FJ1P52NY",
-    "title": "UGREEN LAN Switch 16 Port 1000 Mbit/s Netzwerk Switch Gigabit …",
-    "category": "Tech",
-    "price": 42.74,
-    "checkedAt": "2026-12-07T08:31:56.000Z",
-    "image": "https://static.mydealz.de/threads/raw/B3s0i/2890632_1/re/768x768/qt/55/2890632_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T10:05:45.768Z"
   }
 ]
