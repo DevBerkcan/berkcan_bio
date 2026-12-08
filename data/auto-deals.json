@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b00ixl998c",
+    "asin": "B00IXL998C",
+    "title": "Redbreast 12 Jahre Single Pot Still Irish Whiskey (Whisky)",
+    "category": "Lebensmittel & Drinks",
+    "price": 33.91,
+    "checkedAt": "2026-12-08T23:30:06.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00IXL998C.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T23:39:35.253Z"
+  },
+  {
+    "id": "auto-b003zinble",
+    "asin": "B003ZINBLE",
+    "title": "Maker's Mark Kentucky Straight Bourbon Whisky",
+    "subtitle": "🔥 214° bei mydealz",
+    "category": "Lebensmittel & Drinks",
+    "price": 16.62,
+    "checkedAt": "2026-12-08T23:31:55.000Z",
+    "image": "https://m.media-amazon.com/images/P/B003ZINBLE.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 214,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T23:39:24.220Z"
+  },
+  {
+    "id": "auto-b01n4vhnsu",
+    "asin": "B01N4VHNSU",
+    "title": "Joop! Wow! for Men Eau de Toilette",
+    "category": "Beauty & Pflege",
+    "price": 22.99,
+    "oldPrice": 32.2,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-08T23:30:05.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01N4VHNSU.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T23:39:18.889Z"
+  },
+  {
     "id": "auto-b002epbl1q",
     "asin": "B002EPBL1Q",
     "title": "Talisker 10 Jahre Single Malt Scotch Whisky",
@@ -1569,17 +1606,6 @@
     "telegramPostedAt": "2026-12-08T06:11:00.609Z"
   },
   {
-    "id": "auto-b0dw4g95gg",
-    "asin": "B0DW4G95GG",
-    "title": "Grafikkarte AMD XFX Mercury Radeon RX 9070 XT OC Gaming Edition 16GB",
-    "category": "Computer",
-    "price": 869.99,
-    "checkedAt": "2026-12-07T23:27:03.000Z",
-    "image": "https://static.mydealz.de/threads/raw/D77ux/2891213_1/re/768x768/qt/55/2891213_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T07:10:24.247Z"
-  },
-  {
     "id": "auto-b00m1q4cog",
     "asin": "B00M1Q4COG",
     "title": "Siemens Staubsauger mit Beutel synchropower VS06B112A, …",
@@ -1613,18 +1639,5 @@
     "temperature": 153,
     "source": "auto",
     "telegramPostedAt": "2026-12-08T06:11:10.849Z"
-  },
-  {
-    "id": "auto-b06xfs8nfb",
-    "asin": "B06XFS8NFB",
-    "title": "Yankee Candle – Christmas Magic",
-    "subtitle": "🔥 266° bei mydealz",
-    "category": "Tech",
-    "price": 18.99,
-    "checkedAt": "2026-12-07T23:27:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B06XFS8NFB.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 266,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T06:10:55.563Z"
   }
 ]
