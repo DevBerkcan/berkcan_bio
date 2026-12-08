@@ -1,5 +1,17 @@
 [
   {
+    "id": "queue-b0h4vkfr75",
+    "asin": "B0H4VKFR75",
+    "title": "Hello Kitty Party Land Launch Edition (Switch 1 & 2)",
+    "subtitle": "Partyspiel als Launch Edition, läuft auf Switch 1 und Switch 2.",
+    "category": "Gaming",
+    "price": 34.99,
+    "checkedAt": "2026-12-08T07:48:13.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H4VKFR75.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T09:22:53.849Z"
+  },
+  {
     "id": "auto-b0dln4rlqf",
     "asin": "B0DLN4RLQF",
     "title": "UGREEN HDMI Switch 3 in 1 Out 4K",
@@ -56,7 +68,8 @@
     "price": 17.99,
     "checkedAt": "2026-12-08T08:01:08.000Z",
     "image": "https://m.media-amazon.com/images/P/B0BSXFMZYW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T09:23:09.502Z"
   },
   {
     "id": "auto-b0843r4q1g",
@@ -122,7 +135,8 @@
     "price": 19.46,
     "checkedAt": "2026-12-08T07:00:57.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DGLWKW1K.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T09:23:14.005Z"
   },
   {
     "id": "auto-b07tq86781",
@@ -146,17 +160,6 @@
     "image": "https://m.media-amazon.com/images/P/B0GKGN7CHM.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T08:09:08.532Z"
-  },
-  {
-    "id": "auto-b0h4vkfr75",
-    "asin": "B0H4VKFR75",
-    "title": "Hello Kitty Party Land Launch Edition - Nintendo Switch 1 & 2",
-    "category": "Gaming",
-    "price": 34.99,
-    "checkedAt": "2026-12-08T07:48:13.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H4VKFR75.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T08:09:29.981Z"
   },
   {
     "id": "auto-b0brtc2bgz",
@@ -495,7 +498,8 @@
     "checkedAt": "2026-12-07T21:59:36.000Z",
     "image": "https://m.media-amazon.com/images/P/B07V844YR8.03._SCLZZZZZZZ_SX500_.jpg",
     "temperature": 225,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T09:23:18.437Z"
   },
   {
     "id": "auto-b06xfs8nfb",
@@ -1835,16 +1839,6 @@
     "telegramPostedAt": "2026-12-07T11:20:54.797Z"
   },
   {
-    "id": "auto-b0fpxdyg89",
-    "asin": "B0FPXDYG89",
-    "title": "LEGO Disney Ferkels Geburtstagsspaß 43305 Spielzeug ab 9 J., Mädchen & …",
-    "category": "Spielzeug & LEGO",
-    "price": 32.99,
-    "checkedAt": "2026-12-07T09:18:19.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPXDYG89.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
     "id": "auto-b0cmqt1m1l",
     "asin": "B0CMQT1M1L",
     "title": "ThermalRight AXP90 X53 Full PC Cooler",
@@ -1932,16 +1926,6 @@
     "telegramPostedAt": "2026-12-07T09:50:42.824Z"
   },
   {
-    "id": "auto-b0811kf1ml",
-    "asin": "B0811KF1ML",
-    "title": "Comfee RCT210DS3EU(E) Kühl-Gefrierkombination, 204 L, EEK D, 39 dB, …",
-    "category": "Tech",
-    "price": 244.89,
-    "checkedAt": "2026-12-07T09:22:48.000Z",
-    "image": "https://static.mydealz.de/threads/raw/otGoy/2890685_1/re/768x768/qt/55/2890685_1.jpg",
-    "source": "auto"
-  },
-  {
     "id": "auto-b0cx2117xb",
     "asin": "B0CX2117XB",
     "title": "Acer PM161QB1 mobiler 15,6-Zoll-Monitor",
@@ -1994,26 +1978,5 @@
     "image": "https://m.media-amazon.com/images/P/B076QDSYCH.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T10:50:15.752Z"
-  },
-  {
-    "id": "auto-b0h7k2nzj5",
-    "asin": "B0H7K2NZJ5",
-    "title": "Bosch Heißluftfritteuse, Serie 4, Flexschublade, MAFD490B0",
-    "category": "Küche",
-    "price": 149.99,
-    "checkedAt": "2026-12-07T09:17:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H7K2NZJ5.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b09wyx3fpn",
-    "asin": "B09WYX3FPN",
-    "title": "VAUDE Helm-Unterziehmütze Bike Warm Cap, winddicht Gr M",
-    "category": "Tech",
-    "price": 11.9,
-    "checkedAt": "2026-12-07T09:17:37.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09WYX3FPN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T09:21:12.135Z"
   }
 ]
