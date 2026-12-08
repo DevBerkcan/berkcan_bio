@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0fg9kmzxl",
+    "asin": "B0FG9KMZXL",
+    "title": "Amazon Essentials Relaxed-Fit-Herren-Pullover in Schwerer Qualität mit …",
+    "category": "Tech",
+    "price": 5.7,
+    "checkedAt": "2026-12-08T09:31:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FG9KMZXL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T09:37:57.643Z"
+  },
+  {
     "id": "queue-b0h4vkfr75",
     "asin": "B0H4VKFR75",
     "title": "Hello Kitty Party Land Launch Edition (Switch 1 & 2)",
@@ -1705,16 +1716,6 @@
     "telegramPostedAt": "2026-12-07T11:05:23.321Z"
   },
   {
-    "id": "auto-b0f4f5q3cb",
-    "asin": "B0F4F5Q3CB",
-    "title": "Just One - kooperatives Partyspiel für 3-7 Spieler & ab 8 Jahren",
-    "category": "Spielzeug & LEGO",
-    "price": 13.17,
-    "checkedAt": "2026-12-07T09:33:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F4F5Q3CB.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
     "id": "auto-b073xpd4nn",
     "asin": "B073XPD4NN",
     "title": "Amazon Baumwoll-Flanellhemd M",
@@ -1839,26 +1840,6 @@
     "telegramPostedAt": "2026-12-07T11:20:54.797Z"
   },
   {
-    "id": "auto-b0cmqt1m1l",
-    "asin": "B0CMQT1M1L",
-    "title": "ThermalRight AXP90 X53 Full PC Cooler",
-    "category": "Tech",
-    "price": 32.21,
-    "checkedAt": "2026-12-07T09:35:55.000Z",
-    "image": "https://static.mydealz.de/threads/raw/wn1kr/2890698_1/re/768x768/qt/55/2890698_1.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b0fv8zjn21",
-    "asin": "B0FV8ZJN21",
-    "title": "Puma Unisex Dasher Lite Sliptech Laufschuhe / Sneaker -",
-    "category": "Mode & Reise",
-    "price": 27.95,
-    "checkedAt": "2026-12-07T09:36:15.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FV8ZJN21.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
     "id": "auto-b0g6kw5nm1",
     "asin": "B0G6KW5NM1",
     "title": "Motorola Moto Tag 2 Smart Tracker, orange und braun [Prime]",
@@ -1911,72 +1892,5 @@
     "image": "https://m.media-amazon.com/images/P/B005AFZ0RS.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T09:50:47.997Z"
-  },
-  {
-    "id": "auto-b0fjy73dg9",
-    "asin": "B0FJY73DG9",
-    "title": "Cosori Dual Basket Airfryer – Heißluftfritteuse mit Sichtfenster, 2 …",
-    "subtitle": "🔥 204° bei mydealz",
-    "category": "Küche",
-    "price": 109.99,
-    "checkedAt": "2026-12-07T09:36:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FJY73DG9.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 204,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T09:50:42.824Z"
-  },
-  {
-    "id": "auto-b0cx2117xb",
-    "asin": "B0CX2117XB",
-    "title": "Acer PM161QB1 mobiler 15,6-Zoll-Monitor",
-    "category": "Computer",
-    "price": 58.55,
-    "checkedAt": "2026-12-07T09:25:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CX2117XB.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T14:47:56.303Z"
-  },
-  {
-    "id": "auto-b0bdm172ym",
-    "asin": "B0BDM172YM",
-    "title": "WORKPRO Spitzzange 195 mm – Cr-V Stahl, Drahtschneider, …",
-    "category": "Werkzeug",
-    "price": 10.99,
-    "checkedAt": "2026-12-07T09:26:50.000Z",
-    "image": "https://static.mydealz.de/threads/raw/MnwAW/2890690_1/re/768x768/qt/55/2890690_1.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b0byzp8nk2",
-    "asin": "B0BYZP8NK2",
-    "title": "SONOFF SNZB-02D Zigbee Temperatur- und Feuchtigkeitssensor mit Display",
-    "category": "Tech",
-    "price": 10.71,
-    "checkedAt": "2026-12-07T09:27:05.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BYZP8NK2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T14:18:14.404Z"
-  },
-  {
-    "id": "auto-b0dsjpfxpw",
-    "asin": "B0DSJPFXPW",
-    "title": "Kyocera ECOSYS PA2101cx A4-Farblaserdrucker",
-    "category": "Computer",
-    "price": 167.03,
-    "checkedAt": "2026-12-07T09:28:57.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DSJPFXPW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T11:05:03.037Z"
-  },
-  {
-    "id": "auto-b076qdsych",
-    "asin": "B076QDSYCH",
-    "title": "Amazon Basic Kettlebell - 16kg",
-    "category": "Tech",
-    "price": 32.19,
-    "checkedAt": "2026-12-07T09:33:19.000Z",
-    "image": "https://m.media-amazon.com/images/P/B076QDSYCH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T10:50:15.752Z"
   }
 ]
