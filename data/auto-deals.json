@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0fcsrc8bv",
+    "asin": "B0FCSRC8BV",
+    "title": "uandu Glasbehälter mit Deckel 5er Set (10 Teilig) – Meal Prep Boxen …",
+    "category": "Tech",
+    "price": 19.98,
+    "checkedAt": "2026-12-08T10:01:45.000Z",
+    "image": "https://static.mydealz.de/threads/raw/IL8ge/2891401_1/re/768x768/qt/55/2891401_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T10:07:31.945Z"
+  },
+  {
     "id": "auto-b08ghd3jwq",
     "asin": "B08GHD3JWQ",
     "title": "Tefal Jamie Oliver Pfannenset 24 und 28 cm",
@@ -17,7 +28,8 @@
     "price": 9.95,
     "checkedAt": "2026-12-08T09:44:44.000Z",
     "image": "https://static.mydealz.de/threads/raw/3TBc6/2891381_1/re/768x768/qt/55/2891381_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T10:07:37.241Z"
   },
   {
     "id": "auto-b0d54f46rk",
@@ -1802,17 +1814,6 @@
     "telegramPostedAt": "2026-12-07T10:35:31.170Z"
   },
   {
-    "id": "auto-b0btt4fhj5",
-    "asin": "B0BTT4FHJ5",
-    "title": "Mepal - Müslibecher Ellipse - 500 ml - Nordic sage",
-    "category": "Werkzeug",
-    "price": 11.8,
-    "checkedAt": "2026-12-07T10:06:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BTT4FHJ5.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T11:05:07.541Z"
-  },
-  {
     "id": "auto-b01gnexvlg",
     "asin": "B01GNEXVLG",
     "title": "Antonio Rossi 12er-Pack Herren-Boxershorts – Baumwolle, …",
@@ -1834,19 +1835,6 @@
     "telegramPostedAt": "2026-12-07T10:35:41.152Z"
   },
   {
-    "id": "auto-b0dxdvlv4w",
-    "asin": "B0DXDVLV4W",
-    "title": "UGREEN 6er-Set magnetische, selbstklebende Kabelhalter für Kabel bis …",
-    "subtitle": "🔥 1957° bei mydealz",
-    "category": "Tech",
-    "price": 5.76,
-    "checkedAt": "2026-12-07T10:06:17.000Z",
-    "image": "https://static.mydealz.de/threads/raw/0Suty/2842149_1/re/768x768/qt/55/2842149_1.jpg",
-    "temperature": 1957,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T10:20:43.199Z"
-  },
-  {
     "id": "auto-b0dmtvgzl3",
     "asin": "B0DMTVGZL3",
     "title": "RING Intercom Audio & VIdeo Weihnachts-Sale",
@@ -1858,16 +1846,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DMTVGZL3.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T10:20:36.562Z"
-  },
-  {
-    "id": "auto-b0h98y7fcy",
-    "asin": "B0H98Y7FCY",
-    "title": "ECOVACS X12S OMNICYCLONE Care kit Saugroboter mit Wischfunktion, 53AW …",
-    "category": "Haushalt",
-    "price": 799,
-    "checkedAt": "2026-12-07T10:02:18.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H98Y7FCY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T11:20:54.797Z"
   }
 ]
