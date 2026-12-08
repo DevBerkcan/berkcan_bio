@@ -1,5 +1,55 @@
 [
   {
+    "id": "auto-b07pzdvxll",
+    "asin": "B07PZDVXLL",
+    "title": "Eve Energy Strip – smarte Dreifach-Steckdosenleiste mit …",
+    "category": "Smart Home",
+    "price": 69.99,
+    "checkedAt": "2026-12-08T18:07:37.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07PZDVXLL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T18:16:07.708Z"
+  },
+  {
+    "id": "auto-b0bsrbd3lc",
+    "asin": "B0BSRBD3LC",
+    "title": "Schleich Harry Potter",
+    "category": "Spielzeug & LEGO",
+    "price": 12.49,
+    "oldPrice": 19.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-08T17:02:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BSRBD3LC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T18:16:02.411Z"
+  },
+  {
+    "id": "auto-b0dtkj75n4",
+    "asin": "B0DTKJ75N4",
+    "title": "PLAYMOBIL Asterix – Das Dorfbankett (71827), ab 5 Jahren",
+    "category": "Spielzeug & LEGO",
+    "price": 36.09,
+    "oldPrice": 59.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-08T17:03:07.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DTKJ75N4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T18:15:51.983Z"
+  },
+  {
+    "id": "auto-b0g7l5hww9",
+    "asin": "B0G7L5HWW9",
+    "title": "PLAYMOBIL Barbie Strand Café (72121), 136 Teile, mit Barbie & Ken, …",
+    "category": "Spielzeug & LEGO",
+    "price": 34.88,
+    "oldPrice": 59.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-08T16:56:46.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G7L5HWW9.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T18:15:46.866Z"
+  },
+  {
     "id": "auto-b0d817k9tl",
     "asin": "B0D817K9TL",
     "title": "Eve Weather (Matter) – Smarte Wetterstation",
@@ -1330,16 +1380,6 @@
     "telegramPostedAt": "2026-12-08T06:10:55.563Z"
   },
   {
-    "id": "auto-b0h8t3f66p",
-    "asin": "B0H8T3F66P",
-    "title": "Pokemon Sammelkartenspiel 30 Jahre Jubiläum",
-    "category": "Spielzeug & LEGO",
-    "price": 49.99,
-    "checkedAt": "2026-12-07T18:05:11.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H8T3F66P.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
     "id": "auto-b09xhmjn4f",
     "asin": "B09XHMJN4F",
     "title": "VULKKANO SUB8 Aktiver Subwoofer 8 Zoll, 80W RMS, 30Hz-250Hz",
@@ -1408,16 +1448,5 @@
     "image": "https://m.media-amazon.com/images/P/B08XZ6PJ4B.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T18:32:27.570Z"
-  },
-  {
-    "id": "auto-b0dhxgqx8v",
-    "asin": "B0DHXGQX8V",
-    "title": "Adidas Sammeldeal – Diverse Schuhe, Hosen & Oberteile zu Bestpreisen …",
-    "category": "Mode & Reise",
-    "price": 34.28,
-    "checkedAt": "2026-12-07T18:02:58.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DHXGQX8V.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T18:17:17.360Z"
   }
 ]
