@@ -1,5 +1,48 @@
 [
   {
+    "id": "auto-b0g92pgjm9",
+    "asin": "B0G92PGJM9",
+    "title": "UGREEN 6 Stück Magnetische Kabelhalter bis 7,5mm Selbstklebend …",
+    "category": "Tech",
+    "price": 11.72,
+    "checkedAt": "2026-12-08T10:09:05.000Z",
+    "image": "https://static.mydealz.de/threads/raw/FxPUX/2891405_1/re/768x768/qt/55/2891405_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0hgr4fgpp",
+    "asin": "B0HGR4FGPP",
+    "title": "Baseus Spacemate RD1 Mini 10-in-1 Docking Station",
+    "category": "Tech",
+    "price": 115.99,
+    "checkedAt": "2026-12-08T10:12:19.000Z",
+    "image": "https://static.mydealz.de/threads/raw/JZPWl/2891409_1/re/768x768/qt/55/2891409_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T10:22:28.858Z"
+  },
+  {
+    "id": "auto-b07bjkztbn",
+    "asin": "B07BJKZTBN",
+    "title": "Amazon Essentials Atmungsaktive Flanell-Pyjamahose [Prime]",
+    "category": "Tech",
+    "price": 8.82,
+    "checkedAt": "2026-12-08T10:12:41.000Z",
+    "image": "https://static.mydealz.de/threads/raw/2jrDy/2891410_1/re/768x768/qt/55/2891410_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T10:22:22.644Z"
+  },
+  {
+    "id": "auto-b0dxfvjl3n",
+    "asin": "B0DXFVJL3N",
+    "title": "GAUDER Abdeckfolie mit Klebeband, Malerfolie",
+    "category": "Tech",
+    "price": 8.96,
+    "checkedAt": "2026-12-08T10:17:30.000Z",
+    "image": "https://static.mydealz.de/threads/raw/tSQJW/2891414_1/re/768x768/qt/55/2891414_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T10:22:16.545Z"
+  },
+  {
     "id": "auto-b0fcsrc8bv",
     "asin": "B0FCSRC8BV",
     "title": "uandu Glasbehälter mit Deckel 5er Set (10 Teilig) – Meal Prep Boxen …",
@@ -1812,39 +1855,5 @@
     "image": "https://static.mydealz.de/threads/raw/kORkZ/2890758_1/re/768x768/qt/55/2890758_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T10:35:31.170Z"
-  },
-  {
-    "id": "auto-b01gnexvlg",
-    "asin": "B01GNEXVLG",
-    "title": "Antonio Rossi 12er-Pack Herren-Boxershorts – Baumwolle, …",
-    "category": "Tech",
-    "price": 28.9,
-    "checkedAt": "2026-12-07T10:12:13.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01GNEXVLG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b0fc32vzzw",
-    "asin": "B0FC32VZZW",
-    "title": "Prime: SBS Mehrfachsteckdose/Netzteil 20W USB-C USB-A, Schuko …",
-    "category": "Smart Home",
-    "price": 11.99,
-    "checkedAt": "2026-12-07T10:13:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FC32VZZW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T10:35:41.152Z"
-  },
-  {
-    "id": "auto-b0dmtvgzl3",
-    "asin": "B0DMTVGZL3",
-    "title": "RING Intercom Audio & VIdeo Weihnachts-Sale",
-    "category": "Amazon-Geräte",
-    "price": 47.99,
-    "oldPrice": 157.98,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-07T10:12:27.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DMTVGZL3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T10:20:36.562Z"
   }
 ]
