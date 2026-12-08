@@ -1,5 +1,48 @@
 [
   {
+    "id": "auto-b0h763cv2v",
+    "asin": "B0H763CV2V",
+    "title": "Bodum Bistro Wasserkocher 1.0 Liter mit Temperatureinstellung …",
+    "category": "Küche",
+    "price": 116.29,
+    "checkedAt": "2026-12-08T13:22:09.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H763CV2V.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0gydbqn6z",
+    "asin": "B0GYDBQN6Z",
+    "title": "EcoFlow Rapid Powerbank 20000mAh 45W LED mit 25cm integriertem Kabel …",
+    "category": "Zubehör & Laden",
+    "price": 22.58,
+    "checkedAt": "2026-12-08T13:28:55.000Z",
+    "image": "https://static.mydealz.de/threads/raw/ESWOa/2891554_1/re/768x768/qt/55/2891554_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0fw2m4byk",
+    "asin": "B0FW2M4BYK",
+    "title": "Laufschuh, Herrenschuh - Adidas Herren Questar 4 Running Shoes White …",
+    "category": "Tech",
+    "price": 29.04,
+    "checkedAt": "2026-12-08T13:29:37.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FW2M4BYK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b07bjky7w7",
+    "asin": "B07BJKY7W7",
+    "title": "Amazon Essentials Herren Athletic-Fit-Stretchjeans - Auslauffarben",
+    "subtitle": "🔥 537° bei mydealz",
+    "category": "Mode & Reise",
+    "price": 19.37,
+    "checkedAt": "2026-12-08T13:29:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07BJKY7W7.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 537,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T13:35:57.642Z"
+  },
+  {
     "id": "auto-b07hkggh82",
     "asin": "B07HKGGH82",
     "title": "Amazon Essentials Herren Bootcut-Jeans mit gerader Passform - …",
@@ -1452,17 +1495,6 @@
     "telegramPostedAt": "2026-12-07T16:17:09.535Z"
   },
   {
-    "id": "auto-b0cpfj2jcg",
-    "asin": "B0CPFJ2JCG",
-    "title": "Ravensburger Puzzle Der Zauberschüler Harry Potter - 1000 Teile Puzzle …",
-    "category": "Spielzeug & LEGO",
-    "price": 6.99,
-    "checkedAt": "2026-12-07T13:28:43.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CPFJ2JCG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T17:17:25.774Z"
-  },
-  {
     "id": "auto-b000g03s94",
     "asin": "B000G03S94",
     "title": "Prime: Muse Black Holes and Revelations [Vinyl LP]",
@@ -1505,49 +1537,5 @@
     "image": "https://static.mydealz.de/threads/raw/jZe7y/2890926_1/re/768x768/qt/55/2890926_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T16:32:01.032Z"
-  },
-  {
-    "id": "auto-b0h5m5k1q1",
-    "asin": "B0H5M5K1Q1",
-    "title": "GIGABYTE G27Q20T 27 Zoll WQHD IPS Monitor",
-    "category": "Computer",
-    "price": 119,
-    "checkedAt": "2026-12-07T13:22:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H5M5K1Q1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T16:17:01.459Z"
-  },
-  {
-    "id": "auto-b0h4hrm4td",
-    "asin": "B0H4HRM4TD",
-    "title": "Lenovo Legion 34W-2c 34 Zoll UWQHD VA Monitor",
-    "category": "Computer",
-    "price": 229,
-    "checkedAt": "2026-12-07T13:26:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H4HRM4TD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T15:02:50.290Z"
-  },
-  {
-    "id": "auto-b084b9c169",
-    "asin": "B084B9C169",
-    "title": "1 kg Lavazza Espresso Barista Intenso Kaffeebohnen",
-    "category": "Küche",
-    "price": 14.02,
-    "checkedAt": "2026-12-07T13:27:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B084B9C169.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T16:02:25.587Z"
-  },
-  {
-    "id": "auto-b0f6l1rxgz",
-    "asin": "B0F6L1RXGZ",
-    "title": "eSUN PLA Basic Filament 1.75mm, Orange, 2KG",
-    "category": "Tech",
-    "price": 17.69,
-    "checkedAt": "2026-12-07T13:28:33.000Z",
-    "image": "https://static.mydealz.de/threads/raw/HfOnh/2890916_1/re/768x768/qt/55/2890916_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T17:17:30.663Z"
   }
 ]
