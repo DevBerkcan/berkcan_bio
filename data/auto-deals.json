@@ -1,5 +1,64 @@
 [
   {
+    "id": "auto-b0gcpb7yn7",
+    "asin": "B0GCPB7YN7",
+    "title": "schleich WILD LIFE",
+    "category": "Spielzeug & LEGO",
+    "price": 14.99,
+    "checkedAt": "2026-12-08T11:33:36.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GCPB7YN7.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T12:22:15.386Z"
+  },
+  {
+    "id": "auto-b000xumxo8",
+    "asin": "B000XUMXO8",
+    "title": "KNIPEX Crimpzange, 97 71 180",
+    "category": "Werkzeug",
+    "price": 19.99,
+    "checkedAt": "2026-12-08T12:09:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000XUMXO8.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T12:22:10.691Z"
+  },
+  {
+    "id": "auto-b000znm51o",
+    "asin": "B000ZNM51O",
+    "title": "Prime! Salter Disc Digitale Küchenwaage, 5 kg Edelstahl-Wiegefläche, …",
+    "category": "Tech",
+    "price": 6.99,
+    "checkedAt": "2026-12-08T12:14:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000ZNM51O.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T12:22:04.594Z"
+  },
+  {
+    "id": "auto-b0flf6s7b5",
+    "asin": "B0FLF6S7B5",
+    "title": "MSI Force GC200 Gamepad in Schwarz oder Weiß",
+    "subtitle": "🔥 189° bei mydealz",
+    "category": "Tech",
+    "price": 19.99,
+    "checkedAt": "2026-12-08T12:10:50.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FLF6S7B5.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 189,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T12:21:59.189Z"
+  },
+  {
+    "id": "auto-b0h9xn7ss2",
+    "asin": "B0H9XN7SS2",
+    "title": "SONGMICS 4-in-1 elektrischer Milchaufschäumer, 300 ml",
+    "category": "Tech",
+    "price": 18.1,
+    "oldPrice": 26.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-08T12:18:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H9XN7SS2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T12:21:53.797Z"
+  },
+  {
     "id": "auto-b0gys862v2",
     "asin": "B0GYS862V2",
     "title": "Tastatur Cherry XTRFY K63W Pro Compact Ultra-Wideband, …",
@@ -1703,84 +1762,5 @@
     "temperature": 332,
     "source": "auto",
     "telegramPostedAt": "2026-12-07T12:35:03.324Z"
-  },
-  {
-    "id": "auto-b0f6yxh5sp",
-    "asin": "B0F6YXH5SP",
-    "title": "PUMA LIGA Cap in Schwarz |",
-    "category": "Tech",
-    "price": 7.25,
-    "checkedAt": "2026-12-07T12:09:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F6YXH5SP.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b0hhfnbw1r",
-    "asin": "B0HHFNBW1R",
-    "title": "Ninja MultiPot XL 12-in-1-Multikocher mit Dualzone - Slow Cooker - …",
-    "category": "Tech",
-    "price": 199.99,
-    "checkedAt": "2026-12-07T12:10:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HHFNBW1R.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b0dhzpr16v",
-    "asin": "B0DHZPR16V",
-    "title": "Philips Sonicare S2 Sensitive Ersatzbürsten",
-    "category": "Beauty & Pflege",
-    "price": 20.63,
-    "checkedAt": "2026-12-07T12:13:07.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DHZPR16V.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T11:07:22.198Z"
-  },
-  {
-    "id": "auto-b0hfp18ykp",
-    "asin": "B0HFP18YKP",
-    "title": "Garmin fenix 9 51mm Kieselgrau/Titan mit Silikon-Armband",
-    "category": "Tech",
-    "price": 813.1,
-    "checkedAt": "2026-12-07T12:14:25.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HFP18YKP.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T15:02:54.729Z"
-  },
-  {
-    "id": "auto-b0f29dtjy7",
-    "asin": "B0F29DTJY7",
-    "title": "Aqara Smart Lock U200 Lite – Smartes Türschloss, Matter over Thread, …",
-    "category": "Tech",
-    "price": 69.99,
-    "checkedAt": "2026-12-07T12:15:44.000Z",
-    "image": "https://static.mydealz.de/threads/raw/AyscJ/2890849_1/re/768x768/qt/55/2890849_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T15:17:42.506Z"
-  },
-  {
-    "id": "auto-b0hb5sx3q6",
-    "asin": "B0HB5SX3Q6",
-    "title": "TechniSat AUDIOMASTER RLS 1 Aktivlautsprecher",
-    "subtitle": "🔥 102° bei mydealz",
-    "category": "Audio",
-    "price": 75.72,
-    "checkedAt": "2026-12-07T12:12:08.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HB5SX3Q6.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 102,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T12:50:00.525Z"
-  },
-  {
-    "id": "auto-b0fwrmt92h",
-    "asin": "B0FWRMT92H",
-    "title": "AEG Serie 6000 Waschmaschine LR6AMZ49FL",
-    "category": "Haushalt",
-    "price": 479,
-    "oldPrice": 824,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-07T12:12:56.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FWRMT92H.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T12:20:03.502Z"
   }
 ]
