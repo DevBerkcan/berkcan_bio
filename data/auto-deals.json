@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0g7jfzq1r",
+    "asin": "B0G7JFZQ1R",
+    "title": "Prime! Pepsi Zero Zucker Strawberry'n'Cream Geschmack, 24x0,33l – …",
+    "category": "Tech",
+    "price": 16.56,
+    "checkedAt": "2026-12-08T12:57:34.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G7JFZQ1R.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T13:06:37.437Z"
+  },
+  {
     "id": "auto-b0dcp7h3q5",
     "asin": "B0DCP7H3Q5",
     "title": "Xbox Series X wieder",
@@ -1560,28 +1571,6 @@
     "telegramPostedAt": "2026-12-07T17:17:30.663Z"
   },
   {
-    "id": "auto-b001ckvcju",
-    "asin": "B001CKVCJU",
-    "title": "Tefal Glasdeckel 28 cm",
-    "category": "Tech",
-    "price": 13.17,
-    "checkedAt": "2026-12-07T13:02:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B001CKVCJU.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T14:33:00.956Z"
-  },
-  {
-    "id": "auto-b0f711ggsw",
-    "asin": "B0F711GGSW",
-    "title": "Fjällräven KAJKA X-LÄTT 45 S/M",
-    "category": "Tech",
-    "price": 130.8,
-    "checkedAt": "2026-12-07T13:05:07.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F711GGSW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T14:03:32.717Z"
-  },
-  {
     "id": "auto-b01n6eixew",
     "asin": "B01N6EIXEW",
     "title": "SONGMICS Schmuckschrank mit Spiegel, 360° Drehbar, 3 Ablagen, …",
@@ -1629,53 +1618,5 @@
     "image": "https://m.media-amazon.com/images/P/B09BMXPT3B.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T13:19:30.314Z"
-  },
-  {
-    "id": "auto-b0g6z148ch",
-    "asin": "B0G6Z148CH",
-    "title": "Thermalright Aqua Elite 360 V5 ARGB Black AIO CPU-Kühler, 360 mm , 3x …",
-    "category": "Tech",
-    "price": 37.9,
-    "checkedAt": "2026-12-07T12:56:58.000Z",
-    "image": "https://static.mydealz.de/threads/raw/9vnOq/2890885_1/re/768x768/qt/55/2890885_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T14:32:56.498Z"
-  },
-  {
-    "id": "auto-b09m8jsdmz",
-    "asin": "B09M8JSDMZ",
-    "title": "GAUDER Magnetetiketten beschreibbar für Whiteboard, Tafel und …",
-    "category": "Tech",
-    "price": 5.94,
-    "checkedAt": "2026-12-07T13:01:05.000Z",
-    "image": "https://static.mydealz.de/threads/raw/b3vIO/2890891_1/re/768x768/qt/55/2890891_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T16:46:51.906Z"
-  },
-  {
-    "id": "auto-b09pdfwfjj",
-    "asin": "B09PDFWFJJ",
-    "title": "EZVIZ CP4 WLAN Türspion-Kamera mit 4,3\" Touchscreen, 2MP/1080p, 166° …",
-    "category": "Foto & Video",
-    "price": 108.29,
-    "checkedAt": "2026-12-07T13:01:39.000Z",
-    "image": "https://static.mydealz.de/threads/raw/bvvL2/2890892_1/re/768x768/qt/55/2890892_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T17:01:49.455Z"
-  },
-  {
-    "id": "auto-b0dky1hnpv",
-    "asin": "B0DKY1HNPV",
-    "title": "Super Mario World – 35 Jahre Retro-Nostalgie: Die komplette …",
-    "subtitle": "🔥 271° bei mydealz",
-    "category": "Tech",
-    "price": 13.97,
-    "oldPrice": 19.97,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-07T12:57:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DKY1HNPV.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 271,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T13:04:47.023Z"
   }
 ]
