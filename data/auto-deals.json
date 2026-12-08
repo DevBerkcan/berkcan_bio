@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b09m2y2wz7",
+    "asin": "B09M2Y2WZ7",
+    "title": "Tenda TEM2008D 8-Port 2,5-Gbit-Switch – lüfterlos, Metallgehäuse, 40 …",
+    "category": "Tech",
+    "price": 53.28,
+    "checkedAt": "2026-12-08T07:12:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09M2Y2WZ7.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T07:25:15.215Z"
+  },
+  {
+    "id": "auto-b0gfydj6r7",
+    "asin": "B0GFYDJ6R7",
+    "title": "Amazon Echo Time, personalisierbare Uhren-Designs, smarter Wecker, …",
+    "category": "Tech",
+    "price": 104.99,
+    "checkedAt": "2026-12-08T07:15:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GFYDJ6R7.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T07:25:10.145Z"
+  },
+  {
+    "id": "auto-b0c54bkw6w",
+    "asin": "B0C54BKW6W",
+    "title": "Le Creuset Eierbecher-Set Regenbogen aus Steinzeug, 6er-Set",
+    "category": "Tech",
+    "price": 44,
+    "oldPrice": 74,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-08T07:16:11.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C54BKW6W.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T07:25:05.011Z"
+  },
+  {
     "id": "auto-b0hjrp776j",
     "asin": "B0HJRP776J",
     "title": "Gutscheingold Kids",
@@ -1893,16 +1928,6 @@
     "telegramPostedAt": "2026-12-07T10:05:45.768Z"
   },
   {
-    "id": "auto-b07gjhqnvc",
-    "asin": "B07GJHQNVC",
-    "title": "Schmidt Spiele 49189 Kinderspiele Klassiker – Große Spielesammlung",
-    "category": "Spielzeug & LEGO",
-    "price": 11.09,
-    "checkedAt": "2026-12-07T07:12:02.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07GJHQNVC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
     "id": "auto-b0dqvgd538",
     "asin": "B0DQVGD538",
     "title": "Flip 7",
@@ -2025,27 +2050,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FCS8J29X.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T08:36:26.925Z"
-  },
-  {
-    "id": "auto-b0fmkkxwqw",
-    "asin": "B0FMKKXWQW",
-    "title": "tigertones Duo Prepaid-Zugang für Tigerbox (12 Monate)",
-    "category": "Tech",
-    "price": 96.04,
-    "checkedAt": "2026-12-07T07:10:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FMKKXWQW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T08:36:31.195Z"
-  },
-  {
-    "id": "auto-b07vsv1346",
-    "asin": "B07VSV1346",
-    "title": "Amazon Basics AA-Alkali-Batterien Industriequalität",
-    "category": "Tech",
-    "price": 25.06,
-    "checkedAt": "2026-12-07T07:17:59.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07VSV1346.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T07:22:33.608Z"
   }
 ]
