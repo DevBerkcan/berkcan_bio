@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b07bccgzhf",
+    "asin": "B07BCCGZHF",
+    "title": "Kickers - Gesamtausgabe + OVA - [ Blu-ray]",
+    "category": "Bücher & Filme",
+    "price": 39.97,
+    "checkedAt": "2026-12-08T05:49:16.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07BCCGZHF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0gqcnjcpr",
+    "asin": "B0GQCNJCPR",
+    "title": "Turtle Beach Stealth Pro II Gaming-Headset (PC/PS5): kabellos, ANC, …",
+    "category": "Gaming",
+    "price": 229,
+    "oldPrice": 343.16,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-08T05:52:59.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GQCNJCPR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0g4cjpb9y",
     "asin": "B0G4CJPB9Y",
     "title": "Amazon Basics Mikrofaser-Reinigungstücher",
@@ -724,16 +746,6 @@
     "image": "https://static.mydealz.de/threads/raw/jZe7y/2890926_1/re/768x768/qt/55/2890926_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T16:32:01.032Z"
-  },
-  {
-    "id": "auto-b0g2lv9hxw",
-    "asin": "B0G2LV9HXW",
-    "title": "Anker Nano Hub Kompakter 6-in-1 USB-C Hub mit 85W PD-Ladefunktion 4K",
-    "category": "Computer",
-    "price": 15.19,
-    "checkedAt": "2026-12-07T05:54:20.000Z",
-    "image": "https://static.mydealz.de/threads/raw/HUHOi/2867801_1/re/768x768/qt/55/2867801_1.jpg",
-    "source": "auto"
   },
   {
     "id": "auto-b0gy91p8zt",
@@ -2073,65 +2085,5 @@
     "temperature": 136,
     "source": "auto",
     "telegramPostedAt": "2026-12-07T06:52:41.767Z"
-  },
-  {
-    "id": "auto-b0f4qh9f1q",
-    "asin": "B0F4QH9F1Q",
-    "title": "Anker Solix Y-Kabel 2er Pack inkl Versand Verkabelung Solarpanels BKW …",
-    "subtitle": "🔥 145° bei mydealz",
-    "category": "Tech",
-    "price": 15,
-    "checkedAt": "2026-12-07T05:54:51.000Z",
-    "image": "https://static.mydealz.de/threads/raw/WNU8q/2867798_1/re/768x768/qt/55/2867798_1.jpg",
-    "temperature": 145,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T07:07:47.679Z"
-  },
-  {
-    "id": "auto-b0dzp21rxy",
-    "asin": "B0DZP21RXY",
-    "title": "UGREEN 40 Gbps USB‑C Kabel 240 W PD3.1 4K/8K Video Schnellladen …",
-    "subtitle": "🔥 694° bei mydealz",
-    "category": "Tech",
-    "price": 11.46,
-    "checkedAt": "2026-12-07T05:53:41.000Z",
-    "image": "https://static.mydealz.de/threads/raw/UvXwB/2874124_1/re/768x768/qt/55/2874124_1.jpg",
-    "temperature": 694,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T06:37:53.695Z"
-  },
-  {
-    "id": "auto-b09q6bj742",
-    "asin": "B09Q6BJ742",
-    "title": "Anker 100W USB C Ladegerät 736 Charger (Nano II) Schnellladegerät …",
-    "subtitle": "🔥 2021° bei mydealz",
-    "category": "Zubehör & Laden",
-    "price": 22.98,
-    "checkedAt": "2026-12-07T05:55:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09Q6BJ742.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 2021,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T06:08:11.786Z"
-  },
-  {
-    "id": "auto-b0dpq55rvs",
-    "asin": "B0DPQ55RVS",
-    "title": "Cosori Airfryer, 10,8L Turbo Tower Pro Smart",
-    "category": "Küche",
-    "price": 225.98,
-    "checkedAt": "2026-12-07T05:49:11.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DPQ55RVS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b0dszvjnm1",
-    "asin": "B0DSZVJNM1",
-    "title": "Baseus Smooth Writing 3 Stylus Stift iPad 2018-2025 32 Anpassb.Tasten …",
-    "category": "Smartphone & Tablet",
-    "price": 12.98,
-    "checkedAt": "2026-12-07T05:53:04.000Z",
-    "image": "https://static.mydealz.de/threads/raw/IOLY3/2882749_1/re/768x768/qt/55/2882749_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T06:37:58.413Z"
   }
 ]
