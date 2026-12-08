@@ -1,5 +1,53 @@
 [
   {
+    "id": "auto-b002epbl1q",
+    "asin": "B002EPBL1Q",
+    "title": "Talisker 10 Jahre Single Malt Scotch Whisky",
+    "category": "Lebensmittel & Drinks",
+    "price": 24.98,
+    "checkedAt": "2026-12-08T23:10:46.000Z",
+    "image": "https://m.media-amazon.com/images/P/B002EPBL1Q.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T23:24:44.061Z"
+  },
+  {
+    "id": "auto-b007w892hk",
+    "asin": "B007W892HK",
+    "title": "Pommery Brut Rose Champagner mit Geschenkverpackung (1 x 0,75 l) PRIME …",
+    "category": "Tech",
+    "price": 26.5,
+    "checkedAt": "2026-12-08T23:11:30.000Z",
+    "image": "https://static.mydealz.de/threads/raw/qx4ho/2891849_1/re/768x768/qt/55/2891849_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T23:24:39.062Z"
+  },
+  {
+    "id": "auto-b001o8mi2k",
+    "asin": "B001O8MI2K",
+    "title": "Hugo Boss Bottled EdT",
+    "category": "Tech",
+    "price": 46.69,
+    "oldPrice": 57,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-08T23:17:58.000Z",
+    "image": "https://m.media-amazon.com/images/P/B001O8MI2K.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T23:24:32.951Z"
+  },
+  {
+    "id": "auto-b0gxgdw89g",
+    "asin": "B0GXGDW89G",
+    "title": "Beurer BiteX Go Deep Black Mückenstich Hitzestift für Smartphone, für …",
+    "subtitle": "🔥 261° bei mydealz",
+    "category": "Smartphone & Tablet",
+    "price": 16.99,
+    "checkedAt": "2026-12-08T23:18:48.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GXGDW89G.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 261,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T23:24:27.773Z"
+  },
+  {
     "id": "auto-b0dqwhnrh6",
     "asin": "B0DQWHNRH6",
     "title": "Braun Series 3 All-in-One 8-in-1 Trimmer AIO3545, Bart- & …",
@@ -1402,17 +1450,6 @@
     "telegramPostedAt": "2026-12-08T07:25:05.011Z"
   },
   {
-    "id": "auto-b0hjrp776j",
-    "asin": "B0HJRP776J",
-    "title": "Gutscheingold Kids",
-    "category": "Spielzeug & LEGO",
-    "price": 127.5,
-    "checkedAt": "2026-12-07T23:11:40.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HJRP776J.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T07:39:48.255Z"
-  },
-  {
     "id": "auto-b0b4dm5v19",
     "asin": "B0B4DM5V19",
     "title": "siku 1926 Geldtransporter Rheinmetall Survivor Spielzeug-Auto",
@@ -1576,19 +1613,6 @@
     "temperature": 153,
     "source": "auto",
     "telegramPostedAt": "2026-12-08T06:11:10.849Z"
-  },
-  {
-    "id": "auto-b0h2gtzxf5",
-    "asin": "B0H2GTZXF5",
-    "title": "XFX Swift AMD Radeon RX 9070GRE Triple Fan Gaming Edition mit 12 GB …",
-    "subtitle": "🔥 164° bei mydealz",
-    "category": "Computer",
-    "price": 639.99,
-    "checkedAt": "2026-12-07T23:22:31.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H2GTZXF5.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 164,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T06:11:05.046Z"
   },
   {
     "id": "auto-b06xfs8nfb",
