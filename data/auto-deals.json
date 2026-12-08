@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0dttmzdfr",
+    "asin": "B0DTTMZDFR",
+    "title": "Polaroid Now+ Generation 3 Sofortbildkamera in Arktisblau & Weiß",
+    "category": "Foto & Video",
+    "price": 99,
+    "checkedAt": "2026-12-08T10:23:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DTTMZDFR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T10:37:15.916Z"
+  },
+  {
+    "id": "auto-b0g1zdddg4",
+    "asin": "B0G1ZDDDG4",
+    "title": "Marvel Cosmic Invasion – Deluxe Edition",
+    "category": "Tech",
+    "price": 34.99,
+    "checkedAt": "2026-12-08T10:29:05.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G1ZDDDG4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T10:37:10.452Z"
+  },
+  {
     "id": "auto-b0g92pgjm9",
     "asin": "B0G92PGJM9",
     "title": "UGREEN 6 Stück Magnetische Kabelhalter bis 7,5mm Selbstklebend …",
@@ -7,7 +29,8 @@
     "price": 11.72,
     "checkedAt": "2026-12-08T10:09:05.000Z",
     "image": "https://static.mydealz.de/threads/raw/FxPUX/2891405_1/re/768x768/qt/55/2891405_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-08T10:37:21.043Z"
   },
   {
     "id": "auto-b0hgr4fgpp",
@@ -1769,17 +1792,6 @@
     "telegramPostedAt": "2026-12-07T11:20:40.346Z"
   },
   {
-    "id": "auto-b0fbgf84zj",
-    "asin": "B0FBGF84ZJ",
-    "title": "Hitster Platinum Edition mit Lautsprecher",
-    "category": "Audio",
-    "price": 49.95,
-    "checkedAt": "2026-12-07T10:23:42.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FBGF84ZJ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T11:05:51.357Z"
-  },
-  {
     "id": "auto-b0fl7jghfb",
     "asin": "B0FL7JGHFB",
     "title": "Cricut Permanentes Vinyl, 3-Blatt-Sampler, Holografische Kollektion, …",
@@ -1833,27 +1845,5 @@
     "image": "https://static.mydealz.de/threads/raw/2TQD1/2890767_1/re/768x768/qt/55/2890767_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-07T11:05:41.139Z"
-  },
-  {
-    "id": "auto-b079zs6dr2",
-    "asin": "B079ZS6DR2",
-    "title": "Yaheetech 15/20/25/30kg Hanteln Set 2er verstellbare Kurzhanteln …",
-    "category": "Sport & Outdoor",
-    "price": 29.91,
-    "checkedAt": "2026-12-07T10:24:40.000Z",
-    "image": "https://static.mydealz.de/threads/raw/8q6wJ/2890753_1/re/768x768/qt/55/2890753_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T10:35:36.830Z"
-  },
-  {
-    "id": "auto-b09l4xn5ct",
-    "asin": "B09L4XN5CT",
-    "title": "UGREEN HDMI 2.1 Kabel zertifiziert 8K60Hz 4K120Hz 2M 48Gbps VRR ALLM …",
-    "category": "Tech",
-    "price": 10.44,
-    "checkedAt": "2026-12-07T10:34:07.000Z",
-    "image": "https://static.mydealz.de/threads/raw/kORkZ/2890758_1/re/768x768/qt/55/2890758_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T10:35:31.170Z"
   }
 ]
