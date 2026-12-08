@@ -2143,43 +2143,5 @@
     "checkedAt": "2026-12-07T05:37:03.000Z",
     "image": "https://static.mydealz.de/threads/raw/HYmPx/2890550_1/re/768x768/qt/55/2890550_1.jpg",
     "source": "auto"
-  },
-  {
-    "id": "auto-b019eeuq2o",
-    "asin": "B019EEUQ2O",
-    "title": "18tlg Amazon Basics Geschirrset für 6 Personen - Porzellan, …",
-    "subtitle": "🔥 537° bei mydealz",
-    "category": "Küche",
-    "price": 29.24,
-    "checkedAt": "2026-12-07T05:12:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B019EEUQ2O.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 537,
-    "source": "auto"
-  },
-  {
-    "id": "auto-b0gwm3l4bg",
-    "asin": "B0GWM3L4BG",
-    "title": "SwitchBot KI Art Frame 7,3\" mit Farb-E-Ink-Display",
-    "subtitle": "🔥 1545° bei mydealz",
-    "category": "Tech",
-    "price": 109.99,
-    "checkedAt": "2026-12-07T05:15:34.000Z",
-    "image": "https://static.mydealz.de/threads/raw/Z4jp7/2846558_1/re/768x768/qt/55/2846558_1.jpg",
-    "temperature": 1545,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T06:23:13.053Z"
-  },
-  {
-    "id": "auto-b0dl4k742y",
-    "asin": "B0DL4K742Y",
-    "title": "Solarway 1000 W Solarmodule",
-    "subtitle": "🔥 2260° bei mydealz",
-    "category": "Tech",
-    "price": 178.49,
-    "checkedAt": "2026-12-07T05:16:13.000Z",
-    "image": "https://static.mydealz.de/threads/raw/6Bo0I/2849019_1/re/768x768/qt/55/2849019_1.jpg",
-    "temperature": 2260,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-07T06:23:07.947Z"
   }
 ]
