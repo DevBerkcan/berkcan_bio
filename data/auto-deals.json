@@ -1,5 +1,45 @@
 [
   {
+    "id": "auto-b015hft0qc",
+    "asin": "B015HFT0QC",
+    "title": "Dalwhinnie Winter's Gold Highland Single Malt Scotch Whisky 0,7l 43%",
+    "category": "Lebensmittel & Drinks",
+    "price": 29.99,
+    "checkedAt": "2026-12-09T06:45:07.000Z",
+    "image": "https://m.media-amazon.com/images/P/B015HFT0QC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0dj2dhgcr",
+    "asin": "B0DJ2DHGCR",
+    "title": "Jim Beam Black 7 Jahre Kentucky Straight Bourbon Whiskey 0,7l 45%",
+    "category": "Tech",
+    "price": 14.24,
+    "checkedAt": "2026-12-09T06:50:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DJ2DHGCR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0046ep7nq",
+    "asin": "B0046EP7NQ",
+    "title": "Ron Zacapa Centenario Solera Rum 0,7l 40%",
+    "category": "Tech",
+    "price": 27.5,
+    "checkedAt": "2026-12-09T06:54:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0046EP7NQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0fmshv4rd",
+    "asin": "B0FMSHV4RD",
+    "title": "Das neue Amazon Alexa Tablet 12 Pro, 8 GB RAM, 128 GB",
+    "category": "Smartphone & Tablet",
+    "price": 379.99,
+    "checkedAt": "2026-12-09T06:55:30.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FMSHV4RD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0fvg2l52q",
     "asin": "B0FVG2L52Q",
     "title": "Worx Vision Cloud WR305E, 2WD Mähroboter ohne Begrenzungskabel, 500 m² …",
@@ -89,7 +129,8 @@
     "checkedAt": "2026-12-09T05:47:28.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DCGHT9H8.03._SCLZZZZZZZ_SX500_.jpg",
     "temperature": 244,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T06:56:54.402Z"
   },
   {
     "id": "auto-b0d88c7sn4",
@@ -1845,18 +1886,5 @@
     "image": "https://m.media-amazon.com/images/P/B0C54BKW6W.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T07:25:05.011Z"
-  },
-  {
-    "id": "auto-b0gsh43xc3",
-    "asin": "B0GSH43XC3",
-    "title": "PLAYMOBIL Christmas Weihnachtskugeln – 5 verschiedene …",
-    "category": "Spielzeug & LEGO",
-    "price": 6.99,
-    "oldPrice": 49.95,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-08T06:41:59.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GSH43XC3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T06:55:29.807Z"
   }
 ]
