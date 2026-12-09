@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0dxlbzf4q",
+    "asin": "B0DXLBZF4Q",
+    "title": "PHILIPS OneBlade 360 Face & Body mit 3x Klingen, 3x Trimmaufsätze, 2x …",
+    "subtitle": "🔥 118° bei mydealz",
+    "category": "Tech",
+    "price": 34.99,
+    "checkedAt": "2026-12-09T00:03:36.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DXLBZF4Q.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 118,
+    "source": "auto"
+  },
+  {
+    "id": "auto-b09b1gfm3r",
+    "asin": "B09B1GFM3R",
+    "title": "Lewis-Plast Erste-Hilfe-Tasche, 92-teilig, kompakt für Rucksack, …",
+    "subtitle": "🔥 190° bei mydealz",
+    "category": "Sport & Outdoor",
+    "price": 6.79,
+    "checkedAt": "2026-12-09T00:02:36.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09B1GFM3R.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 190,
+    "source": "auto"
+  },
+  {
     "id": "auto-b0bfqx38n1",
     "asin": "B0BFQX38N1",
     "title": "Wera 05057473001 Kraftform Kompakt 400 RA Imperial Set 1, …",
@@ -1674,18 +1698,5 @@
     "image": "https://m.media-amazon.com/images/P/B008BFYD0O.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T07:10:19.585Z"
-  },
-  {
-    "id": "auto-b00fmf3r76",
-    "asin": "B00FMF3R76",
-    "title": "Prime: Massive Attack Mezzanine [Vinyl LP]",
-    "subtitle": "🔥 153° bei mydealz",
-    "category": "Tech",
-    "price": 20.39,
-    "checkedAt": "2026-12-08T00:04:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00FMF3R76.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 153,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T06:11:10.849Z"
   }
 ]
