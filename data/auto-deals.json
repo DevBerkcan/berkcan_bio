@@ -1,5 +1,46 @@
 [
   {
+    "id": "auto-b0ddz6p92x",
+    "asin": "B0DDZ6P92X",
+    "title": "Sonos Arc Ultra Soundbar mit Dolby Atmos",
+    "category": "TV & Heimkino",
+    "price": 739,
+    "checkedAt": "2026-12-09T09:55:13.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DDZ6P92X.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b08473lgsc",
+    "asin": "B08473LGSC",
+    "title": "BiFi Roll XXL – 24er Vorratspack Salami-Snack im Teigmantel",
+    "category": "Lebensmittel & Drinks",
+    "price": 19.24,
+    "checkedAt": "2026-12-09T09:58:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08473LGSC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b000jiccrw",
+    "asin": "B000JICCRW",
+    "title": "Burg Wächter, Anlagenbriefkasten, A5 Einwurf-Format, Verzinkter Stahl, …",
+    "category": "Tech",
+    "price": 16,
+    "checkedAt": "2026-12-09T10:00:48.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000JICCRW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0hj6g3sj6",
+    "asin": "B0HJ6G3SJ6",
+    "title": "BaByliss Super-X Doppelfolienrasierer für Herren, Bronze",
+    "category": "Beauty & Pflege",
+    "price": 59.9,
+    "checkedAt": "2026-12-09T10:03:40.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HJ6G3SJ6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T10:09:24.829Z"
+  },
+  {
     "id": "auto-b0f19flcdw",
     "asin": "B0F19FLCDW",
     "title": "schleich FARM WORLD Großer Holzbauernhof 42602",
@@ -17,7 +58,8 @@
     "price": 17.99,
     "checkedAt": "2026-12-09T09:43:56.000Z",
     "image": "https://m.media-amazon.com/images/P/B09N81LXV6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T10:09:19.418Z"
   },
   {
     "id": "auto-b081kvlpkz",
@@ -2080,16 +2122,5 @@
     "image": "https://static.mydealz.de/threads/raw/tSQJW/2891414_1/re/768x768/qt/55/2891414_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T10:22:16.545Z"
-  },
-  {
-    "id": "auto-b0fcsrc8bv",
-    "asin": "B0FCSRC8BV",
-    "title": "uandu Glasbehälter mit Deckel 5er Set (10 Teilig) – Meal Prep Boxen …",
-    "category": "Tech",
-    "price": 19.98,
-    "checkedAt": "2026-12-08T10:01:45.000Z",
-    "image": "https://static.mydealz.de/threads/raw/IL8ge/2891401_1/re/768x768/qt/55/2891401_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T10:07:31.945Z"
   }
 ]
