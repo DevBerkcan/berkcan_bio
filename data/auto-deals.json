@@ -1,5 +1,17 @@
 [
   {
+    "id": "auto-b08hl9bhf6",
+    "asin": "B08HL9BHF6",
+    "title": "Samsung WD8ETA049BX/EG Waschtrockner",
+    "category": "Haushalt",
+    "price": 490.95,
+    "oldPrice": 607.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-09T04:46:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08HL9BHF6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0b59z1x62",
     "asin": "B0B59Z1X62",
     "title": "Oral-B iO Series 6 Plus Edition Elektrische Zahnbürste",
@@ -1786,16 +1798,6 @@
     "image": "https://m.media-amazon.com/images/P/B0GQCNJCPR.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T06:10:48.905Z"
-  },
-  {
-    "id": "auto-b0g4cjpb9y",
-    "asin": "B0G4CJPB9Y",
-    "title": "Amazon Basics Mikrofaser-Reinigungstücher",
-    "category": "Tech",
-    "price": 21.7,
-    "checkedAt": "2026-12-08T04:59:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G4CJPB9Y.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
   },
   {
     "id": "auto-b0fxgsdnl4",
