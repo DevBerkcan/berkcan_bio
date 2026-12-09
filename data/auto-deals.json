@@ -1,5 +1,53 @@
 [
   {
+    "id": "auto-b0h4l8zh94",
+    "asin": "B0H4L8ZH94",
+    "title": "Vorbestellung Stranger Than Heaven (PS5 & XSX)",
+    "category": "Gaming",
+    "price": 56.16,
+    "checkedAt": "2026-12-09T19:05:59.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H4L8ZH94.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T19:22:06.248Z"
+  },
+  {
+    "id": "auto-b008x6tb08",
+    "asin": "B008X6TB08",
+    "title": "Johnnie Walker Double Black Blended Scotch Whisky 0,7l 40%",
+    "category": "Lebensmittel & Drinks",
+    "price": 22.32,
+    "checkedAt": "2026-12-09T19:14:53.000Z",
+    "image": "https://m.media-amazon.com/images/P/B008X6TB08.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T19:21:57.295Z"
+  },
+  {
+    "id": "auto-b0ggsd1pnx",
+    "asin": "B0GGSD1PNX",
+    "title": "LEGO Star Wars - Offworld Sandkrawler und Schlammhorn",
+    "category": "Spielzeug & LEGO",
+    "price": 121.59,
+    "oldPrice": 199.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-09T18:22:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GGSD1PNX.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T19:21:50.634Z"
+  },
+  {
+    "id": "auto-b0gzvlcj5y",
+    "asin": "B0GZVLCJ5Y",
+    "title": "Wieder da: versch. SONOFF Produkte",
+    "category": "Tech",
+    "price": 16.92,
+    "oldPrice": 64.9,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-09T19:12:58.000Z",
+    "image": "https://static.mydealz.de/threads/raw/T2PHH/2892485_1/re/768x768/qt/55/2892485_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T19:21:40.746Z"
+  },
+  {
     "id": "auto-b0h343wkyz",
     "asin": "B0H343WKYZ",
     "title": "Baileys Lebkuchen – Schokoladengeschmack, limitierte Edition, 17% Vol, …",
@@ -2092,38 +2140,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CF2S646P.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T19:44:37.038Z"
-  },
-  {
-    "id": "auto-b000p255vm",
-    "asin": "B000P255VM",
-    "title": "Joop! Jump 100ml homme/men",
-    "category": "Tech",
-    "price": 16.5,
-    "checkedAt": "2026-12-08T19:18:50.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000P255VM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T19:29:57.492Z"
-  },
-  {
-    "id": "auto-b0cqtj59fr",
-    "asin": "B0CQTJ59FR",
-    "title": "2er-Pack Amazon Echo Dot (5.Gen) mit Alexa+ Early Access – Smarte …",
-    "category": "Amazon-Geräte",
-    "price": 59.98,
-    "checkedAt": "2026-12-08T19:19:42.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CQTJ59FR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T19:29:51.987Z"
-  },
-  {
-    "id": "auto-b07z8df4dg",
-    "asin": "B07Z8DF4DG",
-    "title": "Intenso Powerbank XS10000 - 10000 mAh Externer Akku für iPhone & …",
-    "category": "Smartphone & Tablet",
-    "price": 9.44,
-    "checkedAt": "2026-12-08T19:09:37.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07Z8DF4DG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T19:15:10.462Z"
   }
 ]
