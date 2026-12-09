@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b0fsz5zfdn",
+    "asin": "B0FSZ5ZFDN",
+    "title": "H&M Gutschein",
+    "category": "Tech",
+    "price": 63.75,
+    "checkedAt": "2026-12-09T18:00:37.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FSZ5ZFDN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T18:07:27.026Z"
+  },
+  {
+    "id": "auto-b0dwxqv3x9",
+    "asin": "B0DWXQV3X9",
+    "title": "LEGO Creator 3in1 Wilde Tiere: Prächtiges Nashorn mit Vögeln (31171), …",
+    "category": "Spielzeug & LEGO",
+    "price": 38.7,
+    "oldPrice": 45.49,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-09T17:09:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DWXQV3X9.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T18:07:21.873Z"
+  },
+  {
+    "id": "auto-b0dhshl111",
+    "asin": "B0DHSHL111",
+    "title": "LEGO Creator 3in1 Grüner Drache (31161), 715 Teile, umbaubar in …",
+    "category": "Spielzeug & LEGO",
+    "price": 35.99,
+    "oldPrice": 59.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-09T17:18:16.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DHSHL111.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T18:07:12.664Z"
+  },
+  {
     "id": "auto-b074zcr33l",
     "asin": "B074ZCR33L",
     "title": "hauck Runner robuster Dreirad-Buggy mit XL-Luftreifen",
@@ -401,7 +438,8 @@
     "price": 5.06,
     "checkedAt": "2026-12-09T12:57:43.000Z",
     "image": "https://m.media-amazon.com/images/P/B008A21JDW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T18:07:31.405Z"
   },
   {
     "id": "auto-b0gsh6fcbn",
@@ -1938,19 +1976,6 @@
     "telegramPostedAt": "2026-12-08T20:13:56.908Z"
   },
   {
-    "id": "auto-b0dwf1s7nt",
-    "asin": "B0DWF1S7NT",
-    "title": "LEGO Speed Champions Porsche 911 GT3 RS Supersportwagen",
-    "category": "Spielzeug & LEGO",
-    "price": 15.99,
-    "oldPrice": 26.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-08T17:56:45.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DWF1S7NT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T20:13:51.815Z"
-  },
-  {
     "id": "auto-b089ktwm77",
     "asin": "B089KTWM77",
     "title": "Girmi IM46 Küchenmaschine 8 L, 1400 W (1800 W max.), Anthrazitgrau - …",
@@ -2096,31 +2121,5 @@
     "image": "https://m.media-amazon.com/images/P/B07PZDVXLL.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T18:16:07.708Z"
-  },
-  {
-    "id": "auto-b0d817k9tl",
-    "asin": "B0D817K9TL",
-    "title": "Eve Weather (Matter) – Smarte Wetterstation",
-    "category": "Tech",
-    "price": 49.99,
-    "oldPrice": 55,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-08T17:58:58.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D817K9TL.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T18:01:10.787Z"
-  },
-  {
-    "id": "auto-b0dg5qlwp6",
-    "asin": "B0DG5QLWP6",
-    "title": "SwitchBot Luftreiniger – CADR 400 m³/h",
-    "category": "Haushalt",
-    "price": 99.99,
-    "oldPrice": 239.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-08T17:54:30.000Z",
-    "image": "https://static.mydealz.de/threads/raw/HZ4SD/2891714_1/re/768x768/qt/55/2891714_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T18:01:05.280Z"
   }
 ]
