@@ -1,5 +1,49 @@
 [
   {
+    "id": "auto-b0dqp5n8tq",
+    "asin": "B0DQP5N8TQ",
+    "title": "Baseus Bowie MC1 Open Ear Kopfhörer, Clip on Earbuds, Bluetooth 5.4, …",
+    "category": "Audio",
+    "price": 29.99,
+    "checkedAt": "2026-12-09T08:46:01.000Z",
+    "image": "https://static.mydealz.de/threads/raw/S4U8E/2892050_1/re/768x768/qt/55/2892050_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b08x18tcgs",
+    "asin": "B08X18TCGS",
+    "title": "Prime: KS Tools Mobile Werkstatt-Handlampe, knickbar, 550 Lumen",
+    "category": "Tech",
+    "price": 23.64,
+    "checkedAt": "2026-12-09T08:48:18.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08X18TCGS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T08:55:27.176Z"
+  },
+  {
+    "id": "auto-b076ftb1mz",
+    "asin": "B076FTB1MZ",
+    "title": "Project Itoh: Genocidal Organ - Steelbook Edition [DVD & Blu-ray]",
+    "category": "Bücher & Filme",
+    "price": 9.99,
+    "checkedAt": "2026-12-09T08:49:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B076FTB1MZ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T08:55:21.777Z"
+  },
+  {
+    "id": "queue-b0h8bj69f3",
+    "asin": "B0H8BJ69F3",
+    "title": "INIU Qi2.2 MagSafe Powerbank 10.000 mAh, 25 W",
+    "subtitle": "Magnetisches Qi2.2-Laden mit 25 W, kompakt, inkl. USB-C-Kabel.",
+    "category": "Zubehör & Laden",
+    "price": 19.5,
+    "checkedAt": "2026-12-09T06:56:56.000Z",
+    "image": "https://static.mydealz.de/threads/raw/rQ3yZ/2891969_1/re/768x768/qt/55/2891969_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T08:55:04.010Z"
+  },
+  {
     "id": "auto-b08kdqtgjx",
     "asin": "B08KDQTGJX",
     "title": "tonies Hörfigur für Toniebox, Disney – Findet Nemo Kinder ab 4 Jahren, …",
@@ -260,16 +304,6 @@
     "price": 15.19,
     "checkedAt": "2026-12-09T06:08:14.000Z",
     "image": "https://m.media-amazon.com/images/P/B0CZ41XRKQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b0h8bj69f3",
-    "asin": "B0H8BJ69F3",
-    "title": "INIU für MagSafe Qi2.2 25W Power Bank, Klein 10000mAh Schnellladen …",
-    "category": "Zubehör & Laden",
-    "price": 19.5,
-    "checkedAt": "2026-12-09T06:56:56.000Z",
-    "image": "https://static.mydealz.de/threads/raw/rQ3yZ/2891969_1/re/768x768/qt/55/2891969_1.jpg",
     "source": "auto"
   },
   {
@@ -1966,29 +2000,5 @@
     "temperature": 1086,
     "source": "auto",
     "telegramPostedAt": "2026-12-08T09:08:27.083Z"
-  },
-  {
-    "id": "auto-b0df7wq3k3",
-    "asin": "B0DF7WQ3K3",
-    "title": "Sid Meier's Civilization VII - Playstation 5",
-    "category": "Gaming",
-    "price": 15.82,
-    "checkedAt": "2026-12-08T08:45:47.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DF7WQ3K3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T09:08:31.444Z"
-  },
-  {
-    "id": "auto-b0gj2xst7q",
-    "asin": "B0GJ2XST7Q",
-    "title": "Amazon Basics Badetuch-Set",
-    "subtitle": "🔥 101° bei mydealz",
-    "category": "Tech",
-    "price": 17.65,
-    "checkedAt": "2026-12-08T08:46:31.000Z",
-    "image": "https://static.mydealz.de/threads/raw/VLHey/2891183_1/re/768x768/qt/55/2891183_1.jpg",
-    "temperature": 101,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T08:53:46.559Z"
   }
 ]
