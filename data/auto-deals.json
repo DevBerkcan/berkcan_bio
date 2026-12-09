@@ -1,5 +1,41 @@
 [
   {
+    "id": "auto-b01mu6o42p",
+    "asin": "B01MU6O42P",
+    "title": "The Illusionist Dry Gin Der Farbwechsel Gin 16 Premium Botanicals 45% …",
+    "subtitle": "🔥 170° bei mydealz",
+    "category": "Lebensmittel & Drinks",
+    "price": 17.99,
+    "checkedAt": "2026-12-09T05:08:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01MU6O42P.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 170,
+    "source": "auto"
+  },
+  {
+    "id": "auto-b001hu7the",
+    "asin": "B001HU7THE",
+    "title": "Caol Ila 12 Jahre Single Malt Scotch Whisky",
+    "subtitle": "🔥 174° bei mydealz",
+    "category": "Lebensmittel & Drinks",
+    "price": 31.34,
+    "checkedAt": "2026-12-09T05:01:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B001HU7THE.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 174,
+    "source": "auto"
+  },
+  {
+    "id": "auto-b09d7r2yx7",
+    "asin": "B09D7R2YX7",
+    "title": "Gillette Fusion5 Sammeldeal – Power Rasierer + 12 Klingen",
+    "category": "Beauty & Pflege",
+    "price": 49.99,
+    "oldPrice": 62.31,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-09T05:02:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09D7R2YX7.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b08hl9bhf6",
     "asin": "B08HL9BHF6",
     "title": "Samsung WD8ETA049BX/EG Waschtrockner",
@@ -1704,17 +1740,6 @@
     "telegramPostedAt": "2026-12-08T07:25:05.011Z"
   },
   {
-    "id": "auto-b0b4dm5v19",
-    "asin": "B0B4DM5V19",
-    "title": "siku 1926 Geldtransporter Rheinmetall Survivor Spielzeug-Auto",
-    "category": "Spielzeug & LEGO",
-    "price": 8,
-    "checkedAt": "2026-12-08T05:02:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0B4DM5V19.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T07:10:15.022Z"
-  },
-  {
     "id": "auto-b0gsh43xc3",
     "asin": "B0GSH43XC3",
     "title": "PLAYMOBIL Christmas Weihnachtskugeln – 5 verschiedene …",
@@ -1798,18 +1823,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GQCNJCPR.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T06:10:48.905Z"
-  },
-  {
-    "id": "auto-b0fxgsdnl4",
-    "asin": "B0FXGSDNL4",
-    "title": "UGREEN Zapix 2-in-1 Qi2 25W Magnetisches Kabelloses Ladegerät inkl …",
-    "subtitle": "🔥 174° bei mydealz",
-    "category": "Zubehör & Laden",
-    "price": 28.49,
-    "checkedAt": "2026-12-08T05:08:51.000Z",
-    "image": "https://static.mydealz.de/threads/raw/6Gmqw/2872406_1/re/768x768/qt/55/2872406_1.jpg",
-    "temperature": 174,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T06:11:00.609Z"
   }
 ]
