@@ -1,5 +1,30 @@
 [
   {
+    "id": "auto-b0d5w8j5yv",
+    "asin": "B0D5W8J5YV",
+    "title": "LEGO Icons - Der Herr der Ringe: Barad-dûr (10333)",
+    "category": "Spielzeug & LEGO",
+    "price": 378.99,
+    "oldPrice": 459.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-09T09:27:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D5W8J5YV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b015wnq2he",
+    "asin": "B015WNQ2HE",
+    "title": "Foppapedretti Octopus Wäscheständer",
+    "subtitle": "🔥 156° bei mydealz",
+    "category": "Tech",
+    "price": 76.39,
+    "checkedAt": "2026-12-09T10:12:50.000Z",
+    "image": "https://m.media-amazon.com/images/P/B015WNQ2HE.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 156,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T10:24:00.435Z"
+  },
+  {
     "id": "auto-b0ddz6p92x",
     "asin": "B0DDZ6P92X",
     "title": "Sonos Arc Ultra Soundbar mit Dolby Atmos",
@@ -101,7 +126,8 @@
     "price": 24.04,
     "checkedAt": "2026-12-09T09:09:35.000Z",
     "image": "https://static.mydealz.de/threads/raw/IeYnQ/2892077_1/re/768x768/qt/55/2892077_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T10:24:10.068Z"
   },
   {
     "id": "auto-b003m4jle2",
@@ -121,7 +147,8 @@
     "price": 69,
     "checkedAt": "2026-12-09T09:15:27.000Z",
     "image": "https://static.mydealz.de/threads/raw/gbsLr/2892084_1/re/768x768/qt/55/2892084_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T10:24:15.497Z"
   },
   {
     "id": "auto-b0h9rms9wv",
@@ -2058,17 +2085,6 @@
     "telegramPostedAt": "2026-12-08T10:51:58.623Z"
   },
   {
-    "id": "auto-b0dttmzdfr",
-    "asin": "B0DTTMZDFR",
-    "title": "Polaroid Now+ Generation 3 Sofortbildkamera in Arktisblau & Weiß",
-    "category": "Foto & Video",
-    "price": 99,
-    "checkedAt": "2026-12-08T10:23:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DTTMZDFR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T10:37:15.916Z"
-  },
-  {
     "id": "auto-b0g1zdddg4",
     "asin": "B0G1ZDDDG4",
     "title": "Marvel Cosmic Invasion – Deluxe Edition",
@@ -2078,49 +2094,5 @@
     "image": "https://m.media-amazon.com/images/P/B0G1ZDDDG4.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T10:37:10.452Z"
-  },
-  {
-    "id": "auto-b0g92pgjm9",
-    "asin": "B0G92PGJM9",
-    "title": "UGREEN 6 Stück Magnetische Kabelhalter bis 7,5mm Selbstklebend …",
-    "category": "Tech",
-    "price": 11.72,
-    "checkedAt": "2026-12-08T10:09:05.000Z",
-    "image": "https://static.mydealz.de/threads/raw/FxPUX/2891405_1/re/768x768/qt/55/2891405_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T10:37:21.043Z"
-  },
-  {
-    "id": "auto-b0hgr4fgpp",
-    "asin": "B0HGR4FGPP",
-    "title": "Baseus Spacemate RD1 Mini 10-in-1 Docking Station",
-    "category": "Tech",
-    "price": 115.99,
-    "checkedAt": "2026-12-08T10:12:19.000Z",
-    "image": "https://static.mydealz.de/threads/raw/JZPWl/2891409_1/re/768x768/qt/55/2891409_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T10:22:28.858Z"
-  },
-  {
-    "id": "auto-b07bjkztbn",
-    "asin": "B07BJKZTBN",
-    "title": "Amazon Essentials Atmungsaktive Flanell-Pyjamahose [Prime]",
-    "category": "Tech",
-    "price": 8.82,
-    "checkedAt": "2026-12-08T10:12:41.000Z",
-    "image": "https://static.mydealz.de/threads/raw/2jrDy/2891410_1/re/768x768/qt/55/2891410_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T10:22:22.644Z"
-  },
-  {
-    "id": "auto-b0dxfvjl3n",
-    "asin": "B0DXFVJL3N",
-    "title": "GAUDER Abdeckfolie mit Klebeband, Malerfolie",
-    "category": "Tech",
-    "price": 8.96,
-    "checkedAt": "2026-12-08T10:17:30.000Z",
-    "image": "https://static.mydealz.de/threads/raw/tSQJW/2891414_1/re/768x768/qt/55/2891414_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T10:22:16.545Z"
   }
 ]
