@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b076mqbz2l",
+    "asin": "B076MQBZ2L",
+    "title": "Cooler Master Hyper H412R CPU-Luftkühler - Low-Profile-",
+    "category": "Tech",
+    "price": 6.9,
+    "checkedAt": "2026-12-09T20:56:34.000Z",
+    "image": "https://m.media-amazon.com/images/P/B076MQBZ2L.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T21:07:01.641Z"
+  },
+  {
     "id": "auto-b0db7cfl23",
     "asin": "B0DB7CFL23",
     "title": "Reebok Unisex Question GolfSneaker (Größe 40)",
@@ -2116,28 +2127,6 @@
     "telegramPostedAt": "2026-12-08T23:09:53.662Z"
   },
   {
-    "id": "auto-b0fpxfmgvt",
-    "asin": "B0FPXFMGVT",
-    "title": "LEGO Star Wars Todesstern 75419",
-    "category": "Spielzeug & LEGO",
-    "price": 837.58,
-    "checkedAt": "2026-12-08T21:05:27.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPXFMGVT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T22:55:16.736Z"
-  },
-  {
-    "id": "auto-b0fr9qq1b1",
-    "asin": "B0FR9QQ1B1",
-    "title": "LEGO Marvel Spider-Man-Figur 76346",
-    "category": "Spielzeug & LEGO",
-    "price": 66.49,
-    "checkedAt": "2026-12-08T20:56:56.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FR9QQ1B1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T22:40:34.519Z"
-  },
-  {
     "id": "auto-b001l68yza",
     "asin": "B001L68YZA",
     "title": "Lindt Weihnachts-Marzipan Selection 175 g",
@@ -2226,16 +2215,5 @@
     "temperature": 271,
     "source": "auto",
     "telegramPostedAt": "2026-12-08T21:27:00.410Z"
-  },
-  {
-    "id": "auto-b09mt3t43q",
-    "asin": "B09MT3T43Q",
-    "title": "Lamicall Fahrrad-Handyhalterung für Fahrrad & E-Bike",
-    "category": "Sport & Outdoor",
-    "price": 16.92,
-    "checkedAt": "2026-12-08T21:04:39.000Z",
-    "image": "https://static.mydealz.de/threads/raw/NT7SN/2891799_1/re/768x768/qt/55/2891799_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T21:12:23.090Z"
   }
 ]
