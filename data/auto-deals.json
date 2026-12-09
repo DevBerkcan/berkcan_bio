@@ -599,7 +599,8 @@
     "price": 16.49,
     "checkedAt": "2026-12-09T07:04:01.000Z",
     "image": "https://static.mydealz.de/threads/raw/ZOAaa/2891975_1/re/768x768/qt/55/2891975_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T12:38:40.807Z"
   },
   {
     "id": "auto-b0b6wrpzcm",
@@ -698,7 +699,8 @@
     "price": 18.04,
     "checkedAt": "2026-12-09T07:14:12.000Z",
     "image": "https://m.media-amazon.com/images/P/B07VPJ24FR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T12:38:27.312Z"
   },
   {
     "id": "auto-b00cez2hdc",
@@ -742,7 +744,8 @@
     "price": 15.1,
     "checkedAt": "2026-12-09T07:06:05.000Z",
     "image": "https://m.media-amazon.com/images/P/B009RUO6YA.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T12:38:35.429Z"
   },
   {
     "id": "auto-b0h63514cg",
@@ -2008,51 +2011,5 @@
     "temperature": 221,
     "source": "auto",
     "telegramPostedAt": "2026-12-08T12:51:50.767Z"
-  },
-  {
-    "id": "auto-b0gxlj9n66",
-    "asin": "B0GXLJ9N66",
-    "title": "Meta Glasses (Brille), Adventurer AI Glasses Standard, Schwarz, …",
-    "category": "Tech",
-    "price": 215,
-    "checkedAt": "2026-12-08T12:24:53.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GXLJ9N66.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T12:37:14.065Z"
-  },
-  {
-    "id": "auto-b0gy8hxs1d",
-    "asin": "B0GY8HXS1D",
-    "title": "EcoFlow Power Bank 10000 mAh 45W LED mit 70cm ausziehbarem USB-C Kabel …",
-    "category": "Tech",
-    "price": 19.99,
-    "checkedAt": "2026-12-08T12:27:03.000Z",
-    "image": "https://static.mydealz.de/threads/raw/M8CX0/2891511_1/re/768x768/qt/55/2891511_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T12:37:08.789Z"
-  },
-  {
-    "id": "auto-b08kg1sxcz",
-    "asin": "B08KG1SXCZ",
-    "title": "Reolink 4K PoE Überwachungskamera Aussen Set, 24/7 Aufnahme, 8CH 2TB …",
-    "category": "Smart Home",
-    "price": 559.99,
-    "checkedAt": "2026-12-08T12:32:15.000Z",
-    "image": "https://static.mydealz.de/threads/raw/5520b/2891514_1/re/768x768/qt/55/2891514_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T12:37:02.468Z"
-  },
-  {
-    "id": "auto-b0cywfh5y9",
-    "asin": "B0CYWFH5Y9",
-    "title": "Turtle Beach Stealth 600 kabelloses Gaming-Headset (Gen 3) Xbox & PC",
-    "category": "Gaming",
-    "price": 59.99,
-    "oldPrice": 89.95,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-08T12:29:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CYWFH5Y9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T12:36:54.630Z"
   }
 ]
