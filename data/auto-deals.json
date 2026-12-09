@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0h6cjbxtk",
+    "asin": "B0H6CJBXTK",
+    "title": "DANISH ENDURANCE Merino Schlauchschal, Multifunktionstuch, …",
+    "category": "Tech",
+    "price": 19.95,
+    "checkedAt": "2026-12-09T13:12:41.000Z",
+    "image": "https://static.mydealz.de/threads/raw/5H7m1/2892248_1/re/768x768/qt/55/2892248_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T13:22:55.402Z"
+  },
+  {
     "id": "auto-b0fg7mhmdp",
     "asin": "B0FG7MHMDP",
     "title": "UGREEN FineTrack Slim (1er Pack) kompatibel mit Apple Find My (nur …",
@@ -1941,17 +1952,6 @@
     "telegramPostedAt": "2026-12-08T14:20:22.638Z"
   },
   {
-    "id": "auto-b0h763cv2v",
-    "asin": "B0H763CV2V",
-    "title": "Bodum Bistro Wasserkocher 1.0 Liter mit Temperatureinstellung …",
-    "category": "Küche",
-    "price": 116.29,
-    "checkedAt": "2026-12-08T13:22:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H763CV2V.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T14:20:29.818Z"
-  },
-  {
     "id": "auto-b0gydbqn6z",
     "asin": "B0GYDBQN6Z",
     "title": "EcoFlow Rapid Powerbank 20000mAh 45W LED mit 25cm integriertem Kabel …",
@@ -1985,18 +1985,5 @@
     "temperature": 537,
     "source": "auto",
     "telegramPostedAt": "2026-12-08T13:35:57.642Z"
-  },
-  {
-    "id": "auto-b07hkggh82",
-    "asin": "B07HKGGH82",
-    "title": "Amazon Essentials Herren Bootcut-Jeans mit gerader Passform - …",
-    "subtitle": "🔥 365° bei mydealz",
-    "category": "Mode & Reise",
-    "price": 13.26,
-    "checkedAt": "2026-12-08T13:16:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07HKGGH82.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 365,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T13:21:18.654Z"
   }
 ]
