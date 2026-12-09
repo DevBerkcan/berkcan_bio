@@ -1,5 +1,50 @@
 [
   {
+    "id": "auto-b08kdqtgjx",
+    "asin": "B08KDQTGJX",
+    "title": "tonies Hörfigur für Toniebox, Disney – Findet Nemo Kinder ab 4 Jahren, …",
+    "category": "Spielzeug & LEGO",
+    "price": 12.91,
+    "checkedAt": "2026-12-09T07:35:41.000Z",
+    "image": "https://static.mydealz.de/threads/raw/C5oWI/2892003_1/re/768x768/qt/55/2892003_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0dq17zgqp",
+    "asin": "B0DQ17ZGQP",
+    "title": "HUANUO Monitor Halterung für 27, 32, 34, 40, 49 Zoll Monitore bis 18 …",
+    "category": "Computer",
+    "price": 56.04,
+    "checkedAt": "2026-12-09T08:28:02.000Z",
+    "image": "https://static.mydealz.de/threads/raw/gwlDi/2892039_1/re/768x768/qt/55/2892039_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T08:40:35.352Z"
+  },
+  {
+    "id": "auto-b0000es6t6",
+    "asin": "B0000ES6T6",
+    "title": "ANSMANN 9V Akku E-Block Li-Ion (340mAh) mit USB-C Ladebuchse inkl. …",
+    "category": "Tech",
+    "price": 9.16,
+    "checkedAt": "2026-12-09T08:32:14.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0000ES6T6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T08:40:25.775Z"
+  },
+  {
+    "id": "queue-b000ni6mhy",
+    "asin": "B000NI6MHY",
+    "title": "KNIPEX Profi-Key 00 11 04 für Absperrsysteme",
+    "subtitle": "Markenwerkzeug von KNIPEX für gängige Schaltschrank-Absperrsysteme.",
+    "category": "Werkzeug",
+    "price": 11,
+    "checkedAt": "2026-12-09T07:29:40.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000NI6MHY.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 117,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T08:40:11.778Z"
+  },
+  {
     "id": "auto-b0h8svzj12",
     "asin": "B0H8SVZJ12",
     "title": "Pokémon-Sammelkartenspiel: Ultra-Premium-Kollektion 30 Jahre: Tag",
@@ -17,7 +62,8 @@
     "price": 61.89,
     "checkedAt": "2026-12-09T08:15:33.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DF7D3RGB.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T08:40:39.843Z"
   },
   {
     "id": "auto-b0h5nd4xqd",
@@ -469,17 +515,6 @@
     "image": "https://m.media-amazon.com/images/P/B0C8NVNWSV.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T06:27:37.486Z"
-  },
-  {
-    "id": "auto-b000ni6mhy",
-    "asin": "B000NI6MHY",
-    "title": "KNIPEX Profi-Key für gängige Absperrsysteme 89 mm, 00 11 04,",
-    "category": "Werkzeug",
-    "price": 11,
-    "checkedAt": "2026-12-09T04:27:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000NI6MHY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T07:41:15.237Z"
   },
   {
     "id": "auto-b001toaza6",
@@ -1955,37 +1990,5 @@
     "temperature": 101,
     "source": "auto",
     "telegramPostedAt": "2026-12-08T08:53:46.559Z"
-  },
-  {
-    "id": "auto-b0843r4q1g",
-    "asin": "B0843R4Q1G",
-    "title": "Armani Exchange Goldfarbene Herrenuhr, Quarz- Chronographenwerk und …",
-    "category": "Tech",
-    "price": 71.19,
-    "checkedAt": "2026-12-08T08:27:38.000Z",
-    "image": "https://static.mydealz.de/threads/raw/AwKEK/2891340_1/re/768x768/qt/55/2891340_1.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b0039iabf4",
-    "asin": "B0039IABF4",
-    "title": "Manfrotto 035 Super Clamp Universalklemme",
-    "category": "Tech",
-    "price": 14.99,
-    "checkedAt": "2026-12-08T08:34:25.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0039IABF4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T08:39:02.453Z"
-  },
-  {
-    "id": "auto-b08c34l9x2",
-    "asin": "B08C34L9X2",
-    "title": "Vacmaster VQ1530SFDC 3in1 Nass- und Trockensauger …",
-    "category": "Haushalt",
-    "price": 53.59,
-    "checkedAt": "2026-12-08T08:37:42.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08C34L9X2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T08:38:57.355Z"
   }
 ]
