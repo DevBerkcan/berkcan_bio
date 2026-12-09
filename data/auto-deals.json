@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0hjwnkm3s",
+    "asin": "B0HJWNKM3S",
+    "title": "HUAWEI FreeBuds SE 5 MAX – 80 h Akku, 52 dB ANC, Bluetooth 6.0, LDAC, …",
+    "category": "Tech",
+    "price": 36.49,
+    "checkedAt": "2026-12-09T16:56:37.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HJWNKM3S.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T17:06:17.747Z"
+  },
+  {
     "id": "auto-b0dk54776f",
     "asin": "B0DK54776F",
     "title": "SwitchBot Relay 1PM – WLAN-Relais mit Leistungsmessung, 2er-Pack, …",
@@ -268,7 +279,8 @@
     "price": 15.99,
     "checkedAt": "2026-12-09T13:11:56.000Z",
     "image": "https://m.media-amazon.com/images/P/B0GG9WSCNC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T17:06:22.373Z"
   },
   {
     "id": "auto-b0g2921742",
@@ -355,7 +367,8 @@
     "price": 7.19,
     "checkedAt": "2026-12-09T12:35:45.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DQ173C5N.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T17:06:31.325Z"
   },
   {
     "id": "auto-b0fqvh1x4j",
@@ -1221,7 +1234,8 @@
     "price": 29.99,
     "checkedAt": "2026-12-09T06:45:07.000Z",
     "image": "https://m.media-amazon.com/images/P/B015HFT0QC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T17:06:44.778Z"
   },
   {
     "id": "auto-b0dj2dhgcr",
@@ -1231,7 +1245,8 @@
     "price": 14.24,
     "checkedAt": "2026-12-09T06:50:33.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DJ2DHGCR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T17:06:40.341Z"
   },
   {
     "id": "auto-b0046ep7nq",
@@ -1241,7 +1256,8 @@
     "price": 27.5,
     "checkedAt": "2026-12-09T06:54:22.000Z",
     "image": "https://m.media-amazon.com/images/P/B0046EP7NQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T17:06:35.624Z"
   },
   {
     "id": "auto-b0fmshv4rd",
@@ -1294,7 +1310,8 @@
     "price": 50.43,
     "checkedAt": "2026-12-09T06:03:22.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DC72VG9Q.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T17:06:49.108Z"
   },
   {
     "id": "auto-b01mugdder",
@@ -1325,7 +1342,8 @@
     "price": 157.29,
     "checkedAt": "2026-12-09T05:53:34.000Z",
     "image": "https://m.media-amazon.com/images/P/B009M19BSU.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T17:06:53.512Z"
   },
   {
     "id": "auto-b0dcght9h8",
@@ -1363,7 +1381,8 @@
     "checkedAt": "2026-12-09T05:08:33.000Z",
     "image": "https://m.media-amazon.com/images/P/B01MU6O42P.03._SCLZZZZZZZ_SX500_.jpg",
     "temperature": 170,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T17:07:01.630Z"
   },
   {
     "id": "auto-b001hu7the",
@@ -1375,7 +1394,8 @@
     "checkedAt": "2026-12-09T05:01:35.000Z",
     "image": "https://m.media-amazon.com/images/P/B001HU7THE.03._SCLZZZZZZZ_SX500_.jpg",
     "temperature": 174,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T17:07:05.900Z"
   },
   {
     "id": "auto-b09d7r2yx7",
@@ -2006,45 +2026,6 @@
     "telegramPostedAt": "2026-12-08T18:16:07.708Z"
   },
   {
-    "id": "auto-b0bsrbd3lc",
-    "asin": "B0BSRBD3LC",
-    "title": "Schleich Harry Potter",
-    "category": "Spielzeug & LEGO",
-    "price": 12.49,
-    "oldPrice": 19.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-08T17:02:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BSRBD3LC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T18:16:02.411Z"
-  },
-  {
-    "id": "auto-b0dtkj75n4",
-    "asin": "B0DTKJ75N4",
-    "title": "PLAYMOBIL Asterix – Das Dorfbankett (71827), ab 5 Jahren",
-    "category": "Spielzeug & LEGO",
-    "price": 36.09,
-    "oldPrice": 59.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-08T17:03:07.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DTKJ75N4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T18:15:51.983Z"
-  },
-  {
-    "id": "auto-b0g7l5hww9",
-    "asin": "B0G7L5HWW9",
-    "title": "PLAYMOBIL Barbie Strand Café (72121), 136 Teile, mit Barbie & Ken, …",
-    "category": "Spielzeug & LEGO",
-    "price": 34.88,
-    "oldPrice": 59.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-08T16:56:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G7L5HWW9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T18:15:46.866Z"
-  },
-  {
     "id": "auto-b0d817k9tl",
     "asin": "B0D817K9TL",
     "title": "Eve Weather (Matter) – Smarte Wetterstation",
@@ -2080,16 +2061,5 @@
     "image": "https://m.media-amazon.com/images/P/B09S6CX3M2.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T17:17:27.237Z"
-  },
-  {
-    "id": "auto-b0cjvngmfl",
-    "asin": "B0CJVNGMFL",
-    "title": "Ninja Foodi FlexDrawer Heißluftfritteuse, 10,4 L, Dual Zone, …",
-    "category": "Küche",
-    "price": 169.99,
-    "checkedAt": "2026-12-08T16:58:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CJVNGMFL.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T17:02:39.250Z"
   }
 ]
