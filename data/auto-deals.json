@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b08czw1cq8",
+    "asin": "B08CZW1CQ8",
+    "title": "VCELINK Kabeltester – RJ45/RJ11, CAT6/CAT7/CAT8, LAN- & Telefonkabel, …",
+    "category": "Tech",
+    "price": 8.49,
+    "checkedAt": "2026-12-09T14:27:54.000Z",
+    "image": "https://static.mydealz.de/threads/raw/p9bTi/2892302_1/re/768x768/qt/55/2892302_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T14:36:38.907Z"
+  },
+  {
     "id": "auto-b0b8bk187x",
     "asin": "B0B8BK187X",
     "title": "Lucifer: Die komplette Serie [20 DVDs]",
@@ -17,7 +28,8 @@
     "price": 9.99,
     "checkedAt": "2026-12-09T14:16:14.000Z",
     "image": "https://static.mydealz.de/threads/raw/eUXUX/2892291_1/re/768x768/qt/55/2892291_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T14:36:52.165Z"
   },
   {
     "id": "auto-b001u7wuw8",
@@ -27,7 +39,8 @@
     "price": 15.99,
     "checkedAt": "2026-12-09T14:16:40.000Z",
     "image": "https://m.media-amazon.com/images/P/B001U7WUW8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T14:36:43.594Z"
   },
   {
     "id": "auto-b0gg9wscnc",
@@ -2046,17 +2059,6 @@
     "telegramPostedAt": "2026-12-08T15:04:40.828Z"
   },
   {
-    "id": "auto-b0gjtbplgm",
-    "asin": "B0GJTBPLGM",
-    "title": "POC Obex Contour Ski- und Snowboardhelm mit Mips, Hydrogen White, M–L",
-    "category": "Tech",
-    "price": 90.68,
-    "checkedAt": "2026-12-08T14:35:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GJTBPLGM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T14:49:59.549Z"
-  },
-  {
     "id": "auto-b01m13pgm0",
     "asin": "B01M13PGM0",
     "title": "GSW Profi Jumbotopf mit Glasdeckel, 20 Liter, 30 cm, Edelstahl, …",
@@ -2077,16 +2079,5 @@
     "image": "https://static.mydealz.de/threads/raw/UvVfb/2891599_1/re/768x768/qt/55/2891599_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T14:49:48.822Z"
-  },
-  {
-    "id": "auto-b0fp1cfpkq",
-    "asin": "B0FP1CFPKQ",
-    "title": "Aqara Motion Sensor P1 Doppelpack",
-    "category": "Tech",
-    "price": 29.99,
-    "checkedAt": "2026-12-08T14:23:33.000Z",
-    "image": "https://static.mydealz.de/threads/raw/1hdSx/2891589_1/re/768x768/qt/55/2891589_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T14:35:06.753Z"
   }
 ]
