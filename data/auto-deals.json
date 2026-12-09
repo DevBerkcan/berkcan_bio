@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0bn6bpd5y",
+    "asin": "B0BN6BPD5Y",
+    "title": "Geox Herren U Ghiacciaio Ankle Boot",
+    "category": "Tech",
+    "price": 72.5,
+    "checkedAt": "2026-12-09T12:14:07.000Z",
+    "image": "https://static.mydealz.de/threads/raw/4LXhQ/2892208_1/re/768x768/qt/55/2892208_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T12:23:45.588Z"
+  },
+  {
+    "id": "auto-b0h2d8prwq",
+    "asin": "B0H2D8PRWQ",
+    "title": "Samsung Galaxy Z Fold 8 256GB / 83€ Coupon Rabatt",
+    "category": "Smartphone & Tablet",
+    "price": 1261.99,
+    "checkedAt": "2026-12-09T12:14:08.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H2D8PRWQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T12:23:39.151Z"
+  },
+  {
     "id": "auto-b0h827hvnt",
     "asin": "B0H827HVNT",
     "title": "Midea MF110 Waschmaschine 9 kg, Energieklasse A-10%, 1400 U/min, …",
@@ -494,7 +516,8 @@
     "price": 209.99,
     "checkedAt": "2026-12-09T07:20:47.000Z",
     "image": "https://m.media-amazon.com/images/P/B0H8SVZJ12.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T12:23:49.692Z"
   },
   {
     "id": "auto-b0df7d3rgb",
@@ -2031,53 +2054,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CYWFH5Y9.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T12:36:54.630Z"
-  },
-  {
-    "id": "auto-b000xumxo8",
-    "asin": "B000XUMXO8",
-    "title": "KNIPEX Crimpzange, 97 71 180",
-    "category": "Werkzeug",
-    "price": 19.99,
-    "checkedAt": "2026-12-08T12:09:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000XUMXO8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T12:22:10.691Z"
-  },
-  {
-    "id": "auto-b000znm51o",
-    "asin": "B000ZNM51O",
-    "title": "Prime! Salter Disc Digitale Küchenwaage, 5 kg Edelstahl-Wiegefläche, …",
-    "category": "Tech",
-    "price": 6.99,
-    "checkedAt": "2026-12-08T12:14:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000ZNM51O.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T12:22:04.594Z"
-  },
-  {
-    "id": "auto-b0flf6s7b5",
-    "asin": "B0FLF6S7B5",
-    "title": "MSI Force GC200 Gamepad in Schwarz oder Weiß",
-    "subtitle": "🔥 189° bei mydealz",
-    "category": "Tech",
-    "price": 19.99,
-    "checkedAt": "2026-12-08T12:10:50.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FLF6S7B5.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 189,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T12:21:59.189Z"
-  },
-  {
-    "id": "auto-b0h9xn7ss2",
-    "asin": "B0H9XN7SS2",
-    "title": "SONGMICS 4-in-1 elektrischer Milchaufschäumer, 300 ml",
-    "category": "Tech",
-    "price": 18.1,
-    "oldPrice": 26.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-08T12:18:33.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H9XN7SS2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T12:21:53.797Z"
   }
 ]
