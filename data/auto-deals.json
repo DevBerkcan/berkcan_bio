@@ -1,5 +1,72 @@
 [
   {
+    "id": "auto-b074dfmr8k",
+    "asin": "B074DFMR8K",
+    "title": "Amazon Basics - Runder Gusseisen-Schmortopf, Eingebrannt, Zwei Griffe, …",
+    "category": "Tech",
+    "price": 17.25,
+    "checkedAt": "2026-12-09T08:56:23.000Z",
+    "image": "https://m.media-amazon.com/images/P/B074DFMR8K.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b009rumt76",
+    "asin": "B009RUMT76",
+    "title": "Pampero Añejo Especial Rum (1l, 40% Vol.)ab 12,45€ im Spar-Abo möglich",
+    "category": "Tech",
+    "price": 13.92,
+    "checkedAt": "2026-12-09T08:58:24.000Z",
+    "image": "https://m.media-amazon.com/images/P/B009RUMT76.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b003wihr44",
+    "asin": "B003WIHR44",
+    "title": "Pampero Aniversario Reserva Exclusiva Rum (0,7l, 40% Vol.) im …",
+    "category": "Lebensmittel & Drinks",
+    "price": 19.28,
+    "checkedAt": "2026-12-09T09:07:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B003WIHR44.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0d5415q27",
+    "asin": "B0D5415Q27",
+    "title": "UGREEN FineTrack Slim Tracker Karte kompatibel mit Apple Find My (nur …",
+    "subtitle": "🔥 218° bei mydealz",
+    "category": "Tech",
+    "price": 15.36,
+    "checkedAt": "2026-12-09T08:57:32.000Z",
+    "image": "https://static.mydealz.de/threads/raw/xTkGi/2843189_1/re/768x768/qt/55/2843189_1.jpg",
+    "temperature": 218,
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0hlq7964t",
+    "asin": "B0HLQ7964T",
+    "title": "Amazon Echo Show 8 (neueste Gen., 8,7 Zoll) effektiv",
+    "category": "Amazon-Geräte",
+    "price": 109.99,
+    "oldPrice": 319.98,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-09T09:09:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HLQ7964T.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T09:10:11.349Z"
+  },
+  {
+    "id": "queue-b07y425y2h",
+    "asin": "B07Y425Y2H",
+    "title": "CHERRY Stream Keyboard, kabelgebundene Tastatur",
+    "subtitle": "Flache, leise USB-Tastatur von CHERRY für den Schreibtisch.",
+    "category": "Computer",
+    "price": 23.99,
+    "checkedAt": "2026-12-09T07:01:34.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07Y425Y2H.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T09:09:51.278Z"
+  },
+  {
     "id": "auto-b0dqp5n8tq",
     "asin": "B0DQP5N8TQ",
     "title": "Baseus Bowie MC1 Open Ear Kopfhörer, Clip on Earbuds, Bluetooth 5.4, …",
@@ -304,16 +371,6 @@
     "price": 15.19,
     "checkedAt": "2026-12-09T06:08:14.000Z",
     "image": "https://m.media-amazon.com/images/P/B0CZ41XRKQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b07y425y2h",
-    "asin": "B07Y425Y2H",
-    "title": "CHERRY Stream Keyboard, Kabelgebundene Tastatur (USB-Anschluss), …",
-    "category": "Computer",
-    "price": 23.99,
-    "checkedAt": "2026-12-09T07:01:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07Y425Y2H.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto"
   },
   {
@@ -1987,18 +2044,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FG9KMZXL.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T09:37:57.643Z"
-  },
-  {
-    "id": "auto-b0dln4rlqf",
-    "asin": "B0DLN4RLQF",
-    "title": "UGREEN HDMI Switch 3 in 1 Out 4K",
-    "subtitle": "🔥 1086° bei mydealz",
-    "category": "Tech",
-    "price": 15.28,
-    "checkedAt": "2026-12-08T09:02:39.000Z",
-    "image": "https://static.mydealz.de/threads/raw/hZYJp/2856051_1/re/768x768/qt/55/2856051_1.jpg",
-    "temperature": 1086,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T09:08:27.083Z"
   }
 ]
