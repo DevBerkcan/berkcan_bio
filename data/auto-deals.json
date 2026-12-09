@@ -7,7 +7,8 @@
     "price": 17.59,
     "checkedAt": "2026-12-09T10:47:59.000Z",
     "image": "https://m.media-amazon.com/images/P/B0GHN7F8Q1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T11:54:01.035Z"
   },
   {
     "id": "auto-b004lr5jm2",
@@ -435,7 +436,8 @@
     "price": 12.91,
     "checkedAt": "2026-12-09T07:35:41.000Z",
     "image": "https://static.mydealz.de/threads/raw/C5oWI/2892003_1/re/768x768/qt/55/2892003_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T11:54:14.027Z"
   },
   {
     "id": "auto-b0dq17zgqp",
@@ -583,7 +585,8 @@
     "price": 19.99,
     "checkedAt": "2026-12-09T07:46:02.000Z",
     "image": "https://m.media-amazon.com/images/P/B0057LNS6A.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T11:54:05.355Z"
   },
   {
     "id": "auto-b08fdlq265",
@@ -2086,16 +2089,5 @@
     "image": "https://static.mydealz.de/threads/raw/eY0nR/2891488_1/re/768x768/qt/55/2891488_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T12:06:57.649Z"
-  },
-  {
-    "id": "auto-b0114881a2",
-    "asin": "B0114881A2",
-    "title": "Westmark 29092270 Sparschäler Gallant, PP/TPE/Edelstahl, …",
-    "category": "Tech",
-    "price": 7.5,
-    "checkedAt": "2026-12-08T11:49:25.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0114881A2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T11:52:07.887Z"
   }
 ]
