@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0fhhjvp8q",
+    "asin": "B0FHHJVP8Q",
+    "title": "Mammut Damen Crag Ml Jacket Women Outdoorjacke Midlayer Gr. S+M …",
+    "category": "Mode & Reise",
+    "price": 35.62,
+    "checkedAt": "2026-12-09T14:38:37.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FHHJVP8Q.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T14:51:39.318Z"
+  },
+  {
+    "id": "auto-b0gdwyqm8j",
+    "asin": "B0GDWYQM8J",
+    "title": "UGREEN Nexode Air 100W AVS USB C Ladegerät - Handy / Laptop / …",
+    "category": "Computer",
+    "price": 26.99,
+    "checkedAt": "2026-12-09T14:40:28.000Z",
+    "image": "https://static.mydealz.de/threads/raw/eOsPO/2892309_1/re/768x768/qt/55/2892309_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T14:51:32.436Z"
+  },
+  {
     "id": "auto-b08czw1cq8",
     "asin": "B08CZW1CQ8",
     "title": "VCELINK Kabeltester – RJ45/RJ11, CAT6/CAT7/CAT8, LAN- & Telefonkabel, …",
@@ -18,7 +40,8 @@
     "price": 49.99,
     "checkedAt": "2026-12-09T14:12:28.000Z",
     "image": "https://m.media-amazon.com/images/P/B0B8BK187X.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T14:51:48.860Z"
   },
   {
     "id": "auto-b00avu2e2q",
@@ -2057,27 +2080,5 @@
     "temperature": 237,
     "source": "auto",
     "telegramPostedAt": "2026-12-08T15:04:40.828Z"
-  },
-  {
-    "id": "auto-b01m13pgm0",
-    "asin": "B01M13PGM0",
-    "title": "GSW Profi Jumbotopf mit Glasdeckel, 20 Liter, 30 cm, Edelstahl, …",
-    "category": "Tech",
-    "price": 26.99,
-    "checkedAt": "2026-12-08T14:43:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01M13PGM0.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T14:49:54.301Z"
-  },
-  {
-    "id": "auto-b08w299vlt",
-    "asin": "B08W299VLT",
-    "title": "UGREEN CAT 8 LAN Kabel 40Gbps Netzwerkkabel Ethernet Kabel",
-    "category": "Tech",
-    "price": 5.99,
-    "checkedAt": "2026-12-08T14:43:33.000Z",
-    "image": "https://static.mydealz.de/threads/raw/UvVfb/2891599_1/re/768x768/qt/55/2891599_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T14:49:48.822Z"
   }
 ]
