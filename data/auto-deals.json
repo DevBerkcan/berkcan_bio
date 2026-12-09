@@ -1,5 +1,39 @@
 [
   {
+    "id": "auto-b0f45bld1h",
+    "asin": "B0F45BLD1H",
+    "title": "Xiaomi TV F Pro 75 (190 cm) 4K QLED Smart TV, Fire OS, HDR10+, MEMC, …",
+    "category": "TV & Heimkino",
+    "price": 469,
+    "checkedAt": "2026-12-09T15:15:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F45BLD1H.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b00000jq0e",
+    "asin": "B00000JQ0E",
+    "title": "Prime: Red Hot Chili Peppers Californication Vinyl LP",
+    "category": "Tech",
+    "price": 19.99,
+    "checkedAt": "2026-12-09T15:16:21.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00000JQ0E.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T15:21:29.859Z"
+  },
+  {
+    "id": "auto-b0dpqj82ms",
+    "asin": "B0DPQJ82MS",
+    "title": "Amazon Basics Slam Ball / Medizinball 8, 10 & 12 kg",
+    "category": "Sport & Outdoor",
+    "price": 15.71,
+    "oldPrice": 26.95,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-09T15:21:06.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DPQJ82MS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T15:21:15.795Z"
+  },
+  {
     "id": "auto-b0fhhjvp8q",
     "asin": "B0FHHJVP8Q",
     "title": "Mammut Damen Crag Ml Jacket Women Outdoorjacke Midlayer Gr. S+M …",
@@ -168,7 +202,8 @@
     "price": 14.44,
     "checkedAt": "2026-12-09T13:30:32.000Z",
     "image": "https://m.media-amazon.com/images/P/B0FQVH1X4J.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T15:21:25.064Z"
   },
   {
     "id": "auto-b0g1m3fd32",
@@ -2036,16 +2071,5 @@
     "image": "https://static.mydealz.de/threads/raw/Kbzxo/2891632_1/re/768x768/qt/55/2891632_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T15:34:20.403Z"
-  },
-  {
-    "id": "auto-b0h4knczdn",
-    "asin": "B0H4KNCZDN",
-    "title": "TOCOL für iPhone 18 Pro Hülle, Kompatibel mit MagSafe, Burgundy",
-    "category": "Smartphone & Tablet",
-    "price": 15.29,
-    "checkedAt": "2026-12-08T15:17:29.000Z",
-    "image": "https://static.mydealz.de/threads/raw/i5nht/2891621_1/re/768x768/qt/55/2891621_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T15:19:37.343Z"
   }
 ]
