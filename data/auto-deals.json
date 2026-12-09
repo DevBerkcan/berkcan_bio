@@ -1,5 +1,50 @@
 [
   {
+    "id": "auto-b0dq173c5n",
+    "asin": "B0DQ173C5N",
+    "title": "Schmidt-Spiele Harry Potter Puzzle – 1.000 Teile",
+    "category": "Spielzeug & LEGO",
+    "price": 7.19,
+    "checkedAt": "2026-12-09T12:35:45.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DQ173C5N.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0fqvh1x4j",
+    "asin": "B0FQVH1X4J",
+    "title": "3 Paar PULIOU Merino Socken – Unisex, Thermosocken, Wander- & …",
+    "category": "Tech",
+    "price": 14.44,
+    "checkedAt": "2026-12-09T13:30:32.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FQVH1X4J.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0g1m3fd32",
+    "asin": "B0G1M3FD32",
+    "title": "UGREEN MagSafe Handyhalterung Auto mit Nano-Vakuum-Saugnapf - 20 kg …",
+    "subtitle": "🔥 335° bei mydealz",
+    "category": "Zubehör & Laden",
+    "price": 18.04,
+    "checkedAt": "2026-12-09T13:22:14.000Z",
+    "image": "https://static.mydealz.de/threads/raw/WzUz4/2853374_1/re/768x768/qt/55/2853374_1.jpg",
+    "temperature": 335,
+    "source": "auto"
+  },
+  {
+    "id": "auto-b09jslflff",
+    "asin": "B09JSLFLFF",
+    "title": "PLAYMOBIL 70922 Mercedes-Benz 300 SL Kult-Oldtimer & Sammlermodell",
+    "category": "Spielzeug & LEGO",
+    "price": 39.99,
+    "oldPrice": 69.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-09T12:40:21.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09JSLFLFF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T13:37:33.416Z"
+  },
+  {
     "id": "auto-b0h6cjbxtk",
     "asin": "B0H6CJBXTK",
     "title": "DANISH ENDURANCE Merino Schlauchschal, Multifunktionstuch, …",
@@ -1886,17 +1931,6 @@
     "telegramPostedAt": "2026-12-08T15:04:40.828Z"
   },
   {
-    "id": "auto-b0fhhw99yk",
-    "asin": "B0FHHW99YK",
-    "title": "FanttikRide N7 Pro Kinder Elektroauto ab 3 Jahren",
-    "category": "Spielzeug & LEGO",
-    "price": 85.99,
-    "checkedAt": "2026-12-08T13:33:26.000Z",
-    "image": "https://static.mydealz.de/threads/raw/01pjc/2891557_1/re/768x768/qt/55/2891557_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T14:50:06.140Z"
-  },
-  {
     "id": "auto-b0gjtbplgm",
     "asin": "B0GJTBPLGM",
     "title": "POC Obex Contour Ski- und Snowboardhelm mit Mips, Hydrogen White, M–L",
@@ -1950,40 +1984,5 @@
     "image": "https://static.mydealz.de/threads/raw/2FtUH/2891576_1/re/768x768/qt/55/2891576_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T14:20:22.638Z"
-  },
-  {
-    "id": "auto-b0gydbqn6z",
-    "asin": "B0GYDBQN6Z",
-    "title": "EcoFlow Rapid Powerbank 20000mAh 45W LED mit 25cm integriertem Kabel …",
-    "category": "Zubehör & Laden",
-    "price": 22.58,
-    "checkedAt": "2026-12-08T13:28:55.000Z",
-    "image": "https://static.mydealz.de/threads/raw/ESWOa/2891554_1/re/768x768/qt/55/2891554_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T14:05:35.953Z"
-  },
-  {
-    "id": "auto-b0fw2m4byk",
-    "asin": "B0FW2M4BYK",
-    "title": "Laufschuh, Herrenschuh - Adidas Herren Questar 4 Running Shoes White …",
-    "category": "Tech",
-    "price": 29.04,
-    "checkedAt": "2026-12-08T13:29:37.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FW2M4BYK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T13:50:37.197Z"
-  },
-  {
-    "id": "auto-b07bjky7w7",
-    "asin": "B07BJKY7W7",
-    "title": "Amazon Essentials Herren Athletic-Fit-Stretchjeans - Auslauffarben",
-    "subtitle": "🔥 537° bei mydealz",
-    "category": "Mode & Reise",
-    "price": 19.37,
-    "checkedAt": "2026-12-08T13:29:31.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07BJKY7W7.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 537,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T13:35:57.642Z"
   }
 ]
