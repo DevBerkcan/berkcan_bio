@@ -1,5 +1,48 @@
 [
   {
+    "id": "auto-b0g1mpgvz7",
+    "asin": "B0G1MPGVZ7",
+    "title": "Pantasy 85039 - Retro Cassette Player",
+    "category": "Spielzeug & LEGO",
+    "price": 31.82,
+    "checkedAt": "2026-12-09T06:33:20.000Z",
+    "image": "https://static.mydealz.de/threads/raw/pUxkd/2891955_1/re/768x768/qt/55/2891955_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b07vpj24fr",
+    "asin": "B07VPJ24FR",
+    "title": "Tamnavulin Sherry Cask Edition Speyside Single Malt Scotch Whisky 0,7l …",
+    "category": "Lebensmittel & Drinks",
+    "price": 18.04,
+    "checkedAt": "2026-12-09T07:14:12.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07VPJ24FR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b00cez2hdc",
+    "asin": "B00CEZ2HDC",
+    "title": "Dalwhinnie 15 Jahre Single Malt Scotch Whisky 0,7l 43%",
+    "category": "Lebensmittel & Drinks",
+    "price": 25.26,
+    "checkedAt": "2026-12-09T07:18:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00CEZ2HDC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b00008xvmc",
+    "asin": "B00008XVMC",
+    "title": "WMF Classic Line Gemüsemesser 18,5 cm, 8 cm Klinge aus …",
+    "category": "Küche",
+    "price": 10.99,
+    "oldPrice": 19.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-09T07:21:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00008XVMC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T07:26:15.380Z"
+  },
+  {
     "id": "auto-b0cz41xrkq",
     "asin": "B0CZ41XRKQ",
     "title": "DENKRIESEN Stadt Land VOLLPFOSTEN Brettspiel mit Junior Erweiterung |",
@@ -1893,40 +1936,5 @@
     "image": "https://m.media-amazon.com/images/P/B09W8S7VXH.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T07:54:36.116Z"
-  },
-  {
-    "id": "auto-b09m2y2wz7",
-    "asin": "B09M2Y2WZ7",
-    "title": "Tenda TEM2008D 8-Port 2,5-Gbit-Switch – lüfterlos, Metallgehäuse, 40 …",
-    "category": "Tech",
-    "price": 53.28,
-    "checkedAt": "2026-12-08T07:12:02.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09M2Y2WZ7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T07:25:15.215Z"
-  },
-  {
-    "id": "auto-b0gfydj6r7",
-    "asin": "B0GFYDJ6R7",
-    "title": "Amazon Echo Time, personalisierbare Uhren-Designs, smarter Wecker, …",
-    "category": "Tech",
-    "price": 104.99,
-    "checkedAt": "2026-12-08T07:15:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GFYDJ6R7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T07:25:10.145Z"
-  },
-  {
-    "id": "auto-b0c54bkw6w",
-    "asin": "B0C54BKW6W",
-    "title": "Le Creuset Eierbecher-Set Regenbogen aus Steinzeug, 6er-Set",
-    "category": "Tech",
-    "price": 44,
-    "oldPrice": 74,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-08T07:16:11.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C54BKW6W.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T07:25:05.011Z"
   }
 ]
