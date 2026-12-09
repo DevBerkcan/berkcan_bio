@@ -1,5 +1,47 @@
 [
   {
+    "id": "auto-b01mugdder",
+    "asin": "B01MUGDDER",
+    "title": "Alfred Hitchcock Collection [Digital Remastered & Neu Abgetastet] [7 …",
+    "category": "Tech",
+    "price": 20,
+    "checkedAt": "2026-12-09T05:50:05.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01MUGDDER.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0ckw2f8bg",
+    "asin": "B0CKW2F8BG",
+    "title": "Die Abenteuer des Sherlock Holmes 1984-85 - DVD - Komplette Serie - …",
+    "category": "Bücher & Filme",
+    "price": 20,
+    "checkedAt": "2026-12-09T05:51:12.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CKW2F8BG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b009m19bsu",
+    "asin": "B009M19BSU",
+    "title": "Hauptstadtkoffer Spree Kofferset 3-teilig in Apfelgrün",
+    "category": "Mode & Reise",
+    "price": 157.29,
+    "checkedAt": "2026-12-09T05:53:34.000Z",
+    "image": "https://m.media-amazon.com/images/P/B009M19BSU.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0dcght9h8",
+    "asin": "B0DCGHT9H8",
+    "title": "Philips Sonicare 5500 elektrische Zahnbürste Schallzahnbürste 2-er …",
+    "subtitle": "🔥 244° bei mydealz",
+    "category": "Beauty & Pflege",
+    "price": 119.99,
+    "checkedAt": "2026-12-09T05:47:28.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DCGHT9H8.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 244,
+    "source": "auto"
+  },
+  {
     "id": "auto-b0d88c7sn4",
     "asin": "B0D88C7SN4",
     "title": "TWEEZERMAN Slant Pinzette Cinderella Disney Edition",
@@ -1800,40 +1842,5 @@
     "image": "https://m.media-amazon.com/images/P/B0G676T5YP.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T06:25:56.577Z"
-  },
-  {
-    "id": "auto-b09l3np12k",
-    "asin": "B09L3NP12K",
-    "title": "Geschichten aus der Gruft - Die komplette Serie - 93 Episoden UNCUT …",
-    "category": "Tech",
-    "price": 49,
-    "checkedAt": "2026-12-08T05:50:13.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09L3NP12K.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T06:40:50.429Z"
-  },
-  {
-    "id": "auto-b07bccgzhf",
-    "asin": "B07BCCGZHF",
-    "title": "Kickers - Gesamtausgabe + OVA - [ Blu-ray]",
-    "category": "Bücher & Filme",
-    "price": 39.97,
-    "checkedAt": "2026-12-08T05:49:16.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07BCCGZHF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T06:55:34.148Z"
-  },
-  {
-    "id": "auto-b0gqcnjcpr",
-    "asin": "B0GQCNJCPR",
-    "title": "Turtle Beach Stealth Pro II Gaming-Headset (PC/PS5): kabellos, ANC, …",
-    "category": "Gaming",
-    "price": 229,
-    "oldPrice": 343.16,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-08T05:52:59.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GQCNJCPR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T06:10:48.905Z"
   }
 ]
