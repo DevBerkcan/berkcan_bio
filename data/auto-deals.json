@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b0h343wkyz",
+    "asin": "B0H343WKYZ",
+    "title": "Baileys Lebkuchen – Schokoladengeschmack, limitierte Edition, 17% Vol, …",
+    "category": "Lebensmittel & Drinks",
+    "price": 8.54,
+    "checkedAt": "2026-12-09T18:56:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H343WKYZ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T19:06:56.592Z"
+  },
+  {
+    "id": "auto-b0dhdfpx38",
+    "asin": "B0DHDFPX38",
+    "title": "Gladiator II - Original Motion Picture Soundtrack - 2LP Vinyl |",
+    "category": "Tech",
+    "price": 16.81,
+    "oldPrice": 26.49,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-09T19:01:34.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DHDFPX38.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T19:06:50.988Z"
+  },
+  {
+    "id": "auto-b0fm88wvrh",
+    "asin": "B0FM88WVRH",
+    "title": "UGREEN 20Gbps NVMe SSD-Dockingstation, Dual-Bay M.2 SSD Gehäuse mit …",
+    "subtitle": "🔥 300° bei mydealz",
+    "category": "Computer",
+    "price": 51.17,
+    "checkedAt": "2026-12-09T19:00:29.000Z",
+    "image": "https://static.mydealz.de/threads/raw/ofz5z/2878073_1/re/768x768/qt/55/2878073_1.jpg",
+    "temperature": 300,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T19:06:41.530Z"
+  },
+  {
     "id": "auto-b0f6n72lyq",
     "asin": "B0F6N72LYQ",
     "title": "rOtring 500 Feinminenstift – 0,5 mm HB-Mine, roter sechseckiger …",
@@ -2088,16 +2125,5 @@
     "image": "https://m.media-amazon.com/images/P/B07Z8DF4DG.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T19:15:10.462Z"
-  },
-  {
-    "id": "auto-b0fcxlhxj4",
-    "asin": "B0FCXLHXJ4",
-    "title": "EcoFlow Powerbank 25000mAh 2x140W USB-C Ports und 170W Max!! USB-C + …",
-    "category": "Zubehör & Laden",
-    "price": 49.99,
-    "checkedAt": "2026-12-08T18:57:26.000Z",
-    "image": "https://static.mydealz.de/threads/raw/RvvMH/2891744_1/re/768x768/qt/55/2891744_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T19:00:24.268Z"
   }
 ]
