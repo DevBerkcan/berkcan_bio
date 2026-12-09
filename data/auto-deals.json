@@ -1,5 +1,52 @@
 [
   {
+    "id": "auto-b0f2mr53d6",
+    "asin": "B0F2MR53D6",
+    "title": "Mobile Reise-Router, GL.iNet GL-BE3600 (Slate 7)",
+    "category": "Computer",
+    "price": 125.99,
+    "checkedAt": "2026-12-09T15:52:14.000Z",
+    "image": "https://static.mydealz.de/threads/raw/DMnFN/2892353_1/re/768x768/qt/55/2892353_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b07b8y1snc",
+    "asin": "B07B8Y1SNC",
+    "title": "WORKPRO Steckschlüsselsatz 108-teilig mit Umschaltknarren, Ratschen, …",
+    "category": "Tech",
+    "price": 34.65,
+    "checkedAt": "2026-12-09T15:57:33.000Z",
+    "image": "https://static.mydealz.de/threads/raw/Ci12l/2892360_1/re/768x768/qt/55/2892360_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T16:06:48.233Z"
+  },
+  {
+    "id": "auto-b014p3ukfc",
+    "asin": "B014P3UKFC",
+    "title": "Pepe Jeans Herren Cash Straight Jeans, 000denim, 30W / 32L",
+    "category": "Mode & Reise",
+    "price": 45.68,
+    "oldPrice": 95,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-09T15:57:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B014P3UKFC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T16:06:43.267Z"
+  },
+  {
+    "id": "auto-b07v5t1dxd",
+    "asin": "B07V5T1DXD",
+    "title": "KOBBTAN Großes Deluxe-Bräunungszelt, Pop-Up-Bräunungszelt, tragbar",
+    "category": "Sport & Outdoor",
+    "price": 56.59,
+    "oldPrice": 124.91,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-09T16:00:14.000Z",
+    "image": "https://static.mydealz.de/threads/raw/wLO3h/2892362_1/re/768x768/qt/55/2892362_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T16:06:33.390Z"
+  },
+  {
     "id": "auto-b0dwdy9whq",
     "asin": "B0DWDY9WHQ",
     "title": "LEGO Creator 3in1 Geisterhaus (31167) – 736 Teile, 5 Minifiguren",
@@ -1987,17 +2034,6 @@
     "telegramPostedAt": "2026-12-08T17:17:27.237Z"
   },
   {
-    "id": "auto-b07bt89gtp",
-    "asin": "B07BT89GTP",
-    "title": "LEGO Icons Der Herr der Ringe: Minas Tirith 11377",
-    "category": "Spielzeug & LEGO",
-    "price": 551.99,
-    "checkedAt": "2026-12-08T15:59:57.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07BT89GTP.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T17:02:51.323Z"
-  },
-  {
     "id": "auto-b0cjvngmfl",
     "asin": "B0CJVNGMFL",
     "title": "Ninja Foodi FlexDrawer Heißluftfritteuse, 10,4 L, Dual Zone, …",
@@ -2040,49 +2076,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DT78YM6P.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T16:47:47.079Z"
-  },
-  {
-    "id": "auto-b0db2g516d",
-    "asin": "B0DB2G516D",
-    "title": "Philips Sonicare kabellose Power Flosser Munddusche und DiamondClean …",
-    "category": "Beauty & Pflege",
-    "price": 129.99,
-    "checkedAt": "2026-12-08T16:04:30.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DB2G516D.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T16:18:26.522Z"
-  },
-  {
-    "id": "auto-b07c3nfcyc",
-    "asin": "B07C3NFCYC",
-    "title": "Amazon Basics Beutelloser Staubsauger 700 Watt, 1,5l, Schwarz/Blau",
-    "category": "Haushalt",
-    "price": 35.71,
-    "checkedAt": "2026-12-08T15:53:15.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07C3NFCYC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T16:03:46.836Z"
-  },
-  {
-    "id": "auto-b0155og8lk",
-    "asin": "B0155OG8LK",
-    "title": "Yankee Candle Christmas Cookie",
-    "category": "Tech",
-    "price": 18.99,
-    "checkedAt": "2026-12-08T15:54:37.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0155OG8LK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T16:03:41.725Z"
-  },
-  {
-    "id": "auto-b0fdg5rxpc",
-    "asin": "B0FDG5RXPC",
-    "title": "Bruno Marc Herren Dress Casual Formelle Chukka Stiefel Gr. 41 - 47",
-    "category": "Tech",
-    "price": 33.79,
-    "checkedAt": "2026-12-08T15:55:53.000Z",
-    "image": "https://static.mydealz.de/threads/raw/gAVzD/2891647_1/re/768x768/qt/55/2891647_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T16:03:36.428Z"
   }
 ]
