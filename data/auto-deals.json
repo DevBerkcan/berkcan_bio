@@ -1,5 +1,49 @@
 [
   {
+    "id": "auto-b0h8svzj12",
+    "asin": "B0H8SVZJ12",
+    "title": "Pokémon-Sammelkartenspiel: Ultra-Premium-Kollektion 30 Jahre: Tag",
+    "category": "Spielzeug & LEGO",
+    "price": 209.99,
+    "checkedAt": "2026-12-09T07:20:47.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H8SVZJ12.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0df7d3rgb",
+    "asin": "B0DF7D3RGB",
+    "title": "Corsair Nautilus 240 RS ARGB – 240-mm-CPU-Wasserkühlung, schwarz",
+    "category": "Tech",
+    "price": 61.89,
+    "checkedAt": "2026-12-09T08:15:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DF7D3RGB.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0h5nd4xqd",
+    "asin": "B0H5ND4XQD",
+    "title": "FLEXISPOT ErgoX Max Grau bis 300 kg, Ergonomischer Bürostuhl mit 4D …",
+    "category": "Tech",
+    "price": 319.99,
+    "checkedAt": "2026-12-09T08:18:46.000Z",
+    "image": "https://static.mydealz.de/threads/raw/4MPCC/2892032_1/re/768x768/qt/55/2892032_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T08:25:48.072Z"
+  },
+  {
+    "id": "queue-b0fmjd288b",
+    "asin": "B0FMJD288B",
+    "title": "SONOFF Zigbee 3.0 USB Dongle Plus MG24",
+    "subtitle": "Zigbee- & Thread-Stick mit EFR32MG24-Chip, ideal für Home Assistant.",
+    "category": "Smart Home",
+    "price": 26.95,
+    "checkedAt": "2026-12-09T07:00:37.000Z",
+    "image": "https://static.mydealz.de/threads/raw/4ZbWX/2891914_1/re/768x768/qt/55/2891914_1.jpg",
+    "temperature": 144,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T08:25:26.992Z"
+  },
+  {
     "id": "auto-b09qgztyy2",
     "asin": "B09QGZTYY2",
     "title": "Isle of Raasay The Draam Single Malt Scotch Whisky 0,7l 46,4%",
@@ -324,7 +368,8 @@
     "price": 20,
     "checkedAt": "2026-12-09T05:51:12.000Z",
     "image": "https://m.media-amazon.com/images/P/B0CKW2F8BG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T08:25:41.955Z"
   },
   {
     "id": "auto-b009m19bsu",
@@ -1942,18 +1987,5 @@
     "image": "https://m.media-amazon.com/images/P/B08C34L9X2.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T08:38:57.355Z"
-  },
-  {
-    "id": "auto-b0g64ztdqd",
-    "asin": "B0G64ZTDQD",
-    "title": "UGREEN FineTrack Mini 2 Tracker für Apple Find My (nur iOS), 4 Pack …",
-    "subtitle": "🔥 425° bei mydealz",
-    "category": "Tech",
-    "price": 19.99,
-    "checkedAt": "2026-12-08T08:20:48.000Z",
-    "image": "https://static.mydealz.de/threads/raw/EBN4T/2869550_1/re/768x768/qt/55/2869550_1.jpg",
-    "temperature": 425,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T08:24:14.972Z"
   }
 ]
