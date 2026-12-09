@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0dfhm62zj",
+    "asin": "B0DFHM62ZJ",
+    "title": "Licher Natur Radler Alkoholfrei 24 × 0,5 l (0,57 €/Dose",
+    "category": "Tech",
+    "price": 13.78,
+    "checkedAt": "2026-12-09T10:43:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DFHM62ZJ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T10:54:04.116Z"
+  },
+  {
+    "id": "auto-b0fb829rjy",
+    "asin": "B0FB829RJY",
+    "title": "TARION 2-in-1 Kameratasche Sling Rucksack Fotorucksack Wasserabweisend …",
+    "category": "Foto & Video",
+    "price": 35.98,
+    "checkedAt": "2026-12-09T10:48:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FB829RJY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T10:53:58.766Z"
+  },
+  {
+    "id": "auto-b0hsp6338z",
+    "asin": "B0HSP6338Z",
+    "title": "Dreame MX60 Küchenmaschine, ähnlich KitchenAid",
+    "category": "Küche",
+    "price": 199.99,
+    "checkedAt": "2026-12-09T10:50:10.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HSP6338Z.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T10:53:53.388Z"
+  },
+  {
     "id": "auto-b0c466cnt2",
     "asin": "B0C466CNT2",
     "title": "Lip Smacker Sammeldeal, Coca Cola Tin Collection, Lippenbalsam - 6er …",
@@ -2084,27 +2117,5 @@
     "image": "https://static.mydealz.de/threads/raw/3GuaK/2891447_1/re/768x768/qt/55/2891447_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T11:06:55.096Z"
-  },
-  {
-    "id": "auto-b0gy1d6dpf",
-    "asin": "B0GY1D6DPF",
-    "title": "Oppo Enco Clip2 Open Ear Kopfhörer, Knochenleitungs-Anrufe, Luminous …",
-    "category": "Audio",
-    "price": 99.99,
-    "checkedAt": "2026-12-08T10:39:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GY1D6DPF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T10:52:03.823Z"
-  },
-  {
-    "id": "auto-b0hhn2g8lb",
-    "asin": "B0HHN2G8LB",
-    "title": "Ninja BW1000EU Waffeleisen mit 5 Bräunungsstufen, vertikal",
-    "category": "Küche",
-    "price": 99.98,
-    "checkedAt": "2026-12-08T10:43:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HHN2G8LB.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T10:51:58.623Z"
   }
 ]
