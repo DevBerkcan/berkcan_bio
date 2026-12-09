@@ -1,5 +1,48 @@
 [
   {
+    "id": "auto-b0ghn7f8q1",
+    "asin": "B0GHN7F8Q1",
+    "title": "Ravensburger 25176 - Carcassonne Labyrinth",
+    "category": "Spielzeug & LEGO",
+    "price": 17.59,
+    "checkedAt": "2026-12-09T10:47:59.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GHN7F8Q1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b004lr5jm2",
+    "asin": "B004LR5JM2",
+    "title": "Die Goldenen Zitronen - Das Bisschen Totschlag - Vinyl LP - Reissue",
+    "category": "Tech",
+    "price": 15.99,
+    "checkedAt": "2026-12-09T11:27:24.000Z",
+    "image": "https://m.media-amazon.com/images/P/B004LR5JM2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T11:39:22.461Z"
+  },
+  {
+    "id": "auto-b087d699g4",
+    "asin": "B087D699G4",
+    "title": "ALL STARS Oatcake Oatbar Haferriegel 12 x 80g Chocolate Energieriegel",
+    "category": "Tech",
+    "price": 16.84,
+    "checkedAt": "2026-12-09T11:28:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B087D699G4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T11:39:16.034Z"
+  },
+  {
+    "id": "auto-b0gv79wkpf",
+    "asin": "B0GV79WKPF",
+    "title": "Source Code - Mediabook Edition (4K Blu-ray + Blu-ray)",
+    "category": "Bücher & Filme",
+    "price": 27.99,
+    "checkedAt": "2026-12-09T11:33:06.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GV79WKPF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T11:39:07.182Z"
+  },
+  {
     "id": "auto-b0dwngkkkg",
     "asin": "B0DWNGKKKG",
     "title": "Swiffer Staubmagnet Nachfüllpackung, 25 Tücher (5×5) mit Febreze-Duft",
@@ -1975,17 +2018,6 @@
     "telegramPostedAt": "2026-12-08T12:36:54.630Z"
   },
   {
-    "id": "auto-b0gcpb7yn7",
-    "asin": "B0GCPB7YN7",
-    "title": "schleich WILD LIFE",
-    "category": "Spielzeug & LEGO",
-    "price": 14.99,
-    "checkedAt": "2026-12-08T11:33:36.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GCPB7YN7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T12:22:15.386Z"
-  },
-  {
     "id": "auto-b000xumxo8",
     "asin": "B000XUMXO8",
     "title": "KNIPEX Crimpzange, 97 71 180",
@@ -2056,17 +2088,6 @@
     "telegramPostedAt": "2026-12-08T12:06:57.649Z"
   },
   {
-    "id": "auto-b0bq775rlf",
-    "asin": "B0BQ775RLF",
-    "title": "Ron Centenario Tasting Set (Rum) - 5x 50ml 40% Vol.",
-    "category": "Tech",
-    "price": 14.9,
-    "checkedAt": "2026-12-08T11:37:45.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BQ775RLF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T11:52:13.479Z"
-  },
-  {
     "id": "auto-b0114881a2",
     "asin": "B0114881A2",
     "title": "Westmark 29092270 Sparschäler Gallant, PP/TPE/Edelstahl, …",
@@ -2076,38 +2097,5 @@
     "image": "https://m.media-amazon.com/images/P/B0114881A2.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T11:52:07.887Z"
-  },
-  {
-    "id": "auto-b0ggntrngz",
-    "asin": "B0GGNTRNGZ",
-    "title": "Lexar DDR5 SO-DIMM 24GB (1x24GB) 5600MHz CL46 Notebook-Arbeitsspeicher",
-    "category": "Computer",
-    "price": 314.99,
-    "checkedAt": "2026-12-08T11:24:55.000Z",
-    "image": "https://static.mydealz.de/threads/raw/nSmwC/2891464_1/re/768x768/qt/55/2891464_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T11:37:17.217Z"
-  },
-  {
-    "id": "auto-b0h9xm6lrm",
-    "asin": "B0H9XM6LRM",
-    "title": "ECOVACS DEEBOT T90 MAX PRO Saugroboter",
-    "category": "Haushalt",
-    "price": 349,
-    "checkedAt": "2026-12-08T11:26:53.000Z",
-    "image": "https://static.mydealz.de/threads/raw/2Ji0y/2891466_1/re/768x768/qt/55/2891466_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T11:37:11.067Z"
-  },
-  {
-    "id": "auto-b0h5qgbcgl",
-    "asin": "B0H5QGBCGL",
-    "title": "FLEXISPOT Balanso Bürostuhl – Dynamic Balance, Lendenstütze, …",
-    "category": "Tech",
-    "price": 239.99,
-    "checkedAt": "2026-12-08T11:31:17.000Z",
-    "image": "https://static.mydealz.de/threads/raw/ZPOv9/2891469_1/re/768x768/qt/55/2891469_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T11:37:04.739Z"
   }
 ]
