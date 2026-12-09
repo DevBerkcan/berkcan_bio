@@ -1,5 +1,55 @@
 [
   {
+    "id": "auto-b0gg9wscnc",
+    "asin": "B0GG9WSCNC",
+    "title": "Verflixt Verzaubert Nominiert für das Kinderspiel des Jahres 2026",
+    "category": "Spielzeug & LEGO",
+    "price": 15.99,
+    "checkedAt": "2026-12-09T13:11:56.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GG9WSCNC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0g2921742",
+    "asin": "B0G2921742",
+    "title": "Reolink 2K Kabellose Flutlicht Kamera Akku, SolarEase, Farbnachtsicht",
+    "category": "Smart Home",
+    "price": 79.98,
+    "checkedAt": "2026-12-09T13:56:37.000Z",
+    "image": "https://static.mydealz.de/threads/raw/04ekJ/2892278_1/re/768x768/qt/55/2892278_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0djqnlwgc",
+    "asin": "B0DJQNLWGC",
+    "title": "Philips Sonicare W2 Optimal White, Original Ersatzbürstenköpfe, …",
+    "category": "Beauty & Pflege",
+    "price": 29.99,
+    "checkedAt": "2026-12-09T13:56:54.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DJQNLWGC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0hcznsz46",
+    "asin": "B0HCZNSZ46",
+    "title": "GL.iNet Flint 4 (GL-BE14000) Tri-Band Wi-Fi 7 Heimrouter mit VPN für …",
+    "category": "Tech",
+    "price": 325.54,
+    "checkedAt": "2026-12-09T14:01:56.000Z",
+    "image": "https://static.mydealz.de/threads/raw/MAQIo/2892283_1/re/768x768/qt/55/2892283_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0gbvjkdv2",
+    "asin": "B0GBVJKDV2",
+    "title": "Waterman Impression Kugelschreiber – mittlere Spitze, blaue …",
+    "category": "Tech",
+    "price": 19.15,
+    "checkedAt": "2026-12-09T14:04:39.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GBVJKDV2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b008a21jdw",
     "asin": "B008A21JDW",
     "title": "Theo Klein Hot Wheels Sammelkoffer Metall Rollenspielzeug ab 3 Jahren …",
@@ -62,7 +112,8 @@
     "checkedAt": "2026-12-09T13:22:14.000Z",
     "image": "https://static.mydealz.de/threads/raw/WzUz4/2853374_1/re/768x768/qt/55/2853374_1.jpg",
     "temperature": 335,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T14:07:07.365Z"
   },
   {
     "id": "auto-b09jslflff",
