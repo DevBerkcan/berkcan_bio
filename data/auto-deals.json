@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0h827hvnt",
+    "asin": "B0H827HVNT",
+    "title": "Midea MF110 Waschmaschine 9 kg, Energieklasse A-10%, 1400 U/min, …",
+    "category": "Haushalt",
+    "price": 299.99,
+    "checkedAt": "2026-12-09T12:03:35.000Z",
+    "image": "https://static.mydealz.de/threads/raw/FMSfx/2892198_1/re/768x768/qt/55/2892198_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T12:09:03.416Z"
+  },
+  {
     "id": "auto-b0ghn7f8q1",
     "asin": "B0GHN7F8Q1",
     "title": "Ravensburger 25176 - Carcassonne Labyrinth",
@@ -143,7 +154,8 @@
     "oldPriceLabel": "Vergleichspreis",
     "checkedAt": "2026-12-09T09:27:31.000Z",
     "image": "https://m.media-amazon.com/images/P/B0D5W8J5YV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T12:08:52.990Z"
   },
   {
     "id": "auto-b015wnq2he",
@@ -2067,27 +2079,5 @@
     "image": "https://m.media-amazon.com/images/P/B0H9XN7SS2.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T12:21:53.797Z"
-  },
-  {
-    "id": "auto-b0gys862v2",
-    "asin": "B0GYS862V2",
-    "title": "Tastatur Cherry XTRFY K63W Pro Compact Ultra-Wideband, …",
-    "category": "Computer",
-    "price": 140.36,
-    "checkedAt": "2026-12-08T11:59:24.000Z",
-    "image": "https://static.mydealz.de/threads/raw/dowG8/2891487_1/re/768x768/qt/55/2891487_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T12:07:03.738Z"
-  },
-  {
-    "id": "auto-b0dz6hvg14",
-    "asin": "B0DZ6HVG14",
-    "title": "Baseus EnerFill 3-in-1 Qi2 15W MagSafe Ladestation + 45W Ladegerät …",
-    "category": "Zubehör & Laden",
-    "price": 29.06,
-    "checkedAt": "2026-12-08T11:59:42.000Z",
-    "image": "https://static.mydealz.de/threads/raw/eY0nR/2891488_1/re/768x768/qt/55/2891488_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T12:06:57.649Z"
   }
 ]
