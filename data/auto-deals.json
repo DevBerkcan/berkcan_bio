@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0hj9ycqrz",
+    "asin": "B0HJ9YCQRZ",
+    "title": "Apple Watch SE 3 GPS + Cellular, 40 mm (Polarstern)",
+    "category": "Smartphone & Tablet",
+    "price": 279.9,
+    "checkedAt": "2026-12-09T21:36:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HJ9YCQRZ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T21:51:16.349Z"
+  },
+  {
+    "id": "auto-b096klxbvf",
+    "asin": "B096KLXBVF",
+    "title": "SKECHERS Flex Appeal/Advantage 4.0 Gr 38 bis 41 & Gr 36",
+    "category": "Tech",
+    "price": 34.99,
+    "checkedAt": "2026-12-09T21:40:05.000Z",
+    "image": "https://m.media-amazon.com/images/P/B096KLXBVF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T21:51:10.424Z"
+  },
+  {
     "id": "auto-b0cw9yprsh",
     "asin": "B0CW9YPRSH",
     "title": "Braun IPL 279€, dafür 100€ Ticketmaster Konzert Gutschein",
@@ -2159,49 +2181,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DQWHNRH6.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T23:09:53.662Z"
-  },
-  {
-    "id": "auto-b001l68yza",
-    "asin": "B001L68YZA",
-    "title": "Lindt Weihnachts-Marzipan Selection 175 g",
-    "category": "Tech",
-    "price": 11.99,
-    "checkedAt": "2026-12-08T21:42:27.000Z",
-    "image": "https://m.media-amazon.com/images/P/B001L68YZA.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T21:56:57.892Z"
-  },
-  {
-    "id": "auto-b08h99bpjn",
-    "asin": "B08H99BPJN",
-    "title": "Playstation Sony PS5 DualSense Wireless Controller Weiß",
-    "category": "Gaming",
-    "price": 57.99,
-    "checkedAt": "2026-12-08T21:44:02.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08H99BPJN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T21:56:46.516Z"
-  },
-  {
-    "id": "auto-b08kj5w9bn",
-    "asin": "B08KJ5W9BN",
-    "title": "WMF Kult doppelwandige Gläser 250 ml, 6er-Set",
-    "category": "Tech",
-    "price": 31.75,
-    "checkedAt": "2026-12-08T21:39:08.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08KJ5W9BN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T21:41:54.330Z"
-  },
-  {
-    "id": "auto-b09gw62zjn",
-    "asin": "B09GW62ZJN",
-    "title": "Worx WX272.9 NITRO bürstenloser Akku-Schlagschrauber 20V, 300 Nm",
-    "category": "Werkzeug",
-    "price": 84.99,
-    "checkedAt": "2026-12-08T21:40:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09GW62ZJN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T21:41:44.675Z"
   }
 ]
