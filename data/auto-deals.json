@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0f6n72lyq",
+    "asin": "B0F6N72LYQ",
+    "title": "rOtring 500 Feinminenstift – 0,5 mm HB-Mine, roter sechseckiger …",
+    "category": "Tech",
+    "price": 11.29,
+    "checkedAt": "2026-12-09T18:37:45.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F6N72LYQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T18:51:59.525Z"
+  },
+  {
+    "id": "auto-b0flpj16mc",
+    "asin": "B0FLPJ16MC",
+    "title": "LEGO Halloweenkranz (40825), 617 Teile, Halloween-Deko zum Aufhängen",
+    "category": "Spielzeug & LEGO",
+    "price": 21.99,
+    "oldPrice": 39.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-09T17:58:58.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FLPJ16MC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T18:51:42.454Z"
+  },
+  {
     "id": "auto-b0fpxgkbcs",
     "asin": "B0FPXGKBCS",
     "title": "LEGO Speed Champions 77262 Ken Blocks 1965 Ford Mustang Hoonicorn V1",
@@ -2066,17 +2090,6 @@
     "telegramPostedAt": "2026-12-08T19:15:10.462Z"
   },
   {
-    "id": "auto-b0fgy86wsp",
-    "asin": "B0FGY86WSP",
-    "title": "LOGITECH K980 Signature Slim Solar+ (Bluetooth)",
-    "category": "Tech",
-    "price": 47.54,
-    "checkedAt": "2026-12-08T18:50:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FGY86WSP.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T19:00:30.688Z"
-  },
-  {
     "id": "auto-b0fcxlhxj4",
     "asin": "B0FCXLHXJ4",
     "title": "EcoFlow Powerbank 25000mAh 2x140W USB-C Ports und 170W Max!! USB-C + …",
@@ -2086,27 +2099,5 @@
     "image": "https://static.mydealz.de/threads/raw/RvvMH/2891744_1/re/768x768/qt/55/2891744_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T19:00:24.268Z"
-  },
-  {
-    "id": "auto-b0dfpw2y2c",
-    "asin": "B0DFPW2Y2C",
-    "title": "EcoFlow DELTA 3 Plus Powerstation mit 1.024 Wh und vier …",
-    "category": "Tech",
-    "price": 510,
-    "checkedAt": "2026-12-08T18:36:41.000Z",
-    "image": "https://static.mydealz.de/threads/raw/aOyel/2891738_1/re/768x768/qt/55/2891738_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T18:45:28.512Z"
-  },
-  {
-    "id": "auto-b000na2ums",
-    "asin": "B000NA2UMS",
-    "title": "Prime: Arctic Monkeys Favourite Worst Nightmare [Vinyl LP]",
-    "category": "Tech",
-    "price": 17.59,
-    "checkedAt": "2026-12-08T18:40:37.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000NA2UMS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T18:45:22.718Z"
   }
 ]
