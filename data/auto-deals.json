@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0dwngkkkg",
+    "asin": "B0DWNGKKKG",
+    "title": "Swiffer Staubmagnet Nachfüllpackung, 25 Tücher (5×5) mit Febreze-Duft",
+    "category": "Tech",
+    "price": 10.79,
+    "checkedAt": "2026-12-09T11:17:08.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DWNGKKKG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T11:24:07.621Z"
+  },
+  {
     "id": "auto-b0895fypc9",
     "asin": "B0895FYPC9",
     "title": "Bruno Marc Chukka Boots für Herren",
@@ -199,7 +210,8 @@
     "price": 98.59,
     "checkedAt": "2026-12-09T08:35:43.000Z",
     "image": "https://static.mydealz.de/threads/raw/1zfpn/2892045_1/re/768x768/qt/55/2892045_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T11:24:12.522Z"
   },
   {
     "id": "auto-b0f3j2pq91",
@@ -538,7 +550,8 @@
     "price": 14.99,
     "checkedAt": "2026-12-09T07:48:17.000Z",
     "image": "https://m.media-amazon.com/images/P/B08FDLQ265.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T11:24:29.332Z"
   },
   {
     "id": "auto-b0c2s68xs2",
@@ -548,7 +561,8 @@
     "price": 40.99,
     "checkedAt": "2026-12-09T07:48:18.000Z",
     "image": "https://m.media-amazon.com/images/P/B0C2S68XS2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T11:24:24.925Z"
   },
   {
     "id": "auto-b0hgbmm8b2",
@@ -569,7 +583,8 @@
     "price": 89.99,
     "checkedAt": "2026-12-09T07:53:55.000Z",
     "image": "https://m.media-amazon.com/images/P/B0HBZLRFSM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T11:24:20.641Z"
   },
   {
     "id": "queue-b08hl9bhf6",
@@ -2063,17 +2078,6 @@
     "telegramPostedAt": "2026-12-08T11:52:07.887Z"
   },
   {
-    "id": "auto-b0h3v883t8",
-    "asin": "B0H3V883T8",
-    "title": "Heizlüfter 2000W 40dB mit Überhitzungs- & Kippschutz",
-    "category": "Haushalt",
-    "price": 39.99,
-    "checkedAt": "2026-12-08T11:22:30.000Z",
-    "image": "https://static.mydealz.de/threads/raw/MYaC2/2891462_1/re/768x768/qt/55/2891462_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T11:37:23.762Z"
-  },
-  {
     "id": "auto-b0ggntrngz",
     "asin": "B0GGNTRNGZ",
     "title": "Lexar DDR5 SO-DIMM 24GB (1x24GB) 5600MHz CL46 Notebook-Arbeitsspeicher",
@@ -2105,27 +2109,5 @@
     "image": "https://static.mydealz.de/threads/raw/ZPOv9/2891469_1/re/768x768/qt/55/2891469_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T11:37:04.739Z"
-  },
-  {
-    "id": "auto-b0dwxk17nn",
-    "asin": "B0DWXK17NN",
-    "title": "Razer Basilisk V3 Pro 35K Phantom Green Edition - Anpassbare kabellose …",
-    "category": "Tech",
-    "price": 102.19,
-    "checkedAt": "2026-12-08T11:10:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DWXK17NN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T11:22:13.887Z"
-  },
-  {
-    "id": "auto-b0dp5fbv4p",
-    "asin": "B0DP5FBV4P",
-    "title": "ASUS ROG Strix B850-A Gaming WiFi Mainboard Sockel AMD AM5",
-    "category": "Computer",
-    "price": 189.9,
-    "checkedAt": "2026-12-08T11:17:24.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DP5FBV4P.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T11:22:08.239Z"
   }
 ]
