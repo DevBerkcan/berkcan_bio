@@ -1,5 +1,25 @@
 [
   {
+    "id": "auto-b0f19flcdw",
+    "asin": "B0F19FLCDW",
+    "title": "schleich FARM WORLD Großer Holzbauernhof 42602",
+    "category": "Spielzeug & LEGO",
+    "price": 24.99,
+    "checkedAt": "2026-12-09T09:03:54.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F19FLCDW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b09n81lxv6",
+    "asin": "B09N81LXV6",
+    "title": "Uncharted Legacy of Thieves Collection",
+    "category": "Tech",
+    "price": 17.99,
+    "checkedAt": "2026-12-09T09:43:56.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09N81LXV6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b081kvlpkz",
     "asin": "B081KVLPKZ",
     "title": "CHERRY Secure Board 1.0, Security-Tastatur mit Kabel, DE QWERTZ, …",
@@ -340,7 +360,8 @@
     "price": 99,
     "checkedAt": "2026-12-09T07:46:00.000Z",
     "image": "https://m.media-amazon.com/images/P/B0B6WRPZCM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T09:54:21.300Z"
   },
   {
     "id": "auto-b0057lns6a",
@@ -542,7 +563,8 @@
     "price": 49.99,
     "checkedAt": "2026-12-09T06:21:38.000Z",
     "image": "https://m.media-amazon.com/images/P/B0B6D9MBJ6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T09:54:38.509Z"
   },
   {
     "id": "auto-b0dbqb88wt",
@@ -552,7 +574,8 @@
     "price": 42.5,
     "checkedAt": "2026-12-09T06:23:30.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DBQB88WT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T09:54:30.209Z"
   },
   {
     "id": "auto-b0dc72vg9q",
@@ -2068,48 +2091,5 @@
     "image": "https://static.mydealz.de/threads/raw/IL8ge/2891401_1/re/768x768/qt/55/2891401_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T10:07:31.945Z"
-  },
-  {
-    "id": "auto-b08ghd3jwq",
-    "asin": "B08GHD3JWQ",
-    "title": "Tefal Jamie Oliver Pfannenset 24 und 28 cm",
-    "category": "Küche",
-    "price": 59.99,
-    "checkedAt": "2026-12-08T09:40:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08GHD3JWQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b099k8pn17",
-    "asin": "B099K8PN17",
-    "title": "Vitamin B Komplex INTENSE 180 Tabletten",
-    "category": "Smartphone & Tablet",
-    "price": 9.95,
-    "checkedAt": "2026-12-08T09:44:44.000Z",
-    "image": "https://static.mydealz.de/threads/raw/3TBc6/2891381_1/re/768x768/qt/55/2891381_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T10:07:37.241Z"
-  },
-  {
-    "id": "auto-b0d54f46rk",
-    "asin": "B0D54F46RK",
-    "title": "Prime! Girmi MX17 Stabmixer mit Set, 3-in-1 …",
-    "category": "Küche",
-    "price": 19.99,
-    "checkedAt": "2026-12-08T09:44:53.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D54F46RK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T09:52:42.517Z"
-  },
-  {
-    "id": "auto-b0fwd8cxdd",
-    "asin": "B0FWD8CXDD",
-    "title": "Adidas Herren Questar 4 Running Shoes White 9.5SCHUHE - Gr. 44",
-    "category": "Mode & Reise",
-    "price": 24.26,
-    "checkedAt": "2026-12-08T09:50:53.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FWD8CXDD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T09:52:37.143Z"
   }
 ]
