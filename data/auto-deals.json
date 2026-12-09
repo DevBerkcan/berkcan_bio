@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b0dc72vg9q",
+    "asin": "B0DC72VG9Q",
+    "title": "PHILIPS OneBlade Pro 360 Face & Body - elektrischer Rasierer, Trimmer …",
+    "category": "Beauty & Pflege",
+    "price": 50.43,
+    "checkedAt": "2026-12-09T06:03:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DC72VG9Q.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b01mugdder",
     "asin": "B01MUGDDER",
     "title": "Alfred Hitchcock Collection [Digital Remastered & Neu Abgetastet] [7 …",
@@ -51,7 +61,8 @@
     "oldPriceLabel": "Vergleichspreis",
     "checkedAt": "2026-12-09T05:25:47.000Z",
     "image": "https://m.media-amazon.com/images/P/B0D88C7SN4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T06:13:03.906Z"
   },
   {
     "id": "auto-b01mu6o42p",
