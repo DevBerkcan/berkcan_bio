@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-b083xx4251",
+    "asin": "B083XX4251",
+    "title": "Iron Sky - Double Feature - 2 Filme als Set inkl. The Coming Race - …",
+    "category": "Tech",
+    "price": 7.2,
+    "checkedAt": "2026-12-09T06:15:05.000Z",
+    "image": "https://m.media-amazon.com/images/P/B083XX4251.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0b6d9mbj6",
+    "asin": "B0B6D9MBJ6",
+    "title": "KitchenAid Zubehör Fleischwolf - 5KSMFGCA - Zerkleinerer - …",
+    "category": "Tech",
+    "price": 49.99,
+    "checkedAt": "2026-12-09T06:21:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0B6D9MBJ6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0dbqb88wt",
+    "asin": "B0DBQB88WT",
+    "title": "H&M Geschenkkarte - für Deutschland - per Post oder E-Mail - 50 Euro",
+    "category": "Tech",
+    "price": 42.5,
+    "checkedAt": "2026-12-09T06:23:30.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DBQB88WT.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0dc72vg9q",
     "asin": "B0DC72VG9Q",
     "title": "PHILIPS OneBlade Pro 360 Face & Body - elektrischer Rasierer, Trimmer …",
@@ -134,7 +164,8 @@
     "oldPriceLabel": "Vergleichspreis",
     "checkedAt": "2026-12-09T04:36:38.000Z",
     "image": "https://m.media-amazon.com/images/P/B0C8NVNWSV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T06:27:37.486Z"
   },
   {
     "id": "auto-b000ni6mhy",
@@ -1816,42 +1847,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GSH43XC3.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T06:55:29.807Z"
-  },
-  {
-    "id": "auto-b0h8ppndzj",
-    "asin": "B0H8PPNDZJ",
-    "title": "Einhell Akku-Bohrschrauber TE-CD 18/50 Li - Solo",
-    "category": "Werkzeug",
-    "price": 60.47,
-    "checkedAt": "2026-12-08T06:27:20.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H8PPNDZJ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T06:40:46.114Z"
-  },
-  {
-    "id": "auto-b0crdt4f7f",
-    "asin": "B0CRDT4F7F",
-    "title": "Coway Airmega 100 Luftreiniger",
-    "category": "Haushalt",
-    "price": 83.99,
-    "oldPrice": 149.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-08T06:20:09.000Z",
-    "image": "https://static.mydealz.de/threads/raw/SnOGr/2891261_1/re/768x768/qt/55/2891261_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T06:26:02.118Z"
-  },
-  {
-    "id": "auto-b0g676t5yp",
-    "asin": "B0G676T5YP",
-    "title": "PLAYMOBIL Animals & Friends Elefant mit Tierpfleger (72068), 43 Teile, …",
-    "category": "Spielzeug & LEGO",
-    "price": 14.99,
-    "oldPrice": 29.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-08T06:24:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G676T5YP.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T06:25:56.577Z"
   }
 ]
