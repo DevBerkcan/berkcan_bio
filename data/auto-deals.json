@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0f3d2v46j",
+    "asin": "B0F3D2V46J",
+    "title": "Nanoleaf Pegboard Gaming Dock, 3 in 1 RGBIC Tischlampe mit …",
+    "category": "Gaming",
+    "price": 48.99,
+    "checkedAt": "2026-12-09T12:43:17.000Z",
+    "image": "https://static.mydealz.de/threads/raw/cjIyI/2892234_1/re/768x768/qt/55/2892234_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T12:53:36.126Z"
+  },
+  {
+    "id": "auto-b0dqwvrzfk",
+    "asin": "B0DQWVRZFK",
+    "title": "HyperX Cloud Mix 2 Kabellose Over-Ear Gaming- & ANC-Kopfhörer",
+    "category": "Gaming",
+    "price": 79.99,
+    "checkedAt": "2026-12-09T12:43:50.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DQWVRZFK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T12:53:26.887Z"
+  },
+  {
+    "id": "auto-b0h2vn8gbs",
+    "asin": "B0H2VN8GBS",
+    "title": "TCL C2A 27C2A Gaming-Monitor",
+    "category": "Computer",
+    "price": 311.2,
+    "oldPrice": 376.98,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-09T12:51:49.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H2VN8GBS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T12:53:17.515Z"
+  },
+  {
     "id": "auto-b0bn6bpd5y",
     "asin": "B0BN6BPD5Y",
     "title": "Geox Herren U Ghiacciaio Ankle Boot",
@@ -1895,19 +1930,6 @@
     "telegramPostedAt": "2026-12-08T14:20:22.638Z"
   },
   {
-    "id": "auto-b0gy47plfq",
-    "asin": "B0GY47PLFQ",
-    "title": "NICI Kuscheltier Otter Ophelio mit Fisch",
-    "category": "Spielzeug & LEGO",
-    "price": 14.99,
-    "oldPrice": 27.48,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-08T12:43:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GY47PLFQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T14:05:27.578Z"
-  },
-  {
     "id": "auto-b0h763cv2v",
     "asin": "B0H763CV2V",
     "title": "Bodum Bistro Wasserkocher 1.0 Liter mit Temperatureinstellung …",
@@ -1976,40 +1998,5 @@
     "image": "https://m.media-amazon.com/images/P/B0G7JFZQ1R.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T13:06:37.437Z"
-  },
-  {
-    "id": "auto-b0dcp7h3q5",
-    "asin": "B0DCP7H3Q5",
-    "title": "Xbox Series X wieder",
-    "category": "Gaming",
-    "price": 749.99,
-    "checkedAt": "2026-12-08T12:40:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DCP7H3Q5.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T12:52:03.323Z"
-  },
-  {
-    "id": "auto-b0f5gfly4y",
-    "asin": "B0F5GFLY4Y",
-    "title": "Nanoleaf Matter Neon Rope Streifen 5M",
-    "category": "Tech",
-    "price": 62.99,
-    "checkedAt": "2026-12-08T12:42:44.000Z",
-    "image": "https://static.mydealz.de/threads/raw/4py61/2891525_1/re/768x768/qt/55/2891525_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T12:51:57.214Z"
-  },
-  {
-    "id": "auto-b0hk3hzrd1",
-    "asin": "B0HK3HZRD1",
-    "title": "BACARDÍ Pina Colada RTD Cocktail in der Dose, 10 Vol.-%, 12 x 33 cl …",
-    "subtitle": "🔥 221° bei mydealz",
-    "category": "Tech",
-    "price": 5.78,
-    "checkedAt": "2026-12-08T12:43:26.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HK3HZRD1.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 221,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T12:51:50.767Z"
   }
 ]
