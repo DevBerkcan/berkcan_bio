@@ -1,5 +1,67 @@
 [
   {
+    "id": "auto-b0hcbk1pd7",
+    "asin": "B0HCBK1PD7",
+    "title": "Pantasy 85063 Japanisches Badehaus im Schnee, 2847+ Klemmbausteine",
+    "category": "Spielzeug & LEGO",
+    "price": 98.59,
+    "checkedAt": "2026-12-09T08:35:43.000Z",
+    "image": "https://static.mydealz.de/threads/raw/1zfpn/2892045_1/re/768x768/qt/55/2892045_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0f3j2pq91",
+    "asin": "B0F3J2PQ91",
+    "title": "SONGMICS Getränkekistenregal, Aufbewahrungsregal, 2 Ebenen - 105x81cm",
+    "category": "Tech",
+    "price": 24.04,
+    "checkedAt": "2026-12-09T09:09:35.000Z",
+    "image": "https://static.mydealz.de/threads/raw/IeYnQ/2892077_1/re/768x768/qt/55/2892077_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b003m4jle2",
+    "asin": "B003M4JLE2",
+    "title": "PFERD TOOLS Kettensägeschärfgerät CS-X, 3/8 Feilen-ø 5,16 mm Sägezahn …",
+    "category": "Tech",
+    "price": 36.85,
+    "checkedAt": "2026-12-09T09:14:55.000Z",
+    "image": "https://m.media-amazon.com/images/P/B003M4JLE2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0gszhpjc9",
+    "asin": "B0GSZHPJC9",
+    "title": "DREAME BlendLogic Hochleistungs-Mixer, iDetect-Technologie, 2 Tritan …",
+    "category": "Küche",
+    "price": 69,
+    "checkedAt": "2026-12-09T09:15:27.000Z",
+    "image": "https://static.mydealz.de/threads/raw/gbsLr/2892084_1/re/768x768/qt/55/2892084_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0h9rms9wv",
+    "asin": "B0H9RMS9WV",
+    "title": "ECOVACS T90S PRO Omni Black Care kit Saugroboter",
+    "category": "Haushalt",
+    "price": 499,
+    "checkedAt": "2026-12-09T09:23:53.000Z",
+    "image": "https://static.mydealz.de/threads/raw/RfMY1/2892091_1/re/768x768/qt/55/2892091_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "queue-b0fj8x73sn",
+    "asin": "B0FJ8X73SN",
+    "title": "Philips Hue Essential GU10 Spots, 4er-Pack",
+    "subtitle": "White & Color Ambiance mit 2200–6500 K, 345 lm pro Spot.",
+    "category": "Smart Home",
+    "price": 44.99,
+    "checkedAt": "2026-12-09T03:22:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FJ8X73SN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T09:24:36.802Z"
+  },
+  {
     "id": "auto-b074dfmr8k",
     "asin": "B074DFMR8K",
     "title": "Amazon Basics - Runder Gusseisen-Schmortopf, Eingebrannt, Zwei Griffe, …",
@@ -39,7 +101,8 @@
     "checkedAt": "2026-12-09T08:57:32.000Z",
     "image": "https://static.mydealz.de/threads/raw/xTkGi/2843189_1/re/768x768/qt/55/2843189_1.jpg",
     "temperature": 218,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T09:24:56.040Z"
   },
   {
     "id": "auto-b0hlq7964t",
@@ -705,7 +768,8 @@
     "checkedAt": "2026-12-09T00:03:36.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DXLBZF4Q.03._SCLZZZZZZZ_SX500_.jpg",
     "temperature": 118,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T09:25:00.582Z"
   },
   {
     "id": "auto-b09b1gfm3r",
