@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b086r61km1",
+    "asin": "B086R61KM1",
+    "title": "Porto Cruz Tawny Portwein (7,05€ im 5er-Abo)",
+    "category": "Tech",
+    "price": 7.88,
+    "checkedAt": "2026-12-09T01:34:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B086R61KM1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0fssxnqm8",
+    "asin": "B0FSSXNQM8",
+    "title": "Grey Attack - Back To Greysland - Vinyl |",
+    "category": "Tech",
+    "price": 12.45,
+    "oldPrice": 31.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-09T01:26:13.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FSSXNQM8.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b09yw1q6jk",
     "asin": "B09YW1Q6JK",
     "title": "Jura 14 Jahre American Rye Cask Single Malt Scotch Whisky",
