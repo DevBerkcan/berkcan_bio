@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0db7cfl23",
+    "asin": "B0DB7CFL23",
+    "title": "Reebok Unisex Question GolfSneaker (Größe 40)",
+    "category": "Mode & Reise",
+    "price": 41,
+    "checkedAt": "2026-12-09T20:39:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DB7CFL23.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T20:52:12.445Z"
+  },
+  {
+    "id": "auto-b0dt496747",
+    "asin": "B0DT496747",
+    "title": "Gillette Fusion 5 Power Rasierer inkl. 13 Rasierklingen",
+    "subtitle": "🔥 242° bei mydealz",
+    "category": "Beauty & Pflege",
+    "price": 30.39,
+    "checkedAt": "2026-12-09T20:42:33.000Z",
+    "image": "https://static.mydealz.de/threads/raw/63l5Z/2870061_1/re/768x768/qt/55/2870061_1.jpg",
+    "temperature": 242,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T20:52:02.762Z"
+  },
+  {
     "id": "auto-b09r3qnlr9",
     "asin": "B09R3QNLR9",
     "title": "Exploding Kittens Zombie Kittens, 2-5 Players, Ages 7+ Card Game |",
@@ -2213,18 +2237,5 @@
     "image": "https://static.mydealz.de/threads/raw/NT7SN/2891799_1/re/768x768/qt/55/2891799_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T21:12:23.090Z"
-  },
-  {
-    "id": "auto-b0053exmx0",
-    "asin": "B0053EXMX0",
-    "title": "Timex Expedition Intelligent Quartz Tide-Temp-Compass Herrenuhr",
-    "category": "Tech",
-    "price": 109.89,
-    "oldPrice": 185,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-08T20:45:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0053EXMX0.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T20:57:39.749Z"
   }
 ]
