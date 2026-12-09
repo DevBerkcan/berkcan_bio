@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0895fypc9",
+    "asin": "B0895FYPC9",
+    "title": "Bruno Marc Chukka Boots für Herren",
+    "category": "Tech",
+    "price": 32.33,
+    "checkedAt": "2026-12-09T11:03:18.000Z",
+    "image": "https://static.mydealz.de/threads/raw/yPDOG/2892166_1/re/768x768/qt/55/2892166_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T11:08:51.662Z"
+  },
+  {
+    "id": "auto-b0c4pvb5g6",
+    "asin": "B0C4PVB5G6",
+    "title": "Amazon Prime & Otto Up Plus: Otter Nici Oda & Odalina Kuschelkissen",
+    "category": "Spielzeug & LEGO",
+    "price": 15.99,
+    "oldPrice": 27.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-09T10:21:50.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C4PVB5G6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T11:08:41.040Z"
+  },
+  {
     "id": "auto-b0dfhm62zj",
     "asin": "B0DFHM62ZJ",
     "title": "Licher Natur Radler Alkoholfrei 24 × 0,5 l (0,57 €/Dose",
@@ -87,7 +111,8 @@
     "price": 739,
     "checkedAt": "2026-12-09T09:55:13.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DDZ6P92X.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T11:09:00.740Z"
   },
   {
     "id": "auto-b08473lgsc",
@@ -97,7 +122,8 @@
     "price": 19.24,
     "checkedAt": "2026-12-09T09:58:25.000Z",
     "image": "https://m.media-amazon.com/images/P/B08473LGSC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T11:08:56.282Z"
   },
   {
     "id": "auto-b000jiccrw",
@@ -128,7 +154,8 @@
     "price": 24.99,
     "checkedAt": "2026-12-09T09:03:54.000Z",
     "image": "https://m.media-amazon.com/images/P/B0F19FLCDW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T11:09:23.319Z"
   },
   {
     "id": "auto-b09n81lxv6",
@@ -149,7 +176,8 @@
     "price": 63.79,
     "checkedAt": "2026-12-09T09:31:31.000Z",
     "image": "https://m.media-amazon.com/images/P/B081KVLPKZ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T11:09:05.326Z"
   },
   {
     "id": "queue-b0fvg2l52q",
@@ -192,7 +220,8 @@
     "price": 36.85,
     "checkedAt": "2026-12-09T09:14:55.000Z",
     "image": "https://m.media-amazon.com/images/P/B003M4JLE2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T11:09:14.597Z"
   },
   {
     "id": "auto-b0gszhpjc9",
@@ -213,7 +242,8 @@
     "price": 499,
     "checkedAt": "2026-12-09T09:23:53.000Z",
     "image": "https://static.mydealz.de/threads/raw/RfMY1/2892091_1/re/768x768/qt/55/2892091_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T11:09:10.326Z"
   },
   {
     "id": "queue-b0fj8x73sn",
@@ -256,7 +286,8 @@
     "price": 19.28,
     "checkedAt": "2026-12-09T09:07:38.000Z",
     "image": "https://m.media-amazon.com/images/P/B003WIHR44.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T11:09:18.925Z"
   },
   {
     "id": "auto-b0d5415q27",
@@ -304,7 +335,8 @@
     "price": 29.99,
     "checkedAt": "2026-12-09T08:46:01.000Z",
     "image": "https://static.mydealz.de/threads/raw/S4U8E/2892050_1/re/768x768/qt/55/2892050_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T11:09:31.774Z"
   },
   {
     "id": "auto-b08x18tcgs",
@@ -2075,17 +2107,6 @@
     "telegramPostedAt": "2026-12-08T11:37:04.739Z"
   },
   {
-    "id": "auto-b0cxsygpgf",
-    "asin": "B0CXSYGPGF",
-    "title": "EMEET NOVA 4K Webcam mit PDAF Autofokus",
-    "category": "Computer",
-    "price": 39.99,
-    "checkedAt": "2026-12-08T11:07:54.000Z",
-    "image": "https://static.mydealz.de/threads/raw/xL4LC/2891450_1/re/768x768/qt/55/2891450_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T11:22:20.428Z"
-  },
-  {
     "id": "auto-b0dwxk17nn",
     "asin": "B0DWXK17NN",
     "title": "Razer Basilisk V3 Pro 35K Phantom Green Edition - Anpassbare kabellose …",
@@ -2106,16 +2127,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DP5FBV4P.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T11:22:08.239Z"
-  },
-  {
-    "id": "auto-b0hgmjnj35",
-    "asin": "B0HGMJNJ35",
-    "title": "JUSKYS Rollator Vital – Petrol, bis 130kg belastbar, 6-fach …",
-    "category": "Tech",
-    "price": 67.99,
-    "checkedAt": "2026-12-08T11:02:32.000Z",
-    "image": "https://static.mydealz.de/threads/raw/3GuaK/2891447_1/re/768x768/qt/55/2891447_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T11:06:55.096Z"
   }
 ]
