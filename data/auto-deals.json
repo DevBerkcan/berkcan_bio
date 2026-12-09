@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b09r3qnlr9",
+    "asin": "B09R3QNLR9",
+    "title": "Exploding Kittens Zombie Kittens, 2-5 Players, Ages 7+ Card Game |",
+    "category": "Spielzeug & LEGO",
+    "price": 16.99,
+    "checkedAt": "2026-12-09T19:25:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09R3QNLR9.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T20:37:22.711Z"
+  },
+  {
+    "id": "auto-b008tlgfw4",
+    "asin": "B008TLGFW4",
+    "title": "EMSA Travel Mug, Classic Thermobecher, 0,36 L, Doppelwand",
+    "category": "Tech",
+    "price": 14.99,
+    "checkedAt": "2026-12-09T20:27:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B008TLGFW4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T20:37:11.894Z"
+  },
+  {
+    "id": "auto-b09djg1cxs",
+    "asin": "B09DJG1CXS",
+    "title": "The Garden of Sinners – limitierte Blu-ray-Premiumbox mit 7 Filmen + …",
+    "category": "Bücher & Filme",
+    "price": 42.27,
+    "checkedAt": "2026-12-09T20:28:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09DJG1CXS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T20:37:06.751Z"
+  },
+  {
     "id": "auto-b0gcpr8kpl",
     "asin": "B0GCPR8KPL",
     "title": "schleich ELDRADOR",
@@ -2193,16 +2226,5 @@
     "image": "https://m.media-amazon.com/images/P/B0053EXMX0.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T20:57:39.749Z"
-  },
-  {
-    "id": "auto-b0f8vj43d3",
-    "asin": "B0F8VJ43D3",
-    "title": "EcoFlow Powerbank 20000mAh 230W MAX PD3.0 QC mit 60cm ausziehbarem …",
-    "category": "Zubehör & Laden",
-    "price": 47.99,
-    "checkedAt": "2026-12-08T20:30:15.000Z",
-    "image": "https://static.mydealz.de/threads/raw/OBBqL/2891782_1/re/768x768/qt/55/2891782_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T20:43:00.051Z"
   }
 ]
