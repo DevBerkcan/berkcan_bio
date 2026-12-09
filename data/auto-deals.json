@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b09qgztyy2",
+    "asin": "B09QGZTYY2",
+    "title": "Isle of Raasay The Draam Single Malt Scotch Whisky 0,7l 46,4%",
+    "category": "Lebensmittel & Drinks",
+    "price": 40.9,
+    "checkedAt": "2026-12-09T08:05:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09QGZTYY2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T08:10:56.123Z"
+  },
+  {
+    "id": "auto-b0gz2zcdhx",
+    "asin": "B0GZ2ZCDHX",
+    "title": "UGREEN M571S Vertikale Ergonomische Maus",
+    "category": "Computer",
+    "price": 17.09,
+    "oldPrice": 22.56,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-09T07:58:24.000Z",
+    "image": "https://static.mydealz.de/threads/raw/okJXp/2892017_1/re/768x768/qt/55/2892017_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T08:10:50.908Z"
+  },
+  {
+    "id": "queue-b0dt9mmztl",
+    "asin": "B0DT9MMZTL",
+    "title": "UGREEN FineCam Lite 4K Webcam mit Autofokus",
+    "subtitle": "4K-UHD, Autofokus, Dual-Mikrofon und Objektivabdeckung fürs Homeoffice.",
+    "category": "Computer",
+    "price": 27.67,
+    "oldPrice": 31.16,
+    "checkedAt": "2026-12-09T07:35:29.000Z",
+    "image": "https://static.mydealz.de/threads/raw/3PdQy/2892002_1/re/768x768/qt/55/2892002_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T08:10:34.969Z"
+  },
+  {
     "id": "auto-b0f18ygvmp",
     "asin": "B0F18YGVMP",
     "title": "LEGO Speed Champions Ferrari SF-24 F1 Rennauto 77242",
@@ -81,19 +118,6 @@
     "image": "https://m.media-amazon.com/images/P/B08HL9BHF6.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T07:55:40.021Z"
-  },
-  {
-    "id": "auto-b0dt9mmztl",
-    "asin": "B0DT9MMZTL",
-    "title": "UGREEN FineCam Lite 4K – UHD Webcam",
-    "category": "Computer",
-    "price": 27.67,
-    "oldPrice": 31.16,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-09T07:35:29.000Z",
-    "image": "https://static.mydealz.de/threads/raw/3PdQy/2892002_1/re/768x768/qt/55/2892002_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T07:56:01.882Z"
   },
   {
     "id": "auto-b0g1mpgvz7",
@@ -1886,17 +1910,6 @@
     "temperature": 101,
     "source": "auto",
     "telegramPostedAt": "2026-12-08T08:53:46.559Z"
-  },
-  {
-    "id": "auto-b0bsxfmzyw",
-    "asin": "B0BSXFMZYW",
-    "title": "Schmidt Spiele 42546 Sorgenfresser, Ernie aus der Sesamstrasse, …",
-    "category": "Spielzeug & LEGO",
-    "price": 17.99,
-    "checkedAt": "2026-12-08T08:01:08.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BSXFMZYW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T09:23:09.502Z"
   },
   {
     "id": "auto-b0843r4q1g",
