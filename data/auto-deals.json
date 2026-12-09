@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b01lzewv8t",
+    "asin": "B01LZEWV8T",
+    "title": "Einhell Sägekettenschärfgerät GC-CS 85 E",
+    "category": "Werkzeug",
+    "price": 31.99,
+    "checkedAt": "2026-12-09T17:05:40.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01LZEWV8T.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T17:22:10.350Z"
+  },
+  {
+    "id": "auto-b0fl2kl9cl",
+    "asin": "B0FL2KL9CL",
+    "title": "Gigabyte AORUS FO27Q5P – 27\" QHD OLED mit 500hz Gaming-Monitor",
+    "category": "Computer",
+    "price": 599,
+    "checkedAt": "2026-12-09T17:15:14.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FL2KL9CL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T17:22:03.684Z"
+  },
+  {
+    "id": "auto-b0049u0dmc",
+    "asin": "B0049U0DMC",
+    "title": "Lavazza Qualità Oro 1 kg, 100% Arabica Kaffeebohnen",
+    "subtitle": "🔥 101° bei mydealz",
+    "category": "Lebensmittel & Drinks",
+    "price": 14.84,
+    "checkedAt": "2026-12-09T17:11:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0049U0DMC.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 101,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T17:21:57.351Z"
+  },
+  {
     "id": "auto-b0hjwnkm3s",
     "asin": "B0HJWNKM3S",
     "title": "HUAWEI FreeBuds SE 5 MAX – 80 h Akku, 52 dB ANC, Bluetooth 6.0, LDAC, …",
@@ -1444,7 +1479,8 @@
     "price": 25.74,
     "checkedAt": "2026-12-09T02:50:36.000Z",
     "image": "https://static.mydealz.de/threads/raw/ANegn/2891912_1/re/768x768/qt/55/2891912_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T17:22:15.725Z"
   },
   {
     "id": "auto-b00ejsjy8s",
@@ -1454,7 +1490,8 @@
     "price": 99.93,
     "checkedAt": "2026-12-09T02:41:38.000Z",
     "image": "https://m.media-amazon.com/images/P/B00EJSJY8S.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T17:22:23.797Z"
   },
   {
     "id": "auto-b0fgqk6l57",
@@ -2050,16 +2087,5 @@
     "image": "https://static.mydealz.de/threads/raw/HZ4SD/2891714_1/re/768x768/qt/55/2891714_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T18:01:05.280Z"
-  },
-  {
-    "id": "auto-b09s6cx3m2",
-    "asin": "B09S6CX3M2",
-    "title": "Christiane F. - Wir Kinder vom Bahnhof Zoo - 4K Blu-ray + Blu",
-    "category": "Bücher & Filme",
-    "price": 12.74,
-    "checkedAt": "2026-12-08T17:07:33.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09S6CX3M2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T17:17:27.237Z"
   }
 ]
