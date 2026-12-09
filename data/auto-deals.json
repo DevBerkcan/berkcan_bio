@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0dk54776f",
+    "asin": "B0DK54776F",
+    "title": "SwitchBot Relay 1PM – WLAN-Relais mit Leistungsmessung, 2er-Pack, …",
+    "category": "Tech",
+    "price": 16.14,
+    "checkedAt": "2026-12-09T16:38:06.000Z",
+    "image": "https://static.mydealz.de/threads/raw/TniMl/2892381_1/re/768x768/qt/55/2892381_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T16:51:25.725Z"
+  },
+  {
+    "id": "auto-b0gvk36kn3",
+    "asin": "B0GVK36KN3",
+    "title": "OPPO Pad 5 5G 8/128 GB Tablet mit LTE-Modul",
+    "category": "Smartphone & Tablet",
+    "price": 311.3,
+    "checkedAt": "2026-12-09T16:43:23.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GVK36KN3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T16:51:14.329Z"
+  },
+  {
     "id": "auto-b0dphx5bx1",
     "asin": "B0DPHX5BX1",
     "title": "roborock F25 ACE Combo 5-in-1 Nass-Trocken-Sauger, kabellos, 20.000 …",
@@ -309,7 +331,8 @@
     "price": 29.99,
     "checkedAt": "2026-12-09T13:51:30.000Z",
     "image": "https://m.media-amazon.com/images/P/B0GSH6FCBN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T16:51:30.056Z"
   },
   {
     "id": "auto-b0bwy76mwd",
@@ -2068,27 +2091,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CJVNGMFL.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T17:02:39.250Z"
-  },
-  {
-    "id": "auto-b0h86xv213",
-    "asin": "B0H86XV213",
-    "title": "XIAOMI Smart Band 11, Fitnesstracker, 1,72'' AMOLED, 21 Tage Akku",
-    "category": "Smartphone & Tablet",
-    "price": 50.99,
-    "checkedAt": "2026-12-08T16:39:25.000Z",
-    "image": "https://static.mydealz.de/threads/raw/yaRQ7/2891681_1/re/768x768/qt/55/2891681_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T16:47:53.812Z"
-  },
-  {
-    "id": "auto-b0dt78ym6p",
-    "asin": "B0DT78YM6P",
-    "title": "16GB GIGABYTE Radeon RX 9070 Gaming OC 16G, 256bit GDDR6, 2x HDMI, 2x …",
-    "category": "Computer",
-    "price": 811.25,
-    "checkedAt": "2026-12-08T16:44:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DT78YM6P.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T16:47:47.079Z"
   }
 ]
