@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0gcp3msq6",
+    "asin": "B0GCP3MSQ6",
+    "title": "schleich ELDRADOR",
+    "category": "Spielzeug & LEGO",
+    "price": 11.99,
+    "checkedAt": "2026-12-09T18:56:40.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GCP3MSQ6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T20:07:14.710Z"
+  },
+  {
+    "id": "auto-b0b2ttjn16",
+    "asin": "B0B2TTJN16",
+    "title": "Der Herr der Ringe - Trilogie * EXTENDED EDITIONS (6x Blu-ray) 17 …",
+    "category": "Bücher & Filme",
+    "price": 19.99,
+    "checkedAt": "2026-12-09T19:54:59.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0B2TTJN16.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T20:07:08.955Z"
+  },
+  {
+    "id": "auto-b08l5bvkyn",
+    "asin": "B08L5BVKYN",
+    "title": "Best Sporting Inliner Inline Skates Größe 39-40 & 41-42",
+    "category": "Tech",
+    "price": 27.99,
+    "checkedAt": "2026-12-09T19:56:29.000Z",
+    "image": "https://static.mydealz.de/threads/raw/Hgemr/2892510_1/re/768x768/qt/55/2892510_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T20:07:03.462Z"
+  },
+  {
     "id": "auto-b0fpxg2r7j",
     "asin": "B0FPXG2R7J",
     "title": "LEGO Harry Potter Hagrids und Harrys Flucht aus dem Ligusterweg 76459",
@@ -2125,18 +2158,5 @@
     "image": "https://static.mydealz.de/threads/raw/OBBqL/2891782_1/re/768x768/qt/55/2891782_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T20:43:00.051Z"
-  },
-  {
-    "id": "auto-b0cy6839mh",
-    "asin": "B0CY6839MH",
-    "title": "HP Color LaserJet Pro MFP 3302sdwg Multifunktionsfarblaserdrucker",
-    "subtitle": "🔥 103° bei mydealz",
-    "category": "Computer",
-    "price": 289.99,
-    "checkedAt": "2026-12-08T19:57:16.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CY6839MH.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 103,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T20:13:56.908Z"
   }
 ]
