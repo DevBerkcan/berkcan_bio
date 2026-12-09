@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0c466cnt2",
+    "asin": "B0C466CNT2",
+    "title": "Lip Smacker Sammeldeal, Coca Cola Tin Collection, Lippenbalsam - 6er …",
+    "category": "Tech",
+    "price": 8.54,
+    "checkedAt": "2026-12-09T10:25:19.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C466CNT2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T10:39:01.782Z"
+  },
+  {
+    "id": "auto-b0gtzwch5h",
+    "asin": "B0GTZWCH5H",
+    "title": "MSI Forge 340 Wireless Sky - Kabellose Gaming Maus |",
+    "category": "Computer",
+    "price": 17.99,
+    "checkedAt": "2026-12-09T10:32:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GTZWCH5H.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T10:38:56.493Z"
+  },
+  {
     "id": "auto-b0d5w8j5yv",
     "asin": "B0D5W8J5YV",
     "title": "LEGO Icons - Der Herr der Ringe: Barad-dûr (10333)",
@@ -180,7 +202,8 @@
     "price": 17.25,
     "checkedAt": "2026-12-09T08:56:23.000Z",
     "image": "https://m.media-amazon.com/images/P/B074DFMR8K.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T10:38:51.168Z"
   },
   {
     "id": "auto-b009rumt76",
@@ -2083,16 +2106,5 @@
     "image": "https://m.media-amazon.com/images/P/B0HHN2G8LB.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-08T10:51:58.623Z"
-  },
-  {
-    "id": "auto-b0g1zdddg4",
-    "asin": "B0G1ZDDDG4",
-    "title": "Marvel Cosmic Invasion – Deluxe Edition",
-    "category": "Tech",
-    "price": 34.99,
-    "checkedAt": "2026-12-08T10:29:05.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G1ZDDDG4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T10:37:10.452Z"
   }
 ]
