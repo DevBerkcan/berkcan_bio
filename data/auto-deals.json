@@ -1,5 +1,88 @@
 [
   {
+    "id": "auto-b0f18ygvmp",
+    "asin": "B0F18YGVMP",
+    "title": "LEGO Speed Champions Ferrari SF-24 F1 Rennauto 77242",
+    "category": "Spielzeug & LEGO",
+    "price": 16.49,
+    "checkedAt": "2026-12-09T07:04:01.000Z",
+    "image": "https://static.mydealz.de/threads/raw/ZOAaa/2891975_1/re/768x768/qt/55/2891975_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0b6wrpzcm",
+    "asin": "B0B6WRPZCM",
+    "title": "Fitbit Versa 4 Smartwatch mit GPS, AMOLED, 6 Tage Laufzeit, inkl. 3 …",
+    "category": "Smartphone & Tablet",
+    "price": 99,
+    "checkedAt": "2026-12-09T07:46:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0B6WRPZCM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0057lns6a",
+    "asin": "B0057LNS6A",
+    "title": "Nightmare on Elm Street Collection (Blu-ray)",
+    "category": "Bücher & Filme",
+    "price": 19.99,
+    "checkedAt": "2026-12-09T07:46:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0057LNS6A.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b08fdlq265",
+    "asin": "B08FDLQ265",
+    "title": "MSI Clutch GM08 Gaming Maus",
+    "category": "Computer",
+    "price": 14.99,
+    "checkedAt": "2026-12-09T07:48:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08FDLQ265.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0c2s68xs2",
+    "asin": "B0C2S68XS2",
+    "title": "Amazon Echo Spot (2024), smarter Wecker mit sattem Klang und Alexa …",
+    "category": "Amazon-Geräte",
+    "price": 40.99,
+    "checkedAt": "2026-12-09T07:48:18.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C2S68XS2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0hgbmm8b2",
+    "asin": "B0HGBMM8B2",
+    "title": "Lenovo L24-4r | Monitor | 23.8\" FHD | 165Hz Homeoffice | 1920 x 1080 | …",
+    "category": "Computer",
+    "price": 89.99,
+    "checkedAt": "2026-12-09T07:53:11.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HGBMM8B2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0hbzlrfsm",
+    "asin": "B0HBZLRFSM",
+    "title": "Logitech G Pro X Superlight 2 Dex SE kabellose Gaming-Maus, 44K DPI, …",
+    "category": "Computer",
+    "price": 89.99,
+    "checkedAt": "2026-12-09T07:53:55.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HBZLRFSM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "queue-b08hl9bhf6",
+    "asin": "B08HL9BHF6",
+    "title": "Samsung WD8ETA049BX Waschtrockner 8/5 kg, 1.400 U/min",
+    "subtitle": "2-in-1 Waschen & Trocknen mit Ecobubble und AirWash – spart Platz.",
+    "category": "Haushalt",
+    "price": 490.95,
+    "oldPrice": 607.99,
+    "checkedAt": "2026-12-09T04:46:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08HL9BHF6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T07:55:40.021Z"
+  },
+  {
     "id": "auto-b0dt9mmztl",
     "asin": "B0DT9MMZTL",
     "title": "UGREEN FineCam Lite 4K – UHD Webcam",
@@ -9,7 +92,8 @@
     "oldPriceLabel": "Vergleichspreis",
     "checkedAt": "2026-12-09T07:35:29.000Z",
     "image": "https://static.mydealz.de/threads/raw/3PdQy/2892002_1/re/768x768/qt/55/2892002_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T07:56:01.882Z"
   },
   {
     "id": "auto-b0g1mpgvz7",
@@ -165,7 +249,8 @@
     "price": 7.2,
     "checkedAt": "2026-12-09T06:15:05.000Z",
     "image": "https://m.media-amazon.com/images/P/B083XX4251.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-09T07:55:56.464Z"
   },
   {
     "id": "auto-b0b6d9mbj6",
@@ -289,18 +374,6 @@
     "image": "https://m.media-amazon.com/images/P/B09D7R2YX7.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T07:41:10.295Z"
-  },
-  {
-    "id": "auto-b08hl9bhf6",
-    "asin": "B08HL9BHF6",
-    "title": "Samsung WD8ETA049BX/EG Waschtrockner",
-    "category": "Haushalt",
-    "price": 490.95,
-    "oldPrice": 607.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-09T04:46:31.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08HL9BHF6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
   },
   {
     "id": "auto-b0b59z1x62",
@@ -1778,18 +1851,6 @@
     "telegramPostedAt": "2026-12-08T09:37:57.643Z"
   },
   {
-    "id": "queue-b0h4vkfr75",
-    "asin": "B0H4VKFR75",
-    "title": "Hello Kitty Party Land Launch Edition (Switch 1 & 2)",
-    "subtitle": "Partyspiel als Launch Edition, läuft auf Switch 1 und Switch 2.",
-    "category": "Gaming",
-    "price": 34.99,
-    "checkedAt": "2026-12-08T07:48:13.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H4VKFR75.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T09:22:53.849Z"
-  },
-  {
     "id": "auto-b0dln4rlqf",
     "asin": "B0DLN4RLQF",
     "title": "UGREEN HDMI Switch 3 in 1 Out 4K",
@@ -1801,18 +1862,6 @@
     "temperature": 1086,
     "source": "auto",
     "telegramPostedAt": "2026-12-08T09:08:27.083Z"
-  },
-  {
-    "id": "queue-b0f2fl996d",
-    "asin": "B0F2FL996D",
-    "title": "Twinkly Strings HD RGB+W Lichterkette, 700 LEDs",
-    "subtitle": "Smarte RGB+W-Lichterkette mit 700 LEDs für Baum oder Deko.",
-    "category": "Licht & Garten",
-    "price": 126.99,
-    "checkedAt": "2026-12-08T07:53:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F2FL996D.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T09:08:10.018Z"
   },
   {
     "id": "auto-b0df7wq3k3",
@@ -1893,52 +1942,5 @@
     "temperature": 425,
     "source": "auto",
     "telegramPostedAt": "2026-12-08T08:24:14.972Z"
-  },
-  {
-    "id": "auto-b07tq86781",
-    "asin": "B07TQ86781",
-    "title": "Amazon Basics Multitool Messer 8-in-1 aus Edelstahl, Taschenmesser mit …",
-    "category": "Küche",
-    "price": 10.58,
-    "checkedAt": "2026-12-08T07:54:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07TQ86781.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T08:09:25.649Z"
-  },
-  {
-    "id": "queue-b0gkgn7chm",
-    "asin": "B0GKGN7CHM",
-    "title": "ASUS TUF Gaming B850-PRO WIFI7 W NEO AM5-Mainboard",
-    "subtitle": "ATX-Board für AM5 mit WiFi 7, PCIe 5.0 und drei M.2-Slots.",
-    "category": "Computer",
-    "price": 189,
-    "checkedAt": "2026-12-08T07:42:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GKGN7CHM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T08:09:08.532Z"
-  },
-  {
-    "id": "auto-b0brtc2bgz",
-    "asin": "B0BRTC2BGZ",
-    "title": "Angeln Angelrolle - Abu Garcia Revo X Spinnangelrolle SP30 3000er",
-    "category": "Tech",
-    "price": 67.56,
-    "checkedAt": "2026-12-08T07:50:27.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BRTC2BGZ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T07:54:42.981Z"
-  },
-  {
-    "id": "auto-b09w8s7vxh",
-    "asin": "B09W8S7VXH",
-    "title": "Tefal Jamie Oliver Kochmesser 20 cm (K2670155)",
-    "category": "Küche",
-    "price": 19.99,
-    "oldPrice": 30.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-08T07:45:15.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09W8S7VXH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T07:54:36.116Z"
   }
 ]
