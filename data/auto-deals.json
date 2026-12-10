@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b004cyz7zi",
+    "asin": "B004CYZ7ZI",
+    "title": "Fireball Cinnamon Whisky Liqueur, Zimt, 33% vol, 700ml",
+    "category": "Lebensmittel & Drinks",
+    "price": 8.45,
+    "checkedAt": "2026-12-10T13:16:27.000Z",
+    "image": "https://m.media-amazon.com/images/P/B004CYZ7ZI.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T13:17:57.724Z"
+  },
+  {
+    "id": "auto-b0fpxdpnp7",
+    "asin": "B0FPXDPNP7",
+    "title": "LEGO Ninjago Duell mit Jays Drachen-Mech 71853",
+    "category": "Spielzeug & LEGO",
+    "price": 11.69,
+    "oldPrice": 19.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-10T12:15:09.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXDPNP7.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T13:17:52.122Z"
+  },
+  {
     "id": "auto-b0hcbywqg4",
     "asin": "B0HCBYWQG4",
     "title": "Media Waschtrockner MFV3ED80BA10 8/6 kg EEK A-10%",
@@ -1691,17 +1715,6 @@
     "telegramPostedAt": "2026-12-09T14:36:43.594Z"
   },
   {
-    "id": "auto-b0gg9wscnc",
-    "asin": "B0GG9WSCNC",
-    "title": "Verflixt Verzaubert Nominiert für das Kinderspiel des Jahres 2026",
-    "category": "Spielzeug & LEGO",
-    "price": 15.99,
-    "checkedAt": "2026-12-09T13:11:56.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GG9WSCNC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T17:06:22.373Z"
-  },
-  {
     "id": "auto-b0g2921742",
     "asin": "B0G2921742",
     "title": "Reolink 2K Kabellose Flutlicht Kamera Akku, SolarEase, Farbnachtsicht",
@@ -1791,16 +1804,5 @@
     "temperature": 335,
     "source": "auto",
     "telegramPostedAt": "2026-12-09T14:07:07.365Z"
-  },
-  {
-    "id": "auto-b0h6cjbxtk",
-    "asin": "B0H6CJBXTK",
-    "title": "DANISH ENDURANCE Merino Schlauchschal, Multifunktionstuch, …",
-    "category": "Tech",
-    "price": 19.95,
-    "checkedAt": "2026-12-09T13:12:41.000Z",
-    "image": "https://static.mydealz.de/threads/raw/5H7m1/2892248_1/re/768x768/qt/55/2892248_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T13:22:55.402Z"
   }
 ]
