@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0gjdt9tws",
+    "asin": "B0GJDT9TWS",
+    "title": "Long Gone Days Collector's Edition (PS5)",
+    "category": "Gaming",
+    "price": 48.66,
+    "checkedAt": "2026-12-10T08:08:13.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GJDT9TWS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T08:21:04.934Z"
+  },
+  {
+    "id": "auto-b0f2bc2dc6",
+    "asin": "B0F2BC2DC6",
+    "title": "Get Trend Kinder Socken-Adventskalender 2026 (24 Paar) – Teenage …",
+    "category": "Tech",
+    "price": 11.29,
+    "checkedAt": "2026-12-10T08:11:04.000Z",
+    "image": "https://static.mydealz.de/threads/raw/HIN3g/2892727_1/re/768x768/qt/55/2892727_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T08:20:59.587Z"
+  },
+  {
+    "id": "auto-b0hgqy83kw",
+    "asin": "B0HGQY83KW",
+    "title": "Aioneus 2er-Pack USB-C Schnellladegeräte 20W PD 3.0",
+    "category": "Zubehör & Laden",
+    "price": 7.98,
+    "oldPrice": 9.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-10T08:06:25.000Z",
+    "image": "https://static.mydealz.de/threads/raw/Y5APY/2892724_1/re/768x768/qt/55/2892724_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T08:20:52.916Z"
+  },
+  {
     "id": "auto-b0bvh8zfz2",
     "asin": "B0BVH8ZFZ2",
     "title": "Engelsrufer filigrane Keep it so simple Damen Creole Lola aus …",
@@ -1724,27 +1759,5 @@
     "image": "https://m.media-amazon.com/images/P/B0000ES6T6.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T08:40:25.775Z"
-  },
-  {
-    "id": "auto-b0df7d3rgb",
-    "asin": "B0DF7D3RGB",
-    "title": "Corsair Nautilus 240 RS ARGB – 240-mm-CPU-Wasserkühlung, schwarz",
-    "category": "Tech",
-    "price": 61.89,
-    "checkedAt": "2026-12-09T08:15:33.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DF7D3RGB.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T08:40:39.843Z"
-  },
-  {
-    "id": "auto-b0h5nd4xqd",
-    "asin": "B0H5ND4XQD",
-    "title": "FLEXISPOT ErgoX Max Grau bis 300 kg, Ergonomischer Bürostuhl mit 4D …",
-    "category": "Tech",
-    "price": 319.99,
-    "checkedAt": "2026-12-09T08:18:46.000Z",
-    "image": "https://static.mydealz.de/threads/raw/4MPCC/2892032_1/re/768x768/qt/55/2892032_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T08:25:48.072Z"
   }
 ]
