@@ -1,5 +1,28 @@
 [
   {
+    "id": "auto-b0cn1bylky",
+    "asin": "B0CN1BYLKY",
+    "title": "Flos Taccia Small in Mattweiß – Design von Achille & Pier Giacomo …",
+    "category": "Tech",
+    "price": 701.95,
+    "checkedAt": "2026-12-10T07:37:36.000Z",
+    "image": "https://static.mydealz.de/threads/raw/2dX4q/2892705_1/re/768x768/qt/55/2892705_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0h3wfr727",
+    "asin": "B0H3WFR727",
+    "title": "Turtle Beach PlayTrek Travel Case für Nintendo Switch 2 – Animal …",
+    "category": "Gaming",
+    "price": 14.99,
+    "oldPrice": 24.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-10T07:43:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H3WFR727.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T07:51:16.558Z"
+  },
+  {
     "id": "auto-b0dcjt1tpg",
     "asin": "B0DCJT1TPG",
     "title": "INIU 45W Powerbank 10.000 mAh – Ultrakompakt, USB-C-Kabel integriert, …",
@@ -7,7 +30,8 @@
     "price": 19.99,
     "checkedAt": "2026-12-10T07:34:28.000Z",
     "image": "https://static.mydealz.de/threads/raw/zetWi/2890375_1/re/768x768/qt/55/2890375_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T07:51:25.880Z"
   },
   {
     "id": "auto-b00109o2t0",
@@ -17,7 +41,8 @@
     "price": 6.39,
     "checkedAt": "2026-12-10T07:34:50.000Z",
     "image": "https://m.media-amazon.com/images/P/B00109O2T0.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T07:51:21.264Z"
   },
   {
     "id": "auto-b0fgxpltfn",
@@ -1721,50 +1746,6 @@
     "image": "https://static.mydealz.de/threads/raw/okJXp/2892017_1/re/768x768/qt/55/2892017_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T08:10:50.908Z"
-  },
-  {
-    "id": "auto-b0b6wrpzcm",
-    "asin": "B0B6WRPZCM",
-    "title": "Fitbit Versa 4 Smartwatch mit GPS, AMOLED, 6 Tage Laufzeit, inkl. 3 …",
-    "category": "Smartphone & Tablet",
-    "price": 99,
-    "checkedAt": "2026-12-09T07:46:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0B6WRPZCM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T09:54:21.300Z"
-  },
-  {
-    "id": "auto-b0057lns6a",
-    "asin": "B0057LNS6A",
-    "title": "Nightmare on Elm Street Collection (Blu-ray)",
-    "category": "Bücher & Filme",
-    "price": 19.99,
-    "checkedAt": "2026-12-09T07:46:02.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0057LNS6A.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T11:54:05.355Z"
-  },
-  {
-    "id": "auto-b08fdlq265",
-    "asin": "B08FDLQ265",
-    "title": "MSI Clutch GM08 Gaming Maus",
-    "category": "Computer",
-    "price": 14.99,
-    "checkedAt": "2026-12-09T07:48:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08FDLQ265.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T11:24:29.332Z"
-  },
-  {
-    "id": "auto-b0c2s68xs2",
-    "asin": "B0C2S68XS2",
-    "title": "Amazon Echo Spot (2024), smarter Wecker mit sattem Klang und Alexa …",
-    "category": "Amazon-Geräte",
-    "price": 40.99,
-    "checkedAt": "2026-12-09T07:48:18.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C2S68XS2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T11:24:24.925Z"
   },
   {
     "id": "auto-b0hgbmm8b2",
