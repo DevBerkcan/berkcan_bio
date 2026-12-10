@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b00859hhpo",
+    "asin": "B00859HHPO",
+    "title": "6er Pack Axe 3-in-1 Duschgel & Shampoo Dark Temptation 6x 250 ml",
+    "category": "Beauty & Pflege",
+    "price": 9.34,
+    "checkedAt": "2026-12-10T09:28:37.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00859HHPO.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T09:34:43.419Z"
+  },
+  {
     "id": "auto-b084g5xc29",
     "asin": "B084G5XC29",
     "title": "WeightWorld Omega-3 Fischöl",
@@ -1552,19 +1563,6 @@
     "telegramPostedAt": "2026-12-09T10:38:56.493Z"
   },
   {
-    "id": "auto-b0d5w8j5yv",
-    "asin": "B0D5W8J5YV",
-    "title": "LEGO Icons - Der Herr der Ringe: Barad-dûr (10333)",
-    "category": "Spielzeug & LEGO",
-    "price": 378.99,
-    "oldPrice": 459.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-09T09:27:31.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D5W8J5YV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T12:08:52.990Z"
-  },
-  {
     "id": "auto-b015wnq2he",
     "asin": "B015WNQ2HE",
     "title": "Foppapedretti Octopus Wäscheständer",
@@ -1631,27 +1629,5 @@
     "image": "https://m.media-amazon.com/images/P/B09N81LXV6.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T10:09:19.418Z"
-  },
-  {
-    "id": "auto-b081kvlpkz",
-    "asin": "B081KVLPKZ",
-    "title": "CHERRY Secure Board 1.0, Security-Tastatur mit Kabel, DE QWERTZ, …",
-    "category": "Computer",
-    "price": 63.79,
-    "checkedAt": "2026-12-09T09:31:31.000Z",
-    "image": "https://m.media-amazon.com/images/P/B081KVLPKZ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T11:09:05.326Z"
-  },
-  {
-    "id": "auto-b0h9rms9wv",
-    "asin": "B0H9RMS9WV",
-    "title": "ECOVACS T90S PRO Omni Black Care kit Saugroboter",
-    "category": "Haushalt",
-    "price": 499,
-    "checkedAt": "2026-12-09T09:23:53.000Z",
-    "image": "https://static.mydealz.de/threads/raw/RfMY1/2892091_1/re/768x768/qt/55/2892091_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T11:09:10.326Z"
   }
 ]
