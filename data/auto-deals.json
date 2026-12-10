@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0dznnbc7j",
+    "asin": "B0DZNNBC7J",
+    "title": "Löwenbräu Perfect Draft Fässer 3x - Pfandfehler",
+    "category": "Tech",
+    "price": 39.99,
+    "checkedAt": "2026-12-10T19:08:09.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DZNNBC7J.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T19:13:06.544Z"
+  },
+  {
     "id": "auto-b0f1tnphp4",
     "asin": "B0F1TNPHP4",
     "title": "FRITZ! Smart Energy 250 Intelligenter Stromsensor Smart Home Fritz",
@@ -1564,17 +1575,6 @@
     "telegramPostedAt": "2026-12-09T20:37:06.751Z"
   },
   {
-    "id": "auto-b0gcpr8kpl",
-    "asin": "B0GCPR8KPL",
-    "title": "schleich ELDRADOR",
-    "category": "Spielzeug & LEGO",
-    "price": 11.99,
-    "checkedAt": "2026-12-09T19:12:18.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GCPR8KPL.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T20:22:11.707Z"
-  },
-  {
     "id": "auto-b0dsj4lxgs",
     "asin": "B0DSJ4LXGS",
     "title": "WMF Master Raclette für 8 Personen, mit Ablageetage",
@@ -1643,17 +1643,6 @@
     "telegramPostedAt": "2026-12-09T19:36:50.395Z"
   },
   {
-    "id": "auto-b0h4l8zh94",
-    "asin": "B0H4L8ZH94",
-    "title": "Vorbestellung Stranger Than Heaven (PS5 & XSX)",
-    "category": "Gaming",
-    "price": 56.16,
-    "checkedAt": "2026-12-09T19:05:59.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H4L8ZH94.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T19:22:06.248Z"
-  },
-  {
     "id": "auto-b008x6tb08",
     "asin": "B008X6TB08",
     "title": "Johnnie Walker Double Black Blended Scotch Whisky 0,7l 40%",
@@ -1676,31 +1665,5 @@
     "image": "https://static.mydealz.de/threads/raw/T2PHH/2892485_1/re/768x768/qt/55/2892485_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T19:21:40.746Z"
-  },
-  {
-    "id": "auto-b0dhdfpx38",
-    "asin": "B0DHDFPX38",
-    "title": "Gladiator II - Original Motion Picture Soundtrack - 2LP Vinyl |",
-    "category": "Tech",
-    "price": 16.81,
-    "oldPrice": 26.49,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-09T19:01:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DHDFPX38.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T19:06:50.988Z"
-  },
-  {
-    "id": "auto-b0fm88wvrh",
-    "asin": "B0FM88WVRH",
-    "title": "UGREEN 20Gbps NVMe SSD-Dockingstation, Dual-Bay M.2 SSD Gehäuse mit …",
-    "subtitle": "🔥 300° bei mydealz",
-    "category": "Computer",
-    "price": 51.17,
-    "checkedAt": "2026-12-09T19:00:29.000Z",
-    "image": "https://static.mydealz.de/threads/raw/ofz5z/2878073_1/re/768x768/qt/55/2878073_1.jpg",
-    "temperature": 300,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T19:06:41.530Z"
   }
 ]
