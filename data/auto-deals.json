@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b00j9q9vz6",
+    "asin": "B00J9Q9VZ6",
+    "title": "tesa Malerband Standard 4er Pack",
+    "category": "Tech",
+    "price": 5.99,
+    "checkedAt": "2026-12-10T07:05:09.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00J9Q9VZ6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T07:21:27.834Z"
+  },
+  {
+    "id": "auto-b0bhz3q6jk",
+    "asin": "B0BHZ3Q6JK",
+    "title": "roba Kindersitzgruppe 3in1 aus Holz",
+    "category": "Tech",
+    "price": 56.99,
+    "oldPrice": 84.9,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-10T07:09:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BHZ3Q6JK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T07:21:17.698Z"
+  },
+  {
+    "id": "auto-b008wk1r7u",
+    "asin": "B008WK1R7U",
+    "title": "Bosch ErgoMixx Handrührgerät MFQ36440, 450 Watt, inkl. Pürierstab, …",
+    "category": "Tech",
+    "price": 32.99,
+    "oldPrice": 49.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-10T07:11:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B008WK1R7U.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T07:21:11.515Z"
+  },
+  {
     "id": "auto-b0fpxbgjfx",
     "asin": "B0FPXBGJFX",
     "title": "LEGO City 60488 Pommes-Truck / 60479 Gefangenentransporter je 11,39€",
@@ -73,7 +110,8 @@
     "price": 23.99,
     "checkedAt": "2026-12-10T04:02:36.000Z",
     "image": "https://m.media-amazon.com/images/P/B07G1YPK23.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T07:21:21.976Z"
   },
   {
     "id": "auto-b00067aeq2",
@@ -140,7 +178,8 @@
     "price": 12.97,
     "checkedAt": "2026-12-09T21:44:08.000Z",
     "image": "https://m.media-amazon.com/images/P/B083XQQ87N.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T07:21:32.363Z"
   },
   {
     "id": "auto-b08qrqswnx",
@@ -1590,17 +1629,6 @@
     "telegramPostedAt": "2026-12-09T08:40:11.778Z"
   },
   {
-    "id": "auto-b0h8svzj12",
-    "asin": "B0H8SVZJ12",
-    "title": "Pokémon-Sammelkartenspiel: Ultra-Premium-Kollektion 30 Jahre: Tag",
-    "category": "Spielzeug & LEGO",
-    "price": 209.99,
-    "checkedAt": "2026-12-09T07:20:47.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H8SVZJ12.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T12:23:49.692Z"
-  },
-  {
     "id": "auto-b0df7d3rgb",
     "asin": "B0DF7D3RGB",
     "title": "Corsair Nautilus 240 RS ARGB – 240-mm-CPU-Wasserkühlung, schwarz",
@@ -1726,28 +1754,6 @@
     "telegramPostedAt": "2026-12-09T11:24:20.641Z"
   },
   {
-    "id": "auto-b07vpj24fr",
-    "asin": "B07VPJ24FR",
-    "title": "Tamnavulin Sherry Cask Edition Speyside Single Malt Scotch Whisky 0,7l …",
-    "category": "Lebensmittel & Drinks",
-    "price": 18.04,
-    "checkedAt": "2026-12-09T07:14:12.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07VPJ24FR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T12:38:27.312Z"
-  },
-  {
-    "id": "auto-b00cez2hdc",
-    "asin": "B00CEZ2HDC",
-    "title": "Dalwhinnie 15 Jahre Single Malt Scotch Whisky 0,7l 43%",
-    "category": "Lebensmittel & Drinks",
-    "price": 25.26,
-    "checkedAt": "2026-12-09T07:18:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00CEZ2HDC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T09:39:49.452Z"
-  },
-  {
     "id": "auto-b00008xvmc",
     "asin": "B00008XVMC",
     "title": "WMF Classic Line Gemüsemesser 18,5 cm, 8 cm Klinge aus …",
@@ -1759,18 +1765,5 @@
     "image": "https://m.media-amazon.com/images/P/B00008XVMC.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T07:26:15.380Z"
-  },
-  {
-    "id": "auto-b0h63514cg",
-    "asin": "B0H63514CG",
-    "title": "Google Pixel Watch 5 (45 mm, LTE),",
-    "category": "Tech",
-    "price": 379,
-    "oldPrice": 549,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-09T07:09:56.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H63514CG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T07:11:33.078Z"
   }
 ]
