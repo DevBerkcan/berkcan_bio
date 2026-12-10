@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b07ndd92j4",
+    "asin": "B07NDD92J4",
+    "title": "Amazon Essentials Herren Slim-Fit-Jeans - Auslauffarben",
+    "category": "Mode & Reise",
+    "price": 13.76,
+    "checkedAt": "2026-12-10T20:59:33.000Z",
+    "image": "https://static.mydealz.de/threads/raw/D90mr/2893169_1/re/768x768/qt/55/2893169_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T21:11:27.980Z"
+  },
+  {
+    "id": "auto-b0dlt7vvjj",
+    "asin": "B0DLT7VVJJ",
+    "title": "DEGAMO Paketbox Briefkasten mit Brieffach Bremen 50x38x112cm - …",
+    "category": "Tech",
+    "price": 149.99,
+    "checkedAt": "2026-12-10T21:08:59.000Z",
+    "image": "https://static.mydealz.de/threads/raw/W1Erd/2893173_1/re/768x768/qt/55/2893173_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T21:11:21.463Z"
+  },
+  {
     "id": "auto-b0dw48f9qn",
     "asin": "B0DW48F9QN",
     "title": "Pizzaofen Edelstahl mit Pizzastein & Thermometer, Grill, silber",
@@ -1678,16 +1700,5 @@
     "temperature": 155,
     "source": "auto",
     "telegramPostedAt": "2026-12-09T21:36:14.280Z"
-  },
-  {
-    "id": "auto-b076mqbz2l",
-    "asin": "B076MQBZ2L",
-    "title": "Cooler Master Hyper H412R CPU-Luftkühler - Low-Profile-",
-    "category": "Tech",
-    "price": 6.9,
-    "checkedAt": "2026-12-09T20:56:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B076MQBZ2L.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T21:07:01.641Z"
   }
 ]
