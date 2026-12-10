@@ -1,5 +1,51 @@
 [
   {
+    "id": "auto-b09cv78gv1",
+    "asin": "B09CV78GV1",
+    "title": "Philips Hue Bewegungsmelder (Coupon + ohne Eile)",
+    "category": "Smart Home",
+    "price": 26.47,
+    "checkedAt": "2026-12-10T22:10:05.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09CV78GV1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T22:25:23.212Z"
+  },
+  {
+    "id": "auto-b01g3nw5uk",
+    "asin": "B01G3NW5UK",
+    "title": "Sagrotan No‑Touch Nachfüller Aloe Vera",
+    "category": "Tech",
+    "price": 11.8,
+    "checkedAt": "2026-12-10T22:14:52.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01G3NW5UK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T22:25:18.161Z"
+  },
+  {
+    "id": "auto-b0d5xpkpbr",
+    "asin": "B0D5XPKPBR",
+    "title": "roborock Original-Reinigungsmittel 1L Bodenreiniger Konzentrat",
+    "category": "Tech",
+    "price": 21.99,
+    "checkedAt": "2026-12-10T22:16:02.000Z",
+    "image": "https://static.mydealz.de/threads/raw/FSS9t/2893195_1/re/768x768/qt/55/2893195_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T22:25:12.996Z"
+  },
+  {
+    "id": "auto-b010d0az38",
+    "asin": "B010D0AZ38",
+    "title": "Werkzeug & Heimwerken Sammeldeal: Bosch, Wera, Knipex, HAZET & Co.",
+    "category": "Werkzeug",
+    "price": 11.89,
+    "oldPrice": 59.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-10T22:17:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B010D0AZ38.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T22:25:07.126Z"
+  },
+  {
     "id": "auto-b0c65qh51n",
     "asin": "B0C65QH51N",
     "title": "Fissler, Vitaquick Premium Schnellkochtopf (6 L, Ø 22 cm), amazon …",
@@ -1647,16 +1693,5 @@
     "image": "https://m.media-amazon.com/images/P/B0HL6PGMB1.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T22:35:19.910Z"
-  },
-  {
-    "id": "auto-b0f2pcr7jj",
-    "asin": "B0F2PCR7JJ",
-    "title": "Dragon Quest I & II HD-2D Remake Xbox Series X",
-    "category": "Gaming",
-    "price": 25.09,
-    "checkedAt": "2026-12-09T22:11:18.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F2PCR7JJ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T22:20:38.184Z"
   }
 ]
