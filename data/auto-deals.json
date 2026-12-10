@@ -1,5 +1,62 @@
 [
   {
+    "id": "auto-b0crzfnp8j",
+    "asin": "B0CRZFNP8J",
+    "title": "Braun 3-in-1 ShaverCare Reinigungskartuschen, Scherkopfreiniger, 6er …",
+    "category": "Tech",
+    "price": 18.99,
+    "checkedAt": "2026-12-10T17:45:43.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CRZFNP8J.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T17:59:27.592Z"
+  },
+  {
+    "id": "auto-b0fzvmx4n7",
+    "asin": "B0FZVMX4N7",
+    "title": "Stanley 1913 Quencher H2.0 FlowState Trinkbecher 1.18L - Orange …",
+    "category": "Tech",
+    "price": 27.5,
+    "checkedAt": "2026-12-10T17:45:48.000Z",
+    "image": "https://static.mydealz.de/threads/raw/YYhy3/2893090_1/re/768x768/qt/55/2893090_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T17:59:21.834Z"
+  },
+  {
+    "id": "auto-b0g2bsbrjv",
+    "asin": "B0G2BSBRJV",
+    "title": "VIGRUE Drehmomentschlüssel 1/4\" + BitSet für Fahrrad Motorrad 5–25 Nm …",
+    "category": "Werkzeug",
+    "price": 22.09,
+    "checkedAt": "2026-12-10T17:52:35.000Z",
+    "image": "https://static.mydealz.de/threads/raw/JgsaN/2893096_1/re/768x768/qt/55/2893096_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T17:59:15.215Z"
+  },
+  {
+    "id": "auto-b0bbxfq6vz",
+    "asin": "B0BBXFQ6VZ",
+    "title": "Flipper Gesamtedition - Die komplette Originalserie (Staffeln 1-3) …",
+    "category": "Tech",
+    "price": 28.32,
+    "checkedAt": "2026-12-10T17:56:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BBXFQ6VZ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T17:59:08.115Z"
+  },
+  {
+    "id": "auto-b0797fyb3k",
+    "asin": "B0797FYB3K",
+    "title": "Logitech MK540 Advanced Kabellose Tastatur und Maus Combo für Windows",
+    "category": "Computer",
+    "price": 30.89,
+    "oldPrice": 59.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-10T17:48:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0797FYB3K.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T17:59:02.785Z"
+  },
+  {
     "id": "auto-b09b2lt9yn",
     "asin": "B09B2LT9YN",
     "title": "Philips Sonicare DiamondClean Smart 9400 elektrische Zahnbürste inkl. …",
@@ -1649,17 +1706,6 @@
     "image": "https://m.media-amazon.com/images/P/B0FLPJ16MC.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T18:51:42.454Z"
-  },
-  {
-    "id": "auto-b0fpxgkbcs",
-    "asin": "B0FPXGKBCS",
-    "title": "LEGO Speed Champions 77262 Ken Blocks 1965 Ford Mustang Hoonicorn V1",
-    "category": "Spielzeug & LEGO",
-    "price": 16.49,
-    "checkedAt": "2026-12-09T17:44:49.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPXGKBCS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T18:37:06.344Z"
   },
   {
     "id": "auto-b08tp9y2nq",
