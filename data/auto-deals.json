@@ -1,5 +1,49 @@
 [
   {
+    "id": "auto-b0fkbsn8vb",
+    "asin": "B0FKBSN8VB",
+    "title": "LTB Herren Jeans stark reduziert",
+    "category": "Mode & Reise",
+    "price": 17.67,
+    "checkedAt": "2026-12-10T13:31:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FKBSN8VB.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T13:47:35.825Z"
+  },
+  {
+    "id": "auto-b00ve3i2uw",
+    "asin": "B00VE3I2UW",
+    "title": "EMSA Travel Mug, Grande Thermobecher, 0,50 L 16,99 [Black] [Prime]",
+    "category": "Tech",
+    "price": 16.99,
+    "checkedAt": "2026-12-10T13:36:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00VE3I2UW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T13:47:30.621Z"
+  },
+  {
+    "id": "auto-b0d9p9k3dv",
+    "asin": "B0D9P9K3DV",
+    "title": "Vera Mont Damenkleid (nur Gr. 36!!)",
+    "category": "Tech",
+    "price": 41.82,
+    "checkedAt": "2026-12-10T13:41:49.000Z",
+    "image": "https://static.mydealz.de/threads/raw/rlJjD/2892944_1/re/768x768/qt/55/2892944_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T13:47:25.159Z"
+  },
+  {
+    "id": "auto-b0gv3xtj9l",
+    "asin": "B0GV3XTJ9L",
+    "title": "roborock H60 Ultra kabelloser Akku-Staubsauger, 210 AW, bis 90 min …",
+    "category": "Haushalt",
+    "price": 179,
+    "checkedAt": "2026-12-10T13:46:09.000Z",
+    "image": "https://static.mydealz.de/threads/raw/hsmb5/2892948_1/re/768x768/qt/55/2892948_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T13:47:18.865Z"
+  },
+  {
     "id": "auto-b0fw4dxmph",
     "asin": "B0FW4DXMPH",
     "title": "Philips Hue OmniGlow Mikro LED-Lightstrip, Ambientebeleuchtung, 5m",
