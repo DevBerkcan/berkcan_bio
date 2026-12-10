@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0bvh8zfz2",
+    "asin": "B0BVH8ZFZ2",
+    "title": "Engelsrufer filigrane Keep it so simple Damen Creole Lola aus …",
+    "category": "Tech",
+    "price": 36.06,
+    "checkedAt": "2026-12-10T07:55:13.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BVH8ZFZ2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T08:06:08.718Z"
+  },
+  {
+    "id": "auto-b00ebigsbw",
+    "asin": "B00EBIGSBW",
+    "title": "LEGO City - Die Betonmischmaschine (60478)",
+    "category": "Spielzeug & LEGO",
+    "price": 22.79,
+    "oldPrice": 39.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-10T07:17:37.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00EBIGSBW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T08:06:03.344Z"
+  },
+  {
     "id": "auto-b0cn1bylky",
     "asin": "B0CN1BYLKY",
     "title": "Flos Taccia Small in Mattweiß – Design von Achille & Pier Giacomo …",
@@ -1722,51 +1746,5 @@
     "image": "https://static.mydealz.de/threads/raw/4MPCC/2892032_1/re/768x768/qt/55/2892032_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T08:25:48.072Z"
-  },
-  {
-    "id": "auto-b09qgztyy2",
-    "asin": "B09QGZTYY2",
-    "title": "Isle of Raasay The Draam Single Malt Scotch Whisky 0,7l 46,4%",
-    "category": "Lebensmittel & Drinks",
-    "price": 40.9,
-    "checkedAt": "2026-12-09T08:05:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09QGZTYY2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T08:10:56.123Z"
-  },
-  {
-    "id": "auto-b0gz2zcdhx",
-    "asin": "B0GZ2ZCDHX",
-    "title": "UGREEN M571S Vertikale Ergonomische Maus",
-    "category": "Computer",
-    "price": 17.09,
-    "oldPrice": 22.56,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-09T07:58:24.000Z",
-    "image": "https://static.mydealz.de/threads/raw/okJXp/2892017_1/re/768x768/qt/55/2892017_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T08:10:50.908Z"
-  },
-  {
-    "id": "auto-b0hgbmm8b2",
-    "asin": "B0HGBMM8B2",
-    "title": "Lenovo L24-4r | Monitor | 23.8\" FHD | 165Hz Homeoffice | 1920 x 1080 | …",
-    "category": "Computer",
-    "price": 89.99,
-    "checkedAt": "2026-12-09T07:53:11.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HGBMM8B2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T09:39:44.972Z"
-  },
-  {
-    "id": "auto-b0hbzlrfsm",
-    "asin": "B0HBZLRFSM",
-    "title": "Logitech G Pro X Superlight 2 Dex SE kabellose Gaming-Maus, 44K DPI, …",
-    "category": "Computer",
-    "price": 89.99,
-    "checkedAt": "2026-12-09T07:53:55.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HBZLRFSM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T11:24:20.641Z"
   }
 ]
