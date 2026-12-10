@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0fjs9w8l9",
+    "asin": "B0FJS9W8L9",
+    "title": "Spongebob Schwammkopf : Giganten der Gezeiten - Xbox Series X",
+    "category": "Gaming",
+    "price": 19.99,
+    "checkedAt": "2026-12-10T16:31:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FJS9W8L9.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T16:45:17.467Z"
+  },
+  {
     "id": "auto-b08f5ggz32",
     "asin": "B08F5GGZ32",
     "title": "Tefal Jamie Oliver Cook's Classic Servierpfanne 30 cm mit Glasdeckel",
@@ -1719,27 +1730,5 @@
     "image": "https://m.media-amazon.com/images/P/B0HJWNKM3S.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T17:06:17.747Z"
-  },
-  {
-    "id": "auto-b0dk54776f",
-    "asin": "B0DK54776F",
-    "title": "SwitchBot Relay 1PM – WLAN-Relais mit Leistungsmessung, 2er-Pack, …",
-    "category": "Tech",
-    "price": 16.14,
-    "checkedAt": "2026-12-09T16:38:06.000Z",
-    "image": "https://static.mydealz.de/threads/raw/TniMl/2892381_1/re/768x768/qt/55/2892381_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T16:51:25.725Z"
-  },
-  {
-    "id": "auto-b0gvk36kn3",
-    "asin": "B0GVK36KN3",
-    "title": "OPPO Pad 5 5G 8/128 GB Tablet mit LTE-Modul",
-    "category": "Smartphone & Tablet",
-    "price": 311.3,
-    "checkedAt": "2026-12-09T16:43:23.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GVK36KN3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T16:51:14.329Z"
   }
 ]
