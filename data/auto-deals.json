@@ -1,5 +1,62 @@
 [
   {
+    "id": "auto-b0fg9gvfkh",
+    "asin": "B0FG9GVFKH",
+    "title": "Amazon Essentials Herren Pullover aus Baumwollmischung -",
+    "category": "Tech",
+    "price": 5.66,
+    "checkedAt": "2026-12-10T19:28:08.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FG9GVFKH.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T19:42:57.144Z"
+  },
+  {
+    "id": "auto-b00mh4qm1s",
+    "asin": "B00MH4QM1S",
+    "title": "Amazon Basics Alkali-Batterien 9V-Block – 8 Stück",
+    "category": "Tech",
+    "price": 7.58,
+    "checkedAt": "2026-12-10T19:28:46.000Z",
+    "image": "https://static.mydealz.de/threads/raw/d7kzb/2893138_1/re/768x768/qt/55/2893138_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T19:42:51.587Z"
+  },
+  {
+    "id": "auto-b0fzrnl5vs",
+    "asin": "B0FZRNL5VS",
+    "title": "Feandrea Kratzbaum groß, 173 cm hoher Katzenbaum, Doppelhöhle …",
+    "category": "Tech",
+    "price": 48.71,
+    "checkedAt": "2026-12-10T19:33:20.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FZRNL5VS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T19:42:44.789Z"
+  },
+  {
+    "id": "auto-b0cntwy3vm",
+    "asin": "B0CNTWY3VM",
+    "title": "Stanley 1913 Quencher H2.0 FlowState Trinkbecher 1.18L - Rose Quartz",
+    "category": "Tech",
+    "price": 35,
+    "checkedAt": "2026-12-10T19:34:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CNTWY3VM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T19:42:39.543Z"
+  },
+  {
+    "id": "auto-b07cdvz422",
+    "asin": "B07CDVZ422",
+    "title": "The Notorious B.I.G. – Greatest Hits - 2LP Vinyl |",
+    "category": "Tech",
+    "price": 23.99,
+    "oldPrice": 27.94,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-10T19:35:08.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07CDVZ422.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T19:42:34.114Z"
+  },
+  {
     "id": "auto-b0cbnr2ml6",
     "asin": "B0CBNR2ML6",
     "title": "Mattel Games UNO Show ‘Em No Mercy Kartenspiel",
@@ -1656,16 +1713,5 @@
     "image": "https://static.mydealz.de/threads/raw/Hgemr/2892510_1/re/768x768/qt/55/2892510_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T20:07:03.462Z"
-  },
-  {
-    "id": "auto-b0cztp2sq5",
-    "asin": "B0CZTP2SQ5",
-    "title": "Adidas Linear Organizer Umhängetasche in 3 Farben erhältlich je 8,93€",
-    "category": "Audio",
-    "price": 8.93,
-    "checkedAt": "2026-12-09T19:33:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CZTP2SQ5.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T19:36:50.395Z"
   }
 ]
