@@ -1693,17 +1693,6 @@
     "telegramPostedAt": "2026-12-09T20:37:06.751Z"
   },
   {
-    "id": "auto-b0dsj4lxgs",
-    "asin": "B0DSJ4LXGS",
-    "title": "WMF Master Raclette für 8 Personen, mit Ablageetage",
-    "category": "Tech",
-    "price": 169.89,
-    "checkedAt": "2026-12-09T20:09:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DSJ4LXGS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T20:22:06.499Z"
-  },
-  {
     "id": "auto-b0b8bg4wd8",
     "asin": "B0B8BG4WD8",
     "title": "Mittelerde Collection 4K Blu-ray - 6 Filme als Set - Herr der Ringe / …",
@@ -1713,18 +1702,5 @@
     "image": "https://m.media-amazon.com/images/P/B0B8BG4WD8.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T20:22:01.315Z"
-  },
-  {
-    "id": "auto-b0fcsrgtwg",
-    "asin": "B0FCSRGTWG",
-    "title": "uandu Glasbehälter mit Deckel 24-teilig – Meal Prep Boxen Glas",
-    "subtitle": "🔥 245° bei mydealz",
-    "category": "Tech",
-    "price": 29.95,
-    "checkedAt": "2026-12-09T20:11:54.000Z",
-    "image": "https://static.mydealz.de/threads/raw/AvLUk/2877426_1/re/768x768/qt/55/2877426_1.jpg",
-    "temperature": 245,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T20:21:55.875Z"
   }
 ]
