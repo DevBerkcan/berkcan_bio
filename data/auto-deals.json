@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0h2d3h8rr",
+    "asin": "B0H2D3H8RR",
+    "title": "Ultenic AC1 Triflex Nass-Trockensauger 3-in-1, kabellos, 180° flach",
+    "category": "Haushalt",
+    "price": 139.98,
+    "checkedAt": "2026-12-10T10:04:13.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H2D3H8RR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T10:18:58.656Z"
+  },
+  {
+    "id": "auto-b0drjn4jzk",
+    "asin": "B0DRJN4JZK",
+    "title": "Prime! Snailax Shiatsu Rückenmassagegerät mit Wärme, Massagekissen …",
+    "category": "Tech",
+    "price": 20.99,
+    "checkedAt": "2026-12-10T10:14:53.000Z",
+    "image": "https://static.mydealz.de/threads/raw/HlN8V/2892809_1/re/768x768/qt/55/2892809_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T10:18:53.392Z"
+  },
+  {
     "id": "auto-b002vpupma",
     "asin": "B002VPUPMA",
     "title": "Prime - Cointreau Orangenlikör 0,7l 40%",
@@ -1596,18 +1618,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GTZWCH5H.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T10:38:56.493Z"
-  },
-  {
-    "id": "auto-b015wnq2he",
-    "asin": "B015WNQ2HE",
-    "title": "Foppapedretti Octopus Wäscheständer",
-    "subtitle": "🔥 156° bei mydealz",
-    "category": "Tech",
-    "price": 76.39,
-    "checkedAt": "2026-12-09T10:12:50.000Z",
-    "image": "https://m.media-amazon.com/images/P/B015WNQ2HE.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 156,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T10:24:00.435Z"
   }
 ]
