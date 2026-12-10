@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b0bdg3pz27",
+    "asin": "B0BDG3PZ27",
+    "title": "Kickers - Gesamtausgabe - [DVD] Relaunch",
+    "category": "Bücher & Filme",
+    "price": 27.97,
+    "checkedAt": "2026-12-10T05:42:14.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BDG3PZ27.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b08g1tqz2f",
     "asin": "B08G1TQZ2F",
     "title": "Wolkenstürmer Paraflex Trainer 2.3 – Flugfertiger 3-Leiner Kite / …",
@@ -1911,27 +1921,6 @@
     "telegramPostedAt": "2026-12-09T17:06:49.108Z"
   },
   {
-    "id": "auto-b01mugdder",
-    "asin": "B01MUGDDER",
-    "title": "Alfred Hitchcock Collection [Digital Remastered & Neu Abgetastet] [7 …",
-    "category": "Tech",
-    "price": 20,
-    "checkedAt": "2026-12-09T05:50:05.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01MUGDDER.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b0ckw2f8bg",
-    "asin": "B0CKW2F8BG",
-    "title": "Die Abenteuer des Sherlock Holmes 1984-85 - DVD - Komplette Serie - …",
-    "category": "Bücher & Filme",
-    "price": 20,
-    "checkedAt": "2026-12-09T05:51:12.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CKW2F8BG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T08:25:41.955Z"
-  },
-  {
     "id": "auto-b009m19bsu",
     "asin": "B009M19BSU",
     "title": "Hauptstadtkoffer Spree Kofferset 3-teilig in Apfelgrün",
@@ -1941,18 +1930,5 @@
     "image": "https://m.media-amazon.com/images/P/B009M19BSU.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T17:06:53.512Z"
-  },
-  {
-    "id": "auto-b0dcght9h8",
-    "asin": "B0DCGHT9H8",
-    "title": "Philips Sonicare 5500 elektrische Zahnbürste Schallzahnbürste 2-er …",
-    "subtitle": "🔥 244° bei mydealz",
-    "category": "Beauty & Pflege",
-    "price": 119.99,
-    "checkedAt": "2026-12-09T05:47:28.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DCGHT9H8.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 244,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T06:56:54.402Z"
   }
 ]
