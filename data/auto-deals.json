@@ -1,5 +1,62 @@
 [
   {
+    "id": "auto-b001toemm8",
+    "asin": "B001TOEMM8",
+    "title": "Tullamor Dew Whisky 0,7l",
+    "category": "Lebensmittel & Drinks",
+    "price": 9.59,
+    "checkedAt": "2026-12-10T10:35:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B001TOEMM8.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T10:48:44.128Z"
+  },
+  {
+    "id": "auto-b00zvvflde",
+    "asin": "B00ZVVFLDE",
+    "title": "WMF Digitale Küchenwaage Schwarz / Prime Amazon, Otto, Baur",
+    "category": "Tech",
+    "price": 17.99,
+    "checkedAt": "2026-12-10T10:36:40.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00ZVVFLDE.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T10:48:38.910Z"
+  },
+  {
+    "id": "auto-b0154aqqmq",
+    "asin": "B0154AQQMQ",
+    "title": "Amazon Prime: Der Kleine Maulwurf Bettwäsche Set",
+    "category": "Tech",
+    "price": 24.99,
+    "checkedAt": "2026-12-10T10:38:13.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0154AQQMQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T10:48:33.754Z"
+  },
+  {
+    "id": "auto-b07t8j43dr",
+    "asin": "B07T8J43DR",
+    "title": "DANISH ENDURANCE Quarter Laufsocken, Leichte Kompression, 3 Paar …",
+    "category": "Tech",
+    "price": 22.95,
+    "checkedAt": "2026-12-10T10:41:24.000Z",
+    "image": "https://static.mydealz.de/threads/raw/j2zG6/2892829_1/re/768x768/qt/55/2892829_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T10:48:28.561Z"
+  },
+  {
+    "id": "auto-b08hvt5dqp",
+    "asin": "B08HVT5DQP",
+    "title": "Wiha zai Hause Elektrischer Akku Schraubendreher mit 8 Bits, 3,6 V …",
+    "subtitle": "🔥 546° bei mydealz",
+    "category": "Tech",
+    "price": 22.99,
+    "checkedAt": "2026-12-10T10:38:02.000Z",
+    "image": "https://static.mydealz.de/threads/raw/B1rp6/2849092_1/re/768x768/qt/55/2849092_1.jpg",
+    "temperature": 546,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T10:48:22.955Z"
+  },
+  {
     "id": "auto-b0f99rrc97",
     "asin": "B0F99RRC97",
     "title": "Prime! CAT DX17 Schlagbohrmaschine, 13 mm, 750W, 3000 U/min Drehzahl, …",
@@ -1519,17 +1576,6 @@
     "telegramPostedAt": "2026-12-09T12:09:03.416Z"
   },
   {
-    "id": "auto-b0ghn7f8q1",
-    "asin": "B0GHN7F8Q1",
-    "title": "Ravensburger 25176 - Carcassonne Labyrinth",
-    "category": "Spielzeug & LEGO",
-    "price": 17.59,
-    "checkedAt": "2026-12-09T10:47:59.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GHN7F8Q1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T11:54:01.035Z"
-  },
-  {
     "id": "auto-b004lr5jm2",
     "asin": "B004LR5JM2",
     "title": "Die Goldenen Zitronen - Das Bisschen Totschlag - Vinyl LP - Reissue",
@@ -1583,17 +1629,6 @@
     "image": "https://static.mydealz.de/threads/raw/yPDOG/2892166_1/re/768x768/qt/55/2892166_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T11:08:51.662Z"
-  },
-  {
-    "id": "auto-b0dfhm62zj",
-    "asin": "B0DFHM62ZJ",
-    "title": "Licher Natur Radler Alkoholfrei 24 × 0,5 l (0,57 €/Dose",
-    "category": "Tech",
-    "price": 13.78,
-    "checkedAt": "2026-12-09T10:43:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DFHM62ZJ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T10:54:04.116Z"
   },
   {
     "id": "auto-b0fb829rjy",
