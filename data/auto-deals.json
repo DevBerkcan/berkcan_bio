@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0h991zxtr",
+    "asin": "B0H991ZXTR",
+    "title": "Smart Wallet Tracker Karte, aufladbar, sehr dünn, extrem lange …",
+    "category": "Tech",
+    "price": 9.99,
+    "checkedAt": "2026-12-10T18:14:07.000Z",
+    "image": "https://static.mydealz.de/threads/raw/jykCq/2893105_1/re/768x768/qt/55/2893105_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T18:28:57.638Z"
+  },
+  {
+    "id": "auto-b0874wwwzn",
+    "asin": "B0874WWWZN",
+    "title": "Under Armour Herren HeatGear Compression Shirt Gr. S [Prime]",
+    "category": "Tech",
+    "price": 19.81,
+    "checkedAt": "2026-12-10T18:27:43.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0874WWWZN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T18:28:49.602Z"
+  },
+  {
     "id": "auto-b0cgw1fqv4",
     "asin": "B0CGW1FQV4",
     "title": "Crucial X9 Portable SSD 1TB – externe SSD, bis zu 1.050 MB/s, USB-C …",
@@ -1632,19 +1654,6 @@
     "telegramPostedAt": "2026-12-09T19:21:57.295Z"
   },
   {
-    "id": "auto-b0ggsd1pnx",
-    "asin": "B0GGSD1PNX",
-    "title": "LEGO Star Wars - Offworld Sandkrawler und Schlammhorn",
-    "category": "Spielzeug & LEGO",
-    "price": 121.59,
-    "oldPrice": 199.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-09T18:22:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GGSD1PNX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T19:21:50.634Z"
-  },
-  {
     "id": "auto-b0gzvlcj5y",
     "asin": "B0GZVLCJ5Y",
     "title": "Wieder da: versch. SONOFF Produkte",
@@ -1704,27 +1713,5 @@
     "image": "https://m.media-amazon.com/images/P/B0F6N72LYQ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T18:51:59.525Z"
-  },
-  {
-    "id": "auto-b08tp9y2nq",
-    "asin": "B08TP9Y2NQ",
-    "title": "Minecraft Creeper Thermoeffekt-Tasse / Becher – offiziell lizenziert, …",
-    "category": "Tech",
-    "price": 10.99,
-    "checkedAt": "2026-12-09T18:21:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08TP9Y2NQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T18:37:00.608Z"
-  },
-  {
-    "id": "auto-b0frxyy653",
-    "asin": "B0FRXYY653",
-    "title": "Matrix Trilogy in 4K UHD mit HDR/ Dolby Vision Kauf-Stream",
-    "category": "Bücher & Filme",
-    "price": 7.99,
-    "checkedAt": "2026-12-09T18:21:59.000Z",
-    "image": "https://static.mydealz.de/threads/raw/3ACoN/2892456_1/re/768x768/qt/55/2892456_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T18:36:50.386Z"
   }
 ]
