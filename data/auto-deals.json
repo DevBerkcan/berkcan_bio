@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0dw96cfkl",
+    "asin": "B0DW96CFKL",
+    "title": "TCL 65T6C 65 Zoll QLED Fernseher, 4K UHD Fire TV, HDR10+, Dolby …",
+    "category": "Amazon-Geräte",
+    "price": 389,
+    "checkedAt": "2026-12-10T18:34:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DW96CFKL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T18:43:46.924Z"
+  },
+  {
     "id": "auto-b0h991zxtr",
     "asin": "B0H991ZXTR",
     "title": "Smart Wallet Tracker Karte, aufladbar, sehr dünn, extrem lange …",
@@ -1702,16 +1713,5 @@
     "temperature": 300,
     "source": "auto",
     "telegramPostedAt": "2026-12-09T19:06:41.530Z"
-  },
-  {
-    "id": "auto-b0f6n72lyq",
-    "asin": "B0F6N72LYQ",
-    "title": "rOtring 500 Feinminenstift – 0,5 mm HB-Mine, roter sechseckiger …",
-    "category": "Tech",
-    "price": 11.29,
-    "checkedAt": "2026-12-09T18:37:45.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F6N72LYQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T18:51:59.525Z"
   }
 ]
