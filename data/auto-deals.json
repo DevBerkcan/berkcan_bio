@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0fpxbgjfx",
+    "asin": "B0FPXBGJFX",
+    "title": "LEGO City 60488 Pommes-Truck / 60479 Gefangenentransporter je 11,39€",
+    "category": "Spielzeug & LEGO",
+    "price": 11.39,
+    "checkedAt": "2026-12-10T05:09:12.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXBGJFX.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T06:36:49.695Z"
+  },
+  {
     "id": "auto-b0gkv9hlb9",
     "asin": "B0GKV9HLB9",
     "title": "Ariel Pods Color+ Waschmittel, 100 Wäschen",
@@ -72,7 +83,8 @@
     "price": 38.29,
     "checkedAt": "2026-12-10T04:09:01.000Z",
     "image": "https://m.media-amazon.com/images/P/B00067AEQ2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T06:36:54.041Z"
   },
   {
     "id": "auto-b0flf6cwcx",
@@ -82,7 +94,8 @@
     "price": 19.99,
     "checkedAt": "2026-12-10T03:47:48.000Z",
     "image": "https://m.media-amazon.com/images/P/B0FLF6CWCX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T06:36:58.419Z"
   },
   {
     "id": "auto-b0c3psb6jl",
@@ -1771,16 +1784,6 @@
     "telegramPostedAt": "2026-12-09T11:24:20.641Z"
   },
   {
-    "id": "auto-b0g1mpgvz7",
-    "asin": "B0G1MPGVZ7",
-    "title": "Pantasy 85039 - Retro Cassette Player",
-    "category": "Spielzeug & LEGO",
-    "price": 31.82,
-    "checkedAt": "2026-12-09T06:33:20.000Z",
-    "image": "https://static.mydealz.de/threads/raw/pUxkd/2891955_1/re/768x768/qt/55/2891955_1.jpg",
-    "source": "auto"
-  },
-  {
     "id": "auto-b07vpj24fr",
     "asin": "B07VPJ24FR",
     "title": "Tamnavulin Sherry Cask Edition Speyside Single Malt Scotch Whisky 0,7l …",
@@ -1881,27 +1884,5 @@
     "checkedAt": "2026-12-09T06:55:30.000Z",
     "image": "https://m.media-amazon.com/images/P/B0FMSHV4RD.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto"
-  },
-  {
-    "id": "auto-b0b6d9mbj6",
-    "asin": "B0B6D9MBJ6",
-    "title": "KitchenAid Zubehör Fleischwolf - 5KSMFGCA - Zerkleinerer - …",
-    "category": "Tech",
-    "price": 49.99,
-    "checkedAt": "2026-12-09T06:21:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0B6D9MBJ6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T09:54:38.509Z"
-  },
-  {
-    "id": "auto-b0dbqb88wt",
-    "asin": "B0DBQB88WT",
-    "title": "H&M Geschenkkarte - für Deutschland - per Post oder E-Mail - 50 Euro",
-    "category": "Tech",
-    "price": 42.5,
-    "checkedAt": "2026-12-09T06:23:30.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DBQB88WT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T09:54:30.209Z"
   }
 ]
