@@ -29,7 +29,8 @@
     "price": 119.99,
     "checkedAt": "2026-12-10T05:29:19.000Z",
     "image": "https://m.media-amazon.com/images/P/B08G1TQZ2F.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T06:21:51.696Z"
   },
   {
     "id": "auto-b0cx217w2h",
@@ -39,7 +40,8 @@
     "price": 11.82,
     "checkedAt": "2026-12-10T05:15:55.000Z",
     "image": "https://m.media-amazon.com/images/P/B0CX217W2H.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T06:21:56.110Z"
   },
   {
     "id": "auto-b0h4gv28r3",
@@ -49,7 +51,8 @@
     "price": 40.99,
     "checkedAt": "2026-12-10T04:18:37.000Z",
     "image": "https://m.media-amazon.com/images/P/B0H4GV28R3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T06:22:00.653Z"
   },
   {
     "id": "auto-b07g1ypk23",
@@ -1813,16 +1816,6 @@
     "telegramPostedAt": "2026-12-09T07:26:15.380Z"
   },
   {
-    "id": "auto-b0cz41xrkq",
-    "asin": "B0CZ41XRKQ",
-    "title": "DENKRIESEN Stadt Land VOLLPFOSTEN Brettspiel mit Junior Erweiterung |",
-    "category": "Spielzeug & LEGO",
-    "price": 15.19,
-    "checkedAt": "2026-12-09T06:08:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CZ41XRKQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
     "id": "auto-b009ruo6ya",
     "asin": "B009RUO6YA",
     "title": "Pampero Ron Añejo Selección 1938 Rum 0,7l 40%",
@@ -1888,17 +1881,6 @@
     "checkedAt": "2026-12-09T06:55:30.000Z",
     "image": "https://m.media-amazon.com/images/P/B0FMSHV4RD.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto"
-  },
-  {
-    "id": "auto-b083xx4251",
-    "asin": "B083XX4251",
-    "title": "Iron Sky - Double Feature - 2 Filme als Set inkl. The Coming Race - …",
-    "category": "Tech",
-    "price": 7.2,
-    "checkedAt": "2026-12-09T06:15:05.000Z",
-    "image": "https://m.media-amazon.com/images/P/B083XX4251.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T07:55:56.464Z"
   },
   {
     "id": "auto-b0b6d9mbj6",
