@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b09b2lt9yn",
+    "asin": "B09B2LT9YN",
+    "title": "Philips Sonicare DiamondClean Smart 9400 elektrische Zahnbürste inkl. …",
+    "category": "Beauty & Pflege",
+    "price": 129.99,
+    "checkedAt": "2026-12-10T17:37:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09B2LT9YN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T17:44:09.658Z"
+  },
+  {
     "id": "auto-b0f7fp2hkt",
     "asin": "B0F7FP2HKT",
     "title": "Pantasy 85024 - Motorcycle Restaurant",
@@ -1682,27 +1693,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FSZ5ZFDN.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T18:07:27.026Z"
-  },
-  {
-    "id": "auto-b0gmgw461k",
-    "asin": "B0GMGW461K",
-    "title": "Govee Tischlampe Classic",
-    "category": "Tech",
-    "price": 48.99,
-    "checkedAt": "2026-12-09T17:40:39.000Z",
-    "image": "https://static.mydealz.de/threads/raw/oAbs4/2892425_1/re/768x768/qt/55/2892425_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T17:52:19.102Z"
-  },
-  {
-    "id": "auto-b087x8t1pk",
-    "asin": "B087X8T1PK",
-    "title": "Tramontina DYNAMIC Steakmesser Jumbo, 4-teiliges Set, rostfreier …",
-    "category": "Küche",
-    "price": 15.99,
-    "checkedAt": "2026-12-09T17:43:06.000Z",
-    "image": "https://m.media-amazon.com/images/P/B087X8T1PK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T17:52:14.384Z"
   }
 ]
