@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0f7fp2hkt",
+    "asin": "B0F7FP2HKT",
+    "title": "Pantasy 85024 - Motorcycle Restaurant",
+    "category": "Spielzeug & LEGO",
+    "price": 79.19,
+    "checkedAt": "2026-12-10T15:59:05.000Z",
+    "image": "https://static.mydealz.de/threads/raw/ygcyg/2893025_1/re/768x768/qt/55/2893025_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T17:14:56.197Z"
+  },
+  {
+    "id": "auto-b0cx9f247x",
+    "asin": "B0CX9F247X",
+    "title": "VTech Baby Sternenlicht Pinguin 2-in-1 Einschlafhilfe",
+    "category": "Spielzeug & LEGO",
+    "price": 15.3,
+    "oldPrice": 19.95,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-10T15:58:48.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CX9F247X.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T17:14:39.630Z"
+  },
+  {
     "id": "auto-b0d1c5gr68",
     "asin": "B0D1C5GR68",
     "title": "JACK & JONES Male Kurzarm Hawaii-Hemd",
@@ -1660,19 +1684,6 @@
     "telegramPostedAt": "2026-12-09T18:07:27.026Z"
   },
   {
-    "id": "auto-b0dwxqv3x9",
-    "asin": "B0DWXQV3X9",
-    "title": "LEGO Creator 3in1 Wilde Tiere: Prächtiges Nashorn mit Vögeln (31171), …",
-    "category": "Spielzeug & LEGO",
-    "price": 38.7,
-    "oldPrice": 45.49,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-09T17:09:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DWXQV3X9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T18:07:21.873Z"
-  },
-  {
     "id": "auto-b0dhshl111",
     "asin": "B0DHSHL111",
     "title": "LEGO Creator 3in1 Grüner Drache (31161), 715 Teile, umbaubar in …",
@@ -1708,17 +1719,6 @@
     "telegramPostedAt": "2026-12-09T17:52:14.384Z"
   },
   {
-    "id": "auto-b01lzewv8t",
-    "asin": "B01LZEWV8T",
-    "title": "Einhell Sägekettenschärfgerät GC-CS 85 E",
-    "category": "Werkzeug",
-    "price": 31.99,
-    "checkedAt": "2026-12-09T17:05:40.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01LZEWV8T.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T17:22:10.350Z"
-  },
-  {
     "id": "auto-b0fl2kl9cl",
     "asin": "B0FL2KL9CL",
     "title": "Gigabyte AORUS FO27Q5P – 27\" QHD OLED mit 500hz Gaming-Monitor",
@@ -1728,18 +1728,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FL2KL9CL.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T17:22:03.684Z"
-  },
-  {
-    "id": "auto-b0049u0dmc",
-    "asin": "B0049U0DMC",
-    "title": "Lavazza Qualità Oro 1 kg, 100% Arabica Kaffeebohnen",
-    "subtitle": "🔥 101° bei mydealz",
-    "category": "Lebensmittel & Drinks",
-    "price": 14.84,
-    "checkedAt": "2026-12-09T17:11:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0049U0DMC.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 101,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T17:21:57.351Z"
   }
 ]
