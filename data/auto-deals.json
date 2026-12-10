@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0h33s8cxw",
+    "asin": "B0H33S8CXW",
+    "title": "Cobi 5922 - Top Gun Aircraft Carrier / Flugzeugträger",
+    "category": "Spielzeug & LEGO",
+    "price": 355.3,
+    "checkedAt": "2026-12-10T19:13:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H33S8CXW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T20:27:13.840Z"
+  },
+  {
     "id": "auto-b0gy4b8843",
     "asin": "B0GY4B8843",
     "title": "NICI Kuscheltier Einhorn Nerina 32cm ~21,53",
@@ -1691,16 +1702,5 @@
     "image": "https://m.media-amazon.com/images/P/B09DJG1CXS.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T20:37:06.751Z"
-  },
-  {
-    "id": "auto-b0b8bg4wd8",
-    "asin": "B0B8BG4WD8",
-    "title": "Mittelerde Collection 4K Blu-ray - 6 Filme als Set - Herr der Ringe / …",
-    "category": "Bücher & Filme",
-    "price": 76.99,
-    "checkedAt": "2026-12-09T20:16:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0B8BG4WD8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T20:22:01.315Z"
   }
 ]
