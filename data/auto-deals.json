@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b0cp6j8p96",
+    "asin": "B0CP6J8P96",
+    "title": "Silikonentferner Set 23-tlg. – Fugenmesser, Fugenschaber, Fugenglätter …",
+    "category": "Küche",
+    "price": 9.99,
+    "checkedAt": "2026-12-10T11:14:48.000Z",
+    "image": "https://static.mydealz.de/threads/raw/NjJRl/2892845_1/re/768x768/qt/55/2892845_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T11:18:32.979Z"
+  },
+  {
+    "id": "auto-b0fl2xwq96",
+    "asin": "B0FL2XWQ96",
+    "title": "GROHE Start Round Wand-WC spülrandlos mit Soft-Close-Sitz",
+    "category": "Tech",
+    "price": 200.99,
+    "oldPrice": 259.09,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-10T11:08:43.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FL2XWQ96.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T11:18:26.143Z"
+  },
+  {
+    "id": "auto-b0fpxfnk5r",
+    "asin": "B0FPXFNK5R",
+    "title": "LEGO Star Wars Darth Vader Büste 75439",
+    "category": "Spielzeug & LEGO",
+    "price": 29.44,
+    "oldPrice": 49.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-10T09:07:53.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXFNK5R.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T11:18:20.602Z"
+  },
+  {
     "id": "auto-b0hldt51z4",
     "asin": "B0HLDT51Z4",
     "title": "Klemmbaustein Retro Computer Pantasy",
@@ -1629,27 +1666,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GV79WKPF.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T11:39:07.182Z"
-  },
-  {
-    "id": "auto-b0dwngkkkg",
-    "asin": "B0DWNGKKKG",
-    "title": "Swiffer Staubmagnet Nachfüllpackung, 25 Tücher (5×5) mit Febreze-Duft",
-    "category": "Tech",
-    "price": 10.79,
-    "checkedAt": "2026-12-09T11:17:08.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DWNGKKKG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T11:24:07.621Z"
-  },
-  {
-    "id": "auto-b0895fypc9",
-    "asin": "B0895FYPC9",
-    "title": "Bruno Marc Chukka Boots für Herren",
-    "category": "Tech",
-    "price": 32.33,
-    "checkedAt": "2026-12-09T11:03:18.000Z",
-    "image": "https://static.mydealz.de/threads/raw/yPDOG/2892166_1/re/768x768/qt/55/2892166_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T11:08:51.662Z"
   }
 ]
