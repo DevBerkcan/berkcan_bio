@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b002vpupma",
+    "asin": "B002VPUPMA",
+    "title": "Prime - Cointreau Orangenlikör 0,7l 40%",
+    "category": "Tech",
+    "price": 12.99,
+    "checkedAt": "2026-12-10T09:37:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B002VPUPMA.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T10:04:07.115Z"
+  },
+  {
     "id": "auto-b0dfyl4sxs",
     "asin": "B0DFYL4SXS",
     "title": "TP-Link Festa F52-Outdoor Access Point AC1200, Kostenlose …",
@@ -1598,49 +1609,5 @@
     "temperature": 156,
     "source": "auto",
     "telegramPostedAt": "2026-12-09T10:24:00.435Z"
-  },
-  {
-    "id": "auto-b0ddz6p92x",
-    "asin": "B0DDZ6P92X",
-    "title": "Sonos Arc Ultra Soundbar mit Dolby Atmos",
-    "category": "TV & Heimkino",
-    "price": 739,
-    "checkedAt": "2026-12-09T09:55:13.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DDZ6P92X.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T11:09:00.740Z"
-  },
-  {
-    "id": "auto-b08473lgsc",
-    "asin": "B08473LGSC",
-    "title": "BiFi Roll XXL – 24er Vorratspack Salami-Snack im Teigmantel",
-    "category": "Lebensmittel & Drinks",
-    "price": 19.24,
-    "checkedAt": "2026-12-09T09:58:25.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08473LGSC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T11:08:56.282Z"
-  },
-  {
-    "id": "auto-b000jiccrw",
-    "asin": "B000JICCRW",
-    "title": "Burg Wächter, Anlagenbriefkasten, A5 Einwurf-Format, Verzinkter Stahl, …",
-    "category": "Tech",
-    "price": 16,
-    "checkedAt": "2026-12-09T10:00:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000JICCRW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T14:21:54.084Z"
-  },
-  {
-    "id": "auto-b0hj6g3sj6",
-    "asin": "B0HJ6G3SJ6",
-    "title": "BaByliss Super-X Doppelfolienrasierer für Herren, Bronze",
-    "category": "Beauty & Pflege",
-    "price": 59.9,
-    "checkedAt": "2026-12-09T10:03:40.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HJ6G3SJ6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T10:09:24.829Z"
   }
 ]
