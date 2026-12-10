@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b0cbnr2ml6",
+    "asin": "B0CBNR2ML6",
+    "title": "Mattel Games UNO Show ‘Em No Mercy Kartenspiel",
+    "category": "Spielzeug & LEGO",
+    "price": 6.79,
+    "checkedAt": "2026-12-10T18:14:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CBNR2ML6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T19:27:53.086Z"
+  },
+  {
+    "id": "auto-b0fv63vhkz",
+    "asin": "B0FV63VHKZ",
+    "title": "Snoop Doggy Dogg - Tha Doggfather - 2LP Vinyl |",
+    "category": "Tech",
+    "price": 23.99,
+    "oldPrice": 27.94,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-10T19:18:43.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FV63VHKZ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T19:27:48.038Z"
+  },
+  {
+    "id": "auto-b007v8v4y0",
+    "asin": "B007V8V4Y0",
+    "title": "LORENZ Erdnüsse geröstet & gesalzen – 28er Thekendisplay",
+    "category": "Tech",
+    "price": 15.52,
+    "oldPrice": 25,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-10T19:24:54.000Z",
+    "image": "https://m.media-amazon.com/images/P/B007V8V4Y0.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T19:27:42.720Z"
+  },
+  {
     "id": "auto-b0dznnbc7j",
     "asin": "B0DZNNBC7J",
     "title": "Löwenbräu Perfect Draft Fässer 3x - Pfandfehler",
@@ -1542,17 +1579,6 @@
     "telegramPostedAt": "2026-12-09T20:52:02.762Z"
   },
   {
-    "id": "auto-b09r3qnlr9",
-    "asin": "B09R3QNLR9",
-    "title": "Exploding Kittens Zombie Kittens, 2-5 Players, Ages 7+ Card Game |",
-    "category": "Spielzeug & LEGO",
-    "price": 16.99,
-    "checkedAt": "2026-12-09T19:25:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09R3QNLR9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T20:37:22.711Z"
-  },
-  {
     "id": "auto-b008tlgfw4",
     "asin": "B008TLGFW4",
     "title": "EMSA Travel Mug, Classic Thermobecher, 0,36 L, Doppelwand",
@@ -1641,29 +1667,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CZTP2SQ5.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T19:36:50.395Z"
-  },
-  {
-    "id": "auto-b008x6tb08",
-    "asin": "B008X6TB08",
-    "title": "Johnnie Walker Double Black Blended Scotch Whisky 0,7l 40%",
-    "category": "Lebensmittel & Drinks",
-    "price": 22.32,
-    "checkedAt": "2026-12-09T19:14:53.000Z",
-    "image": "https://m.media-amazon.com/images/P/B008X6TB08.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T19:21:57.295Z"
-  },
-  {
-    "id": "auto-b0gzvlcj5y",
-    "asin": "B0GZVLCJ5Y",
-    "title": "Wieder da: versch. SONOFF Produkte",
-    "category": "Tech",
-    "price": 16.92,
-    "oldPrice": 64.9,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-09T19:12:58.000Z",
-    "image": "https://static.mydealz.de/threads/raw/T2PHH/2892485_1/re/768x768/qt/55/2892485_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T19:21:40.746Z"
   }
 ]
