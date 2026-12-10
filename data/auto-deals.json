@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b083xqq87n",
+    "asin": "B083XQQ87N",
+    "title": "Kosmos AllesKönnerKiste Meine große Bastelbox, Bastelset ab 6 Jahren, …",
+    "category": "Spielzeug & LEGO",
+    "price": 12.97,
+    "checkedAt": "2026-12-09T21:44:08.000Z",
+    "image": "https://m.media-amazon.com/images/P/B083XQQ87N.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b08qrqswnx",
     "asin": "B08QRQSWNX",
     "title": "DANISH ENDURANCE Merino Wandersocken, 3 Paar Merino Funktionssocken, …",
@@ -2035,30 +2045,5 @@
     "checkedAt": "2026-12-09T01:07:15.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DQCVZ718.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto"
-  },
-  {
-    "id": "auto-b0gqj4lgcq",
-    "asin": "B0GQJ4LGCQ",
-    "title": "The Belle Stars – Belle Stars - Special Collector's Edition Picture …",
-    "category": "Tech",
-    "price": 9.79,
-    "oldPrice": 29.49,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-09T00:14:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GQJ4LGCQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b0dxlbzf4q",
-    "asin": "B0DXLBZF4Q",
-    "title": "PHILIPS OneBlade 360 Face & Body mit 3x Klingen, 3x Trimmaufsätze, 2x …",
-    "subtitle": "🔥 118° bei mydealz",
-    "category": "Tech",
-    "price": 34.99,
-    "checkedAt": "2026-12-09T00:03:36.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DXLBZF4Q.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 118,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T09:25:00.582Z"
   }
 ]
