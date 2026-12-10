@@ -66,7 +66,8 @@
     "price": 701.95,
     "checkedAt": "2026-12-10T07:37:36.000Z",
     "image": "https://static.mydealz.de/threads/raw/2dX4q/2892705_1/re/768x768/qt/55/2892705_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T08:35:45.841Z"
   },
   {
     "id": "auto-b0h3wfr727",
@@ -1737,27 +1738,5 @@
     "image": "https://m.media-amazon.com/images/P/B076FTB1MZ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T08:55:21.777Z"
-  },
-  {
-    "id": "auto-b0dq17zgqp",
-    "asin": "B0DQ17ZGQP",
-    "title": "HUANUO Monitor Halterung für 27, 32, 34, 40, 49 Zoll Monitore bis 18 …",
-    "category": "Computer",
-    "price": 56.04,
-    "checkedAt": "2026-12-09T08:28:02.000Z",
-    "image": "https://static.mydealz.de/threads/raw/gwlDi/2892039_1/re/768x768/qt/55/2892039_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T08:40:35.352Z"
-  },
-  {
-    "id": "auto-b0000es6t6",
-    "asin": "B0000ES6T6",
-    "title": "ANSMANN 9V Akku E-Block Li-Ion (340mAh) mit USB-C Ladebuchse inkl. …",
-    "category": "Tech",
-    "price": 9.16,
-    "checkedAt": "2026-12-09T08:32:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0000ES6T6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T08:40:25.775Z"
   }
 ]
