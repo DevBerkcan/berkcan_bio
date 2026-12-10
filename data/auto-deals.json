@@ -1,5 +1,31 @@
 [
   {
+    "id": "auto-b0f9vvm2x6",
+    "asin": "B0F9VVM2X6",
+    "title": "Prime: Apache 207 21 Gramm - Special Vinyl 2 LP rotes Vinyl",
+    "category": "Tech",
+    "price": 19.99,
+    "checkedAt": "2026-12-10T15:53:17.000Z",
+    "image": "https://static.mydealz.de/threads/raw/v6Wk1/2893023_1/re/768x768/qt/55/2893023_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T16:01:15.680Z"
+  },
+  {
+    "id": "auto-b092d4y9lq",
+    "asin": "B092D4Y9LQ",
+    "title": "Leitz IQ Home Aktenvernichter P4",
+    "subtitle": "🔥 160° bei mydealz",
+    "category": "Tech",
+    "price": 36.99,
+    "oldPrice": 57.13,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-10T15:53:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B092D4Y9LQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 160,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T16:01:07.830Z"
+  },
+  {
     "id": "auto-b0dk7p9nsl",
     "asin": "B0DK7P9NSL",
     "title": "Bosch Smart Home Tür-/Fensterkontakt II [+M] Matter",
@@ -1709,53 +1735,5 @@
     "image": "https://m.media-amazon.com/images/P/B000BURK3Y.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T16:21:26.858Z"
-  },
-  {
-    "id": "auto-b0f2mr53d6",
-    "asin": "B0F2MR53D6",
-    "title": "Mobile Reise-Router, GL.iNet GL-BE3600 (Slate 7)",
-    "category": "Computer",
-    "price": 125.99,
-    "checkedAt": "2026-12-09T15:52:14.000Z",
-    "image": "https://static.mydealz.de/threads/raw/DMnFN/2892353_1/re/768x768/qt/55/2892353_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T16:21:36.162Z"
-  },
-  {
-    "id": "auto-b07b8y1snc",
-    "asin": "B07B8Y1SNC",
-    "title": "WORKPRO Steckschlüsselsatz 108-teilig mit Umschaltknarren, Ratschen, …",
-    "category": "Tech",
-    "price": 34.65,
-    "checkedAt": "2026-12-09T15:57:33.000Z",
-    "image": "https://static.mydealz.de/threads/raw/Ci12l/2892360_1/re/768x768/qt/55/2892360_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T16:06:48.233Z"
-  },
-  {
-    "id": "auto-b014p3ukfc",
-    "asin": "B014P3UKFC",
-    "title": "Pepe Jeans Herren Cash Straight Jeans, 000denim, 30W / 32L",
-    "category": "Mode & Reise",
-    "price": 45.68,
-    "oldPrice": 95,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-09T15:57:15.000Z",
-    "image": "https://m.media-amazon.com/images/P/B014P3UKFC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T16:06:43.267Z"
-  },
-  {
-    "id": "auto-b07v5t1dxd",
-    "asin": "B07V5T1DXD",
-    "title": "KOBBTAN Großes Deluxe-Bräunungszelt, Pop-Up-Bräunungszelt, tragbar",
-    "category": "Sport & Outdoor",
-    "price": 56.59,
-    "oldPrice": 124.91,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-09T16:00:14.000Z",
-    "image": "https://static.mydealz.de/threads/raw/wLO3h/2892362_1/re/768x768/qt/55/2892362_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T16:06:33.390Z"
   }
 ]
