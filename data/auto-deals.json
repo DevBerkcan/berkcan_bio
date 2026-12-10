@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0dk7p9nsl",
+    "asin": "B0DK7P9NSL",
+    "title": "Bosch Smart Home Tür-/Fensterkontakt II [+M] Matter",
+    "category": "Smart Home",
+    "price": 84.49,
+    "checkedAt": "2026-12-10T15:33:08.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DK7P9NSL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T15:46:23.247Z"
+  },
+  {
+    "id": "auto-b07tdhxm6m",
+    "asin": "B07TDHXM6M",
+    "title": "Lotus Biscoff Topping",
+    "category": "Tech",
+    "price": 11.99,
+    "checkedAt": "2026-12-10T15:36:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07TDHXM6M.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T15:46:18.082Z"
+  },
+  {
     "id": "auto-b0bbwghwjy",
     "asin": "B0BBWGHWJY",
     "title": "Der Traumstein Komplettbox - DVD - IMDb 7,9",
@@ -1735,38 +1757,5 @@
     "image": "https://static.mydealz.de/threads/raw/wLO3h/2892362_1/re/768x768/qt/55/2892362_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T16:06:33.390Z"
-  },
-  {
-    "id": "auto-b00012coh4",
-    "asin": "B00012COH4",
-    "title": "Kühne Honiggurken im Glas",
-    "category": "Tech",
-    "price": 5.65,
-    "checkedAt": "2026-12-09T15:39:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00012COH4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T16:36:26.297Z"
-  },
-  {
-    "id": "auto-b0bzm2q6l8",
-    "asin": "B0BZM2Q6L8",
-    "title": "Tanqueray London Dry Gin & Tonic,10% Vol, 12 Dosen x 250 ml",
-    "category": "Lebensmittel & Drinks",
-    "price": 13.49,
-    "checkedAt": "2026-12-09T15:41:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BZM2Q6L8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T15:51:35.838Z"
-  },
-  {
-    "id": "auto-b0713zq4dq",
-    "asin": "B0713ZQ4DQ",
-    "title": "Amazon Essentials Hartschalen-Koffer-Set - Bestpreis",
-    "category": "Mode & Reise",
-    "price": 86.17,
-    "checkedAt": "2026-12-09T15:45:07.000Z",
-    "image": "https://static.mydealz.de/threads/raw/I8W3u/2892348_1/re/768x768/qt/55/2892348_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T15:51:30.443Z"
   }
 ]
