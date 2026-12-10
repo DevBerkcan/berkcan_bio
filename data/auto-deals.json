@@ -2060,53 +2060,5 @@
     "temperature": 118,
     "source": "auto",
     "telegramPostedAt": "2026-12-09T09:25:00.582Z"
-  },
-  {
-    "id": "auto-b09b1gfm3r",
-    "asin": "B09B1GFM3R",
-    "title": "Lewis-Plast Erste-Hilfe-Tasche, 92-teilig, kompakt für Rucksack, …",
-    "subtitle": "🔥 190° bei mydealz",
-    "category": "Sport & Outdoor",
-    "price": 6.79,
-    "checkedAt": "2026-12-09T00:02:36.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09B1GFM3R.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 190,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T06:42:19.497Z"
-  },
-  {
-    "id": "auto-b0bc98pp7s",
-    "asin": "B0BC98PP7S",
-    "title": "Bosch PRO GSB 18V-45 Akku Schlagbohrschrauber",
-    "category": "Werkzeug",
-    "price": 68.04,
-    "checkedAt": "2026-12-08T23:48:47.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BC98PP7S.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T23:54:35.008Z"
-  },
-  {
-    "id": "auto-b002e2k2e6",
-    "asin": "B002E2K2E6",
-    "title": "Jameson Blended Irish Whiskey (Whisky) Literflasche",
-    "category": "Lebensmittel & Drinks",
-    "price": 15.77,
-    "checkedAt": "2026-12-08T23:53:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B002E2K2E6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T23:54:26.034Z"
-  },
-  {
-    "id": "auto-b0gmhcmvcp",
-    "asin": "B0GMHCMVCP",
-    "title": "5er-Pack Philips OneBlade Original 360-Klingen, für alle OneBlade und …",
-    "category": "Tech",
-    "price": 32.89,
-    "oldPrice": 49.05,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-08T23:51:13.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GMHCMVCP.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-08T23:54:15.085Z"
   }
 ]
