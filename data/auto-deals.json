@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b00uq82tau",
+    "asin": "B00UQ82TAU",
+    "title": "WMF SELECTit! Schmorpfanne 28 cm inkl. Glasdeckel, 5 Liter, …",
+    "category": "Küche",
+    "price": 48.99,
+    "checkedAt": "2026-12-10T20:26:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00UQ82TAU.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T20:41:56.355Z"
+  },
+  {
+    "id": "auto-b0dj54bvbr",
+    "asin": "B0DJ54BVBR",
+    "title": "Ever Advanced Camping Sofa Faltbar 124cm",
+    "category": "Sport & Outdoor",
+    "price": 76.49,
+    "checkedAt": "2026-12-10T20:39:12.000Z",
+    "image": "https://static.mydealz.de/threads/raw/btW2P/2893161_1/re/768x768/qt/55/2893161_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T20:41:51.025Z"
+  },
+  {
     "id": "auto-b0h33s8cxw",
     "asin": "B0H33S8CXW",
     "title": "Cobi 5922 - Top Gun Aircraft Carrier / Flugzeugträger",
@@ -1658,17 +1680,6 @@
     "telegramPostedAt": "2026-12-09T21:07:01.641Z"
   },
   {
-    "id": "auto-b0db7cfl23",
-    "asin": "B0DB7CFL23",
-    "title": "Reebok Unisex Question GolfSneaker (Größe 40)",
-    "category": "Mode & Reise",
-    "price": 41,
-    "checkedAt": "2026-12-09T20:39:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DB7CFL23.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T20:52:12.445Z"
-  },
-  {
     "id": "auto-b0dt496747",
     "asin": "B0DT496747",
     "title": "Gillette Fusion 5 Power Rasierer inkl. 13 Rasierklingen",
@@ -1680,27 +1691,5 @@
     "temperature": 242,
     "source": "auto",
     "telegramPostedAt": "2026-12-09T20:52:02.762Z"
-  },
-  {
-    "id": "auto-b008tlgfw4",
-    "asin": "B008TLGFW4",
-    "title": "EMSA Travel Mug, Classic Thermobecher, 0,36 L, Doppelwand",
-    "category": "Tech",
-    "price": 14.99,
-    "checkedAt": "2026-12-09T20:27:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B008TLGFW4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T20:37:11.894Z"
-  },
-  {
-    "id": "auto-b09djg1cxs",
-    "asin": "B09DJG1CXS",
-    "title": "The Garden of Sinners – limitierte Blu-ray-Premiumbox mit 7 Filmen + …",
-    "category": "Bücher & Filme",
-    "price": 42.27,
-    "checkedAt": "2026-12-09T20:28:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09DJG1CXS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T20:37:06.751Z"
   }
 ]
