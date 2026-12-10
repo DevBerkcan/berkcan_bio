@@ -1511,18 +1511,6 @@
     "telegramPostedAt": "2026-12-09T09:10:11.349Z"
   },
   {
-    "id": "queue-b07y425y2h",
-    "asin": "B07Y425Y2H",
-    "title": "CHERRY Stream Keyboard, kabelgebundene Tastatur",
-    "subtitle": "Flache, leise USB-Tastatur von CHERRY für den Schreibtisch.",
-    "category": "Computer",
-    "price": 23.99,
-    "checkedAt": "2026-12-09T07:01:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07Y425Y2H.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T09:09:51.278Z"
-  },
-  {
     "id": "auto-b0dqp5n8tq",
     "asin": "B0DQP5N8TQ",
     "title": "Baseus Bowie MC1 Open Ear Kopfhörer, Clip on Earbuds, Bluetooth 5.4, …",
@@ -1554,18 +1542,6 @@
     "image": "https://m.media-amazon.com/images/P/B076FTB1MZ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T08:55:21.777Z"
-  },
-  {
-    "id": "queue-b0h8bj69f3",
-    "asin": "B0H8BJ69F3",
-    "title": "INIU Qi2.2 MagSafe Powerbank 10.000 mAh, 25 W",
-    "subtitle": "Magnetisches Qi2.2-Laden mit 25 W, kompakt, inkl. USB-C-Kabel.",
-    "category": "Zubehör & Laden",
-    "price": 19.5,
-    "checkedAt": "2026-12-09T06:56:56.000Z",
-    "image": "https://static.mydealz.de/threads/raw/rQ3yZ/2891969_1/re/768x768/qt/55/2891969_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T08:55:04.010Z"
   },
   {
     "id": "auto-b08kdqtgjx",
@@ -1647,19 +1623,6 @@
     "telegramPostedAt": "2026-12-09T08:25:48.072Z"
   },
   {
-    "id": "queue-b0fmjd288b",
-    "asin": "B0FMJD288B",
-    "title": "SONOFF Zigbee 3.0 USB Dongle Plus MG24",
-    "subtitle": "Zigbee- & Thread-Stick mit EFR32MG24-Chip, ideal für Home Assistant.",
-    "category": "Smart Home",
-    "price": 26.95,
-    "checkedAt": "2026-12-09T07:00:37.000Z",
-    "image": "https://static.mydealz.de/threads/raw/4ZbWX/2891914_1/re/768x768/qt/55/2891914_1.jpg",
-    "temperature": 144,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T08:25:26.992Z"
-  },
-  {
     "id": "auto-b09qgztyy2",
     "asin": "B09QGZTYY2",
     "title": "Isle of Raasay The Draam Single Malt Scotch Whisky 0,7l 46,4%",
@@ -1695,17 +1658,6 @@
     "image": "https://static.mydealz.de/threads/raw/3PdQy/2892002_1/re/768x768/qt/55/2892002_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T08:10:34.969Z"
-  },
-  {
-    "id": "auto-b0f18ygvmp",
-    "asin": "B0F18YGVMP",
-    "title": "LEGO Speed Champions Ferrari SF-24 F1 Rennauto 77242",
-    "category": "Spielzeug & LEGO",
-    "price": 16.49,
-    "checkedAt": "2026-12-09T07:04:01.000Z",
-    "image": "https://static.mydealz.de/threads/raw/ZOAaa/2891975_1/re/768x768/qt/55/2891975_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T12:38:40.807Z"
   },
   {
     "id": "auto-b0b6wrpzcm",
@@ -1809,17 +1761,6 @@
     "telegramPostedAt": "2026-12-09T07:26:15.380Z"
   },
   {
-    "id": "auto-b009ruo6ya",
-    "asin": "B009RUO6YA",
-    "title": "Pampero Ron Añejo Selección 1938 Rum 0,7l 40%",
-    "category": "Tech",
-    "price": 15.1,
-    "checkedAt": "2026-12-09T07:06:05.000Z",
-    "image": "https://m.media-amazon.com/images/P/B009RUO6YA.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T12:38:35.429Z"
-  },
-  {
     "id": "auto-b0h63514cg",
     "asin": "B0H63514CG",
     "title": "Google Pixel Watch 5 (45 mm, LTE),",
@@ -1831,26 +1772,5 @@
     "image": "https://m.media-amazon.com/images/P/B0H63514CG.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T07:11:33.078Z"
-  },
-  {
-    "id": "auto-b0046ep7nq",
-    "asin": "B0046EP7NQ",
-    "title": "Ron Zacapa Centenario Solera Rum 0,7l 40%",
-    "category": "Tech",
-    "price": 27.5,
-    "checkedAt": "2026-12-09T06:54:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0046EP7NQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T17:06:35.624Z"
-  },
-  {
-    "id": "auto-b0fmshv4rd",
-    "asin": "B0FMSHV4RD",
-    "title": "Das neue Amazon Alexa Tablet 12 Pro, 8 GB RAM, 128 GB",
-    "category": "Smartphone & Tablet",
-    "price": 379.99,
-    "checkedAt": "2026-12-09T06:55:30.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FMSHV4RD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
   }
 ]
