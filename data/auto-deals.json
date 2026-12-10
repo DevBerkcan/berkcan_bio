@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0dfyl4sxs",
+    "asin": "B0DFYL4SXS",
+    "title": "TP-Link Festa F52-Outdoor Access Point AC1200, Kostenlose …",
+    "category": "Tech",
+    "price": 29.99,
+    "checkedAt": "2026-12-10T09:43:24.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DFYL4SXS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T09:49:26.506Z"
+  },
+  {
+    "id": "auto-b092r5lypv",
+    "asin": "B092R5LYPV",
+    "title": "Relexa Faszienrolle Double-Twin (14 x 35 cm)",
+    "category": "Sport & Outdoor",
+    "price": 19.43,
+    "oldPrice": 29.9,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-10T09:48:37.000Z",
+    "image": "https://static.mydealz.de/threads/raw/GLju5/2892796_1/re/768x768/qt/55/2892796_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T09:49:21.041Z"
+  },
+  {
     "id": "auto-b00859hhpo",
     "asin": "B00859HHPO",
     "title": "6er Pack Axe 3-in-1 Duschgel & Shampoo Dark Temptation 6x 250 ml",
@@ -1618,16 +1642,5 @@
     "image": "https://m.media-amazon.com/images/P/B0HJ6G3SJ6.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T10:09:24.829Z"
-  },
-  {
-    "id": "auto-b09n81lxv6",
-    "asin": "B09N81LXV6",
-    "title": "Uncharted Legacy of Thieves Collection",
-    "category": "Tech",
-    "price": 17.99,
-    "checkedAt": "2026-12-09T09:43:56.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09N81LXV6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T10:09:19.418Z"
   }
 ]
