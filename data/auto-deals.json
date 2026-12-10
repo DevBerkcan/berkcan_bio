@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0gdvyfytq",
+    "asin": "B0GDVYFYTQ",
+    "title": "Doppelpack DIGITUS LAN Kabel Cat 6 – 10 m",
+    "category": "Tech",
+    "price": 5.26,
+    "checkedAt": "2026-12-10T14:10:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GDVYFYTQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T14:17:18.656Z"
+  },
+  {
+    "id": "auto-b0fj2hqgrt",
+    "asin": "B0FJ2HQGRT",
+    "title": "Philips Hue Festavia Globe Außenlichterkette, 7m, 10 Lampenkugeln auch …",
+    "category": "Smart Home",
+    "price": 105.89,
+    "checkedAt": "2026-12-10T14:13:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FJ2HQGRT.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T14:17:13.336Z"
+  },
+  {
     "id": "auto-b0gr9gfmcd",
     "asin": "B0GR9GFMCD",
     "title": "TCL 75T8D QD-Mini LED 75 Zoll 4K Smart TV mit 144 Hz, Google TV",
@@ -1746,48 +1768,5 @@
     "image": "https://static.mydealz.de/threads/raw/p9bTi/2892302_1/re/768x768/qt/55/2892302_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T14:36:38.907Z"
-  },
-  {
-    "id": "auto-b0b8bk187x",
-    "asin": "B0B8BK187X",
-    "title": "Lucifer: Die komplette Serie [20 DVDs]",
-    "category": "Tech",
-    "price": 49.99,
-    "checkedAt": "2026-12-09T14:12:28.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0B8BK187X.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T14:51:48.860Z"
-  },
-  {
-    "id": "auto-b00avu2e2q",
-    "asin": "B00AVU2E2Q",
-    "title": "AGPTEK 24er LED Teelichter mit Timerfunktion und enthaltener …",
-    "category": "Tech",
-    "price": 9.99,
-    "checkedAt": "2026-12-09T14:16:14.000Z",
-    "image": "https://static.mydealz.de/threads/raw/eUXUX/2892291_1/re/768x768/qt/55/2892291_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T14:36:52.165Z"
-  },
-  {
-    "id": "auto-b001u7wuw8",
-    "asin": "B001U7WUW8",
-    "title": "Prime: Green Day - Dookie Vinyl LP",
-    "category": "Tech",
-    "price": 15.99,
-    "checkedAt": "2026-12-09T14:16:40.000Z",
-    "image": "https://m.media-amazon.com/images/P/B001U7WUW8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T14:36:43.594Z"
-  },
-  {
-    "id": "auto-b0gbvjkdv2",
-    "asin": "B0GBVJKDV2",
-    "title": "Waterman Impression Kugelschreiber – mittlere Spitze, blaue …",
-    "category": "Tech",
-    "price": 19.15,
-    "checkedAt": "2026-12-09T14:04:39.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GBVJKDV2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
   }
 ]
