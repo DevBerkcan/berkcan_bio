@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0gr9gfmcd",
+    "asin": "B0GR9GFMCD",
+    "title": "TCL 75T8D QD-Mini LED 75 Zoll 4K Smart TV mit 144 Hz, Google TV",
+    "category": "TV & Heimkino",
+    "price": 799,
+    "checkedAt": "2026-12-10T14:01:12.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GR9GFMCD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T14:02:21.220Z"
+  },
+  {
     "id": "auto-b0fkbsn8vb",
     "asin": "B0FKBSN8VB",
     "title": "LTB Herren Jeans stark reduziert",
@@ -1770,39 +1781,6 @@
     "telegramPostedAt": "2026-12-09T14:36:43.594Z"
   },
   {
-    "id": "auto-b0g2921742",
-    "asin": "B0G2921742",
-    "title": "Reolink 2K Kabellose Flutlicht Kamera Akku, SolarEase, Farbnachtsicht",
-    "category": "Smart Home",
-    "price": 79.98,
-    "checkedAt": "2026-12-09T13:56:37.000Z",
-    "image": "https://static.mydealz.de/threads/raw/04ekJ/2892278_1/re/768x768/qt/55/2892278_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T15:36:36.690Z"
-  },
-  {
-    "id": "auto-b0djqnlwgc",
-    "asin": "B0DJQNLWGC",
-    "title": "Philips Sonicare W2 Optimal White, Original Ersatzbürstenköpfe, …",
-    "category": "Beauty & Pflege",
-    "price": 29.99,
-    "checkedAt": "2026-12-09T13:56:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DJQNLWGC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T15:06:38.017Z"
-  },
-  {
-    "id": "auto-b0hcznsz46",
-    "asin": "B0HCZNSZ46",
-    "title": "GL.iNet Flint 4 (GL-BE14000) Tri-Band Wi-Fi 7 Heimrouter mit VPN für …",
-    "category": "Tech",
-    "price": 325.54,
-    "checkedAt": "2026-12-09T14:01:56.000Z",
-    "image": "https://static.mydealz.de/threads/raw/MAQIo/2892283_1/re/768x768/qt/55/2892283_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T15:06:28.835Z"
-  },
-  {
     "id": "auto-b0gbvjkdv2",
     "asin": "B0GBVJKDV2",
     "title": "Waterman Impression Kugelschreiber – mittlere Spitze, blaue …",
@@ -1811,29 +1789,5 @@
     "checkedAt": "2026-12-09T14:04:39.000Z",
     "image": "https://m.media-amazon.com/images/P/B0GBVJKDV2.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto"
-  },
-  {
-    "id": "auto-b0gsh6fcbn",
-    "asin": "B0GSH6FCBN",
-    "title": "Amazon Fire TV Stick 4K (neueste Gen.) – 4K HDR10+, Wi-Fi 6, Alexa+, …",
-    "category": "Amazon-Geräte",
-    "price": 29.99,
-    "checkedAt": "2026-12-09T13:51:30.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GSH6FCBN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T16:51:30.056Z"
-  },
-  {
-    "id": "auto-b0bwy76mwd",
-    "asin": "B0BWY76MWD",
-    "title": "AIDEA Mikrofasertücher 50er-Pack (30x30 cm, Blau) – Extrem saugstark, …",
-    "subtitle": "🔥 367° bei mydealz",
-    "category": "Tech",
-    "price": 13.99,
-    "checkedAt": "2026-12-09T13:48:03.000Z",
-    "image": "https://static.mydealz.de/threads/raw/8PI2X/2857362_1/re/768x768/qt/55/2857362_1.jpg",
-    "temperature": 367,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T13:52:16.766Z"
   }
 ]
