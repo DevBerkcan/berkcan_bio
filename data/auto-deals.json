@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b08g1tqz2f",
+    "asin": "B08G1TQZ2F",
+    "title": "Wolkenstürmer Paraflex Trainer 2.3 – Flugfertiger 3-Leiner Kite / …",
+    "category": "Tech",
+    "price": 119.99,
+    "checkedAt": "2026-12-10T05:29:19.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08G1TQZ2F.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0cx217w2h",
     "asin": "B0CX217W2H",
     "title": "Lübzer Naturradler Zitrone, Radler Kasten Mehrweg",
@@ -1944,18 +1954,5 @@
     "temperature": 244,
     "source": "auto",
     "telegramPostedAt": "2026-12-09T06:56:54.402Z"
-  },
-  {
-    "id": "auto-b0d88c7sn4",
-    "asin": "B0D88C7SN4",
-    "title": "TWEEZERMAN Slant Pinzette Cinderella Disney Edition",
-    "category": "Tech",
-    "price": 7.7,
-    "oldPrice": 28.95,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-09T05:25:47.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D88C7SN4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T06:13:03.906Z"
   }
 ]
