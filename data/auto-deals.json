@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b08f5ggz32",
+    "asin": "B08F5GGZ32",
+    "title": "Tefal Jamie Oliver Cook's Classic Servierpfanne 30 cm mit Glasdeckel",
+    "subtitle": "🔥 177° bei mydealz",
+    "category": "Küche",
+    "price": 60.55,
+    "checkedAt": "2026-12-10T16:16:16.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08F5GGZ32.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 177,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T16:30:32.889Z"
+  },
+  {
     "id": "auto-b0czlmyn8m",
     "asin": "B0CZLMYN8M",
     "title": "Prime adidas Unisex Classic 3Bars Backpack, Black/White",
@@ -1728,27 +1741,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GVK36KN3.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T16:51:14.329Z"
-  },
-  {
-    "id": "auto-b0dphx5bx1",
-    "asin": "B0DPHX5BX1",
-    "title": "roborock F25 ACE Combo 5-in-1 Nass-Trocken-Sauger, kabellos, 20.000 …",
-    "category": "Haushalt",
-    "price": 376,
-    "checkedAt": "2026-12-09T16:28:31.000Z",
-    "image": "https://static.mydealz.de/threads/raw/mbHFh/2892376_1/re/768x768/qt/55/2892376_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T16:36:21.262Z"
-  },
-  {
-    "id": "auto-b000burk3y",
-    "asin": "B000BURK3Y",
-    "title": "CHERRY G80-11900 kompakte mechanische Tastatur mit Touchpad, Deutsch …",
-    "category": "Computer",
-    "price": 109.99,
-    "checkedAt": "2026-12-09T16:17:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000BURK3Y.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T16:21:26.858Z"
   }
 ]
