@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b01n19h7mt",
+    "asin": "B01N19H7MT",
+    "title": "Rauch Culinary Zitronensaft 100 % aus Konzentrat, 6er Vorratspack",
+    "category": "Tech",
+    "price": 10.79,
+    "checkedAt": "2026-12-10T14:48:27.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01N19H7MT.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T15:01:38.792Z"
+  },
+  {
+    "id": "auto-b0136vz6f8",
+    "asin": "B0136VZ6F8",
+    "title": "Le Creuset Signature Gusseisen Topf Gourmet-Profitopf, Rund, Ø 30 cm, …",
+    "category": "Tech",
+    "price": 148.28,
+    "checkedAt": "2026-12-10T14:50:20.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0136VZ6F8.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T15:01:32.671Z"
+  },
+  {
+    "id": "auto-b08bcrdqb8",
+    "asin": "B08BCRDQB8",
+    "title": "Stanley 1913 Kaffeefilter Perfect Brew Pour Over - Hammertone Green …",
+    "subtitle": "🔥 135° bei mydealz",
+    "category": "Tech",
+    "price": 26.6,
+    "checkedAt": "2026-12-10T14:58:54.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08BCRDQB8.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 135,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T15:01:25.981Z"
+  },
+  {
     "id": "auto-b0gdvyfytq",
     "asin": "B0GDVYFYTQ",
     "title": "Doppelpack DIGITUS LAN Kabel Cat 6 – 10 m",
@@ -1634,17 +1669,6 @@
     "telegramPostedAt": "2026-12-09T16:06:33.390Z"
   },
   {
-    "id": "auto-b0dwdy9whq",
-    "asin": "B0DWDY9WHQ",
-    "title": "LEGO Creator 3in1 Geisterhaus (31167) – 736 Teile, 5 Minifiguren",
-    "category": "Spielzeug & LEGO",
-    "price": 49.99,
-    "checkedAt": "2026-12-09T14:49:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DWDY9WHQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T16:36:31.148Z"
-  },
-  {
     "id": "auto-b00012coh4",
     "asin": "B00012COH4",
     "title": "Kühne Honiggurken im Glas",
@@ -1676,19 +1700,6 @@
     "image": "https://static.mydealz.de/threads/raw/I8W3u/2892348_1/re/768x768/qt/55/2892348_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T15:51:30.443Z"
-  },
-  {
-    "id": "auto-b0fpxhj4z2",
-    "asin": "B0FPXHJ4Z2",
-    "title": "LEGO City - Klassische Strandstraßenbahn (60506) mit 693 Teile",
-    "category": "Spielzeug & LEGO",
-    "price": 39.99,
-    "oldPrice": 69.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-09T14:56:23.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPXHJ4Z2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T15:51:18.326Z"
   },
   {
     "id": "auto-b0g5yh4j92",
