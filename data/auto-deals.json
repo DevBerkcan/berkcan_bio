@@ -1,5 +1,31 @@
 [
   {
+    "id": "auto-b084g5xc29",
+    "asin": "B084G5XC29",
+    "title": "WeightWorld Omega-3 Fischöl",
+    "subtitle": "🔥 244° bei mydealz",
+    "category": "Tech",
+    "price": 15.29,
+    "checkedAt": "2026-12-10T09:13:04.000Z",
+    "image": "https://static.mydealz.de/threads/raw/IOdIL/2868396_1/re/768x768/qt/55/2868396_1.jpg",
+    "temperature": 244,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T09:20:06.677Z"
+  },
+  {
+    "id": "auto-b0fjy32xf6",
+    "asin": "B0FJY32XF6",
+    "title": "Battlefield 6 Phantom Edition",
+    "subtitle": "🔥 684° bei mydealz",
+    "category": "Tech",
+    "price": 18.95,
+    "checkedAt": "2026-12-10T09:08:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FJY32XF6.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 684,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-10T09:20:00.108Z"
+  },
+  {
     "id": "auto-b0gr8vprp4",
     "asin": "B0GR8VPRP4",
     "title": "EMEET C960 Ultra Webcam 4k",
@@ -1618,39 +1644,6 @@
     "telegramPostedAt": "2026-12-09T11:09:05.326Z"
   },
   {
-    "id": "auto-b0f3j2pq91",
-    "asin": "B0F3J2PQ91",
-    "title": "SONGMICS Getränkekistenregal, Aufbewahrungsregal, 2 Ebenen - 105x81cm",
-    "category": "Tech",
-    "price": 24.04,
-    "checkedAt": "2026-12-09T09:09:35.000Z",
-    "image": "https://static.mydealz.de/threads/raw/IeYnQ/2892077_1/re/768x768/qt/55/2892077_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T10:24:10.068Z"
-  },
-  {
-    "id": "auto-b003m4jle2",
-    "asin": "B003M4JLE2",
-    "title": "PFERD TOOLS Kettensägeschärfgerät CS-X, 3/8 Feilen-ø 5,16 mm Sägezahn …",
-    "category": "Tech",
-    "price": 36.85,
-    "checkedAt": "2026-12-09T09:14:55.000Z",
-    "image": "https://m.media-amazon.com/images/P/B003M4JLE2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T11:09:14.597Z"
-  },
-  {
-    "id": "auto-b0gszhpjc9",
-    "asin": "B0GSZHPJC9",
-    "title": "DREAME BlendLogic Hochleistungs-Mixer, iDetect-Technologie, 2 Tritan …",
-    "category": "Küche",
-    "price": 69,
-    "checkedAt": "2026-12-09T09:15:27.000Z",
-    "image": "https://static.mydealz.de/threads/raw/gbsLr/2892084_1/re/768x768/qt/55/2892084_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T10:24:15.497Z"
-  },
-  {
     "id": "auto-b0h9rms9wv",
     "asin": "B0H9RMS9WV",
     "title": "ECOVACS T90S PRO Omni Black Care kit Saugroboter",
@@ -1660,29 +1653,5 @@
     "image": "https://static.mydealz.de/threads/raw/RfMY1/2892091_1/re/768x768/qt/55/2892091_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-09T11:09:10.326Z"
-  },
-  {
-    "id": "auto-b003wihr44",
-    "asin": "B003WIHR44",
-    "title": "Pampero Aniversario Reserva Exclusiva Rum (0,7l, 40% Vol.) im …",
-    "category": "Lebensmittel & Drinks",
-    "price": 19.28,
-    "checkedAt": "2026-12-09T09:07:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B003WIHR44.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T11:09:18.925Z"
-  },
-  {
-    "id": "auto-b0hlq7964t",
-    "asin": "B0HLQ7964T",
-    "title": "Amazon Echo Show 8 (neueste Gen., 8,7 Zoll) effektiv",
-    "category": "Amazon-Geräte",
-    "price": 109.99,
-    "oldPrice": 319.98,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-09T09:09:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HLQ7964T.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-09T09:10:11.349Z"
   }
 ]
