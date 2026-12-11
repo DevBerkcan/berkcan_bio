@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0fpxdpb11",
+    "asin": "B0FPXDPB11",
+    "title": "LEGO Disney Pixar Alien mit Pizza Planet Raketenfahrt 43307 714 Teile",
+    "category": "Spielzeug & LEGO",
+    "price": 48.99,
+    "checkedAt": "2026-12-11T05:28:39.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXDPB11.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T07:10:10.905Z"
+  },
+  {
     "id": "auto-b0d1928hmn",
     "asin": "B0D1928HMN",
     "title": "Schneidebrett Akazienholz (Stirnholz) 32 × 22 × 2",
@@ -7,7 +18,8 @@
     "price": 7.99,
     "checkedAt": "2026-12-11T06:39:02.000Z",
     "image": "https://m.media-amazon.com/images/P/B0D1928HMN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T07:10:04.906Z"
   },
   {
     "id": "auto-b08cgm29v6",
@@ -52,7 +64,8 @@
     "price": 398.22,
     "checkedAt": "2026-12-11T05:13:48.000Z",
     "image": "https://static.mydealz.de/threads/raw/e34z6/2893277_1/re/768x768/qt/55/2893277_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T07:10:15.996Z"
   },
   {
     "id": "auto-b0hfsg37jj",
@@ -1694,30 +1707,6 @@
     "temperature": 2347,
     "source": "auto",
     "telegramPostedAt": "2026-12-10T07:36:22.794Z"
-  },
-  {
-    "id": "auto-b00j9q9vz6",
-    "asin": "B00J9Q9VZ6",
-    "title": "tesa Malerband Standard 4er Pack",
-    "category": "Tech",
-    "price": 5.99,
-    "checkedAt": "2026-12-10T07:05:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00J9Q9VZ6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T07:21:27.834Z"
-  },
-  {
-    "id": "auto-b0bhz3q6jk",
-    "asin": "B0BHZ3Q6JK",
-    "title": "roba Kindersitzgruppe 3in1 aus Holz",
-    "category": "Tech",
-    "price": 56.99,
-    "oldPrice": 84.9,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-10T07:09:33.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BHZ3Q6JK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T07:21:17.698Z"
   },
   {
     "id": "auto-b008wk1r7u",
