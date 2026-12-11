@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b09nw5s8bb",
+    "asin": "B09NW5S8BB",
+    "title": "Tefal FV6846 Dampfbügeleisen mit Kalkkollektor und Abschaltautomatik",
+    "category": "Haushalt",
+    "price": 49.99,
+    "checkedAt": "2026-12-11T10:09:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09NW5S8BB.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T10:23:00.222Z"
+  },
+  {
     "id": "auto-b00hn14hiu",
     "asin": "B00HN14HIU",
     "title": "hansgrohe 2er-Set Perlator / Luftsprudler für Wasserhahn – EcoSmart …",
@@ -7,7 +18,8 @@
     "price": 12.8,
     "checkedAt": "2026-12-11T10:00:11.000Z",
     "image": "https://m.media-amazon.com/images/P/B00HN14HIU.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T10:23:04.462Z"
   },
   {
     "id": "auto-b0cwkk5xby",
@@ -50,7 +62,8 @@
     "price": 14.28,
     "checkedAt": "2026-12-11T09:31:35.000Z",
     "image": "https://m.media-amazon.com/images/P/B0D6W6ZKXY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T10:23:09.046Z"
   },
   {
     "id": "auto-b01n5r5qoe",
@@ -1758,17 +1771,6 @@
     "telegramPostedAt": "2026-12-10T10:48:22.955Z"
   },
   {
-    "id": "auto-b0f99rrc97",
-    "asin": "B0F99RRC97",
-    "title": "Prime! CAT DX17 Schlagbohrmaschine, 13 mm, 750W, 3000 U/min Drehzahl, …",
-    "category": "Werkzeug",
-    "price": 26.85,
-    "checkedAt": "2026-12-10T10:22:23.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F99RRC97.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T10:33:47.228Z"
-  },
-  {
     "id": "auto-b0d47964km",
     "asin": "B0D47964KM",
     "title": "NIIMBOT D110 Bluetooth Namensaufkleber-Etikettendrucker / …",
@@ -1789,16 +1791,5 @@
     "image": "https://m.media-amazon.com/images/P/B00388RG9Y.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T10:33:34.871Z"
-  },
-  {
-    "id": "auto-b0drjn4jzk",
-    "asin": "B0DRJN4JZK",
-    "title": "Prime! Snailax Shiatsu Rückenmassagegerät mit Wärme, Massagekissen …",
-    "category": "Tech",
-    "price": 20.99,
-    "checkedAt": "2026-12-10T10:14:53.000Z",
-    "image": "https://static.mydealz.de/threads/raw/HlN8V/2892809_1/re/768x768/qt/55/2892809_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T10:18:53.392Z"
   }
 ]
