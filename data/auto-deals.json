@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0h7xmnvv2",
+    "asin": "B0H7XMNVV2",
+    "title": "WMF Bratpfannen-Set 24+ 28 cm, Edelstahlpfannen, Cromargan Edelstahl …",
+    "category": "Küche",
+    "price": 55.99,
+    "checkedAt": "2026-12-11T22:59:46.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H7XMNVV2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T23:11:02.056Z"
+  },
+  {
     "id": "auto-b07ry1vr6g",
     "asin": "B07RY1VR6G",
     "title": "Paladone Star Wars Millennium Falcon Schreibtischlampe – der Antrieb …",
@@ -66,19 +77,6 @@
     "image": "https://m.media-amazon.com/images/P/B0GHNB7JYQ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-11T21:42:36.223Z"
-  },
-  {
-    "id": "auto-b0fpxflnr7",
-    "asin": "B0FPXFLNR7",
-    "title": "LEGO Botanicals Schaukelnde Pflanzen (11506), 253 Teile",
-    "category": "Spielzeug & LEGO",
-    "price": 11.99,
-    "oldPrice": 19.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-10T23:10:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPXFLNR7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T21:42:30.783Z"
   },
   {
     "id": "auto-b0h76spq22",
@@ -1575,16 +1573,5 @@
     "image": "https://m.media-amazon.com/images/P/B0HRJQHR8L.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T23:52:44.552Z"
-  },
-  {
-    "id": "auto-b0d6mx94kv",
-    "asin": "B0D6MX94KV",
-    "title": "Balatro Special Edition",
-    "category": "Tech",
-    "price": 19.99,
-    "checkedAt": "2026-12-10T23:01:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D6MX94KV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T23:08:54.041Z"
   }
 ]
