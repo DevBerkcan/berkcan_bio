@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0f6d796gd",
+    "asin": "B0F6D796GD",
+    "title": "Bluey Versteckspiel mit Timer & Tanzmodus)",
+    "category": "Spielzeug & LEGO",
+    "price": 11.99,
+    "checkedAt": "2026-12-11T14:51:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F6D796GD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T15:48:05.119Z"
+  },
+  {
+    "id": "auto-b0hgrqpmx1",
+    "asin": "B0HGRQPMX1",
+    "title": "Philips Hue Scenova Outdoor LED-Wandleuchte, quadratisch, White & …",
+    "category": "Smart Home",
+    "price": 69.99,
+    "checkedAt": "2026-12-11T15:34:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HGRQPMX1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T15:47:59.239Z"
+  },
+  {
     "id": "auto-b0hm7ysqx4",
     "asin": "B0HM7YSQX4",
     "title": "Dragon Ball Super Evolve – 3er-Figuren-Set",
@@ -1608,27 +1630,5 @@
     "temperature": 160,
     "source": "auto",
     "telegramPostedAt": "2026-12-10T16:01:07.830Z"
-  },
-  {
-    "id": "auto-b0dk7p9nsl",
-    "asin": "B0DK7P9NSL",
-    "title": "Bosch Smart Home Tür-/Fensterkontakt II [+M] Matter",
-    "category": "Smart Home",
-    "price": 84.49,
-    "checkedAt": "2026-12-10T15:33:08.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DK7P9NSL.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T15:46:23.247Z"
-  },
-  {
-    "id": "auto-b07tdhxm6m",
-    "asin": "B07TDHXM6M",
-    "title": "Lotus Biscoff Topping",
-    "category": "Tech",
-    "price": 11.99,
-    "checkedAt": "2026-12-10T15:36:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07TDHXM6M.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T15:46:18.082Z"
   }
 ]
