@@ -1,5 +1,53 @@
 [
   {
+    "id": "auto-b0dsq2vm6x",
+    "asin": "B0DSQ2VM6X",
+    "title": "HyperX Pulsifre Haste 2 S, PC Maus, Kabellos",
+    "category": "Computer",
+    "price": 30.32,
+    "checkedAt": "2026-12-11T16:19:49.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DSQ2VM6X.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T16:33:04.764Z"
+  },
+  {
+    "id": "auto-b076b5ybys",
+    "asin": "B076B5YBYS",
+    "title": "Brüder Mannesmann Sägen-Set 3-tlg. M30115 [Prime]",
+    "category": "Werkzeug",
+    "price": 11.99,
+    "checkedAt": "2026-12-11T16:31:16.000Z",
+    "image": "https://m.media-amazon.com/images/P/B076B5YBYS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T16:32:59.269Z"
+  },
+  {
+    "id": "auto-b083n1p29t",
+    "asin": "B083N1P29T",
+    "title": "Werner 5-Film Königbox * Teil 1-5 ( Blu-ray) Beinhart + Das muss …",
+    "subtitle": "🔥 332° bei mydealz",
+    "category": "Bücher & Filme",
+    "price": 18.07,
+    "checkedAt": "2026-12-11T16:25:07.000Z",
+    "image": "https://m.media-amazon.com/images/P/B083N1P29T.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 332,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T16:32:53.651Z"
+  },
+  {
+    "id": "auto-b09kn658yg",
+    "asin": "B09KN658YG",
+    "title": "Sancho und Pancho (1969-72) - Die komplette Zeichentrick-Serie - DVD - …",
+    "subtitle": "🔥 338° bei mydealz",
+    "category": "Bücher & Filme",
+    "price": 10,
+    "checkedAt": "2026-12-11T16:22:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09KN658YG.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 338,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T16:32:48.081Z"
+  },
+  {
     "id": "auto-b0dx2h6ryr",
     "asin": "B0DX2H6RYR",
     "title": "Razer Barracuda X Chroma Phantom Green – kabelloses Gaming-Headset, …",
@@ -1611,16 +1659,5 @@
     "image": "https://m.media-amazon.com/images/P/B00W793UBI.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T16:59:50.161Z"
-  },
-  {
-    "id": "auto-b0fjs9w8l9",
-    "asin": "B0FJS9W8L9",
-    "title": "Spongebob Schwammkopf : Giganten der Gezeiten - Xbox Series X",
-    "category": "Gaming",
-    "price": 19.99,
-    "checkedAt": "2026-12-10T16:31:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FJS9W8L9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T16:45:17.467Z"
   }
 ]
