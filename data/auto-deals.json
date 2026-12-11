@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0dp2xs5tz",
+    "asin": "B0DP2XS5TZ",
+    "title": "Monster Hunter: Wilds Xbox Series X",
+    "category": "Gaming",
+    "price": 15,
+    "checkedAt": "2026-12-11T17:32:25.000Z",
+    "image": "https://static.mydealz.de/threads/raw/iLCsI/2893746_1/re/768x768/qt/55/2893746_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T17:46:28.627Z"
+  },
+  {
     "id": "auto-b0d9npcht5",
     "asin": "B0D9NPCHT5",
     "title": "Pegasus Spiele Bomb Busters – Spiel des Jahres 2025",
@@ -1641,28 +1652,6 @@
     "telegramPostedAt": "2026-12-10T18:14:04.366Z"
   },
   {
-    "id": "auto-b0crzfnp8j",
-    "asin": "B0CRZFNP8J",
-    "title": "Braun 3-in-1 ShaverCare Reinigungskartuschen, Scherkopfreiniger, 6er …",
-    "category": "Tech",
-    "price": 18.99,
-    "checkedAt": "2026-12-10T17:45:43.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CRZFNP8J.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T17:59:27.592Z"
-  },
-  {
-    "id": "auto-b0fzvmx4n7",
-    "asin": "B0FZVMX4N7",
-    "title": "Stanley 1913 Quencher H2.0 FlowState Trinkbecher 1.18L - Orange …",
-    "category": "Tech",
-    "price": 27.5,
-    "checkedAt": "2026-12-10T17:45:48.000Z",
-    "image": "https://static.mydealz.de/threads/raw/YYhy3/2893090_1/re/768x768/qt/55/2893090_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T17:59:21.834Z"
-  },
-  {
     "id": "auto-b0g2bsbrjv",
     "asin": "B0G2BSBRJV",
     "title": "VIGRUE Drehmomentschlüssel 1/4\" + BitSet für Fahrrad Motorrad 5–25 Nm …",
@@ -1696,16 +1685,5 @@
     "image": "https://m.media-amazon.com/images/P/B0797FYB3K.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T17:59:02.785Z"
-  },
-  {
-    "id": "auto-b09b2lt9yn",
-    "asin": "B09B2LT9YN",
-    "title": "Philips Sonicare DiamondClean Smart 9400 elektrische Zahnbürste inkl. …",
-    "category": "Beauty & Pflege",
-    "price": 129.99,
-    "checkedAt": "2026-12-10T17:37:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09B2LT9YN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T17:44:09.658Z"
   }
 ]
