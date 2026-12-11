@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0dhsgf8fd",
+    "asin": "B0DHSGF8FD",
+    "title": "LEGO Creator 3-in-1-Sets - Wilde Tiere: Rosa Flamingo (31170) oder …",
+    "category": "Spielzeug & LEGO",
+    "price": 14.99,
+    "oldPrice": 24.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-11T05:19:18.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DHSGF8FD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T07:24:55.721Z"
+  },
+  {
     "id": "auto-b0fpxdpb11",
     "asin": "B0FPXDPB11",
     "title": "LEGO Disney Pixar Alien mit Pizza Planet Raketenfahrt 43307 714 Teile",
@@ -97,7 +110,8 @@
     "price": 19.89,
     "checkedAt": "2026-12-11T04:12:46.000Z",
     "image": "https://m.media-amazon.com/images/P/B0C4Q2FSCP.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T07:25:00.111Z"
   },
   {
     "id": "auto-b0fzwlj7dp",
@@ -118,7 +132,8 @@
     "price": 8.7,
     "checkedAt": "2026-12-10T23:19:36.000Z",
     "image": "https://static.mydealz.de/threads/raw/6YKNu/2893221_1/re/768x768/qt/55/2893221_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T07:25:09.002Z"
   },
   {
     "id": "auto-b0ddtk477n",
@@ -1611,19 +1626,6 @@
     "telegramPostedAt": "2026-12-10T08:06:08.718Z"
   },
   {
-    "id": "auto-b00ebigsbw",
-    "asin": "B00EBIGSBW",
-    "title": "LEGO City - Die Betonmischmaschine (60478)",
-    "category": "Spielzeug & LEGO",
-    "price": 22.79,
-    "oldPrice": 39.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-10T07:17:37.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00EBIGSBW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T08:06:03.344Z"
-  },
-  {
     "id": "auto-b0cn1bylky",
     "asin": "B0CN1BYLKY",
     "title": "Flos Taccia Small in Mattweiß – Design von Achille & Pier Giacomo …",
@@ -1670,19 +1672,6 @@
     "telegramPostedAt": "2026-12-10T07:51:21.264Z"
   },
   {
-    "id": "auto-b0fgxpltfn",
-    "asin": "B0FGXPLTFN",
-    "title": "Bosch Linienlaser PLL 360-1G, grüner 360°-Laser, selbstnivellierend, …",
-    "category": "Tech",
-    "price": 60,
-    "oldPrice": 72.29,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-10T07:21:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FGXPLTFN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T07:36:33.814Z"
-  },
-  {
     "id": "auto-b0gkvkt87n",
     "asin": "B0GKVKT87N",
     "title": "Ariel Flüssigwaschmittel Color+ 3,6l (80 Wäschen), auch kalt waschbar, …",
@@ -1707,18 +1696,5 @@
     "temperature": 2347,
     "source": "auto",
     "telegramPostedAt": "2026-12-10T07:36:22.794Z"
-  },
-  {
-    "id": "auto-b008wk1r7u",
-    "asin": "B008WK1R7U",
-    "title": "Bosch ErgoMixx Handrührgerät MFQ36440, 450 Watt, inkl. Pürierstab, …",
-    "category": "Tech",
-    "price": 32.99,
-    "oldPrice": 49.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-10T07:11:02.000Z",
-    "image": "https://m.media-amazon.com/images/P/B008WK1R7U.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T07:21:11.515Z"
   }
 ]
