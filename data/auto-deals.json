@@ -1,5 +1,51 @@
 [
   {
+    "id": "auto-b0dpxjgn4q",
+    "asin": "B0DPXJGN4Q",
+    "title": "Mepal - Isolierbecher Ellipse - 475 ml - Nordic black 6 Std. heiß & 10 …",
+    "category": "Tech",
+    "price": 15.49,
+    "checkedAt": "2026-12-11T19:05:55.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DPXJGN4Q.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T19:15:03.492Z"
+  },
+  {
+    "id": "auto-b01mxu6wv9",
+    "asin": "B01MXU6WV9",
+    "title": "Tamnavulin Double Cask Speyside Single Malt Scotch Whisky 0,7l 40%",
+    "category": "Lebensmittel & Drinks",
+    "price": 16.99,
+    "checkedAt": "2026-12-11T19:06:49.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01MXU6WV9.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T19:14:57.672Z"
+  },
+  {
+    "id": "auto-b0db2qfnh9",
+    "asin": "B0DB2QFNH9",
+    "title": "Tamnavulin Port Cask Edition Speyside Single Malt Scotch Whisky 0,7l …",
+    "category": "Lebensmittel & Drinks",
+    "price": 18.99,
+    "checkedAt": "2026-12-11T19:11:49.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DB2QFNH9.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T19:14:52.462Z"
+  },
+  {
+    "id": "auto-b0d49d8lnz",
+    "asin": "B0D49D8LNZ",
+    "title": "Reolink Argus PT Ultra 4K WLAN-Überwachungskamera inkl. Solarpanel",
+    "category": "Smart Home",
+    "price": 110.49,
+    "oldPrice": 159.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-11T19:04:36.000Z",
+    "image": "https://static.mydealz.de/threads/raw/6TxKD/2893789_1/re/768x768/qt/55/2893789_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T19:14:46.960Z"
+  },
+  {
     "id": "auto-b0dklysh8l",
     "asin": "B0DKLYSH8L",
     "title": "Amazon Echo Dot Max - generalüberholt",
@@ -1494,17 +1540,6 @@
     "telegramPostedAt": "2026-12-10T20:41:51.025Z"
   },
   {
-    "id": "auto-b0h33s8cxw",
-    "asin": "B0H33S8CXW",
-    "title": "Cobi 5922 - Top Gun Aircraft Carrier / Flugzeugträger",
-    "category": "Spielzeug & LEGO",
-    "price": 355.3,
-    "checkedAt": "2026-12-10T19:13:57.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H33S8CXW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T20:27:13.840Z"
-  },
-  {
     "id": "auto-b0fh55ql35",
     "asin": "B0FH55QL35",
     "title": "NAME IT Boy T-Shirt 2er-Pack - Gr. 92-110 - Preis zwischen 5,73€ und …",
@@ -1610,16 +1645,5 @@
     "image": "https://m.media-amazon.com/images/P/B007V8V4Y0.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T19:27:42.720Z"
-  },
-  {
-    "id": "auto-b0dznnbc7j",
-    "asin": "B0DZNNBC7J",
-    "title": "Löwenbräu Perfect Draft Fässer 3x - Pfandfehler",
-    "category": "Tech",
-    "price": 39.99,
-    "checkedAt": "2026-12-10T19:08:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DZNNBC7J.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T19:13:06.544Z"
   }
 ]
