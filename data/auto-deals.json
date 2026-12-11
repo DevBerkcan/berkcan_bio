@@ -1,5 +1,49 @@
 [
   {
+    "id": "auto-b000l0t58m",
+    "asin": "B000L0T58M",
+    "title": "Best Body Nutrition Zerop Blutorange, 1 l Zuckerfrei, ohne Aspartam, …",
+    "category": "Tech",
+    "price": 7.99,
+    "checkedAt": "2026-12-11T07:40:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000L0T58M.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T07:54:28.785Z"
+  },
+  {
+    "id": "auto-b01g7l233m",
+    "asin": "B01G7L233M",
+    "title": "Leatherman Multitool Skeletool RX",
+    "category": "Tech",
+    "price": 95.2,
+    "checkedAt": "2026-12-11T07:51:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01G7L233M.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T07:54:23.770Z"
+  },
+  {
+    "id": "auto-b08pc43d78",
+    "asin": "B08PC43D78",
+    "title": "Samsung 870 EVO SATA III 2,5 Zoll SSD, 500 GB, MZ-77E500B/EU interne …",
+    "category": "Computer",
+    "price": 115.99,
+    "checkedAt": "2026-12-11T07:52:23.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08PC43D78.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T07:54:18.683Z"
+  },
+  {
+    "id": "auto-b01mza1p2p",
+    "asin": "B01MZA1P2P",
+    "title": "Gym Nutrition Creapure Creatin Monohydrat Pulver – 600g",
+    "category": "Sport & Outdoor",
+    "price": 20.8,
+    "checkedAt": "2026-12-11T07:53:13.000Z",
+    "image": "https://static.mydealz.de/threads/raw/1ESEM/2893341_1/re/768x768/qt/55/2893341_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T07:54:13.656Z"
+  },
+  {
     "id": "auto-b0dhsgf8fd",
     "asin": "B0DHSGF8FD",
     "title": "LEGO Creator 3-in-1-Sets - Wilde Tiere: Rosa Flamingo (31170) oder …",
@@ -1624,18 +1668,5 @@
     "image": "https://m.media-amazon.com/images/P/B0BVH8ZFZ2.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T08:06:08.718Z"
-  },
-  {
-    "id": "auto-b0h3wfr727",
-    "asin": "B0H3WFR727",
-    "title": "Turtle Beach PlayTrek Travel Case für Nintendo Switch 2 – Animal …",
-    "category": "Gaming",
-    "price": 14.99,
-    "oldPrice": 24.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-10T07:43:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H3WFR727.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T07:51:16.558Z"
   }
 ]
