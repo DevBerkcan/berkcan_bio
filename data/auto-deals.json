@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b000egdd7m",
+    "asin": "B000EGDD7M",
+    "title": "Madvillain - Madvillainy",
+    "category": "Tech",
+    "price": 33.99,
+    "checkedAt": "2026-12-11T18:06:20.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000EGDD7M.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T18:15:50.709Z"
+  },
+  {
     "id": "auto-b079zv7c8m",
     "asin": "B079ZV7C8M",
     "title": "Stirb Langsam (1988) - Bruce Willis",
@@ -1564,17 +1575,6 @@
     "telegramPostedAt": "2026-12-10T19:42:34.114Z"
   },
   {
-    "id": "auto-b0cbnr2ml6",
-    "asin": "B0CBNR2ML6",
-    "title": "Mattel Games UNO Show ‘Em No Mercy Kartenspiel",
-    "category": "Spielzeug & LEGO",
-    "price": 6.79,
-    "checkedAt": "2026-12-10T18:14:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CBNR2ML6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T19:27:53.086Z"
-  },
-  {
     "id": "auto-b0fv63vhkz",
     "asin": "B0FV63VHKZ",
     "title": "Snoop Doggy Dogg - Tha Doggfather - 2LP Vinyl |",
@@ -1634,17 +1634,6 @@
     "telegramPostedAt": "2026-12-10T18:43:46.924Z"
   },
   {
-    "id": "auto-b0h991zxtr",
-    "asin": "B0H991ZXTR",
-    "title": "Smart Wallet Tracker Karte, aufladbar, sehr dünn, extrem lange …",
-    "category": "Tech",
-    "price": 9.99,
-    "checkedAt": "2026-12-10T18:14:07.000Z",
-    "image": "https://static.mydealz.de/threads/raw/jykCq/2893105_1/re/768x768/qt/55/2893105_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T18:28:57.638Z"
-  },
-  {
     "id": "auto-b0874wwwzn",
     "asin": "B0874WWWZN",
     "title": "Under Armour Herren HeatGear Compression Shirt Gr. S [Prime]",
@@ -1654,16 +1643,5 @@
     "image": "https://m.media-amazon.com/images/P/B0874WWWZN.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T18:28:49.602Z"
-  },
-  {
-    "id": "auto-b09vq71z6q",
-    "asin": "B09VQ71Z6Q",
-    "title": "Prime/Mediamarkt: Toten Hosen: Ballast der Republik Re-Issue 2022, 2 …",
-    "category": "Tech",
-    "price": 19.99,
-    "checkedAt": "2026-12-10T18:11:52.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09VQ71Z6Q.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T18:14:04.366Z"
   }
 ]
