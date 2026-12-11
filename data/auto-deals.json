@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0hmk5gwvt",
+    "asin": "B0HMK5GWVT",
+    "title": "FLEXISPOT ErgoX Pro-Mesh Ergonomischer Bürostuhl – 250 kg, …",
+    "category": "Tech",
+    "price": 329.98,
+    "checkedAt": "2026-12-11T13:35:03.000Z",
+    "image": "https://static.mydealz.de/threads/raw/nznvq/2893592_1/re/768x768/qt/55/2893592_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T13:50:36.063Z"
+  },
+  {
+    "id": "auto-b0fv347dr6",
+    "asin": "B0FV347DR6",
+    "title": "Simba My Mario Infant Mario Plüschfigur 25 cm",
+    "category": "Gaming",
+    "price": 10.39,
+    "oldPrice": 13.87,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-11T12:04:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FV347DR6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T13:50:29.405Z"
+  },
+  {
     "id": "auto-b08jb7gc4x",
     "asin": "B08JB7GC4X",
     "title": "Prime: Dio - Holy Diver Vinyl LP",
@@ -1674,38 +1698,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GR9GFMCD.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T14:02:21.220Z"
-  },
-  {
-    "id": "auto-b00ve3i2uw",
-    "asin": "B00VE3I2UW",
-    "title": "EMSA Travel Mug, Grande Thermobecher, 0,50 L 16,99 [Black] [Prime]",
-    "category": "Tech",
-    "price": 16.99,
-    "checkedAt": "2026-12-10T13:36:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00VE3I2UW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T13:47:30.621Z"
-  },
-  {
-    "id": "auto-b0d9p9k3dv",
-    "asin": "B0D9P9K3DV",
-    "title": "Vera Mont Damenkleid (nur Gr. 36!!)",
-    "category": "Tech",
-    "price": 41.82,
-    "checkedAt": "2026-12-10T13:41:49.000Z",
-    "image": "https://static.mydealz.de/threads/raw/rlJjD/2892944_1/re/768x768/qt/55/2892944_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T13:47:25.159Z"
-  },
-  {
-    "id": "auto-b0gv3xtj9l",
-    "asin": "B0GV3XTJ9L",
-    "title": "roborock H60 Ultra kabelloser Akku-Staubsauger, 210 AW, bis 90 min …",
-    "category": "Haushalt",
-    "price": 179,
-    "checkedAt": "2026-12-10T13:46:09.000Z",
-    "image": "https://static.mydealz.de/threads/raw/hsmb5/2892948_1/re/768x768/qt/55/2892948_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T13:47:18.865Z"
   }
 ]
