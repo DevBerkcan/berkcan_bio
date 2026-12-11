@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b071z1y34d",
+    "asin": "B071Z1Y34D",
+    "title": "MOSSY OAK 3-in-1 Klappsäge / Astsäge inkl. 3 Sägeblättern (19 cm) für …",
+    "category": "Tech",
+    "price": 15.99,
+    "checkedAt": "2026-12-11T19:33:42.000Z",
+    "image": "https://static.mydealz.de/threads/raw/7kjp5/2893806_1/re/768x768/qt/55/2893806_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T19:44:35.622Z"
+  },
+  {
+    "id": "auto-b07kbgz952",
+    "asin": "B07KBGZ952",
+    "title": "Falke RU4 Light Laufsocken schwarz",
+    "category": "Tech",
+    "price": 6.65,
+    "checkedAt": "2026-12-11T19:39:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07KBGZ952.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T19:44:24.400Z"
+  },
+  {
     "id": "auto-b0dpxjgn4q",
     "asin": "B0DPXJGN4Q",
     "title": "Mepal - Isolierbecher Ellipse - 475 ml - Nordic black 6 Std. heiß & 10 …",
@@ -1562,40 +1584,5 @@
     "image": "https://m.media-amazon.com/images/P/B09SQF5CM9.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T19:57:43.886Z"
-  },
-  {
-    "id": "auto-b0fzrnl5vs",
-    "asin": "B0FZRNL5VS",
-    "title": "Feandrea Kratzbaum groß, 173 cm hoher Katzenbaum, Doppelhöhle …",
-    "category": "Tech",
-    "price": 48.71,
-    "checkedAt": "2026-12-10T19:33:20.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FZRNL5VS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T19:42:44.789Z"
-  },
-  {
-    "id": "auto-b0cntwy3vm",
-    "asin": "B0CNTWY3VM",
-    "title": "Stanley 1913 Quencher H2.0 FlowState Trinkbecher 1.18L - Rose Quartz",
-    "category": "Tech",
-    "price": 35,
-    "checkedAt": "2026-12-10T19:34:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CNTWY3VM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T19:42:39.543Z"
-  },
-  {
-    "id": "auto-b07cdvz422",
-    "asin": "B07CDVZ422",
-    "title": "The Notorious B.I.G. – Greatest Hits - 2LP Vinyl |",
-    "category": "Tech",
-    "price": 23.99,
-    "oldPrice": 27.94,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-10T19:35:08.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07CDVZ422.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T19:42:34.114Z"
   }
 ]
