@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b07ry1vr6g",
+    "asin": "B07RY1VR6G",
+    "title": "Paladone Star Wars Millennium Falcon Schreibtischlampe – der Antrieb …",
+    "category": "Computer",
+    "price": 37.99,
+    "checkedAt": "2026-12-11T22:40:08.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07RY1VR6G.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T22:56:25.689Z"
+  },
+  {
+    "id": "auto-b09rkvm874",
+    "asin": "B09RKVM874",
+    "title": "Paladone Disney Stitch LED-Lampe (16 cm)",
+    "category": "Licht & Garten",
+    "price": 10.64,
+    "oldPrice": 14.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-11T22:48:55.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09RKVM874.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T22:56:20.541Z"
+  },
+  {
     "id": "auto-b074vj2hpt",
     "asin": "B074VJ2HPT",
     "title": "Paladone Star Wars R2-D2 Edelstahl-Reisebecher (450 ml)",
