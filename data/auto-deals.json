@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0fkfmw97z",
+    "asin": "B0FKFMW97Z",
+    "title": "LEONINE Filmsale",
+    "category": "Tech",
+    "price": 13.97,
+    "oldPrice": 33.49,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-11T11:12:24.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FKFMW97Z.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T11:22:45.685Z"
+  },
+  {
     "id": "auto-b00np3zg5i",
     "asin": "B00NP3ZG5I",
     "title": "Prime! Bormioli Rocco 1662015 Flora Wasserglas, Rosa, 26 cl, 6 Stück",
@@ -1778,17 +1791,6 @@
     "telegramPostedAt": "2026-12-10T11:47:56.825Z"
   },
   {
-    "id": "auto-b0dttmpsp9",
-    "asin": "B0DTTMPSP9",
-    "title": "Gillette Mach 3 Klingen Herren, 28 Original Rasierklingen, Blau",
-    "category": "Tech",
-    "price": 39.98,
-    "checkedAt": "2026-12-10T11:20:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DTTMPSP9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T11:33:19.418Z"
-  },
-  {
     "id": "auto-b0fjsd66x9",
     "asin": "B0FJSD66X9",
     "title": "Tefal Raclette 3-in-1 Raclette-Grill & Plancha, Thermo-Signal, …",
@@ -1798,29 +1800,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FJSD66X9.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T11:33:13.366Z"
-  },
-  {
-    "id": "auto-b0cp6j8p96",
-    "asin": "B0CP6J8P96",
-    "title": "Silikonentferner Set 23-tlg. – Fugenmesser, Fugenschaber, Fugenglätter …",
-    "category": "Küche",
-    "price": 9.99,
-    "checkedAt": "2026-12-10T11:14:48.000Z",
-    "image": "https://static.mydealz.de/threads/raw/NjJRl/2892845_1/re/768x768/qt/55/2892845_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T11:18:32.979Z"
-  },
-  {
-    "id": "auto-b0fl2xwq96",
-    "asin": "B0FL2XWQ96",
-    "title": "GROHE Start Round Wand-WC spülrandlos mit Soft-Close-Sitz",
-    "category": "Tech",
-    "price": 200.99,
-    "oldPrice": 259.09,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-10T11:08:43.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FL2XWQ96.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T11:18:26.143Z"
   }
 ]
