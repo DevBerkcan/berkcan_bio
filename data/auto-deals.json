@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0dklysh8l",
+    "asin": "B0DKLYSH8L",
+    "title": "Amazon Echo Dot Max - generalüberholt",
+    "category": "Amazon-Geräte",
+    "price": 49.99,
+    "checkedAt": "2026-12-11T18:46:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DKLYSH8L.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T19:00:03.586Z"
+  },
+  {
+    "id": "auto-b0clsd4z2y",
+    "asin": "B0CLSD4Z2Y",
+    "title": "EMOS Kabeltrommel mit Silikon-Isolierung, 25m Kabel 1,5 mm2 mit 4 …",
+    "category": "Tech",
+    "price": 51.34,
+    "checkedAt": "2026-12-11T18:54:23.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CLSD4Z2Y.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T18:59:58.279Z"
+  },
+  {
     "id": "auto-b000egdd7m",
     "asin": "B000EGDD7M",
     "title": "Madvillain - Madvillainy",
@@ -1599,16 +1621,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DZNNBC7J.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T19:13:06.544Z"
-  },
-  {
-    "id": "auto-b0f1tnphp4",
-    "asin": "B0F1TNPHP4",
-    "title": "FRITZ! Smart Energy 250 Intelligenter Stromsensor Smart Home Fritz",
-    "category": "Smart Home",
-    "price": 59,
-    "checkedAt": "2026-12-10T18:48:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F1TNPHP4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T18:58:24.433Z"
   }
 ]
