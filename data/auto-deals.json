@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0gjfwx36y",
+    "asin": "B0GJFWX36Y",
+    "title": "Hisense 32A4S - HD Smart TV 32 Zoll, Natural Colour Enhancer, Dolby …",
+    "category": "TV & Heimkino",
+    "price": 151.88,
+    "checkedAt": "2026-12-11T12:15:12.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GJFWX36Y.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T12:21:57.035Z"
+  },
+  {
     "id": "auto-b0f62xdy7k",
     "asin": "B0F62XDY7K",
     "title": "AEG Serie 7000 Waschmaschine 9 kg LR7AMZ491FL – ProSteam, EEK A, 1400 …",
@@ -1628,19 +1639,6 @@
     "telegramPostedAt": "2026-12-10T13:17:57.724Z"
   },
   {
-    "id": "auto-b0fpxdpnp7",
-    "asin": "B0FPXDPNP7",
-    "title": "LEGO Ninjago Duell mit Jays Drachen-Mech 71853",
-    "category": "Spielzeug & LEGO",
-    "price": 11.69,
-    "oldPrice": 19.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-10T12:15:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPXDPNP7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T13:17:52.122Z"
-  },
-  {
     "id": "auto-b0hcbywqg4",
     "asin": "B0HCBYWQG4",
     "title": "Media Waschtrockner MFV3ED80BA10 8/6 kg EEK A-10%",
@@ -1731,40 +1729,5 @@
     "image": "https://m.media-amazon.com/images/P/B0H3LKB6BZ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T12:33:10.097Z"
-  },
-  {
-    "id": "auto-b000a14rhg",
-    "asin": "B000A14RHG",
-    "title": "WMF Profi Pfanne, unbeschichtet, 24 cm, Edelstahlgriff",
-    "category": "Küche",
-    "price": 33.99,
-    "checkedAt": "2026-12-10T12:07:20.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000A14RHG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T12:18:16.517Z"
-  },
-  {
-    "id": "auto-b0gl63wt5j",
-    "asin": "B0GL63WT5J",
-    "title": "UGREEN USB4 Dock, 2x 4K",
-    "category": "Tech",
-    "price": 89.99,
-    "checkedAt": "2026-12-10T12:08:47.000Z",
-    "image": "https://static.mydealz.de/threads/raw/0zgGf/2892887_1/re/768x768/qt/55/2892887_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T12:18:10.977Z"
-  },
-  {
-    "id": "auto-b0fnwqx788",
-    "asin": "B0FNWQX788",
-    "title": "GROHE Start Küchenarmatur, Niederdruck",
-    "category": "Tech",
-    "price": 135.39,
-    "oldPrice": 167.28,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-10T12:08:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FNWQX788.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T12:18:05.906Z"
   }
 ]
