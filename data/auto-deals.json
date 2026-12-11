@@ -1566,17 +1566,6 @@
     "telegramPostedAt": "2026-12-10T23:08:54.041Z"
   },
   {
-    "id": "auto-b09cv78gv1",
-    "asin": "B09CV78GV1",
-    "title": "Philips Hue Bewegungsmelder (Coupon + ohne Eile)",
-    "category": "Smart Home",
-    "price": 26.47,
-    "checkedAt": "2026-12-10T22:10:05.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09CV78GV1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T22:25:23.212Z"
-  },
-  {
     "id": "auto-b01g3nw5uk",
     "asin": "B01G3NW5UK",
     "title": "Sagrotan No‑Touch Nachfüller Aloe Vera",
@@ -1610,29 +1599,5 @@
     "image": "https://m.media-amazon.com/images/P/B010D0AZ38.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T22:25:07.126Z"
-  },
-  {
-    "id": "auto-b0c65qh51n",
-    "asin": "B0C65QH51N",
-    "title": "Fissler, Vitaquick Premium Schnellkochtopf (6 L, Ø 22 cm), amazon …",
-    "category": "Küche",
-    "price": 129.99,
-    "checkedAt": "2026-12-10T22:00:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C65QH51N.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T22:10:20.206Z"
-  },
-  {
-    "id": "auto-b0h1lyvvmx",
-    "asin": "B0H1LYVVMX",
-    "title": "Insta360 Luna Ultra Ausdauer-Bundle - 8K Vlogging-Kamera, Leica …",
-    "subtitle": "🔥 104° bei mydealz",
-    "category": "Foto & Video",
-    "price": 704,
-    "checkedAt": "2026-12-10T22:07:32.000Z",
-    "image": "https://static.mydealz.de/threads/raw/efp3X/2888207_1/re/768x768/qt/55/2888207_1.jpg",
-    "temperature": 104,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T22:10:10.454Z"
   }
 ]
