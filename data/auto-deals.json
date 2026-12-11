@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-b0hfsk81w5",
+    "asin": "B0HFSK81W5",
+    "title": "Amazon: UGREEN NASync DXP2800 GT 2-Bay NAS + 200W USB-Kabel Bundle",
+    "category": "Computer",
+    "price": 398.22,
+    "checkedAt": "2026-12-11T05:13:48.000Z",
+    "image": "https://static.mydealz.de/threads/raw/e34z6/2893277_1/re/768x768/qt/55/2893277_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0hfsg37jj",
+    "asin": "B0HFSG37JJ",
+    "title": "Amazon: UGREEN NASync DXP4800 GT 4-Bay NAS + 100W USB-C Kabel Bundle",
+    "category": "Computer",
+    "price": 498.74,
+    "checkedAt": "2026-12-11T05:15:34.000Z",
+    "image": "https://static.mydealz.de/threads/raw/vAWJH/2893278_1/re/768x768/qt/55/2893278_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b077tkyrcj",
+    "asin": "B077TKYRCJ",
+    "title": "Die Fritz Lang Box - Blu-ray - Metropolis, Mabuse u.a.",
+    "category": "Bücher & Filme",
+    "price": 59.07,
+    "checkedAt": "2026-12-11T05:23:23.000Z",
+    "image": "https://m.media-amazon.com/images/P/B077TKYRCJ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0c4q2fscp",
     "asin": "B0C4Q2FSCP",
     "title": "BiFi Original Salami Sticks - 64er Pack (64 x 18.5g)",
@@ -1696,16 +1726,5 @@
     "image": "https://m.media-amazon.com/images/P/B08G1TQZ2F.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T06:21:51.696Z"
-  },
-  {
-    "id": "auto-b0cx217w2h",
-    "asin": "B0CX217W2H",
-    "title": "Lübzer Naturradler Zitrone, Radler Kasten Mehrweg",
-    "category": "Tech",
-    "price": 11.82,
-    "checkedAt": "2026-12-10T05:15:55.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CX217W2H.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T06:21:56.110Z"
   }
 ]
