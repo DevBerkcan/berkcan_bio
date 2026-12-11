@@ -1,5 +1,37 @@
 [
   {
+    "id": "auto-b0d6w6zkxy",
+    "asin": "B0D6W6ZKXY",
+    "title": "Sensodyne Clinical Repair Zahnpasta für schmerzempfindliche Zähne, …",
+    "category": "Tech",
+    "price": 14.28,
+    "checkedAt": "2026-12-11T09:31:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D6W6ZKXY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b01n5r5qoe",
+    "asin": "B01N5R5QOE",
+    "title": "Skittles Crazy Sours 14 x 38g",
+    "category": "Tech",
+    "price": 7.59,
+    "checkedAt": "2026-12-11T09:39:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01N5R5QOE.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T09:53:31.583Z"
+  },
+  {
+    "id": "auto-b013t9z7xi",
+    "asin": "B013T9Z7XI",
+    "title": "Max MAX520S IP67 Hartschalenkoffer für Fotografie-Ausrüstung, …",
+    "category": "Mode & Reise",
+    "price": 65.99,
+    "checkedAt": "2026-12-11T09:52:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B013T9Z7XI.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T09:53:26.242Z"
+  },
+  {
     "id": "auto-b0ckkynjmf",
     "asin": "B0CKKYNJMF",
     "title": "LISEN 90W Zigarettenanzünder USB-C PD3.0 Autoladegerät KFZ Ladegerät …",
@@ -1747,29 +1779,5 @@
     "image": "https://static.mydealz.de/threads/raw/HlN8V/2892809_1/re/768x768/qt/55/2892809_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T10:18:53.392Z"
-  },
-  {
-    "id": "auto-b0dfyl4sxs",
-    "asin": "B0DFYL4SXS",
-    "title": "TP-Link Festa F52-Outdoor Access Point AC1200, Kostenlose …",
-    "category": "Tech",
-    "price": 29.99,
-    "checkedAt": "2026-12-10T09:43:24.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DFYL4SXS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T09:49:26.506Z"
-  },
-  {
-    "id": "auto-b092r5lypv",
-    "asin": "B092R5LYPV",
-    "title": "Relexa Faszienrolle Double-Twin (14 x 35 cm)",
-    "category": "Sport & Outdoor",
-    "price": 19.43,
-    "oldPrice": 29.9,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-10T09:48:37.000Z",
-    "image": "https://static.mydealz.de/threads/raw/GLju5/2892796_1/re/768x768/qt/55/2892796_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T09:49:21.041Z"
   }
 ]
