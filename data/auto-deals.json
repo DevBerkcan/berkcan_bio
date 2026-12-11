@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0ggtc1x7w",
+    "asin": "B0GGTC1X7W",
+    "title": "TechniSat DIGITRADIO 320 Stereo-Digitalradio",
+    "category": "Tech",
+    "price": 94.99,
+    "oldPrice": 119,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-11T12:47:45.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GGTC1X7W.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T12:51:25.672Z"
+  },
+  {
     "id": "auto-b0gf1j99s4",
     "asin": "B0GF1J99S4",
     "title": "Beryl 7 Dual-Band Wi-Fi 7 Reiserouter GL.iNet GL-MT3600BE",
@@ -1661,17 +1674,6 @@
     "telegramPostedAt": "2026-12-10T13:17:57.724Z"
   },
   {
-    "id": "auto-b0hcbywqg4",
-    "asin": "B0HCBYWQG4",
-    "title": "Media Waschtrockner MFV3ED80BA10 8/6 kg EEK A-10%",
-    "category": "Haushalt",
-    "price": 381.99,
-    "checkedAt": "2026-12-10T12:49:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HCBYWQG4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T13:03:09.780Z"
-  },
-  {
     "id": "auto-b0ggsc7pmj",
     "asin": "B0GGSC7PMJ",
     "title": "Belkin UltraCharge Pro 25W 2-in-1 Qi2 Inductive Charging Stand …",
@@ -1705,27 +1707,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DP1HDP4W.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T13:02:51.765Z"
-  },
-  {
-    "id": "auto-b0hf83k7tc",
-    "asin": "B0HF83K7TC",
-    "title": "Yaheetech Kratzbaum 104cm aus Birnenholz Katzenbaum mit …",
-    "category": "Tech",
-    "price": 48.44,
-    "checkedAt": "2026-12-10T12:39:08.000Z",
-    "image": "https://static.mydealz.de/threads/raw/GAOdP/2892906_1/re/768x768/qt/55/2892906_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T12:48:01.783Z"
-  },
-  {
-    "id": "auto-b0h5c879hs",
-    "asin": "B0H5C879HS",
-    "title": "Hisense 98E7DS 98 Zoll 4K QLED TV (2026) – 144Hz, Dolby Vision IQ, …",
-    "category": "TV & Heimkino",
-    "price": 1239,
-    "checkedAt": "2026-12-10T12:42:18.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H5C879HS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T12:47:55.100Z"
   }
 ]
