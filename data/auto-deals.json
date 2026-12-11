@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0fpxd42jj",
+    "asin": "B0FPXD42JJ",
+    "title": "LEGO Creator 3in1 Wilder Hai mit Schatztruhe (31381)",
+    "category": "Spielzeug & LEGO",
+    "price": 20.49,
+    "checkedAt": "2026-12-11T07:30:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXD42JJ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T08:24:18.213Z"
+  },
+  {
+    "id": "auto-b0dsldqssk",
+    "asin": "B0DSLDQSSK",
+    "title": "Guinness Draught 0.0 Alkoholfrei, Einweg 24x0,44 L Dose",
+    "category": "Tech",
+    "price": 30.14,
+    "checkedAt": "2026-12-11T08:17:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DSLDQSSK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T08:24:12.712Z"
+  },
+  {
+    "id": "auto-b0d79bngsv",
+    "asin": "B0D79BNGSV",
+    "title": "Schiesser Herren 5 PACK Boxershorts Baumwolle Multipack - 95/5",
+    "category": "Tech",
+    "price": 33.42,
+    "checkedAt": "2026-12-11T08:20:16.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D79BNGSV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T08:24:07.453Z"
+  },
+  {
     "id": "auto-b0cs9yksh7",
     "asin": "B0CS9YKSH7",
     "title": "Best Body Nutrition Green Apple ZEROP Vital Drink Zuckerfreier Sirup",
@@ -1670,16 +1703,5 @@
     "image": "https://static.mydealz.de/threads/raw/JQKfd/2892745_1/re/768x768/qt/55/2892745_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T08:50:32.035Z"
-  },
-  {
-    "id": "auto-b0f2bc2dc6",
-    "asin": "B0F2BC2DC6",
-    "title": "Get Trend Kinder Socken-Adventskalender 2026 (24 Paar) – Teenage …",
-    "category": "Tech",
-    "price": 11.29,
-    "checkedAt": "2026-12-10T08:11:04.000Z",
-    "image": "https://static.mydealz.de/threads/raw/HIN3g/2892727_1/re/768x768/qt/55/2892727_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T08:20:59.587Z"
   }
 ]
