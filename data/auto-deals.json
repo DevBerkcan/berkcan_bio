@@ -1,5 +1,62 @@
 [
   {
+    "id": "auto-b0849468j2",
+    "asin": "B0849468J2",
+    "title": "JAKO Unisex – Premium Trinkflasche, (0) 0,75 Liter, Blau",
+    "category": "Haushalt",
+    "price": 6.29,
+    "checkedAt": "2026-12-11T16:36:09.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0849468J2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T16:48:09.090Z"
+  },
+  {
+    "id": "auto-b0f48wvvb3",
+    "asin": "B0F48WVVB3",
+    "title": "Disney Illusion Island Mickey & Friends",
+    "category": "Tech",
+    "price": 9.99,
+    "checkedAt": "2026-12-11T16:40:47.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F48WVVB3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T16:48:03.731Z"
+  },
+  {
+    "id": "auto-b0g4ccw4y6",
+    "asin": "B0G4CCW4Y6",
+    "title": "3er-Set X-Sense Rauchmelder mit Sprachalarm, 17 Standortansagen, 10 …",
+    "category": "Tech",
+    "price": 34.44,
+    "checkedAt": "2026-12-11T16:45:11.000Z",
+    "image": "https://static.mydealz.de/threads/raw/cg3O7/2893727_1/re/768x768/qt/55/2893727_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T16:47:58.221Z"
+  },
+  {
+    "id": "auto-b0gj6bdsgb",
+    "asin": "B0GJ6BDSGB",
+    "title": "ASUS TUF Gaming 750W Bronze EVO Gaming Netzteil",
+    "category": "Gaming",
+    "price": 64.9,
+    "checkedAt": "2026-12-11T16:46:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GJ6BDSGB.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T16:47:51.263Z"
+  },
+  {
+    "id": "auto-b0d31jrdl1",
+    "asin": "B0D31JRDL1",
+    "title": "Only & Sons Langarmshirt (Schwarz, Gr. S–XXL)",
+    "category": "Tech",
+    "price": 13.99,
+    "oldPrice": 18.9,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-11T16:44:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D31JRDL1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T16:47:45.682Z"
+  },
+  {
     "id": "auto-b0dsq2vm6x",
     "asin": "B0DSQ2VM6X",
     "title": "HyperX Pulsifre Haste 2 S, PC Maus, Kabellos",
