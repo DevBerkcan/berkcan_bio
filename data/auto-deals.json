@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0753mvc1d",
+    "asin": "B0753MVC1D",
+    "title": "wavemaster TWO PRO aktives Regallautsprecher-System",
+    "category": "Audio",
+    "price": 239.95,
+    "oldPrice": 298.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-11T09:21:58.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0753MVC1D.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T09:23:42.183Z"
+  },
+  {
     "id": "auto-b0bh5jyrxr",
     "asin": "B0BH5JYRXR",
     "title": "by Amazon Sortimentspackung, Aluminium-Kaffeekapseln, kompatibel mit …",
@@ -52,7 +65,8 @@
     "price": 111.06,
     "checkedAt": "2026-12-11T08:40:16.000Z",
     "image": "https://m.media-amazon.com/images/P/B0F2XTJQDG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T09:23:51.329Z"
   },
   {
     "id": "auto-b0cvn4vzqw",
@@ -62,7 +76,8 @@
     "price": 7.51,
     "checkedAt": "2026-12-11T08:43:41.000Z",
     "image": "https://m.media-amazon.com/images/P/B0CVN4VZQW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T09:23:46.707Z"
   },
   {
     "id": "auto-b0fl28pkgj",
@@ -1753,31 +1768,5 @@
     "image": "https://m.media-amazon.com/images/P/B00859HHPO.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T09:34:43.419Z"
-  },
-  {
-    "id": "auto-b084g5xc29",
-    "asin": "B084G5XC29",
-    "title": "WeightWorld Omega-3 Fischöl",
-    "subtitle": "🔥 244° bei mydealz",
-    "category": "Tech",
-    "price": 15.29,
-    "checkedAt": "2026-12-10T09:13:04.000Z",
-    "image": "https://static.mydealz.de/threads/raw/IOdIL/2868396_1/re/768x768/qt/55/2868396_1.jpg",
-    "temperature": 244,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T09:20:06.677Z"
-  },
-  {
-    "id": "auto-b0fjy32xf6",
-    "asin": "B0FJY32XF6",
-    "title": "Battlefield 6 Phantom Edition",
-    "subtitle": "🔥 684° bei mydealz",
-    "category": "Tech",
-    "price": 18.95,
-    "checkedAt": "2026-12-10T09:08:31.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FJY32XF6.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 684,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T09:20:00.108Z"
   }
 ]
