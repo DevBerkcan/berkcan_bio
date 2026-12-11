@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0bp2y379f",
+    "asin": "B0BP2Y379F",
+    "title": "Talisker Distillers Whisky prime versandkostenfrei",
+    "category": "Lebensmittel & Drinks",
+    "price": 39.86,
+    "checkedAt": "2026-12-11T14:40:21.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BP2Y379F.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T14:49:26.647Z"
+  },
+  {
+    "id": "auto-b000p1tpt6",
+    "asin": "B000P1TPT6",
+    "title": "PEUGEOT - Pfeffermühle Hostellerie 22 cm - Stahlmahlwerk - Klassische …",
+    "category": "Tech",
+    "price": 25.5,
+    "checkedAt": "2026-12-11T14:45:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000P1TPT6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T14:49:20.787Z"
+  },
+  {
+    "id": "auto-b0dm6m4k9k",
+    "asin": "B0DM6M4K9K",
+    "title": "Hama CK-400 USB-Tastatur – beleuchtet",
+    "category": "Computer",
+    "price": 21.99,
+    "oldPrice": 32.55,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-11T14:45:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DM6M4K9K.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T14:49:14.154Z"
+  },
+  {
     "id": "auto-b0fv865b62",
     "asin": "B0FV865B62",
     "title": "Fanta Tutti Frutti ohne Zucker Limonade – 24er-Pack",
@@ -1630,17 +1665,6 @@
     "image": "https://m.media-amazon.com/images/P/B00MOIWOAK.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T15:16:20.902Z"
-  },
-  {
-    "id": "auto-b01n19h7mt",
-    "asin": "B01N19H7MT",
-    "title": "Rauch Culinary Zitronensaft 100 % aus Konzentrat, 6er Vorratspack",
-    "category": "Tech",
-    "price": 10.79,
-    "checkedAt": "2026-12-10T14:48:27.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01N19H7MT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T15:01:38.792Z"
   },
   {
     "id": "auto-b0136vz6f8",
