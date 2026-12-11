@@ -1,5 +1,25 @@
 [
   {
+    "id": "auto-b0gx2mnhqn",
+    "asin": "B0GX2MNHQN",
+    "title": "Gothic Classic",
+    "category": "Tech",
+    "price": 17.15,
+    "checkedAt": "2026-12-11T00:34:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GX2MNHQN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0042p2o9o",
+    "asin": "B0042P2O9O",
+    "title": "Franziskaner Weissbier Perfect Draft Weizenbier, Naturtrüb, 6.0 l …",
+    "category": "Tech",
+    "price": 13.29,
+    "checkedAt": "2026-12-11T00:34:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0042P2O9O.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b084b99w1f",
     "asin": "B084B99W1F",
     "title": "1 kg Lavazza Espresso Italiano Aromatico Kaffeebohnen",
@@ -1726,16 +1746,5 @@
     "image": "https://m.media-amazon.com/images/P/B0G71BJS8S.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T06:51:41.033Z"
-  },
-  {
-    "id": "auto-b0c7cfnq26",
-    "asin": "B0C7CFNQ26",
-    "title": "Technics EAH-AZ40M2 Bluetooth ANC In-Ear-Kopfhörer in schwarz, silber …",
-    "category": "Audio",
-    "price": 69,
-    "checkedAt": "2026-12-10T00:25:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C7CFNQ26.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T06:51:45.434Z"
   }
 ]
