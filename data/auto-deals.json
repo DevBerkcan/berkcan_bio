@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0f7x4nzrl",
+    "asin": "B0F7X4NZRL",
+    "title": "ASUS TUF Gaming B850M-E WiFi Mainboard Sockel AMD AM5",
+    "category": "Computer",
+    "price": 133.99,
+    "checkedAt": "2026-12-11T21:46:26.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F7X4NZRL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T21:57:36.538Z"
+  },
+  {
+    "id": "auto-b0932vdqw3",
+    "asin": "B0932VDQW3",
+    "title": "WORKPRO Schraubzwingen Set 4 Stück Spanner mit Spannweite 150mm/300mm …",
+    "category": "Tech",
+    "price": 13.14,
+    "checkedAt": "2026-12-11T21:52:44.000Z",
+    "image": "https://static.mydealz.de/threads/raw/kv8YD/2893867_1/re/768x768/qt/55/2893867_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T21:57:31.143Z"
+  },
+  {
     "id": "auto-b0ghnb7jyq",
     "asin": "B0GHNB7JYQ",
     "title": "ASUS TUF Gaming 850W Gold EVO Gaming Netzteil",
@@ -1612,18 +1634,5 @@
     "temperature": 104,
     "source": "auto",
     "telegramPostedAt": "2026-12-10T22:10:10.454Z"
-  },
-  {
-    "id": "auto-b0991t68mf",
-    "asin": "B0991T68MF",
-    "title": "Carson 7,2V/2500mAh NiMH Race Akkupack mit Tamiya-Stecker für …",
-    "subtitle": "🔥 268° bei mydealz",
-    "category": "Tech",
-    "price": 16.63,
-    "checkedAt": "2026-12-10T21:46:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0991T68MF.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 268,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T21:55:18.679Z"
   }
 ]
