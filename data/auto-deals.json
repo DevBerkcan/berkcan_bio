@@ -1,5 +1,49 @@
 [
   {
+    "id": "auto-b00np3zg5i",
+    "asin": "B00NP3ZG5I",
+    "title": "Prime! Bormioli Rocco 1662015 Flora Wasserglas, Rosa, 26 cl, 6 Stück",
+    "category": "Tech",
+    "price": 9.68,
+    "checkedAt": "2026-12-11T10:51:24.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00NP3ZG5I.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T11:07:57.340Z"
+  },
+  {
+    "id": "auto-b0fl2cysg7",
+    "asin": "B0FL2CYSG7",
+    "title": "Stanley 1913 Adventure To-Go Thermosflasche 1L - 25 Stunden Heiß - 27 …",
+    "category": "Sport & Outdoor",
+    "price": 35.7,
+    "checkedAt": "2026-12-11T10:52:28.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FL2CYSG7.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T11:07:48.031Z"
+  },
+  {
+    "id": "auto-b0gwrz7fk6",
+    "asin": "B0GWRZ7FK6",
+    "title": "Lenovo Idea Tab Pro G2 13 Zoll Tablet Matt Anti Glare Tastatur und …",
+    "category": "Computer",
+    "price": 444,
+    "checkedAt": "2026-12-11T10:53:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GWRZ7FK6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T11:07:42.748Z"
+  },
+  {
+    "id": "auto-b00amiwzxa",
+    "asin": "B00AMIWZXA",
+    "title": "Dos Maderas 5+5 Triple Aged Premium Rum 0,7l 40%",
+    "category": "Tech",
+    "price": 25.76,
+    "checkedAt": "2026-12-11T10:59:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00AMIWZXA.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T11:07:37.395Z"
+  },
+  {
     "id": "auto-b00cwy01ba",
     "asin": "B00CWY01BA",
     "title": "Nex Playground – Das aktive Spielsystem für Kinder und Familien",
@@ -7,7 +51,8 @@
     "price": 209.99,
     "checkedAt": "2026-12-11T09:51:44.000Z",
     "image": "https://m.media-amazon.com/images/P/B00CWY01BA.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T11:08:06.185Z"
   },
   {
     "id": "auto-b0cttwn7qg",
@@ -17,7 +62,8 @@
     "price": 399.99,
     "checkedAt": "2026-12-11T10:39:36.000Z",
     "image": "https://m.media-amazon.com/images/P/B0CTTWN7QG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T11:08:01.803Z"
   },
   {
     "id": "auto-b0h1n6pgym",
@@ -27,7 +73,8 @@
     "price": 14.99,
     "checkedAt": "2026-12-11T10:45:03.000Z",
     "image": "https://m.media-amazon.com/images/P/B0H1N6PGYM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T11:07:31.925Z"
   },
   {
     "id": "auto-b0gn35f4ss",
@@ -1775,16 +1822,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FL2XWQ96.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T11:18:26.143Z"
-  },
-  {
-    "id": "auto-b07l9wgqmw",
-    "asin": "B07L9WGQMW",
-    "title": "Itek Monitor GGC - 32\" Gebogen/Curved, 2560x1440 QHD, Panel VA 240Hz, …",
-    "category": "Computer",
-    "price": 187.94,
-    "checkedAt": "2026-12-10T11:01:20.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07L9WGQMW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T11:03:32.708Z"
   }
 ]
