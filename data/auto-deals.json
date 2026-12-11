@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0dx2h6ryr",
+    "asin": "B0DX2H6RYR",
+    "title": "Razer Barracuda X Chroma Phantom Green – kabelloses Gaming-Headset, …",
+    "category": "Gaming",
+    "price": 75.09,
+    "checkedAt": "2026-12-11T16:03:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DX2H6RYR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T16:17:55.876Z"
+  },
+  {
+    "id": "auto-b0hkk5f7fl",
+    "asin": "B0HKK5F7FL",
+    "title": "TechniSat Viola 700 CD IR Kompaktanlage",
+    "category": "Tech",
+    "price": 109,
+    "checkedAt": "2026-12-11T16:10:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HKK5F7FL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T16:17:49.972Z"
+  },
+  {
+    "id": "auto-b0dhsbbv6r",
+    "asin": "B0DHSBBV6R",
+    "title": "LEGO Speed Champions - Ferrari SF-24 F1 Rennauto",
+    "category": "Spielzeug & LEGO",
+    "price": 14.7,
+    "oldPrice": 26.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-11T16:15:53.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DHSBBV6R.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T16:17:31.930Z"
+  },
+  {
     "id": "auto-b0g57xy1tp",
     "asin": "B0G57XY1TP",
     "title": "ECOVACS Goat O800 RTK Mähroboter ohne Begrenzungskabel 800 m² Care Kit",
@@ -1587,18 +1622,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FJS9W8L9.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T16:45:17.467Z"
-  },
-  {
-    "id": "auto-b08f5ggz32",
-    "asin": "B08F5GGZ32",
-    "title": "Tefal Jamie Oliver Cook's Classic Servierpfanne 30 cm mit Glasdeckel",
-    "subtitle": "🔥 177° bei mydealz",
-    "category": "Küche",
-    "price": 60.55,
-    "checkedAt": "2026-12-10T16:16:16.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08F5GGZ32.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 177,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T16:30:32.889Z"
   }
 ]
