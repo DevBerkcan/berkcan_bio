@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0gdd75188",
+    "asin": "B0GDD75188",
+    "title": "EcoFlow QI2 Magsafe (für iPhone) 10000mAh 15W USB-C 36W handliche …",
+    "category": "Smartphone & Tablet",
+    "price": 19.99,
+    "checkedAt": "2026-12-11T12:52:50.000Z",
+    "image": "https://static.mydealz.de/threads/raw/X2GCZ/2893568_1/re/768x768/qt/55/2893568_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T13:06:28.377Z"
+  },
+  {
+    "id": "auto-b0hb5hv1l4",
+    "asin": "B0HB5HV1L4",
+    "title": "Ninja Heißluftfritteuse MAX Dual Zone, 2 Schubladen, 9,5 L, 6-in-1,",
+    "category": "Küche",
+    "price": 159.98,
+    "checkedAt": "2026-12-11T12:53:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HB5HV1L4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T13:06:22.287Z"
+  },
+  {
+    "id": "auto-b07rpmj2cv",
+    "asin": "B07RPMJ2CV",
+    "title": "Gigaset AS690A DECT-Telefon mit Anrufbeantworter, Schwarz",
+    "category": "Tech",
+    "price": 34.5,
+    "oldPrice": 48.07,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-11T12:54:49.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07RPMJ2CV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T13:06:15.968Z"
+  },
+  {
     "id": "auto-b0ggtc1x7w",
     "asin": "B0GGTC1X7W",
     "title": "TechniSat DIGITRADIO 320 Stereo-Digitalradio",
@@ -1672,40 +1707,5 @@
     "image": "https://m.media-amazon.com/images/P/B004CYZ7ZI.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T13:17:57.724Z"
-  },
-  {
-    "id": "auto-b0ggsc7pmj",
-    "asin": "B0GGSC7PMJ",
-    "title": "Belkin UltraCharge Pro 25W 2-in-1 Qi2 Inductive Charging Stand …",
-    "category": "Tech",
-    "price": 64.99,
-    "checkedAt": "2026-12-10T12:52:05.000Z",
-    "image": "https://static.mydealz.de/threads/raw/4uljL/2892915_1/re/768x768/qt/55/2892915_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T13:03:04.381Z"
-  },
-  {
-    "id": "auto-b07xtrsw3s",
-    "asin": "B07XTRSW3S",
-    "title": "Einhell Handhebelseilzug TC-LW 2000",
-    "category": "Werkzeug",
-    "price": 34.99,
-    "checkedAt": "2026-12-10T12:58:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07XTRSW3S.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T13:02:57.495Z"
-  },
-  {
-    "id": "auto-b0dp1hdp4w",
-    "asin": "B0DP1HDP4W",
-    "title": "Oral-B iO Series 2 Doppelpack in Schwarz/Pink mit 2 Aufsteckbürsten, …",
-    "category": "Beauty & Pflege",
-    "price": 59.99,
-    "oldPrice": 77.98,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-10T12:53:15.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DP1HDP4W.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T13:02:51.765Z"
   }
 ]
