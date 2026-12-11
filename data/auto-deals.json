@@ -1,5 +1,83 @@
 [
   {
+    "id": "auto-b0gwffnkfh",
+    "asin": "B0GWFFNKFH",
+    "title": "Carrera Hybrid Speedcore Challenge",
+    "category": "Spielzeug & LEGO",
+    "price": 79.95,
+    "checkedAt": "2026-12-11T07:56:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GWFFNKFH.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0f2xtjqdg",
+    "asin": "B0F2XTJQDG",
+    "title": "Sharkoon Rebel P20 1000W PC-Netzteil Weiß – ATX 3.1, vollmodular, PCIe …",
+    "category": "Zubehör & Laden",
+    "price": 111.06,
+    "checkedAt": "2026-12-11T08:40:16.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F2XTJQDG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0cvn4vzqw",
+    "asin": "B0CVN4VZQW",
+    "title": "Maybach Sauvignon Blanc (1 x 3,0l) PRIME SPARABO",
+    "category": "Tech",
+    "price": 7.51,
+    "checkedAt": "2026-12-11T08:43:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CVN4VZQW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0fl28pkgj",
+    "asin": "B0FL28PKGJ",
+    "title": "Zendure Intelligenter D0-Zähler für Stromzähler",
+    "category": "Tech",
+    "price": 47.91,
+    "checkedAt": "2026-12-11T08:47:21.000Z",
+    "image": "https://static.mydealz.de/threads/raw/J2eZb/2893378_1/re/768x768/qt/55/2893378_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T08:54:07.897Z"
+  },
+  {
+    "id": "auto-b0c6qr78t3",
+    "asin": "B0C6QR78T3",
+    "title": "Baileys Espresso Crème, Irish Cream Likör, 17% Vol, 500ml",
+    "category": "Küche",
+    "price": 7.86,
+    "checkedAt": "2026-12-11T08:51:55.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C6QR78T3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T08:54:02.113Z"
+  },
+  {
+    "id": "auto-b0b8mf6x5l",
+    "asin": "B0B8MF6X5L",
+    "title": "Hugo Boss Bottled Parfum 100 ml – Herrenduft",
+    "category": "Beauty & Pflege",
+    "price": 46.66,
+    "oldPrice": 53.52,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-11T08:48:39.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0B8MF6X5L.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T08:53:56.860Z"
+  },
+  {
+    "id": "auto-b0cbc78ngx",
+    "asin": "B0CBC78NGX",
+    "title": "COSORI Airfryer 6,2 L – Heißluftfritteuse mit Sichtfenster",
+    "category": "Küche",
+    "price": 59.99,
+    "oldPrice": 92.72,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-11T08:49:09.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CBC78NGX.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T08:53:47.735Z"
+  },
+  {
     "id": "auto-b0c9f5c7m9",
     "asin": "B0C9F5C7M9",
     "title": "schmatzfatz Kids Trinkflasche 800 ml lila, auslaufsicher, …",
@@ -1679,40 +1757,5 @@
     "temperature": 684,
     "source": "auto",
     "telegramPostedAt": "2026-12-10T09:20:00.108Z"
-  },
-  {
-    "id": "auto-b0gr8vprp4",
-    "asin": "B0GR8VPRP4",
-    "title": "EMEET C960 Ultra Webcam 4k",
-    "category": "Computer",
-    "price": 93.49,
-    "checkedAt": "2026-12-10T08:50:15.000Z",
-    "image": "https://static.mydealz.de/threads/raw/RhaNV/2892750_1/re/768x768/qt/55/2892750_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T09:05:18.994Z"
-  },
-  {
-    "id": "auto-b0fj2hw6ws",
-    "asin": "B0FJ2HW6WS",
-    "title": "Philips Hue Festavia Globe Außenlichterkette, 21m, 30 Lampenkugeln - …",
-    "category": "Smart Home",
-    "price": 168,
-    "checkedAt": "2026-12-10T08:49:42.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FJ2HW6WS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T08:50:37.382Z"
-  },
-  {
-    "id": "auto-b0cm34vg3x",
-    "asin": "B0CM34VG3X",
-    "title": "Reolink Duo 3 PoE 16MP UHD Überwachungskamera",
-    "category": "Smart Home",
-    "price": 149.99,
-    "oldPrice": 199.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-10T08:41:36.000Z",
-    "image": "https://static.mydealz.de/threads/raw/JQKfd/2892745_1/re/768x768/qt/55/2892745_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T08:50:32.035Z"
   }
 ]
