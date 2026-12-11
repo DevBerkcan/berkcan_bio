@@ -1626,17 +1626,6 @@
     "telegramPostedAt": "2026-12-10T08:06:08.718Z"
   },
   {
-    "id": "auto-b0cn1bylky",
-    "asin": "B0CN1BYLKY",
-    "title": "Flos Taccia Small in Mattweiß – Design von Achille & Pier Giacomo …",
-    "category": "Tech",
-    "price": 701.95,
-    "checkedAt": "2026-12-10T07:37:36.000Z",
-    "image": "https://static.mydealz.de/threads/raw/2dX4q/2892705_1/re/768x768/qt/55/2892705_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T08:35:45.841Z"
-  },
-  {
     "id": "auto-b0h3wfr727",
     "asin": "B0H3WFR727",
     "title": "Turtle Beach PlayTrek Travel Case für Nintendo Switch 2 – Animal …",
@@ -1648,53 +1637,5 @@
     "image": "https://m.media-amazon.com/images/P/B0H3WFR727.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T07:51:16.558Z"
-  },
-  {
-    "id": "auto-b0dcjt1tpg",
-    "asin": "B0DCJT1TPG",
-    "title": "INIU 45W Powerbank 10.000 mAh – Ultrakompakt, USB-C-Kabel integriert, …",
-    "category": "Zubehör & Laden",
-    "price": 19.99,
-    "checkedAt": "2026-12-10T07:34:28.000Z",
-    "image": "https://static.mydealz.de/threads/raw/zetWi/2890375_1/re/768x768/qt/55/2890375_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T07:51:25.880Z"
-  },
-  {
-    "id": "auto-b00109o2t0",
-    "asin": "B00109O2T0",
-    "title": "Stanley Tylon Bandmaß 8 m (1-30-657)",
-    "category": "Tech",
-    "price": 6.39,
-    "checkedAt": "2026-12-10T07:34:50.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00109O2T0.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T07:51:21.264Z"
-  },
-  {
-    "id": "auto-b0gkvkt87n",
-    "asin": "B0GKVKT87N",
-    "title": "Ariel Flüssigwaschmittel Color+ 3,6l (80 Wäschen), auch kalt waschbar, …",
-    "subtitle": "🔥 508° bei mydealz",
-    "category": "Tech",
-    "price": 14.28,
-    "checkedAt": "2026-12-10T07:26:52.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GKVKT87N.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 508,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T07:36:28.026Z"
-  },
-  {
-    "id": "auto-b0chs6slwk",
-    "asin": "B0CHS6SLWK",
-    "title": "24-teiliges Ibiza Steingut Geschirrset 6 Personen- Schüssel- und …",
-    "subtitle": "🔥 2347° bei mydealz",
-    "category": "Küche",
-    "price": 99.95,
-    "checkedAt": "2026-12-10T07:32:02.000Z",
-    "image": "https://static.mydealz.de/threads/raw/8sOEb/2871928_1/re/768x768/qt/55/2871928_1.jpg",
-    "temperature": 2347,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T07:36:22.794Z"
   }
 ]
