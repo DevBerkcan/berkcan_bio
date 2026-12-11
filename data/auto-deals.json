@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b07yx1bggy",
+    "asin": "B07YX1BGGY",
+    "title": "Götzburg Herren Nachthemd (Langarm, 100 % Baumwolle)",
+    "category": "Tech",
+    "price": 33.24,
+    "checkedAt": "2026-12-11T11:31:27.000Z",
+    "image": "https://static.mydealz.de/threads/raw/XMfuc/2893515_1/re/768x768/qt/55/2893515_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T11:37:34.823Z"
+  },
+  {
+    "id": "auto-b0cls65cnf",
+    "asin": "B0CLS65CNF",
+    "title": "MEDION E40 XL MD 11740 – Heißluftfritteuse 5,2 Liter",
+    "category": "Küche",
+    "price": 44.9,
+    "oldPrice": 49.39,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-11T11:23:46.000Z",
+    "image": "https://static.mydealz.de/threads/raw/hW4kA/2893509_1/re/768x768/qt/55/2893509_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T11:37:29.399Z"
+  },
+  {
+    "id": "auto-b0d9g3ntsn",
+    "asin": "B0D9G3NTSN",
+    "title": "STANLEY 1913 Stay-Hot Stapelbecher 0,29 L Edelstahl-Thermobecher - 2,5 …",
+    "category": "Tech",
+    "price": 18.9,
+    "oldPrice": 25.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-11T11:32:08.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D9G3NTSN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T11:37:22.727Z"
+  },
+  {
     "id": "auto-b0fkfmw97z",
     "asin": "B0FKFMW97Z",
     "title": "LEONINE Filmsale",
@@ -1633,17 +1670,6 @@
     "telegramPostedAt": "2026-12-10T12:33:10.097Z"
   },
   {
-    "id": "auto-b0g14rvpfv",
-    "asin": "B0G14RVPFV",
-    "title": "Yu-Gi-Oh! The Chronicles Deck: Spirit Charmers Deutsche Version",
-    "category": "Spielzeug & LEGO",
-    "price": 8,
-    "checkedAt": "2026-12-10T11:23:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G14RVPFV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T12:18:29.353Z"
-  },
-  {
     "id": "auto-b0glyjyvq5",
     "asin": "B0GLYJYVQ5",
     "title": "Cecotec Heißluftfritteuse Cecofry DuoLevel 10000",
@@ -1789,16 +1815,5 @@
     "image": "https://m.media-amazon.com/images/P/B009A48WTI.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T11:47:56.825Z"
-  },
-  {
-    "id": "auto-b0fjsd66x9",
-    "asin": "B0FJSD66X9",
-    "title": "Tefal Raclette 3-in-1 Raclette-Grill & Plancha, Thermo-Signal, …",
-    "category": "Licht & Garten",
-    "price": 89.99,
-    "checkedAt": "2026-12-10T11:31:58.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FJSD66X9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T11:33:13.366Z"
   }
 ]
