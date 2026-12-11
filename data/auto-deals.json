@@ -1676,17 +1676,6 @@
     "telegramPostedAt": "2026-12-10T14:02:21.220Z"
   },
   {
-    "id": "auto-b0fkbsn8vb",
-    "asin": "B0FKBSN8VB",
-    "title": "LTB Herren Jeans stark reduziert",
-    "category": "Mode & Reise",
-    "price": 17.67,
-    "checkedAt": "2026-12-10T13:31:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FKBSN8VB.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T13:47:35.825Z"
-  },
-  {
     "id": "auto-b00ve3i2uw",
     "asin": "B00VE3I2UW",
     "title": "EMSA Travel Mug, Grande Thermobecher, 0,50 L 16,99 [Black] [Prime]",
@@ -1718,16 +1707,5 @@
     "image": "https://static.mydealz.de/threads/raw/hsmb5/2892948_1/re/768x768/qt/55/2892948_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T13:47:18.865Z"
-  },
-  {
-    "id": "auto-b0fw4dxmph",
-    "asin": "B0FW4DXMPH",
-    "title": "Philips Hue OmniGlow Mikro LED-Lightstrip, Ambientebeleuchtung, 5m",
-    "category": "Smart Home",
-    "price": 131.95,
-    "checkedAt": "2026-12-10T13:28:33.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FW4DXMPH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T13:32:36.765Z"
   }
 ]
