@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0fktqxgg1",
+    "asin": "B0FKTQXGG1",
+    "title": "Xiaomi Super Slim Magnetic Power Bank 5000 Black",
+    "category": "Tech",
+    "price": 24.99,
+    "checkedAt": "2026-12-11T21:05:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FKTQXGG1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T21:13:04.167Z"
+  },
+  {
+    "id": "auto-b09fm994b7",
+    "asin": "B09FM994B7",
+    "title": "Free Guy (4K UHD + Blu-ray) IMDb 7,1",
+    "category": "Bücher & Filme",
+    "price": 13.07,
+    "oldPrice": 22.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-11T21:01:59.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09FM994B7.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T21:12:58.756Z"
+  },
+  {
     "id": "auto-b0fzwmbxt7",
     "asin": "B0FZWMBXT7",
     "title": "Somat Excellence Premium 5in1 75Caps",
@@ -1575,27 +1599,5 @@
     "temperature": 268,
     "source": "auto",
     "telegramPostedAt": "2026-12-10T21:55:18.679Z"
-  },
-  {
-    "id": "auto-b07ndd92j4",
-    "asin": "B07NDD92J4",
-    "title": "Amazon Essentials Herren Slim-Fit-Jeans - Auslauffarben",
-    "category": "Mode & Reise",
-    "price": 13.76,
-    "checkedAt": "2026-12-10T20:59:33.000Z",
-    "image": "https://static.mydealz.de/threads/raw/D90mr/2893169_1/re/768x768/qt/55/2893169_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T21:11:27.980Z"
-  },
-  {
-    "id": "auto-b0dlt7vvjj",
-    "asin": "B0DLT7VVJJ",
-    "title": "DEGAMO Paketbox Briefkasten mit Brieffach Bremen 50x38x112cm - …",
-    "category": "Tech",
-    "price": 149.99,
-    "checkedAt": "2026-12-10T21:08:59.000Z",
-    "image": "https://static.mydealz.de/threads/raw/W1Erd/2893173_1/re/768x768/qt/55/2893173_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T21:11:21.463Z"
   }
 ]
