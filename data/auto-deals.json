@@ -1,5 +1,31 @@
 [
   {
+    "id": "auto-b079zv7c8m",
+    "asin": "B079ZV7C8M",
+    "title": "Stirb Langsam (1988) - Bruce Willis",
+    "subtitle": "🔥 105° bei mydealz",
+    "category": "Tech",
+    "price": 16.07,
+    "checkedAt": "2026-12-11T17:50:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B079ZV7C8M.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 105,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T18:01:11.937Z"
+  },
+  {
+    "id": "auto-b08j1wx455",
+    "asin": "B08J1WX455",
+    "title": "Prime | Firefly (2002) - Komplette Serie - Blu-ray - IMDB 9,0",
+    "subtitle": "🔥 185° bei mydealz",
+    "category": "Bücher & Filme",
+    "price": 14.46,
+    "checkedAt": "2026-12-11T17:56:20.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08J1WX455.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 185,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T18:01:06.442Z"
+  },
+  {
     "id": "auto-b0dp2xs5tz",
     "asin": "B0DP2XS5TZ",
     "title": "Monster Hunter: Wilds Xbox Series X",
@@ -1630,17 +1656,6 @@
     "telegramPostedAt": "2026-12-10T18:28:49.602Z"
   },
   {
-    "id": "auto-b0cgw1fqv4",
-    "asin": "B0CGW1FQV4",
-    "title": "Crucial X9 Portable SSD 1TB – externe SSD, bis zu 1.050 MB/s, USB-C …",
-    "category": "Computer",
-    "price": 169.99,
-    "checkedAt": "2026-12-10T18:00:15.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CGW1FQV4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T18:14:09.723Z"
-  },
-  {
     "id": "auto-b09vq71z6q",
     "asin": "B09VQ71Z6Q",
     "title": "Prime/Mediamarkt: Toten Hosen: Ballast der Republik Re-Issue 2022, 2 …",
@@ -1650,40 +1665,5 @@
     "image": "https://m.media-amazon.com/images/P/B09VQ71Z6Q.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T18:14:04.366Z"
-  },
-  {
-    "id": "auto-b0g2bsbrjv",
-    "asin": "B0G2BSBRJV",
-    "title": "VIGRUE Drehmomentschlüssel 1/4\" + BitSet für Fahrrad Motorrad 5–25 Nm …",
-    "category": "Werkzeug",
-    "price": 22.09,
-    "checkedAt": "2026-12-10T17:52:35.000Z",
-    "image": "https://static.mydealz.de/threads/raw/JgsaN/2893096_1/re/768x768/qt/55/2893096_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T17:59:15.215Z"
-  },
-  {
-    "id": "auto-b0bbxfq6vz",
-    "asin": "B0BBXFQ6VZ",
-    "title": "Flipper Gesamtedition - Die komplette Originalserie (Staffeln 1-3) …",
-    "category": "Tech",
-    "price": 28.32,
-    "checkedAt": "2026-12-10T17:56:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BBXFQ6VZ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T17:59:08.115Z"
-  },
-  {
-    "id": "auto-b0797fyb3k",
-    "asin": "B0797FYB3K",
-    "title": "Logitech MK540 Advanced Kabellose Tastatur und Maus Combo für Windows",
-    "category": "Computer",
-    "price": 30.89,
-    "oldPrice": 59.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-10T17:48:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0797FYB3K.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T17:59:02.785Z"
   }
 ]
