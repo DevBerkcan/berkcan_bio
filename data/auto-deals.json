@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b0f62xdy7k",
+    "asin": "B0F62XDY7K",
+    "title": "AEG Serie 7000 Waschmaschine 9 kg LR7AMZ491FL – ProSteam, EEK A, 1400 …",
+    "category": "Haushalt",
+    "price": 558,
+    "checkedAt": "2026-12-11T11:57:51.000Z",
+    "image": "https://static.mydealz.de/threads/raw/4Rwb8/2893529_1/re/768x768/qt/55/2893529_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T12:07:13.665Z"
+  },
+  {
+    "id": "auto-b0glz7jx94",
+    "asin": "B0GLZ7JX94",
+    "title": "The Adventures of Elliot The Millennium Tales PS5",
+    "category": "Gaming",
+    "price": 33.25,
+    "oldPrice": 44.45,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-11T12:00:10.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GLZ7JX94.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T12:07:07.380Z"
+  },
+  {
+    "id": "auto-b0fpxdrv4h",
+    "asin": "B0FPXDRV4H",
+    "title": "LEGO Technic NASA Artemis SLS-Schwerlastrakete 42221",
+    "category": "Spielzeug & LEGO",
+    "price": 36.99,
+    "oldPrice": 59.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-11T11:10:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXDRV4H.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T12:07:01.573Z"
+  },
+  {
     "id": "auto-b004hfylu4",
     "asin": "B004HFYLU4",
     "title": "Kreta Öl Extra natives Olivenöl 5 Liter – Koroneiki Oliven aus Kreta",
@@ -1696,17 +1733,6 @@
     "telegramPostedAt": "2026-12-10T12:33:10.097Z"
   },
   {
-    "id": "auto-b0glyjyvq5",
-    "asin": "B0GLYJYVQ5",
-    "title": "Cecotec Heißluftfritteuse Cecofry DuoLevel 10000",
-    "category": "Küche",
-    "price": 71.99,
-    "checkedAt": "2026-12-10T12:03:48.000Z",
-    "image": "https://static.mydealz.de/threads/raw/rsICF/2892881_1/re/768x768/qt/55/2892881_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T12:18:23.025Z"
-  },
-  {
     "id": "auto-b000a14rhg",
     "asin": "B000A14RHG",
     "title": "WMF Profi Pfanne, unbeschichtet, 24 cm, Edelstahlgriff",
@@ -1740,51 +1766,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FNWQX788.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T12:18:05.906Z"
-  },
-  {
-    "id": "auto-b0714jvsc4",
-    "asin": "B0714JVSC4",
-    "title": "GROHE Lineare Waschtischarmatur mit Zugstangen-Ablauf",
-    "category": "Audio",
-    "price": 154.99,
-    "oldPrice": 201.04,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-10T12:03:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0714JVSC4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T12:17:56.022Z"
-  },
-  {
-    "id": "auto-b0h31mwgf5",
-    "asin": "B0H31MWGF5",
-    "title": "Nanoleaf Intelligenter Monitorständer aus Holz mit LED-Beleuchtung",
-    "category": "Computer",
-    "price": 159.99,
-    "checkedAt": "2026-12-10T11:52:06.000Z",
-    "image": "https://static.mydealz.de/threads/raw/lrPsM/2892873_1/re/768x768/qt/55/2892873_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T12:03:14.324Z"
-  },
-  {
-    "id": "auto-b0gkvphggm",
-    "asin": "B0GKVPHGGM",
-    "title": "Ariel Allin1 Pods Waschmittel – XXL Pack",
-    "category": "Tech",
-    "price": 17.02,
-    "checkedAt": "2026-12-10T11:56:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GKVPHGGM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T12:03:07.662Z"
-  },
-  {
-    "id": "auto-b0dt77b31y",
-    "asin": "B0DT77B31Y",
-    "title": "Logitech G POWERPLAY 2, Kabelloses Lade-Mauspad Für PC/Mac, kompatible …",
-    "category": "Tech",
-    "price": 59.69,
-    "checkedAt": "2026-12-10T11:58:06.000Z",
-    "image": "https://static.mydealz.de/threads/raw/k9OqB/2892879_1/re/768x768/qt/55/2892879_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T12:02:58.345Z"
   }
 ]
