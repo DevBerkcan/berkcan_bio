@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b08jb7gc4x",
+    "asin": "B08JB7GC4X",
+    "title": "Prime: Dio - Holy Diver Vinyl LP",
+    "category": "Tech",
+    "price": 17.59,
+    "checkedAt": "2026-12-11T13:09:09.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08JB7GC4X.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T13:21:19.061Z"
+  },
+  {
+    "id": "auto-b000068g5f",
+    "asin": "B000068G5F",
+    "title": "Prime: Red Hot Chili Peppers By the Way 2 Vinyl LP",
+    "category": "Tech",
+    "price": 22.39,
+    "checkedAt": "2026-12-11T13:11:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000068G5F.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T13:21:13.490Z"
+  },
+  {
+    "id": "auto-b0002onam4",
+    "asin": "B0002ONAM4",
+    "title": "Prime: Pixies - Doolittle Vinyl LP",
+    "category": "Tech",
+    "price": 18.39,
+    "checkedAt": "2026-12-11T13:17:43.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0002ONAM4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T13:21:07.992Z"
+  },
+  {
     "id": "auto-b0gdd75188",
     "asin": "B0GDD75188",
     "title": "EcoFlow QI2 Magsafe (für iPhone) 10000mAh 15W USB-C 36W handliche …",
@@ -1696,16 +1729,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FW4DXMPH.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T13:32:36.765Z"
-  },
-  {
-    "id": "auto-b004cyz7zi",
-    "asin": "B004CYZ7ZI",
-    "title": "Fireball Cinnamon Whisky Liqueur, Zimt, 33% vol, 700ml",
-    "category": "Lebensmittel & Drinks",
-    "price": 8.45,
-    "checkedAt": "2026-12-10T13:16:27.000Z",
-    "image": "https://m.media-amazon.com/images/P/B004CYZ7ZI.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T13:17:57.724Z"
   }
 ]
