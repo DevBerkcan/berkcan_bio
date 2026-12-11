@@ -1,5 +1,31 @@
 [
   {
+    "id": "auto-b004hfylu4",
+    "asin": "B004HFYLU4",
+    "title": "Kreta Öl Extra natives Olivenöl 5 Liter – Koroneiki Oliven aus Kreta",
+    "category": "Tech",
+    "price": 46.4,
+    "oldPrice": 54.08,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-11T11:43:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B004HFYLU4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T11:52:22.658Z"
+  },
+  {
+    "id": "auto-b09yvf1r75",
+    "asin": "B09YVF1R75",
+    "title": "Blumfeldt Crete Gas-Feuerstelle – 13 kW Wärmeleistung und 360° …",
+    "category": "Tech",
+    "price": 99.99,
+    "oldPrice": 149.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-11T11:41:16.000Z",
+    "image": "https://static.mydealz.de/threads/raw/PHuXZ/2893519_1/re/768x768/qt/55/2893519_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T11:52:17.216Z"
+  },
+  {
     "id": "auto-b07yx1bggy",
     "asin": "B07YX1BGGY",
     "title": "Götzburg Herren Nachthemd (Langarm, 100 % Baumwolle)",
@@ -1729,17 +1755,6 @@
     "telegramPostedAt": "2026-12-10T12:17:56.022Z"
   },
   {
-    "id": "auto-b0gtnpsj5q",
-    "asin": "B0GTNPSJ5Q",
-    "title": "GL.iNet GL-E5800 EU MUDI 7 5G Tri-Band Wi-Fi 7 Reiserouter mit eSIM",
-    "category": "Tech",
-    "price": 361.24,
-    "checkedAt": "2026-12-10T11:47:14.000Z",
-    "image": "https://static.mydealz.de/threads/raw/WJt8N/2892870_1/re/768x768/qt/55/2892870_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T12:03:20.567Z"
-  },
-  {
     "id": "auto-b0h31mwgf5",
     "asin": "B0H31MWGF5",
     "title": "Nanoleaf Intelligenter Monitorständer aus Holz mit LED-Beleuchtung",
@@ -1771,49 +1786,5 @@
     "image": "https://static.mydealz.de/threads/raw/k9OqB/2892879_1/re/768x768/qt/55/2892879_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T12:02:58.345Z"
-  },
-  {
-    "id": "auto-b0f18cpq3b",
-    "asin": "B0F18CPQ3B",
-    "title": "Reolink E1 Zoom 4K PTZ-Überwachungskamera Innen in Schwarz",
-    "category": "Smart Home",
-    "price": 65.59,
-    "checkedAt": "2026-12-10T11:39:27.000Z",
-    "image": "https://static.mydealz.de/threads/raw/LlX7F/2892864_1/re/768x768/qt/55/2892864_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T11:48:17.127Z"
-  },
-  {
-    "id": "auto-b01m3t396k",
-    "asin": "B01M3T396K",
-    "title": "hansgrohe Ecostat 1001 CL Wannenthermostat für 2 Verbraucher, Chrom",
-    "category": "Smart Home",
-    "price": 112.21,
-    "checkedAt": "2026-12-10T11:44:06.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01M3T396K.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T11:48:11.261Z"
-  },
-  {
-    "id": "auto-b0gmqxj9xj",
-    "asin": "B0GMQXJ9XJ",
-    "title": "Feandrea Katzenbrunnen Sammeldeal mit 2 oder 8 Filtern + 1 oder 4 …",
-    "category": "Tech",
-    "price": 11.84,
-    "checkedAt": "2026-12-10T11:46:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GMQXJ9XJ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T11:48:05.967Z"
-  },
-  {
-    "id": "auto-b009a48wti",
-    "asin": "B009A48WTI",
-    "title": "Beurer MP 41 Maniküre-/ Pediküreset, elektrische Nagelfeile mit 7 …",
-    "category": "Tech",
-    "price": 23.25,
-    "checkedAt": "2026-12-10T11:46:57.000Z",
-    "image": "https://m.media-amazon.com/images/P/B009A48WTI.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T11:47:56.825Z"
   }
 ]
