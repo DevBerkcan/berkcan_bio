@@ -57,7 +57,8 @@
     "price": 8.63,
     "checkedAt": "2026-12-11T03:51:13.000Z",
     "image": "https://m.media-amazon.com/images/P/B0FZWLJ7DP.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T06:11:08.527Z"
   },
   {
     "id": "auto-b0cd6zhsjq",
@@ -1655,19 +1656,6 @@
     "telegramPostedAt": "2026-12-10T07:36:22.794Z"
   },
   {
-    "id": "auto-b0fpxf65ph",
-    "asin": "B0FPXF65PH",
-    "title": "LEGO Speed Champions - The Fast and The Furious Toyota Supra MK4",
-    "category": "Spielzeug & LEGO",
-    "price": 16.05,
-    "oldPrice": 27.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-10T06:10:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPXF65PH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T07:36:16.038Z"
-  },
-  {
     "id": "auto-b00j9q9vz6",
     "asin": "B00J9Q9VZ6",
     "title": "tesa Malerband Standard 4er Pack",
@@ -1703,16 +1691,5 @@
     "image": "https://m.media-amazon.com/images/P/B008WK1R7U.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T07:21:11.515Z"
-  },
-  {
-    "id": "auto-b0gkv9hlb9",
-    "asin": "B0GKV9HLB9",
-    "title": "Ariel Pods Color+ Waschmittel, 100 Wäschen",
-    "category": "Tech",
-    "price": 22.41,
-    "checkedAt": "2026-12-10T06:04:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GKV9HLB9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T06:07:05.595Z"
   }
 ]
