@@ -1,5 +1,53 @@
 [
   {
+    "id": "auto-b0cs9yksh7",
+    "asin": "B0CS9YKSH7",
+    "title": "Best Body Nutrition Green Apple ZEROP Vital Drink Zuckerfreier Sirup",
+    "category": "Tech",
+    "price": 7.59,
+    "checkedAt": "2026-12-11T08:00:12.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CS9YKSH7.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T08:09:21.502Z"
+  },
+  {
+    "id": "auto-b0747wqkhh",
+    "asin": "B0747WQKHH",
+    "title": "Leffe Blonde Flaschenbier, Mehrweg im Kasten, Blondes Abteibier Bier …",
+    "category": "Lebensmittel & Drinks",
+    "price": 25.99,
+    "checkedAt": "2026-12-11T08:03:14.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0747WQKHH.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T08:09:16.246Z"
+  },
+  {
+    "id": "auto-b0g44szw5b",
+    "asin": "B0G44SZW5B",
+    "title": "NICI Wild Friends Kuscheltier Elefant El-Flora (62741), 25 cm, graues …",
+    "category": "Spielzeug & LEGO",
+    "price": 11.3,
+    "oldPrice": 14.4,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-11T07:08:49.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G44SZW5B.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T08:09:10.908Z"
+  },
+  {
+    "id": "auto-b0hgdktfvg",
+    "asin": "B0HGDKTFVG",
+    "title": "OKYUK Luftentfeuchter mit 12L/Tag Leistung –",
+    "category": "Haushalt",
+    "price": 85.49,
+    "oldPrice": 149.9,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-11T07:58:44.000Z",
+    "image": "https://static.mydealz.de/threads/raw/AlVJe/2893344_1/re/768x768/qt/55/2893344_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T08:09:05.161Z"
+  },
+  {
     "id": "auto-b000l0t58m",
     "asin": "B000L0T58M",
     "title": "Best Body Nutrition Zerop Blutorange, 1 l Zuckerfrei, ohne Aspartam, …",
@@ -1624,17 +1672,6 @@
     "telegramPostedAt": "2026-12-10T08:50:32.035Z"
   },
   {
-    "id": "auto-b0gjdt9tws",
-    "asin": "B0GJDT9TWS",
-    "title": "Long Gone Days Collector's Edition (PS5)",
-    "category": "Gaming",
-    "price": 48.66,
-    "checkedAt": "2026-12-10T08:08:13.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GJDT9TWS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T08:21:04.934Z"
-  },
-  {
     "id": "auto-b0f2bc2dc6",
     "asin": "B0F2BC2DC6",
     "title": "Get Trend Kinder Socken-Adventskalender 2026 (24 Paar) – Teenage …",
@@ -1644,29 +1681,5 @@
     "image": "https://static.mydealz.de/threads/raw/HIN3g/2892727_1/re/768x768/qt/55/2892727_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T08:20:59.587Z"
-  },
-  {
-    "id": "auto-b0hgqy83kw",
-    "asin": "B0HGQY83KW",
-    "title": "Aioneus 2er-Pack USB-C Schnellladegeräte 20W PD 3.0",
-    "category": "Zubehör & Laden",
-    "price": 7.98,
-    "oldPrice": 9.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-10T08:06:25.000Z",
-    "image": "https://static.mydealz.de/threads/raw/Y5APY/2892724_1/re/768x768/qt/55/2892724_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T08:20:52.916Z"
-  },
-  {
-    "id": "auto-b0bvh8zfz2",
-    "asin": "B0BVH8ZFZ2",
-    "title": "Engelsrufer filigrane Keep it so simple Damen Creole Lola aus …",
-    "category": "Tech",
-    "price": 36.06,
-    "checkedAt": "2026-12-10T07:55:13.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BVH8ZFZ2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T08:06:08.718Z"
   }
 ]
