@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0g57xy1tp",
+    "asin": "B0G57XY1TP",
+    "title": "ECOVACS Goat O800 RTK Mähroboter ohne Begrenzungskabel 800 m² Care Kit",
+    "category": "Licht & Garten",
+    "price": 499,
+    "checkedAt": "2026-12-11T15:54:26.000Z",
+    "image": "https://static.mydealz.de/threads/raw/vayQL/2893697_1/re/768x768/qt/55/2893697_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T16:02:54.198Z"
+  },
+  {
+    "id": "auto-b00im7biy0",
+    "asin": "B00IM7BIY0",
+    "title": "Bosch Professional 32-teiliges Schrauberbit-Set Extra Hart, 1/4\" …",
+    "category": "Werkzeug",
+    "price": 7.99,
+    "checkedAt": "2026-12-11T15:55:28.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00IM7BIY0.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T16:02:47.344Z"
+  },
+  {
+    "id": "auto-b07bjkvdhs",
+    "asin": "B07BJKVDHS",
+    "title": "Amazon Essentials Herren Athletic-Fit-Stretchjeans - Auslauffarben",
+    "subtitle": "🔥 432° bei mydealz",
+    "category": "Mode & Reise",
+    "price": 16.59,
+    "checkedAt": "2026-12-11T15:53:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07BJKVDHS.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 432,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T16:02:42.010Z"
+  },
+  {
     "id": "auto-b0f6d796gd",
     "asin": "B0F6D796GD",
     "title": "Bluey Versteckspiel mit Timer & Tanzmodus)",
@@ -1510,30 +1545,6 @@
     "telegramPostedAt": "2026-12-10T17:44:09.658Z"
   },
   {
-    "id": "auto-b0f7fp2hkt",
-    "asin": "B0F7FP2HKT",
-    "title": "Pantasy 85024 - Motorcycle Restaurant",
-    "category": "Spielzeug & LEGO",
-    "price": 79.19,
-    "checkedAt": "2026-12-10T15:59:05.000Z",
-    "image": "https://static.mydealz.de/threads/raw/ygcyg/2893025_1/re/768x768/qt/55/2893025_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T17:14:56.197Z"
-  },
-  {
-    "id": "auto-b0cx9f247x",
-    "asin": "B0CX9F247X",
-    "title": "VTech Baby Sternenlicht Pinguin 2-in-1 Einschlafhilfe",
-    "category": "Spielzeug & LEGO",
-    "price": 15.3,
-    "oldPrice": 19.95,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-10T15:58:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CX9F247X.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T17:14:39.630Z"
-  },
-  {
     "id": "auto-b0d1c5gr68",
     "asin": "B0D1C5GR68",
     "title": "JACK & JONES Male Kurzarm Hawaii-Hemd",
@@ -1589,46 +1600,5 @@
     "temperature": 177,
     "source": "auto",
     "telegramPostedAt": "2026-12-10T16:30:32.889Z"
-  },
-  {
-    "id": "auto-b0czlmyn8m",
-    "asin": "B0CZLMYN8M",
-    "title": "Prime adidas Unisex Classic 3Bars Backpack, Black/White",
-    "subtitle": "🔥 139° bei mydealz",
-    "category": "Tech",
-    "price": 13.6,
-    "oldPrice": 25,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-10T16:01:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CZLMYN8M.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 139,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T16:15:52.771Z"
-  },
-  {
-    "id": "auto-b0f9vvm2x6",
-    "asin": "B0F9VVM2X6",
-    "title": "Prime: Apache 207 21 Gramm - Special Vinyl 2 LP rotes Vinyl",
-    "category": "Tech",
-    "price": 19.99,
-    "checkedAt": "2026-12-10T15:53:17.000Z",
-    "image": "https://static.mydealz.de/threads/raw/v6Wk1/2893023_1/re/768x768/qt/55/2893023_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T16:01:15.680Z"
-  },
-  {
-    "id": "auto-b092d4y9lq",
-    "asin": "B092D4Y9LQ",
-    "title": "Leitz IQ Home Aktenvernichter P4",
-    "subtitle": "🔥 160° bei mydealz",
-    "category": "Tech",
-    "price": 36.99,
-    "oldPrice": 57.13,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-10T15:53:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B092D4Y9LQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 160,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T16:01:07.830Z"
   }
 ]
