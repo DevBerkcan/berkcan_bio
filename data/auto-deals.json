@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0hm7ysqx4",
+    "asin": "B0HM7YSQX4",
+    "title": "Dragon Ball Super Evolve – 3er-Figuren-Set",
+    "category": "Spielzeug & LEGO",
+    "price": 29.99,
+    "checkedAt": "2026-12-11T14:38:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HM7YSQX4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T15:33:06.789Z"
+  },
+  {
+    "id": "auto-b0fc2ykwkx",
+    "asin": "B0FC2YKWKX",
+    "title": "Anno 117: Pax Romana - Governor's Edition - [PC]",
+    "category": "Bücher & Filme",
+    "price": 71.99,
+    "checkedAt": "2026-12-11T15:27:14.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FC2YKWKX.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-11T15:33:00.723Z"
+  },
+  {
     "id": "auto-b0bp2y379f",
     "asin": "B0BP2Y379F",
     "title": "Talisker Distillers Whisky prime versandkostenfrei",
@@ -1608,49 +1630,5 @@
     "image": "https://m.media-amazon.com/images/P/B07TDHXM6M.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-10T15:46:18.082Z"
-  },
-  {
-    "id": "auto-b0bbwghwjy",
-    "asin": "B0BBWGHWJY",
-    "title": "Der Traumstein Komplettbox - DVD - IMDb 7,9",
-    "category": "Bücher & Filme",
-    "price": 30,
-    "checkedAt": "2026-12-10T15:22:45.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BBWGHWJY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T15:31:33.099Z"
-  },
-  {
-    "id": "auto-b0blnzz2nb",
-    "asin": "B0BLNZZ2NB",
-    "title": "teenage engineering OP-1 Field synthesizer",
-    "category": "Tech",
-    "price": 1499,
-    "checkedAt": "2026-12-10T15:25:12.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BLNZZ2NB.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T15:31:27.684Z"
-  },
-  {
-    "id": "auto-b0d453vjxr",
-    "asin": "B0D453VJXR",
-    "title": "Beurer Antelope BOOM Massagepistole – 4 Aufsätze, 5 Intensitätsstufen, …",
-    "category": "Tech",
-    "price": 37.99,
-    "checkedAt": "2026-12-10T15:27:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D453VJXR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T15:31:22.181Z"
-  },
-  {
-    "id": "auto-b0fqjh54tr",
-    "asin": "B0FQJH54TR",
-    "title": "DJI Mic Mini, Ansteckmikrofon, drahtloses Lavalier-Mikrofon, …",
-    "category": "Audio",
-    "price": 45,
-    "checkedAt": "2026-12-10T15:30:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FQJH54TR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-10T15:31:12.888Z"
   }
 ]
