@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b084bg4wpg",
+    "asin": "B084BG4WPG",
+    "title": "Rogue One: A Star Wars Story / Der Marsianer / Braveheart je 17,07€ - …",
+    "category": "Bücher & Filme",
+    "price": 17.07,
+    "checkedAt": "2026-12-12T07:11:08.000Z",
+    "image": "https://m.media-amazon.com/images/P/B084BG4WPG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T07:13:57.733Z"
+  },
+  {
+    "id": "auto-b07fq6gtjg",
+    "asin": "B07FQ6GTJG",
+    "title": "\"Wenn es blutet,..\" Predator 1 (4K Ultra-HD) (+ Blu-ray 2D) - Arnold …",
+    "category": "Bücher & Filme",
+    "price": 14.07,
+    "checkedAt": "2026-12-12T07:12:28.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07FQ6GTJG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T07:13:47.889Z"
+  },
+  {
+    "id": "auto-b07pgxbrls",
+    "asin": "B07PGXBRLS",
+    "title": "Die nackte Kanone",
+    "subtitle": "🔥 235° bei mydealz",
+    "category": "Tech",
+    "price": 9.6,
+    "checkedAt": "2026-12-12T07:08:27.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07PGXBRLS.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 235,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T07:13:42.568Z"
+  },
+  {
     "id": "auto-b08j1rlhxl",
     "asin": "B08J1RLHXL",
     "title": "Stirb langsam 1-5 - 5 Filme als Set - Blu-ray",
@@ -1458,19 +1493,6 @@
     "image": "https://m.media-amazon.com/images/P/B0747WQKHH.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-11T08:09:16.246Z"
-  },
-  {
-    "id": "auto-b0g44szw5b",
-    "asin": "B0G44SZW5B",
-    "title": "NICI Wild Friends Kuscheltier Elefant El-Flora (62741), 25 cm, graues …",
-    "category": "Spielzeug & LEGO",
-    "price": 11.3,
-    "oldPrice": 14.4,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-11T07:08:49.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G44SZW5B.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T08:09:10.908Z"
   },
   {
     "id": "auto-b0hgdktfvg",
