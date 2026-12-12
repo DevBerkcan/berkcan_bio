@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b07s5883hk",
+    "asin": "B07S5883HK",
+    "title": "Stanley Nass und Trockensauger SXVC25PTDE mit Steckdose & …",
+    "category": "Smart Home",
+    "price": 56.65,
+    "checkedAt": "2026-12-12T11:13:55.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07S5883HK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T11:25:23.450Z"
+  },
+  {
+    "id": "auto-b00o2vqvho",
+    "asin": "B00O2VQVHO",
+    "title": "Café HAG Ganze Bohnen entkoffeiniert, 500 g",
+    "category": "Tech",
+    "price": 9.99,
+    "checkedAt": "2026-12-12T11:19:34.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00O2VQVHO.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T11:25:14.410Z"
+  },
+  {
     "id": "auto-b0ff4j4jv8",
     "asin": "B0FF4J4JV8",
     "title": "PAW PATROL Search and Rescue Lift and Repair Spielset mit Ryder ATV …",
@@ -1345,19 +1367,6 @@
     "telegramPostedAt": "2026-12-11T12:07:07.380Z"
   },
   {
-    "id": "auto-b0fpxdrv4h",
-    "asin": "B0FPXDRV4H",
-    "title": "LEGO Technic NASA Artemis SLS-Schwerlastrakete 42221",
-    "category": "Spielzeug & LEGO",
-    "price": 36.99,
-    "oldPrice": 59.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-11T11:10:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPXDRV4H.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T12:07:01.573Z"
-  },
-  {
     "id": "auto-b004hfylu4",
     "asin": "B004HFYLU4",
     "title": "Kreta Öl Extra natives Olivenöl 5 Liter – Koroneiki Oliven aus Kreta",
@@ -1395,19 +1404,6 @@
     "telegramPostedAt": "2026-12-11T11:37:34.823Z"
   },
   {
-    "id": "auto-b0cls65cnf",
-    "asin": "B0CLS65CNF",
-    "title": "MEDION E40 XL MD 11740 – Heißluftfritteuse 5,2 Liter",
-    "category": "Küche",
-    "price": 44.9,
-    "oldPrice": 49.39,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-11T11:23:46.000Z",
-    "image": "https://static.mydealz.de/threads/raw/hW4kA/2893509_1/re/768x768/qt/55/2893509_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T11:37:29.399Z"
-  },
-  {
     "id": "auto-b0d9g3ntsn",
     "asin": "B0D9G3NTSN",
     "title": "STANLEY 1913 Stay-Hot Stapelbecher 0,29 L Edelstahl-Thermobecher - 2,5 …",
@@ -1419,18 +1415,5 @@
     "image": "https://m.media-amazon.com/images/P/B0D9G3NTSN.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-11T11:37:22.727Z"
-  },
-  {
-    "id": "auto-b0fkfmw97z",
-    "asin": "B0FKFMW97Z",
-    "title": "LEONINE Filmsale",
-    "category": "Tech",
-    "price": 13.97,
-    "oldPrice": 33.49,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-11T11:12:24.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FKFMW97Z.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T11:22:45.685Z"
   }
 ]
