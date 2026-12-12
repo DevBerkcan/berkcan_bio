@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0gys2t8rm",
+    "asin": "B0GYS2T8RM",
+    "title": "Vileda Duschabzieher 25,5 cm mit Aufhängung, streifenfrei, weiche …",
+    "category": "Tech",
+    "price": 6.64,
+    "checkedAt": "2026-12-12T11:54:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GYS2T8RM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T12:09:50.841Z"
+  },
+  {
     "id": "auto-b0gvk2s1mp",
     "asin": "B0GVK2S1MP",
     "title": "4x Balkonkraftwerk Halterung RUND│Balkon Geländer Amazon",
@@ -1262,19 +1273,6 @@
     "telegramPostedAt": "2026-12-11T13:50:36.063Z"
   },
   {
-    "id": "auto-b0fv347dr6",
-    "asin": "B0FV347DR6",
-    "title": "Simba My Mario Infant Mario Plüschfigur 25 cm",
-    "category": "Gaming",
-    "price": 10.39,
-    "oldPrice": 13.87,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-11T12:04:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FV347DR6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T13:50:29.405Z"
-  },
-  {
     "id": "auto-b08jb7gc4x",
     "asin": "B08JB7GC4X",
     "title": "Prime: Dio - Holy Diver Vinyl LP",
@@ -1387,29 +1385,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GJFWX36Y.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-11T12:21:57.035Z"
-  },
-  {
-    "id": "auto-b0f62xdy7k",
-    "asin": "B0F62XDY7K",
-    "title": "AEG Serie 7000 Waschmaschine 9 kg LR7AMZ491FL – ProSteam, EEK A, 1400 …",
-    "category": "Haushalt",
-    "price": 558,
-    "checkedAt": "2026-12-11T11:57:51.000Z",
-    "image": "https://static.mydealz.de/threads/raw/4Rwb8/2893529_1/re/768x768/qt/55/2893529_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T12:07:13.665Z"
-  },
-  {
-    "id": "auto-b0glz7jx94",
-    "asin": "B0GLZ7JX94",
-    "title": "The Adventures of Elliot The Millennium Tales PS5",
-    "category": "Gaming",
-    "price": 33.25,
-    "oldPrice": 44.45,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-11T12:00:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GLZ7JX94.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T12:07:07.380Z"
   }
 ]
