@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b07z5jh8tr",
+    "asin": "B07Z5JH8TR",
+    "title": "VICTORINOX Swiss Modern Santoku Messer",
+    "category": "Küche",
+    "price": 22.45,
+    "checkedAt": "2026-12-12T09:26:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07Z5JH8TR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T09:27:41.677Z"
+  },
+  {
     "id": "auto-b09m2mc79s",
     "asin": "B09M2MC79S",
     "title": "WORKPRO Schleifpapierrollen, 4 Schleifpapier Rollen 93 mm x 5 m …",
@@ -1523,18 +1534,5 @@
     "temperature": 581,
     "source": "auto",
     "telegramPostedAt": "2026-12-11T09:38:34.853Z"
-  },
-  {
-    "id": "auto-b0753mvc1d",
-    "asin": "B0753MVC1D",
-    "title": "wavemaster TWO PRO aktives Regallautsprecher-System",
-    "category": "Audio",
-    "price": 239.95,
-    "oldPrice": 298.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-11T09:21:58.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0753MVC1D.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T09:23:42.183Z"
   }
 ]
