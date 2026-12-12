@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0hk8gqq7v",
+    "asin": "B0HK8GQQ7V",
+    "title": "Disney Store Official Weihnachtsmann Donald Duck Kuscheltier",
+    "category": "Spielzeug & LEGO",
+    "price": 16.4,
+    "checkedAt": "2026-12-12T11:22:44.000Z",
+    "image": "https://static.mydealz.de/threads/raw/HAQZk/2894122_1/re/768x768/qt/55/2894122_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T12:39:27.127Z"
+  },
+  {
+    "id": "auto-b0gzhnl8ns",
+    "asin": "B0GZHNL8NS",
+    "title": "Einhell E-Case 2445-tlg. Schrauben-Set",
+    "category": "Werkzeug",
+    "price": 59.99,
+    "checkedAt": "2026-12-12T12:35:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GZHNL8NS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T12:39:20.449Z"
+  },
+  {
+    "id": "auto-b001ildcms",
+    "asin": "B001ILDCMS",
+    "title": "BGS 5260 | Spiral-Profil-Steckschlüssel-Satz | Schraubenausdreher | …",
+    "category": "Tech",
+    "price": 7.74,
+    "oldPrice": 10,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-12T12:27:46.000Z",
+    "image": "https://m.media-amazon.com/images/P/B001ILDCMS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T12:39:11.325Z"
+  },
+  {
     "id": "auto-b0c4l59nlj",
     "asin": "B0C4L59NLJ",
     "title": "Blukar LED Taschenlampe – zoombar",
@@ -1365,27 +1400,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GGTC1X7W.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-11T12:51:25.672Z"
-  },
-  {
-    "id": "auto-b0gf1j99s4",
-    "asin": "B0GF1J99S4",
-    "title": "Beryl 7 Dual-Band Wi-Fi 7 Reiserouter GL.iNet GL-MT3600BE",
-    "category": "Tech",
-    "price": 100.49,
-    "checkedAt": "2026-12-11T12:32:35.000Z",
-    "image": "https://static.mydealz.de/threads/raw/BEvo6/2893550_1/re/768x768/qt/55/2893550_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T12:36:44.493Z"
-  },
-  {
-    "id": "auto-b0c7wht751",
-    "asin": "B0C7WHT751",
-    "title": "Smoby Tefal Evo Kinderküche (inkl. 31-teiligem Zubehör)",
-    "category": "Tech",
-    "price": 76.99,
-    "checkedAt": "2026-12-11T12:35:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C7WHT751.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T12:36:37.883Z"
   }
 ]
