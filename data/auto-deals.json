@@ -1286,29 +1286,5 @@
     "temperature": 338,
     "source": "auto",
     "telegramPostedAt": "2026-12-11T16:32:48.081Z"
-  },
-  {
-    "id": "auto-b0hkk5f7fl",
-    "asin": "B0HKK5F7FL",
-    "title": "TechniSat Viola 700 CD IR Kompaktanlage",
-    "category": "Tech",
-    "price": 109,
-    "checkedAt": "2026-12-11T16:10:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HKK5F7FL.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T16:17:49.972Z"
-  },
-  {
-    "id": "auto-b0dhsbbv6r",
-    "asin": "B0DHSBBV6R",
-    "title": "LEGO Speed Champions - Ferrari SF-24 F1 Rennauto",
-    "category": "Spielzeug & LEGO",
-    "price": 14.7,
-    "oldPrice": 26.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-11T16:15:53.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DHSBBV6R.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T16:17:31.930Z"
   }
 ]
