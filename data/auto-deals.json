@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0hdm37qnc",
+    "asin": "B0HDM37QNC",
+    "title": "Heißwasserspender 3,5L – 2000W Heißwasserspender mit Touch Display, 7 …",
+    "subtitle": "🔥 111° bei mydealz",
+    "category": "Tech",
+    "price": 69.9,
+    "checkedAt": "2026-12-12T12:43:39.000Z",
+    "image": "https://static.mydealz.de/threads/raw/qpRD6/2888478_1/re/768x768/qt/55/2888478_1.jpg",
+    "temperature": 111,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T12:54:07.372Z"
+  },
+  {
     "id": "auto-b0hk8gqq7v",
     "asin": "B0HK8GQQ7V",
     "title": "Disney Store Official Weihnachtsmann Donald Duck Kuscheltier",
@@ -1354,28 +1367,6 @@
     "telegramPostedAt": "2026-12-11T13:21:07.992Z"
   },
   {
-    "id": "auto-b0gdd75188",
-    "asin": "B0GDD75188",
-    "title": "EcoFlow QI2 Magsafe (für iPhone) 10000mAh 15W USB-C 36W handliche …",
-    "category": "Smartphone & Tablet",
-    "price": 19.99,
-    "checkedAt": "2026-12-11T12:52:50.000Z",
-    "image": "https://static.mydealz.de/threads/raw/X2GCZ/2893568_1/re/768x768/qt/55/2893568_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T13:06:28.377Z"
-  },
-  {
-    "id": "auto-b0hb5hv1l4",
-    "asin": "B0HB5HV1L4",
-    "title": "Ninja Heißluftfritteuse MAX Dual Zone, 2 Schubladen, 9,5 L, 6-in-1,",
-    "category": "Küche",
-    "price": 159.98,
-    "checkedAt": "2026-12-11T12:53:15.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HB5HV1L4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T13:06:22.287Z"
-  },
-  {
     "id": "auto-b07rpmj2cv",
     "asin": "B07RPMJ2CV",
     "title": "Gigaset AS690A DECT-Telefon mit Anrufbeantworter, Schwarz",
@@ -1387,18 +1378,5 @@
     "image": "https://m.media-amazon.com/images/P/B07RPMJ2CV.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-11T13:06:15.968Z"
-  },
-  {
-    "id": "auto-b0ggtc1x7w",
-    "asin": "B0GGTC1X7W",
-    "title": "TechniSat DIGITRADIO 320 Stereo-Digitalradio",
-    "category": "Tech",
-    "price": 94.99,
-    "oldPrice": 119,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-11T12:47:45.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GGTC1X7W.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T12:51:25.672Z"
   }
 ]
