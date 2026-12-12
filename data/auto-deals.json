@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0c4l59nlj",
+    "asin": "B0C4L59NLJ",
+    "title": "Blukar LED Taschenlampe – zoombar",
+    "category": "Tech",
+    "price": 10.99,
+    "oldPrice": 17.74,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-12T12:12:45.000Z",
+    "image": "https://static.mydealz.de/threads/raw/KXEFb/2894152_1/re/768x768/qt/55/2894152_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T12:24:32.350Z"
+  },
+  {
     "id": "auto-b0gys2t8rm",
     "asin": "B0GYS2T8RM",
     "title": "Vileda Duschabzieher 25,5 cm mit Aufhängung, streifenfrei, weiche …",
@@ -1374,16 +1387,5 @@
     "image": "https://m.media-amazon.com/images/P/B0C7WHT751.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-11T12:36:37.883Z"
-  },
-  {
-    "id": "auto-b0gjfwx36y",
-    "asin": "B0GJFWX36Y",
-    "title": "Hisense 32A4S - HD Smart TV 32 Zoll, Natural Colour Enhancer, Dolby …",
-    "category": "TV & Heimkino",
-    "price": 151.88,
-    "checkedAt": "2026-12-11T12:15:12.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GJFWX36Y.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T12:21:57.035Z"
   }
 ]
