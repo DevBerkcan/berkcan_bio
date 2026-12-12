@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0d843b3wf",
+    "asin": "B0D843B3WF",
+    "title": "Knorr Pasta Pot, Käse & Sahne Instant Nudeln 8 x 66 g [Prime]",
+    "category": "Tech",
+    "price": 5.07,
+    "checkedAt": "2026-12-12T12:57:28.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D843B3WF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T13:08:45.692Z"
+  },
+  {
     "id": "auto-b0hdm37qnc",
     "asin": "B0HDM37QNC",
     "title": "Heißwasserspender 3,5L – 2000W Heißwasserspender mit Touch Display, 7 …",
@@ -1365,18 +1376,5 @@
     "image": "https://m.media-amazon.com/images/P/B0002ONAM4.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-11T13:21:07.992Z"
-  },
-  {
-    "id": "auto-b07rpmj2cv",
-    "asin": "B07RPMJ2CV",
-    "title": "Gigaset AS690A DECT-Telefon mit Anrufbeantworter, Schwarz",
-    "category": "Tech",
-    "price": 34.5,
-    "oldPrice": 48.07,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-11T12:54:49.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07RPMJ2CV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T13:06:15.968Z"
   }
 ]
