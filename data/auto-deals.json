@@ -1,5 +1,61 @@
 [
   {
+    "id": "auto-b08j1rlhxl",
+    "asin": "B08J1RLHXL",
+    "title": "Stirb langsam 1-5 - 5 Filme als Set - Blu-ray",
+    "category": "Bücher & Filme",
+    "price": 20.07,
+    "checkedAt": "2026-12-12T06:46:19.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08J1RLHXL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b00aztu4js",
+    "asin": "B00AZTU4JS",
+    "title": "Fight Club / Forrest Gump / Shutter Island / Der Soldat James Ryan / …",
+    "category": "Tech",
+    "price": 8.07,
+    "checkedAt": "2026-12-12T06:49:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00AZTU4JS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T06:59:04.616Z"
+  },
+  {
+    "id": "auto-b0hhjfd9z2",
+    "asin": "B0HHJFD9Z2",
+    "title": "Hekatron Feuerlöschspray 700 ml",
+    "category": "Tech",
+    "price": 24.99,
+    "checkedAt": "2026-12-12T06:52:59.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HHJFD9Z2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T06:58:59.091Z"
+  },
+  {
+    "id": "auto-b0bn97qrpx",
+    "asin": "B0BN97QRPX",
+    "title": "Canon PIXMA G3570 Tintentank-Multifunktionsdrucker",
+    "category": "Computer",
+    "price": 151,
+    "checkedAt": "2026-12-12T06:55:18.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BN97QRPX.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T06:58:53.804Z"
+  },
+  {
+    "id": "auto-b0c1hjc7jp",
+    "asin": "B0C1HJC7JP",
+    "title": "Duschdas 3-in-1 Duschgel & Shampoo Sport 6x 225ml",
+    "subtitle": "🔥 229° bei mydealz",
+    "category": "Beauty & Pflege",
+    "price": 5.41,
+    "checkedAt": "2026-12-12T06:52:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C1HJC7JP.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 229,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T06:58:48.565Z"
+  },
+  {
     "id": "auto-b009slyycw",
     "asin": "B009SLYYCW",
     "title": "Johnnie Walker Gold Label Whisky 40% Vol, 700ml",
