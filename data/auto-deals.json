@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b000mlu5vq",
+    "asin": "B000MLU5VQ",
+    "title": "Victorinox Rally (Mini-) Taschenmesser",
+    "category": "Küche",
+    "price": 12.28,
+    "checkedAt": "2026-12-12T05:15:24.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000MLU5VQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0fhx3ypwv",
     "asin": "B0FHX3YPWV",
     "title": "Lübzer Naturradler Grapefruit, Radler Flasche (20x 0,5 L) 12,53€ / San …",
@@ -1478,17 +1488,6 @@
     "image": "https://m.media-amazon.com/images/P/B09HG58SJK.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-11T06:25:52.139Z"
-  },
-  {
-    "id": "auto-b0hfsk81w5",
-    "asin": "B0HFSK81W5",
-    "title": "Amazon: UGREEN NASync DXP2800 GT 2-Bay NAS + 200W USB-Kabel Bundle",
-    "category": "Computer",
-    "price": 398.22,
-    "checkedAt": "2026-12-11T05:13:48.000Z",
-    "image": "https://static.mydealz.de/threads/raw/e34z6/2893277_1/re/768x768/qt/55/2893277_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T07:10:15.996Z"
   },
   {
     "id": "auto-b0hfsg37jj",
