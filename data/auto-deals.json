@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0c5jxsplv",
+    "asin": "B0C5JXSPLV",
+    "title": "HOMEPILOT RolloTron Premium – Elektrischer Gurtwickler",
+    "category": "Tech",
+    "price": 113.62,
+    "checkedAt": "2026-12-12T15:26:06.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C5JXSPLV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T15:35:23.131Z"
+  },
+  {
     "id": "auto-b06y2k7sr6",
     "asin": "B06Y2K7SR6",
     "title": "Prime: Cypress Hill - Black Sunday 2 Vinyl LP",
@@ -1321,27 +1332,5 @@
     "temperature": 432,
     "source": "auto",
     "telegramPostedAt": "2026-12-11T16:02:42.010Z"
-  },
-  {
-    "id": "auto-b0hgrqpmx1",
-    "asin": "B0HGRQPMX1",
-    "title": "Philips Hue Scenova Outdoor LED-Wandleuchte, quadratisch, White & …",
-    "category": "Smart Home",
-    "price": 69.99,
-    "checkedAt": "2026-12-11T15:34:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HGRQPMX1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T15:47:59.239Z"
-  },
-  {
-    "id": "auto-b0fc2ykwkx",
-    "asin": "B0FC2YKWKX",
-    "title": "Anno 117: Pax Romana - Governor's Edition - [PC]",
-    "category": "Bücher & Filme",
-    "price": 71.99,
-    "checkedAt": "2026-12-11T15:27:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FC2YKWKX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T15:33:00.723Z"
   }
 ]
