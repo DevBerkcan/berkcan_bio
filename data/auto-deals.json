@@ -7,7 +7,8 @@
     "price": 5.88,
     "checkedAt": "2026-12-12T08:29:41.000Z",
     "image": "https://static.mydealz.de/threads/raw/rrpjZ/2894018_1/re/768x768/qt/55/2894018_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T08:58:08.024Z"
   },
   {
     "id": "auto-b0h1wm9wyk",
@@ -72,7 +73,8 @@
     "price": 8.07,
     "checkedAt": "2026-12-12T07:59:18.000Z",
     "image": "https://m.media-amazon.com/images/P/B0B8BPH2LV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T08:58:20.662Z"
   },
   {
     "id": "auto-b096hft95j",
@@ -82,7 +84,8 @@
     "price": 13.38,
     "checkedAt": "2026-12-12T08:01:39.000Z",
     "image": "https://m.media-amazon.com/images/P/B096HFT95J.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T08:58:12.584Z"
   },
   {
     "id": "auto-b0f5fkqrdt",
@@ -1553,77 +1556,5 @@
     "image": "https://m.media-amazon.com/images/P/B01M9CH8WV.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-11T09:08:56.836Z"
-  },
-  {
-    "id": "auto-b08yj2vlj4",
-    "asin": "B08YJ2VLJ4",
-    "title": "Avatar - Der Herr der Elemente – Die komplette Serie",
-    "category": "Tech",
-    "price": 37.07,
-    "oldPrice": 48.22,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-11T08:55:08.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08YJ2VLJ4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T09:08:47.989Z"
-  },
-  {
-    "id": "auto-b0cvn4vzqw",
-    "asin": "B0CVN4VZQW",
-    "title": "Maybach Sauvignon Blanc (1 x 3,0l) PRIME SPARABO",
-    "category": "Tech",
-    "price": 7.51,
-    "checkedAt": "2026-12-11T08:43:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CVN4VZQW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T09:23:46.707Z"
-  },
-  {
-    "id": "auto-b0fl28pkgj",
-    "asin": "B0FL28PKGJ",
-    "title": "Zendure Intelligenter D0-Zähler für Stromzähler",
-    "category": "Tech",
-    "price": 47.91,
-    "checkedAt": "2026-12-11T08:47:21.000Z",
-    "image": "https://static.mydealz.de/threads/raw/J2eZb/2893378_1/re/768x768/qt/55/2893378_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T08:54:07.897Z"
-  },
-  {
-    "id": "auto-b0c6qr78t3",
-    "asin": "B0C6QR78T3",
-    "title": "Baileys Espresso Crème, Irish Cream Likör, 17% Vol, 500ml",
-    "category": "Küche",
-    "price": 7.86,
-    "checkedAt": "2026-12-11T08:51:55.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C6QR78T3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T08:54:02.113Z"
-  },
-  {
-    "id": "auto-b0b8mf6x5l",
-    "asin": "B0B8MF6X5L",
-    "title": "Hugo Boss Bottled Parfum 100 ml – Herrenduft",
-    "category": "Beauty & Pflege",
-    "price": 46.66,
-    "oldPrice": 53.52,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-11T08:48:39.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0B8MF6X5L.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T08:53:56.860Z"
-  },
-  {
-    "id": "auto-b0cbc78ngx",
-    "asin": "B0CBC78NGX",
-    "title": "COSORI Airfryer 6,2 L – Heißluftfritteuse mit Sichtfenster",
-    "category": "Küche",
-    "price": 59.99,
-    "oldPrice": 92.72,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-11T08:49:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CBC78NGX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T08:53:47.735Z"
   }
 ]
