@@ -1191,16 +1191,5 @@
     "temperature": 103,
     "source": "auto",
     "telegramPostedAt": "2026-12-11T20:43:27.083Z"
-  },
-  {
-    "id": "auto-b0dydxgzpn",
-    "asin": "B0DYDXGZPN",
-    "title": "Microsoft Surface Laptop, 13\"",
-    "category": "Computer",
-    "price": 849,
-    "checkedAt": "2026-12-11T20:25:07.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DYDXGZPN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T20:28:33.747Z"
   }
 ]
