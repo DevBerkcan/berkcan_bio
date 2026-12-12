@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0c66fz6n5",
+    "asin": "B0C66FZ6N5",
+    "title": "Fehn Activity-Motorikspielzeug zum Aufhängen",
+    "category": "Spielzeug & LEGO",
+    "price": 8.61,
+    "checkedAt": "2026-12-12T15:51:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C66FZ6N5.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T17:32:28.900Z"
+  },
+  {
+    "id": "auto-b0fg2md3yp",
+    "asin": "B0FG2MD3YP",
+    "title": "Aqara FP300 Präsenzsensor – 5-in-1, Thread, Zigbee, Home Assistant & …",
+    "category": "Tech",
+    "price": 39.99,
+    "checkedAt": "2026-12-12T17:25:37.000Z",
+    "image": "https://static.mydealz.de/threads/raw/aF3c2/2894266_1/re/768x768/qt/55/2894266_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T17:32:23.047Z"
+  },
+  {
+    "id": "auto-b0h14jkkpw",
+    "asin": "B0H14JKKPW",
+    "title": "Flexispot Walking Pad (Plus), Laufband für Zuhause mit 7 % Steigung …",
+    "category": "Sport & Outdoor",
+    "price": 129.99,
+    "checkedAt": "2026-12-12T17:26:28.000Z",
+    "image": "https://static.mydealz.de/threads/raw/zG3in/2894260_1/re/768x768/qt/55/2894260_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T17:32:12.302Z"
+  },
+  {
     "id": "auto-b0001p0cn4",
     "asin": "B0001P0CN4",
     "title": "KNIPEX Crimpzange, 0, 5-6, 0 mm², mit F-Crimp, Presszange, 97 21 215 …",
@@ -1181,29 +1214,5 @@
     "image": "https://static.mydealz.de/threads/raw/iLCsI/2893746_1/re/768x768/qt/55/2893746_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-11T17:46:28.627Z"
-  },
-  {
-    "id": "auto-b0d9npcht5",
-    "asin": "B0D9NPCHT5",
-    "title": "Pegasus Spiele Bomb Busters – Spiel des Jahres 2025",
-    "category": "Spielzeug & LEGO",
-    "price": 20.92,
-    "checkedAt": "2026-12-11T17:30:26.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D9NPCHT5.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T17:31:58.552Z"
-  },
-  {
-    "id": "auto-b0fg343lbc",
-    "asin": "B0FG343LBC",
-    "title": "TORRAS 360° Ostand O3 Fitness für iPhone 17 Pro Max Hülle",
-    "category": "Smartphone & Tablet",
-    "price": 28.89,
-    "oldPrice": 32.74,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-11T17:19:24.000Z",
-    "image": "https://static.mydealz.de/threads/raw/Wn9sP/2893738_1/re/768x768/qt/55/2893738_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T17:31:52.100Z"
   }
 ]
