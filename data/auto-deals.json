@@ -1,5 +1,37 @@
 [
   {
+    "id": "auto-b09m2mc79s",
+    "asin": "B09M2MC79S",
+    "title": "WORKPRO Schleifpapierrollen, 4 Schleifpapier Rollen 93 mm x 5 m …",
+    "category": "Tech",
+    "price": 5.88,
+    "checkedAt": "2026-12-12T08:29:41.000Z",
+    "image": "https://static.mydealz.de/threads/raw/rrpjZ/2894018_1/re/768x768/qt/55/2894018_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0h1wm9wyk",
+    "asin": "B0H1WM9WYK",
+    "title": "SANDISK 320 SATA SSD 2 TB |",
+    "category": "Computer",
+    "price": 265.69,
+    "checkedAt": "2026-12-12T08:42:14.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H1WM9WYK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T08:43:26.316Z"
+  },
+  {
+    "id": "auto-b0dnthcw4q",
+    "asin": "B0DNTHCW4Q",
+    "title": "Derbystar Brillant TT AG v25 Weiss GELB GRAU",
+    "category": "Sport & Outdoor",
+    "price": 23.77,
+    "checkedAt": "2026-12-12T08:42:23.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DNTHCW4Q.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T08:43:16.959Z"
+  },
+  {
     "id": "auto-b09b7258c3",
     "asin": "B09B7258C3",
     "title": "Brunner Campking m Camping Tisch Bambus",
@@ -1536,17 +1568,6 @@
     "telegramPostedAt": "2026-12-11T09:08:47.989Z"
   },
   {
-    "id": "auto-b0f2xtjqdg",
-    "asin": "B0F2XTJQDG",
-    "title": "Sharkoon Rebel P20 1000W PC-Netzteil Weiß – ATX 3.1, vollmodular, PCIe …",
-    "category": "Zubehör & Laden",
-    "price": 111.06,
-    "checkedAt": "2026-12-11T08:40:16.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F2XTJQDG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T09:23:51.329Z"
-  },
-  {
     "id": "auto-b0cvn4vzqw",
     "asin": "B0CVN4VZQW",
     "title": "Maybach Sauvignon Blanc (1 x 3,0l) PRIME SPARABO",
@@ -1604,16 +1625,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CBC78NGX.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-11T08:53:47.735Z"
-  },
-  {
-    "id": "auto-b0c9f5c7m9",
-    "asin": "B0C9F5C7M9",
-    "title": "schmatzfatz Kids Trinkflasche 800 ml lila, auslaufsicher, …",
-    "category": "Haushalt",
-    "price": 7.99,
-    "checkedAt": "2026-12-11T08:35:58.000Z",
-    "image": "https://static.mydealz.de/threads/raw/JvTNV/2893372_1/re/768x768/qt/55/2893372_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T08:39:03.216Z"
   }
 ]
