@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0bs9lgq23",
+    "asin": "B0BS9LGQ23",
+    "title": "3 Tommy Hilfiger Longsleeves / Langarmshirts alle Grössen",
+    "category": "Tech",
+    "price": 34.85,
+    "checkedAt": "2026-12-12T18:13:40.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BS9LGQ23.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T18:16:35.825Z"
+  },
+  {
     "id": "auto-b0fpxdxxyr",
     "asin": "B0FPXDXXYR",
     "title": "2x LEGO Speed Champions - Zeitmaschine aus Zurück in die Zukunft …",
@@ -1167,16 +1178,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CLSD4Z2Y.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-11T18:59:58.279Z"
-  },
-  {
-    "id": "auto-b000egdd7m",
-    "asin": "B000EGDD7M",
-    "title": "Madvillain - Madvillainy",
-    "category": "Tech",
-    "price": 33.99,
-    "checkedAt": "2026-12-11T18:06:20.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000EGDD7M.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T18:15:50.709Z"
   }
 ]
