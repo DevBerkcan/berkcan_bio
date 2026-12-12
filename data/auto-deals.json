@@ -1,5 +1,51 @@
 [
   {
+    "id": "auto-b0f93m4jkm",
+    "asin": "B0F93M4JKM",
+    "title": "Theo Klein Bosch Kinder-Handmixer Rollenspielzeug ab 3 Jahren …",
+    "category": "Küche",
+    "price": 7.99,
+    "checkedAt": "2026-12-12T12:05:59.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F93M4JKM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T13:23:52.149Z"
+  },
+  {
+    "id": "auto-b0cv4v486q",
+    "asin": "B0CV4V486Q",
+    "title": "eSUN PLA Basic Filament 1.75mm, Schwarz, 4KG",
+    "category": "Tech",
+    "price": 33.99,
+    "checkedAt": "2026-12-12T13:09:26.000Z",
+    "image": "https://static.mydealz.de/threads/raw/XzbQi/2894177_1/re/768x768/qt/55/2894177_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T13:23:47.006Z"
+  },
+  {
+    "id": "auto-b0cycbz9yg",
+    "asin": "B0CYCBZ9YG",
+    "title": "Pepsi Zero Zucker Lemon Cola, 6x1,25l",
+    "category": "Tech",
+    "price": 5.99,
+    "checkedAt": "2026-12-12T13:12:49.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CYCBZ9YG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T13:23:40.614Z"
+  },
+  {
+    "id": "auto-b0fsznc4nv",
+    "asin": "B0FSZNC4NV",
+    "title": "roborock F25 ACE Pro Nass-Trockensauger, 25000Pa, JetFoaming, inkl. …",
+    "subtitle": "🔥 108° bei mydealz",
+    "category": "Haushalt",
+    "price": 349,
+    "checkedAt": "2026-12-12T13:09:59.000Z",
+    "image": "https://static.mydealz.de/threads/raw/pgfwY/2867912_1/re/768x768/qt/55/2867912_1.jpg",
+    "temperature": 108,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T13:23:31.861Z"
+  },
+  {
     "id": "auto-b0d843b3wf",
     "asin": "B0D843B3WF",
     "title": "Knorr Pasta Pot, Käse & Sahne Instant Nudeln 8 x 66 g [Prime]",
@@ -1343,38 +1389,5 @@
     "image": "https://static.mydealz.de/threads/raw/nznvq/2893592_1/re/768x768/qt/55/2893592_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-11T13:50:36.063Z"
-  },
-  {
-    "id": "auto-b08jb7gc4x",
-    "asin": "B08JB7GC4X",
-    "title": "Prime: Dio - Holy Diver Vinyl LP",
-    "category": "Tech",
-    "price": 17.59,
-    "checkedAt": "2026-12-11T13:09:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08JB7GC4X.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T13:21:19.061Z"
-  },
-  {
-    "id": "auto-b000068g5f",
-    "asin": "B000068G5F",
-    "title": "Prime: Red Hot Chili Peppers By the Way 2 Vinyl LP",
-    "category": "Tech",
-    "price": 22.39,
-    "checkedAt": "2026-12-11T13:11:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000068G5F.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T13:21:13.490Z"
-  },
-  {
-    "id": "auto-b0002onam4",
-    "asin": "B0002ONAM4",
-    "title": "Prime: Pixies - Doolittle Vinyl LP",
-    "category": "Tech",
-    "price": 18.39,
-    "checkedAt": "2026-12-11T13:17:43.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0002ONAM4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T13:21:07.992Z"
   }
 ]
