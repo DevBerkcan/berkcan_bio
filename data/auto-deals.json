@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0gzqdjyn3",
+    "asin": "B0GZQDJYN3",
+    "title": "Blink Outdoor 2K+ 4er-Kameraset inkl. Sync Module Core + Blink …",
+    "category": "Amazon-Geräte",
+    "price": 107.99,
+    "oldPrice": 144.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-12T15:48:49.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GZQDJYN3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T16:04:42.518Z"
+  },
+  {
     "id": "auto-b0hjb8zjt5",
     "asin": "B0HJB8ZJT5",
     "title": "Apple Airpods 5 mit kabellosem Ladecase ( Magsafe )",
@@ -1275,17 +1288,6 @@
     "telegramPostedAt": "2026-12-11T16:32:48.081Z"
   },
   {
-    "id": "auto-b0dx2h6ryr",
-    "asin": "B0DX2H6RYR",
-    "title": "Razer Barracuda X Chroma Phantom Green – kabelloses Gaming-Headset, …",
-    "category": "Gaming",
-    "price": 75.09,
-    "checkedAt": "2026-12-11T16:03:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DX2H6RYR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T16:17:55.876Z"
-  },
-  {
     "id": "auto-b0hkk5f7fl",
     "asin": "B0HKK5F7FL",
     "title": "TechniSat Viola 700 CD IR Kompaktanlage",
@@ -1308,40 +1310,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DHSBBV6R.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-11T16:17:31.930Z"
-  },
-  {
-    "id": "auto-b0g57xy1tp",
-    "asin": "B0G57XY1TP",
-    "title": "ECOVACS Goat O800 RTK Mähroboter ohne Begrenzungskabel 800 m² Care Kit",
-    "category": "Licht & Garten",
-    "price": 499,
-    "checkedAt": "2026-12-11T15:54:26.000Z",
-    "image": "https://static.mydealz.de/threads/raw/vayQL/2893697_1/re/768x768/qt/55/2893697_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T16:02:54.198Z"
-  },
-  {
-    "id": "auto-b00im7biy0",
-    "asin": "B00IM7BIY0",
-    "title": "Bosch Professional 32-teiliges Schrauberbit-Set Extra Hart, 1/4\" …",
-    "category": "Werkzeug",
-    "price": 7.99,
-    "checkedAt": "2026-12-11T15:55:28.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00IM7BIY0.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T16:02:47.344Z"
-  },
-  {
-    "id": "auto-b07bjkvdhs",
-    "asin": "B07BJKVDHS",
-    "title": "Amazon Essentials Herren Athletic-Fit-Stretchjeans - Auslauffarben",
-    "subtitle": "🔥 432° bei mydealz",
-    "category": "Mode & Reise",
-    "price": 16.59,
-    "checkedAt": "2026-12-11T15:53:02.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07BJKVDHS.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 432,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T16:02:42.010Z"
   }
 ]
