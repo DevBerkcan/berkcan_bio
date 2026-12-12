@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b001cfcfve",
+    "asin": "B001CFCFVE",
+    "title": "Manfrotto 244N Magic Arm Foto-Arm mit Feststellrad",
+    "category": "Tech",
+    "price": 82.99,
+    "checkedAt": "2026-12-12T09:43:24.000Z",
+    "image": "https://m.media-amazon.com/images/P/B001CFCFVE.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T09:57:03.406Z"
+  },
+  {
+    "id": "auto-b09l53j8j2",
+    "asin": "B09L53J8J2",
+    "title": "FUXTEC FX-WB 5-in-1 Universal-Werkbank, klappbar, bis 150 kg, mit …",
+    "subtitle": "🔥 105° bei mydealz",
+    "category": "Tech",
+    "price": 99.45,
+    "checkedAt": "2026-12-12T09:45:19.000Z",
+    "image": "https://static.mydealz.de/threads/raw/l9miV/2888948_1/re/768x768/qt/55/2888948_1.jpg",
+    "temperature": 105,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T09:56:58.212Z"
+  },
+  {
+    "id": "auto-b09cg711dq",
+    "asin": "B09CG711DQ",
+    "title": "Jack Link's Beef Jerky Mischkarton / MrBeast Variety Pack",
+    "category": "Tech",
+    "price": 18.29,
+    "oldPrice": 29.9,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-12T09:53:18.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09CG711DQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T09:56:47.917Z"
+  },
+  {
     "id": "auto-b07z5jh8tr",
     "asin": "B07Z5JH8TR",
     "title": "VICTORINOX Swiss Modern Santoku Messer",
@@ -1336,17 +1373,6 @@
     "telegramPostedAt": "2026-12-11T11:07:37.395Z"
   },
   {
-    "id": "auto-b00cwy01ba",
-    "asin": "B00CWY01BA",
-    "title": "Nex Playground – Das aktive Spielsystem für Kinder und Familien",
-    "category": "Spielzeug & LEGO",
-    "price": 209.99,
-    "checkedAt": "2026-12-11T09:51:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00CWY01BA.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T11:08:06.185Z"
-  },
-  {
     "id": "auto-b0cttwn7qg",
     "asin": "B0CTTWN7QG",
     "title": "WORX Landroid Vision WR206E.1, Mähroboter ohne Begrenzungskabel, 600 …",
@@ -1477,16 +1503,5 @@
     "image": "https://m.media-amazon.com/images/P/B09ZFT8MW2.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-11T10:08:06.671Z"
-  },
-  {
-    "id": "auto-b013t9z7xi",
-    "asin": "B013T9Z7XI",
-    "title": "Max MAX520S IP67 Hartschalenkoffer für Fotografie-Ausrüstung, …",
-    "category": "Mode & Reise",
-    "price": 65.99,
-    "checkedAt": "2026-12-11T09:52:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B013T9Z7XI.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T09:53:26.242Z"
   }
 ]
