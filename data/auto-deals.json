@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0ftftdtgr",
+    "asin": "B0FTFTDTGR",
+    "title": "LEGO Editions 43018 Lionel Messi – Torjubel",
+    "category": "Spielzeug & LEGO",
+    "price": 89.9,
+    "checkedAt": "2026-12-12T10:44:48.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FTFTDTGR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T11:40:08.565Z"
+  },
+  {
+    "id": "auto-b000wili42",
+    "asin": "B000WILI42",
+    "title": "Technoline BC700, Ladegerät Batterien AA, AAA",
+    "subtitle": "🔥 104° bei mydealz",
+    "category": "Zubehör & Laden",
+    "price": 25.49,
+    "checkedAt": "2026-12-12T11:33:52.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000WILI42.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 104,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T11:40:02.652Z"
+  },
+  {
     "id": "auto-b07s5883hk",
     "asin": "B07S5883HK",
     "title": "Stanley Nass und Trockensauger SXVC25PTDE mit Steckdose & …",
@@ -1391,29 +1415,5 @@
     "image": "https://static.mydealz.de/threads/raw/PHuXZ/2893519_1/re/768x768/qt/55/2893519_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-11T11:52:17.216Z"
-  },
-  {
-    "id": "auto-b07yx1bggy",
-    "asin": "B07YX1BGGY",
-    "title": "Götzburg Herren Nachthemd (Langarm, 100 % Baumwolle)",
-    "category": "Tech",
-    "price": 33.24,
-    "checkedAt": "2026-12-11T11:31:27.000Z",
-    "image": "https://static.mydealz.de/threads/raw/XMfuc/2893515_1/re/768x768/qt/55/2893515_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T11:37:34.823Z"
-  },
-  {
-    "id": "auto-b0d9g3ntsn",
-    "asin": "B0D9G3NTSN",
-    "title": "STANLEY 1913 Stay-Hot Stapelbecher 0,29 L Edelstahl-Thermobecher - 2,5 …",
-    "category": "Tech",
-    "price": 18.9,
-    "oldPrice": 25.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-11T11:32:08.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D9G3NTSN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T11:37:22.727Z"
   }
 ]
