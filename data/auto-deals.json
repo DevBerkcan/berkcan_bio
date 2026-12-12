@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b09b7258c3",
+    "asin": "B09B7258C3",
+    "title": "Brunner Campking m Camping Tisch Bambus",
+    "category": "Sport & Outdoor",
+    "price": 66.47,
+    "checkedAt": "2026-12-12T08:15:20.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09B7258C3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T08:28:28.630Z"
+  },
+  {
+    "id": "auto-b09rgjmm26",
+    "asin": "B09RGJMM26",
+    "title": "Corona Extra Premium Lager Flaschenbier, MEHRWEG 20er Kiste (20 x …",
+    "category": "Tech",
+    "price": 15.99,
+    "checkedAt": "2026-12-12T08:23:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09RGJMM26.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T08:28:23.343Z"
+  },
+  {
+    "id": "auto-b07p6rxgmv",
+    "asin": "B07P6RXGMV",
+    "title": "Panasonic DP-UB450EG-K Blu-ray player",
+    "category": "Bücher & Filme",
+    "price": 242.21,
+    "checkedAt": "2026-12-12T08:24:24.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07P6RXGMV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T08:28:13.581Z"
+  },
+  {
     "id": "auto-b0b8bph2lv",
     "asin": "B0B8BPH2LV",
     "title": "Die unglaubliche Reise in einem verrückten Flugzeug - Remastered",
@@ -1582,27 +1615,5 @@
     "image": "https://static.mydealz.de/threads/raw/JvTNV/2893372_1/re/768x768/qt/55/2893372_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-11T08:39:03.216Z"
-  },
-  {
-    "id": "auto-b0dsldqssk",
-    "asin": "B0DSLDQSSK",
-    "title": "Guinness Draught 0.0 Alkoholfrei, Einweg 24x0,44 L Dose",
-    "category": "Tech",
-    "price": 30.14,
-    "checkedAt": "2026-12-11T08:17:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DSLDQSSK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T08:24:12.712Z"
-  },
-  {
-    "id": "auto-b0d79bngsv",
-    "asin": "B0D79BNGSV",
-    "title": "Schiesser Herren 5 PACK Boxershorts Baumwolle Multipack - 95/5",
-    "category": "Tech",
-    "price": 33.42,
-    "checkedAt": "2026-12-11T08:20:16.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D79BNGSV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T08:24:07.453Z"
   }
 ]
