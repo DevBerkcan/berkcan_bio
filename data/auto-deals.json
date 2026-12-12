@@ -1,5 +1,60 @@
 [
   {
+    "id": "auto-b0b8bph2lv",
+    "asin": "B0B8BPH2LV",
+    "title": "Die unglaubliche Reise in einem verrückten Flugzeug - Remastered",
+    "category": "Tech",
+    "price": 8.07,
+    "checkedAt": "2026-12-12T07:59:18.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0B8BPH2LV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b096hft95j",
+    "asin": "B096HFT95J",
+    "title": "Paladone Super Mario Bros Green Shell / Grüner Koopa Panzer",
+    "category": "Tech",
+    "price": 13.38,
+    "checkedAt": "2026-12-12T08:01:39.000Z",
+    "image": "https://m.media-amazon.com/images/P/B096HFT95J.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0f5fkqrdt",
+    "asin": "B0F5FKQRDT",
+    "title": "Amazon Kids Tablet 11 (neueste Gen), ab 6 Jahren, 11-Zoll-Display, , …",
+    "category": "Smartphone & Tablet",
+    "price": 183.99,
+    "checkedAt": "2026-12-12T08:04:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F5FKQRDT.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T08:13:32.498Z"
+  },
+  {
+    "id": "auto-b0gr1rybww",
+    "asin": "B0GR1RYBWW",
+    "title": "JBL Xtreme 5, Tragbarer Wasserdichter Lautsprecher, Schwarz |",
+    "category": "Audio",
+    "price": 249,
+    "checkedAt": "2026-12-12T08:11:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GR1RYBWW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T08:13:22.701Z"
+  },
+  {
+    "id": "auto-b001d6hb0m",
+    "asin": "B001D6HB0M",
+    "title": "Yankee Candle Black Cherry Duftkerze (623 g)",
+    "category": "Tech",
+    "price": 18.99,
+    "oldPrice": 26.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-12T07:56:28.000Z",
+    "image": "https://m.media-amazon.com/images/P/B001D6HB0M.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T08:13:17.367Z"
+  },
+  {
     "id": "auto-b0clvth92c",
     "asin": "B0CLVTH92C",
     "title": "Behringer Alpha Retro-Stil Kopfhörer mit offener Rückseite |",
@@ -1549,40 +1604,5 @@
     "image": "https://m.media-amazon.com/images/P/B0D79BNGSV.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-11T08:24:07.453Z"
-  },
-  {
-    "id": "auto-b0cs9yksh7",
-    "asin": "B0CS9YKSH7",
-    "title": "Best Body Nutrition Green Apple ZEROP Vital Drink Zuckerfreier Sirup",
-    "category": "Tech",
-    "price": 7.59,
-    "checkedAt": "2026-12-11T08:00:12.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CS9YKSH7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T08:09:21.502Z"
-  },
-  {
-    "id": "auto-b0747wqkhh",
-    "asin": "B0747WQKHH",
-    "title": "Leffe Blonde Flaschenbier, Mehrweg im Kasten, Blondes Abteibier Bier …",
-    "category": "Lebensmittel & Drinks",
-    "price": 25.99,
-    "checkedAt": "2026-12-11T08:03:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0747WQKHH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T08:09:16.246Z"
-  },
-  {
-    "id": "auto-b0hgdktfvg",
-    "asin": "B0HGDKTFVG",
-    "title": "OKYUK Luftentfeuchter mit 12L/Tag Leistung –",
-    "category": "Haushalt",
-    "price": 85.49,
-    "oldPrice": 149.9,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-11T07:58:44.000Z",
-    "image": "https://static.mydealz.de/threads/raw/AlVJe/2893344_1/re/768x768/qt/55/2893344_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T08:09:05.161Z"
   }
 ]
