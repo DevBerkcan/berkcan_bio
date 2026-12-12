@@ -1433,30 +1433,6 @@
     "telegramPostedAt": "2026-12-11T07:54:13.656Z"
   },
   {
-    "id": "auto-b0dhsgf8fd",
-    "asin": "B0DHSGF8FD",
-    "title": "LEGO Creator 3-in-1-Sets - Wilde Tiere: Rosa Flamingo (31170) oder …",
-    "category": "Spielzeug & LEGO",
-    "price": 14.99,
-    "oldPrice": 24.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-11T05:19:18.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DHSGF8FD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T07:24:55.721Z"
-  },
-  {
-    "id": "auto-b0fpxdpb11",
-    "asin": "B0FPXDPB11",
-    "title": "LEGO Disney Pixar Alien mit Pizza Planet Raketenfahrt 43307 714 Teile",
-    "category": "Spielzeug & LEGO",
-    "price": 48.99,
-    "checkedAt": "2026-12-11T05:28:39.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPXDPB11.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T07:10:10.905Z"
-  },
-  {
     "id": "auto-b0d1928hmn",
     "asin": "B0D1928HMN",
     "title": "Schneidebrett Akazienholz (Stirnholz) 32 × 22 × 2",
@@ -1477,38 +1453,5 @@
     "image": "https://m.media-amazon.com/images/P/B08CGM29V6.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-11T06:40:26.870Z"
-  },
-  {
-    "id": "auto-b09hg58sjk",
-    "asin": "B09HG58SJK",
-    "title": "Indiana Jones - 4-Movie Collection - 4 Filme als Set - 4K Blu-ray + …",
-    "category": "Bücher & Filme",
-    "price": 60.07,
-    "checkedAt": "2026-12-11T05:27:58.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09HG58SJK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T06:25:52.139Z"
-  },
-  {
-    "id": "auto-b0hfsg37jj",
-    "asin": "B0HFSG37JJ",
-    "title": "Amazon: UGREEN NASync DXP4800 GT 4-Bay NAS + 100W USB-C Kabel Bundle",
-    "category": "Computer",
-    "price": 498.74,
-    "checkedAt": "2026-12-11T05:15:34.000Z",
-    "image": "https://static.mydealz.de/threads/raw/vAWJH/2893278_1/re/768x768/qt/55/2893278_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T06:40:36.677Z"
-  },
-  {
-    "id": "auto-b077tkyrcj",
-    "asin": "B077TKYRCJ",
-    "title": "Die Fritz Lang Box - Blu-ray - Metropolis, Mabuse u.a.",
-    "category": "Bücher & Filme",
-    "price": 59.07,
-    "checkedAt": "2026-12-11T05:23:23.000Z",
-    "image": "https://m.media-amazon.com/images/P/B077TKYRCJ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T06:40:31.210Z"
   }
 ]
