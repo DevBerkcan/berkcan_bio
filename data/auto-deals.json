@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0clvth92c",
+    "asin": "B0CLVTH92C",
+    "title": "Behringer Alpha Retro-Stil Kopfhörer mit offener Rückseite |",
+    "category": "Audio",
+    "price": 37.04,
+    "checkedAt": "2026-12-12T07:45:30.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CLVTH92C.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T07:58:33.273Z"
+  },
+  {
+    "id": "auto-b0g66m12nt",
+    "asin": "B0G66M12NT",
+    "title": "Mattel Games Adventskalender, ab 7 Jahren, 2-4 Spieler |",
+    "category": "Tech",
+    "price": 6.99,
+    "checkedAt": "2026-12-12T07:49:59.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G66M12NT.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T07:58:24.149Z"
+  },
+  {
     "id": "auto-b013dqf1di",
     "asin": "B013DQF1DI",
     "title": "Bosch Kompakt-Küchenmaschine MultiTalent 3, 20 Funktionen, …",
@@ -39,7 +61,8 @@
     "price": 16.99,
     "checkedAt": "2026-12-12T07:13:52.000Z",
     "image": "https://m.media-amazon.com/images/P/B0792W7HLD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-12T07:58:38.186Z"
   },
   {
     "id": "auto-b09bk5fjm1",
@@ -1425,17 +1448,6 @@
     "telegramPostedAt": "2026-12-11T09:08:47.989Z"
   },
   {
-    "id": "auto-b0gwffnkfh",
-    "asin": "B0GWFFNKFH",
-    "title": "Carrera Hybrid Speedcore Challenge",
-    "category": "Spielzeug & LEGO",
-    "price": 79.95,
-    "checkedAt": "2026-12-11T07:56:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GWFFNKFH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T09:38:46.694Z"
-  },
-  {
     "id": "auto-b0f2xtjqdg",
     "asin": "B0F2XTJQDG",
     "title": "Sharkoon Rebel P20 1000W PC-Netzteil Weiß – ATX 3.1, vollmodular, PCIe …",
@@ -1572,38 +1584,5 @@
     "image": "https://static.mydealz.de/threads/raw/AlVJe/2893344_1/re/768x768/qt/55/2893344_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-11T08:09:05.161Z"
-  },
-  {
-    "id": "auto-b01g7l233m",
-    "asin": "B01G7L233M",
-    "title": "Leatherman Multitool Skeletool RX",
-    "category": "Tech",
-    "price": 95.2,
-    "checkedAt": "2026-12-11T07:51:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01G7L233M.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T07:54:23.770Z"
-  },
-  {
-    "id": "auto-b08pc43d78",
-    "asin": "B08PC43D78",
-    "title": "Samsung 870 EVO SATA III 2,5 Zoll SSD, 500 GB, MZ-77E500B/EU interne …",
-    "category": "Computer",
-    "price": 115.99,
-    "checkedAt": "2026-12-11T07:52:23.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08PC43D78.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T07:54:18.683Z"
-  },
-  {
-    "id": "auto-b01mza1p2p",
-    "asin": "B01MZA1P2P",
-    "title": "Gym Nutrition Creapure Creatin Monohydrat Pulver – 600g",
-    "category": "Sport & Outdoor",
-    "price": 20.8,
-    "checkedAt": "2026-12-11T07:53:13.000Z",
-    "image": "https://static.mydealz.de/threads/raw/1ESEM/2893341_1/re/768x768/qt/55/2893341_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-11T07:54:13.656Z"
   }
 ]
