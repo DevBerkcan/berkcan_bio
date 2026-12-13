@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0fgy8bbvp",
+    "asin": "B0FGY8BBVP",
+    "title": "Bose SoundLink Flex (2. Gen.) in Nebelgrau mit Mikrofon, IP67 und bis …",
+    "subtitle": "🔥 243° bei mydealz",
+    "category": "Audio",
+    "price": 89,
+    "checkedAt": "2026-12-13T07:48:49.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FGY8BBVP.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 243,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T07:55:02.951Z"
+  },
+  {
     "id": "auto-b0ghsnqkxx",
     "asin": "B0GHSNQKXX",
     "title": "Fitbit Google Air",
@@ -925,27 +938,5 @@
     "image": "https://m.media-amazon.com/images/P/B001D6HB0M.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-12T08:13:17.367Z"
-  },
-  {
-    "id": "auto-b0clvth92c",
-    "asin": "B0CLVTH92C",
-    "title": "Behringer Alpha Retro-Stil Kopfhörer mit offener Rückseite |",
-    "category": "Audio",
-    "price": 37.04,
-    "checkedAt": "2026-12-12T07:45:30.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CLVTH92C.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T07:58:33.273Z"
-  },
-  {
-    "id": "auto-b0g66m12nt",
-    "asin": "B0G66M12NT",
-    "title": "Mattel Games Adventskalender, ab 7 Jahren, 2-4 Spieler |",
-    "category": "Tech",
-    "price": 6.99,
-    "checkedAt": "2026-12-12T07:49:59.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G66M12NT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T07:58:24.149Z"
   }
 ]
