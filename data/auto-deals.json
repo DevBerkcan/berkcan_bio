@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0fscbslxr",
+    "asin": "B0FSCBSLXR",
+    "title": "Emsa oneClick, Vorratsdosen, 5-tlg. 1,2L",
+    "category": "Tech",
+    "price": 27.77,
+    "checkedAt": "2026-12-13T14:29:21.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FSCBSLXR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T14:32:51.991Z"
+  },
+  {
+    "id": "auto-b07nwt6yld",
+    "asin": "B07NWT6YLD",
+    "title": "Amazon Basics 12er-Pack wiederaufladbare AA-NiMH-Batterien, 2400 mAh, …",
+    "category": "Tech",
+    "price": 10.03,
+    "checkedAt": "2026-12-13T14:30:27.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07NWT6YLD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T14:32:46.779Z"
+  },
+  {
+    "id": "auto-b0gt4zrdxw",
+    "asin": "B0GT4ZRDXW",
+    "title": "Tefal Ingenio Comfort Max: 8-teiliges Kochgeschirr mit 2 abnehmbaren …",
+    "subtitle": "🔥 160° bei mydealz",
+    "category": "Küche",
+    "price": 85.49,
+    "checkedAt": "2026-12-13T14:29:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GT4ZRDXW.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 160,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T14:32:37.710Z"
+  },
+  {
     "id": "auto-b0g1ch8qb2",
     "asin": "B0G1CH8QB2",
     "title": "Cosori Edelstahl-Wasserkocher",
