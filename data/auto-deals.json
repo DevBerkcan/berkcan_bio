@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b075fc8zj3",
+    "asin": "B075FC8ZJ3",
+    "title": "Philips Wasserkocher Daily Collection, Edelstahl, 1,7 L Tiefstpreis …",
+    "category": "Küche",
+    "price": 24.69,
+    "checkedAt": "2026-12-13T15:25:09.000Z",
+    "image": "https://m.media-amazon.com/images/P/B075FC8ZJ3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T15:31:45.063Z"
+  },
+  {
     "id": "auto-b0cfw21mg7",
     "asin": "B0CFW21MG7",
     "title": "LEGO Harry Potter Fliegender Ford Anglia 76424, 165 Teile",
@@ -910,16 +921,5 @@
     "image": "https://m.media-amazon.com/images/P/B0HJB8ZJT5.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-12T15:49:58.089Z"
-  },
-  {
-    "id": "auto-b0c5jxsplv",
-    "asin": "B0C5JXSPLV",
-    "title": "HOMEPILOT RolloTron Premium – Elektrischer Gurtwickler",
-    "category": "Tech",
-    "price": 113.62,
-    "checkedAt": "2026-12-12T15:26:06.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C5JXSPLV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T15:35:23.131Z"
   }
 ]
