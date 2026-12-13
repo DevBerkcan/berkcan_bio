@@ -1,5 +1,52 @@
 [
   {
+    "id": "auto-b0b2vq462z",
+    "asin": "B0B2VQ462Z",
+    "title": "Anker 30W USB C Ladegerät, GaN 511 Nano 3, PIQ 3.0 PPS …",
+    "category": "Zubehör & Laden",
+    "price": 12.97,
+    "checkedAt": "2026-12-13T18:31:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0B2VQ462Z.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T18:43:55.949Z"
+  },
+  {
+    "id": "auto-b0h1pvl35p",
+    "asin": "B0H1PVL35P",
+    "title": "Völlig Banane - in Zeiten von Gold vs. Speicherpreis - 8er …",
+    "category": "Tech",
+    "price": 13.99,
+    "checkedAt": "2026-12-13T18:43:12.000Z",
+    "image": "https://static.mydealz.de/threads/raw/r3S2U/2894858_1/re/768x768/qt/55/2894858_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T18:43:49.455Z"
+  },
+  {
+    "id": "auto-b0072aezji",
+    "asin": "B0072AEZJI",
+    "title": "Logitech K120 Kabelgebundene Business Tastatur für Windows und Linux - …",
+    "subtitle": "🔥 329° bei mydealz",
+    "category": "Computer",
+    "price": 8.36,
+    "checkedAt": "2026-12-13T18:37:07.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0072AEZJI.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 329,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T18:43:42.262Z"
+  },
+  {
+    "id": "queue-b0ddxzmyf2",
+    "asin": "B0DDXZMYF2",
+    "title": "Einhell TE-CD 18/44 Li-i Akku-Schlagbohrschrauber",
+    "subtitle": "2-Gang-Getriebe mit 44 Nm Drehmoment, inklusive 2,5-Ah-Akku.",
+    "category": "Werkzeug",
+    "price": 49.99,
+    "checkedAt": "2026-12-13T06:35:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DDXZMYF2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T18:43:19.882Z"
+  },
+  {
     "id": "auto-b0b3jbyxg8",
     "asin": "B0B3JBYXG8",
     "title": "Braun Rasierer Herren Elektrisch Series 5, Rasierapparat, 51-B1000s, …",
@@ -944,17 +991,6 @@
     "telegramPostedAt": "2026-12-12T20:58:27.587Z"
   },
   {
-    "id": "auto-b0csdt2w7y",
-    "asin": "B0CSDT2W7Y",
-    "title": "Superfit Mädchen Husky Warm Gefütterte Gore-tex Schneestiefel",
-    "category": "Mode & Reise",
-    "price": 43.85,
-    "checkedAt": "2026-12-12T18:33:52.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CSDT2W7Y.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T19:59:41.145Z"
-  },
-  {
     "id": "auto-b0bcxblpjs",
     "asin": "B0BCXBLPJS",
     "title": "Prime: Nickelback - Get Rollin transparent orange Vinyl LP",
@@ -1023,49 +1059,5 @@
     "image": "https://static.mydealz.de/threads/raw/ZUjov/2894303_1/re/768x768/qt/55/2894303_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-12T19:15:17.350Z"
-  },
-  {
-    "id": "auto-b09cdvcv4h",
-    "asin": "B09CDVCV4H",
-    "title": "Tefal Ice Force Messerschärfer – 3-Schritte-Schleifprozess, japanische …",
-    "category": "Küche",
-    "price": 11.89,
-    "checkedAt": "2026-12-12T18:32:52.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09CDVCV4H.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T18:45:58.968Z"
-  },
-  {
-    "id": "auto-b0hbd524rw",
-    "asin": "B0HBD524RW",
-    "title": "De’Longhi Classic EM352.G Siebträgermaschine mit Milchaufschäumer und …",
-    "category": "Küche",
-    "price": 99.9,
-    "checkedAt": "2026-12-12T18:34:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HBD524RW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T18:45:53.435Z"
-  },
-  {
-    "id": "auto-b01fh6yhsw",
-    "asin": "B01FH6YHSW",
-    "title": "Jack Link’s Beef Jerky Original - MrBeast Edition - 12er Pack (12 x …",
-    "category": "Tech",
-    "price": 15.85,
-    "checkedAt": "2026-12-12T18:34:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01FH6YHSW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T18:45:47.759Z"
-  },
-  {
-    "id": "auto-b09jsz7bxd",
-    "asin": "B09JSZ7BXD",
-    "title": "VAUDE Herren Hose Men's Farley Stretch ZO ZipOff Pants II 45,90€ (Gr …",
-    "category": "Sport & Outdoor",
-    "price": 45.9,
-    "checkedAt": "2026-12-12T18:30:12.000Z",
-    "image": "https://static.mydealz.de/threads/raw/qPsO0/2894288_1/re/768x768/qt/55/2894288_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T18:31:12.817Z"
   }
 ]
