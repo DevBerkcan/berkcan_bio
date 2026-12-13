@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0b2dqznhs",
+    "asin": "B0B2DQZNHS",
+    "title": "JJC 6-Slot-SSD Speicherkarten Etui Tasche Aufbewahrung für M.2 …",
+    "category": "Computer",
+    "price": 12.29,
+    "checkedAt": "2026-12-13T19:17:48.000Z",
+    "image": "https://static.mydealz.de/threads/raw/nnVNo/2894874_1/re/768x768/qt/55/2894874_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T19:28:23.215Z"
+  },
+  {
+    "id": "auto-b075vw6zzs",
+    "asin": "B075VW6ZZS",
+    "title": "„Nur ein toter Bug ist ein guter Bug!“ - Starship Troopers (Blu-ray) …",
+    "category": "Bücher & Filme",
+    "price": 8.07,
+    "checkedAt": "2026-12-13T19:23:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B075VW6ZZS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T19:28:15.389Z"
+  },
+  {
     "id": "auto-b0dqvgzqfd",
     "asin": "B0DQVGZQFD",
     "title": "KOSMOS EXIT - Das Spiel: Abenteuer auf Catan",
@@ -1068,31 +1090,5 @@
     "image": "https://m.media-amazon.com/images/P/B075GJLFTY.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-12T19:44:34.273Z"
-  },
-  {
-    "id": "auto-b0gr1bd1j3",
-    "asin": "B0GR1BD1J3",
-    "title": "Michael Jackson – Michael: Songs From The Motion Picture - 2LP Vinyl |",
-    "category": "Tech",
-    "price": 23.99,
-    "oldPrice": 27.94,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-12T19:14:53.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GR1BD1J3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T19:29:56.539Z"
-  },
-  {
-    "id": "auto-b014jc14gs",
-    "asin": "B014JC14GS",
-    "title": "Michael Jackson - Dangerous - 2LP Vinyl |",
-    "category": "Tech",
-    "price": 22.39,
-    "oldPrice": 26.34,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-12T19:26:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B014JC14GS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T19:29:51.252Z"
   }
 ]
