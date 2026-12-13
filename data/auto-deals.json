@@ -751,17 +751,6 @@
     "telegramPostedAt": "2026-12-12T12:54:07.372Z"
   },
   {
-    "id": "auto-b0hk8gqq7v",
-    "asin": "B0HK8GQQ7V",
-    "title": "Disney Store Official Weihnachtsmann Donald Duck Kuscheltier",
-    "category": "Spielzeug & LEGO",
-    "price": 16.4,
-    "checkedAt": "2026-12-12T11:22:44.000Z",
-    "image": "https://static.mydealz.de/threads/raw/HAQZk/2894122_1/re/768x768/qt/55/2894122_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T12:39:27.127Z"
-  },
-  {
     "id": "auto-b0gzhnl8ns",
     "asin": "B0GZHNL8NS",
     "title": "Einhell E-Case 2445-tlg. Schrauben-Set",
@@ -830,18 +819,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DT4729KH.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-12T11:54:49.747Z"
-  },
-  {
-    "id": "auto-b000wili42",
-    "asin": "B000WILI42",
-    "title": "Technoline BC700, Ladegerät Batterien AA, AAA",
-    "subtitle": "🔥 104° bei mydealz",
-    "category": "Zubehör & Laden",
-    "price": 25.49,
-    "checkedAt": "2026-12-12T11:33:52.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000WILI42.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 104,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T11:40:02.652Z"
   }
 ]
