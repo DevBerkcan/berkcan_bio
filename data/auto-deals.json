@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0ggjjvw8n",
+    "asin": "B0GGJJVW8N",
+    "title": "Motorola Moto Sound Flow Smart Speaker, 30W, WLAN, Bluetooth, Google …",
+    "category": "Audio",
+    "price": 49.99,
+    "checkedAt": "2026-12-13T07:09:24.000Z",
+    "image": "https://static.mydealz.de/threads/raw/TgA3Q/2894488_1/re/768x768/qt/55/2894488_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T07:11:07.552Z"
+  },
+  {
     "id": "auto-b0c9pnzg5f",
     "asin": "B0C9PNZG5F",
     "title": "Mein Nachbar Totoro / Das Schloss im Himmel / Chihiros je ca. 17€",
@@ -991,18 +1002,5 @@
     "image": "https://m.media-amazon.com/images/P/B07FQ6GTJG.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-12T07:13:47.889Z"
-  },
-  {
-    "id": "auto-b07pgxbrls",
-    "asin": "B07PGXBRLS",
-    "title": "Die nackte Kanone",
-    "subtitle": "🔥 235° bei mydealz",
-    "category": "Tech",
-    "price": 9.6,
-    "checkedAt": "2026-12-12T07:08:27.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07PGXBRLS.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 235,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T07:13:42.568Z"
   }
 ]
