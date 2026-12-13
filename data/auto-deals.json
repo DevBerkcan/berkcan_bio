@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0ghsnqkxx",
+    "asin": "B0GHSNQKXX",
+    "title": "Fitbit Google Air",
+    "category": "Tech",
+    "price": 69.99,
+    "checkedAt": "2026-12-13T07:12:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GHSNQKXX.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T07:25:51.675Z"
+  },
+  {
+    "id": "auto-b08qm7tnf5",
+    "asin": "B08QM7TNF5",
+    "title": "2PCS Sparschäler Edelstahl Zweischeidig Pendelklinge Rostfrei",
+    "category": "Tech",
+    "price": 6.36,
+    "checkedAt": "2026-12-13T07:22:45.000Z",
+    "image": "https://static.mydealz.de/threads/raw/fm1tl/2894493_1/re/768x768/qt/55/2894493_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T07:25:42.202Z"
+  },
+  {
     "id": "auto-b0ggjjvw8n",
     "asin": "B0GGJJVW8N",
     "title": "Motorola Moto Sound Flow Smart Speaker, 30W, WLAN, Bluetooth, Google …",
@@ -947,60 +969,5 @@
     "image": "https://static.mydealz.de/threads/raw/Zs7jt/2893997_1/re/768x768/qt/55/2893997_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-12T07:43:29.702Z"
-  },
-  {
-    "id": "auto-b0792w7hld",
-    "asin": "B0792W7HLD",
-    "title": "Wahl Home Pro Haarschneidemaschine mit Kabel und einstellbarem …",
-    "category": "Tech",
-    "price": 16.99,
-    "checkedAt": "2026-12-12T07:13:52.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0792W7HLD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T07:58:38.186Z"
-  },
-  {
-    "id": "auto-b09bk5fjm1",
-    "asin": "B09BK5FJM1",
-    "title": "Tommy Hilfiger Herren/Damen Sneaker Socken 6er-Pack, Schwarz,",
-    "category": "Mode & Reise",
-    "price": 8.4,
-    "checkedAt": "2026-12-12T07:15:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09BK5FJM1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T07:28:49.241Z"
-  },
-  {
-    "id": "auto-b01bnj0dey",
-    "asin": "B01BNJ0DEY",
-    "title": "Wera 05004203001 8790 HMC HF 1 Zyklop 10 teilig …",
-    "category": "Werkzeug",
-    "price": 55.12,
-    "checkedAt": "2026-12-12T07:24:06.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01BNJ0DEY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T07:28:43.586Z"
-  },
-  {
-    "id": "auto-b084bg4wpg",
-    "asin": "B084BG4WPG",
-    "title": "Rogue One: A Star Wars Story / Der Marsianer / Braveheart je 17,07€ - …",
-    "category": "Bücher & Filme",
-    "price": 17.07,
-    "checkedAt": "2026-12-12T07:11:08.000Z",
-    "image": "https://m.media-amazon.com/images/P/B084BG4WPG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T07:13:57.733Z"
-  },
-  {
-    "id": "auto-b07fq6gtjg",
-    "asin": "B07FQ6GTJG",
-    "title": "\"Wenn es blutet,..\" Predator 1 (4K Ultra-HD) (+ Blu-ray 2D) - Arnold …",
-    "category": "Bücher & Filme",
-    "price": 14.07,
-    "checkedAt": "2026-12-12T07:12:28.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07FQ6GTJG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T07:13:47.889Z"
   }
 ]
