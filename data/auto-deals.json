@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0gfn1tqsd",
+    "asin": "B0GFN1TQSD",
+    "title": "Ninja HyperHeat 9-in-1 Schnellkochtopf & Reiskocher",
+    "category": "Küche",
+    "price": 89.99,
+    "checkedAt": "2026-12-13T07:58:23.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GFN1TQSD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T08:09:52.437Z"
+  },
+  {
+    "id": "auto-b0h62mftg7",
+    "asin": "B0H62MFTG7",
+    "title": "Google Pixel Watch 5 (41 mm) - Smartwatch - Pyrite Case/Olive Band, …",
+    "category": "Smartphone & Tablet",
+    "price": 349,
+    "checkedAt": "2026-12-13T08:07:36.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H62MFTG7.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T08:09:42.807Z"
+  },
+  {
+    "id": "auto-b0fjxxwwyb",
+    "asin": "B0FJXXWWYB",
+    "title": "Battlefield 6 - PS5 Playstation - Disc - EA/BF Studios - USK 18",
+    "subtitle": "🔥 376° bei mydealz",
+    "category": "Gaming",
+    "price": 22.82,
+    "checkedAt": "2026-12-13T07:59:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FJXXWWYB.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 376,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T08:09:36.610Z"
+  },
+  {
     "id": "auto-b0fgy8bbvp",
     "asin": "B0FGY8BBVP",
     "title": "Bose SoundLink Flex (2. Gen.) in Nebelgrau mit Mikrofon, IP67 und bis …",
@@ -883,39 +918,6 @@
     "telegramPostedAt": "2026-12-12T08:28:13.581Z"
   },
   {
-    "id": "auto-b0b8bph2lv",
-    "asin": "B0B8BPH2LV",
-    "title": "Die unglaubliche Reise in einem verrückten Flugzeug - Remastered",
-    "category": "Tech",
-    "price": 8.07,
-    "checkedAt": "2026-12-12T07:59:18.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0B8BPH2LV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T08:58:20.662Z"
-  },
-  {
-    "id": "auto-b096hft95j",
-    "asin": "B096HFT95J",
-    "title": "Paladone Super Mario Bros Green Shell / Grüner Koopa Panzer",
-    "category": "Tech",
-    "price": 13.38,
-    "checkedAt": "2026-12-12T08:01:39.000Z",
-    "image": "https://m.media-amazon.com/images/P/B096HFT95J.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T08:58:12.584Z"
-  },
-  {
-    "id": "auto-b0f5fkqrdt",
-    "asin": "B0F5FKQRDT",
-    "title": "Amazon Kids Tablet 11 (neueste Gen), ab 6 Jahren, 11-Zoll-Display, , …",
-    "category": "Smartphone & Tablet",
-    "price": 183.99,
-    "checkedAt": "2026-12-12T08:04:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F5FKQRDT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T08:13:32.498Z"
-  },
-  {
     "id": "auto-b0gr1rybww",
     "asin": "B0GR1RYBWW",
     "title": "JBL Xtreme 5, Tragbarer Wasserdichter Lautsprecher, Schwarz |",
@@ -925,18 +927,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GR1RYBWW.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-12T08:13:22.701Z"
-  },
-  {
-    "id": "auto-b001d6hb0m",
-    "asin": "B001D6HB0M",
-    "title": "Yankee Candle Black Cherry Duftkerze (623 g)",
-    "category": "Tech",
-    "price": 18.99,
-    "oldPrice": 26.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-12T07:56:28.000Z",
-    "image": "https://m.media-amazon.com/images/P/B001D6HB0M.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T08:13:17.367Z"
   }
 ]
