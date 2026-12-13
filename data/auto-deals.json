@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0h8sz918n",
+    "asin": "B0H8SZ918N",
+    "title": "Pokémon-Sammelkartenspiel: Premium-Kollektion 30 Jahre: Ditto",
+    "category": "Spielzeug & LEGO",
+    "price": 49.99,
+    "checkedAt": "2026-12-13T15:15:18.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H8SZ918N.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T17:00:41.479Z"
+  },
+  {
+    "id": "auto-b0cflgttzc",
+    "asin": "B0CFLGTTZC",
+    "title": "Duschdas Care Duschgel Kokos & Sheabutter 6 x 225 ml",
+    "subtitle": "🔥 246° bei mydealz",
+    "category": "Beauty & Pflege",
+    "price": 5.7,
+    "checkedAt": "2026-12-13T16:58:16.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CFLGTTZC.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 246,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T17:00:35.787Z"
+  },
+  {
     "id": "auto-b0gvgcsxgp",
     "asin": "B0GVGCSXGP",
     "title": "adidas Herren Galaxy 8 M Laufschuhe / Sneaker für 34,99 [Prime]",
@@ -1023,16 +1047,5 @@
     "temperature": 104,
     "source": "auto",
     "telegramPostedAt": "2026-12-12T17:17:32.747Z"
-  },
-  {
-    "id": "auto-b0dp1vg1dz",
-    "asin": "B0DP1VG1DZ",
-    "title": "Oral-B iO Aufsteckbürsten, Zahnbürsten Ultimative Reinigung, Schwarz, …",
-    "category": "Beauty & Pflege",
-    "price": 37.99,
-    "checkedAt": "2026-12-12T16:45:26.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DP1VG1DZ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T16:48:27.942Z"
   }
 ]
