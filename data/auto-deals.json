@@ -885,28 +885,6 @@
     "telegramPostedAt": "2026-12-12T08:43:16.959Z"
   },
   {
-    "id": "auto-b09b7258c3",
-    "asin": "B09B7258C3",
-    "title": "Brunner Campking m Camping Tisch Bambus",
-    "category": "Sport & Outdoor",
-    "price": 66.47,
-    "checkedAt": "2026-12-12T08:15:20.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09B7258C3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T08:28:28.630Z"
-  },
-  {
-    "id": "auto-b09rgjmm26",
-    "asin": "B09RGJMM26",
-    "title": "Corona Extra Premium Lager Flaschenbier, MEHRWEG 20er Kiste (20 x …",
-    "category": "Tech",
-    "price": 15.99,
-    "checkedAt": "2026-12-12T08:23:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09RGJMM26.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T08:28:23.343Z"
-  },
-  {
     "id": "auto-b07p6rxgmv",
     "asin": "B07P6RXGMV",
     "title": "Panasonic DP-UB450EG-K Blu-ray player",
@@ -916,16 +894,5 @@
     "image": "https://m.media-amazon.com/images/P/B07P6RXGMV.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-12T08:28:13.581Z"
-  },
-  {
-    "id": "auto-b0gr1rybww",
-    "asin": "B0GR1RYBWW",
-    "title": "JBL Xtreme 5, Tragbarer Wasserdichter Lautsprecher, Schwarz |",
-    "category": "Audio",
-    "price": 249,
-    "checkedAt": "2026-12-12T08:11:33.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GR1RYBWW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T08:13:22.701Z"
   }
 ]
