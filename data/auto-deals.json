@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0fnnf7cxr",
+    "asin": "B0FNNF7CXR",
+    "title": "Haier HAF3AFW 011 Heißluftfritteuse Air Fryer 7L mit 360° …",
+    "category": "Küche",
+    "price": 59.99,
+    "checkedAt": "2026-12-13T12:33:34.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FNNF7CXR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T12:49:10.214Z"
+  },
+  {
     "id": "auto-b0fpxdx74v",
     "asin": "B0FPXDX74V",
     "title": "LEGO Harry Potter Schloss Hogwarts: Auswahlzeremonie mit dem …",
@@ -786,29 +797,5 @@
     "image": "https://m.media-amazon.com/images/P/B0D843B3WF.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-12T13:08:45.692Z"
-  },
-  {
-    "id": "auto-b0hdm37qnc",
-    "asin": "B0HDM37QNC",
-    "title": "Heißwasserspender 3,5L – 2000W Heißwasserspender mit Touch Display, 7 …",
-    "subtitle": "🔥 111° bei mydealz",
-    "category": "Tech",
-    "price": 69.9,
-    "checkedAt": "2026-12-12T12:43:39.000Z",
-    "image": "https://static.mydealz.de/threads/raw/qpRD6/2888478_1/re/768x768/qt/55/2888478_1.jpg",
-    "temperature": 111,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T12:54:07.372Z"
-  },
-  {
-    "id": "auto-b0gzhnl8ns",
-    "asin": "B0GZHNL8NS",
-    "title": "Einhell E-Case 2445-tlg. Schrauben-Set",
-    "category": "Werkzeug",
-    "price": 59.99,
-    "checkedAt": "2026-12-12T12:35:25.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GZHNL8NS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T12:39:20.449Z"
   }
 ]
