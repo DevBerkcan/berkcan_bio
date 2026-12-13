@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0bp2rbssh",
+    "asin": "B0BP2RBSSH",
+    "title": "adidas Unisex Linear Crew Cushioned Socks 3 Pairs 6,49€ Gr 37 bis 48 / …",
+    "subtitle": "🔥 374° bei mydealz",
+    "category": "Audio",
+    "price": 6.49,
+    "checkedAt": "2026-12-13T10:25:53.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BP2RBSSH.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 374,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T10:36:58.622Z"
+  },
+  {
     "id": "auto-b0djw9kbxw",
     "asin": "B0DJW9KBXW",
     "title": "BRILONER Boja LED Akku-Tischlampe",
@@ -865,28 +878,6 @@
     "telegramPostedAt": "2026-12-12T10:55:49.896Z"
   },
   {
-    "id": "auto-b0ctcwmhr2",
-    "asin": "B0CTCWMHR2",
-    "title": "Jack Links Beef Jerky Teriyaki – 12er Pack (12 x 60g)",
-    "category": "Tech",
-    "price": 33.99,
-    "checkedAt": "2026-12-12T10:26:18.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CTCWMHR2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T10:41:06.193Z"
-  },
-  {
-    "id": "auto-b07j3g63cg",
-    "asin": "B07J3G63CG",
-    "title": "Under Armour Herren Herren Ua Tech ½ Zip Long Sleeve Gr S, L und XXL",
-    "category": "Tech",
-    "price": 17.9,
-    "checkedAt": "2026-12-12T10:27:40.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07J3G63CG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T10:41:00.885Z"
-  },
-  {
     "id": "auto-b07rl8h55z",
     "asin": "B07RL8H55Z",
     "title": "Elgato Streamdeck XL",
@@ -896,18 +887,5 @@
     "image": "https://m.media-amazon.com/images/P/B07RL8H55Z.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-12T10:40:55.679Z"
-  },
-  {
-    "id": "auto-b0dtj8thwd",
-    "asin": "B0DTJ8THWD",
-    "title": "Nintendo Switch 2 – PowerA Advantage Wireless Controller Pokemon …",
-    "category": "Gaming",
-    "price": 36.38,
-    "oldPrice": 59.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-12T10:33:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DTJ8THWD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T10:40:50.291Z"
   }
 ]
