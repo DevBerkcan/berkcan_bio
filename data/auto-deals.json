@@ -1,5 +1,17 @@
 [
   {
+    "id": "queue-b0brxzxwlq",
+    "asin": "B0BRXZXWLQ",
+    "title": "ASUS PRIME B760M-A WIFI Mainboard (mATX, DDR5)",
+    "subtitle": "LGA 1700 für Intel Gen 12–14, mit Wi-Fi 6, PCIe 4.0 und 2x M.2.",
+    "category": "Computer",
+    "price": 54.66,
+    "checkedAt": "2026-12-13T14:39:48.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BRXZXWLQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T18:14:00.552Z"
+  },
+  {
     "id": "auto-b0f45bxj1c",
     "asin": "B0F45BXJ1C",
     "title": "Xiaomi TV 50\" 4K UHD Smart TV, Fire OS8, HDR10,",
@@ -1043,16 +1055,5 @@
     "image": "https://static.mydealz.de/threads/raw/qPsO0/2894288_1/re/768x768/qt/55/2894288_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-12T18:31:12.817Z"
-  },
-  {
-    "id": "auto-b0bs9lgq23",
-    "asin": "B0BS9LGQ23",
-    "title": "3 Tommy Hilfiger Longsleeves / Langarmshirts alle Grössen",
-    "category": "Tech",
-    "price": 34.85,
-    "checkedAt": "2026-12-12T18:13:40.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BS9LGQ23.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T18:16:35.825Z"
   }
 ]
