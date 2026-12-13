@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b00ujene0k",
+    "asin": "B00UJENE0K",
+    "title": "Nestlè Lion Cereals 8 × 400g",
+    "category": "Tech",
+    "price": 18.92,
+    "checkedAt": "2026-12-13T11:53:32.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00UJENE0K.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T12:05:10.779Z"
+  },
+  {
+    "id": "auto-b0dq1wj334",
+    "asin": "B0DQ1WJ334",
+    "title": "Klarstein Alina Dunstabzugshaube 90 cm",
+    "category": "Tech",
+    "price": 129.99,
+    "oldPrice": 197.83,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-13T12:00:45.000Z",
+    "image": "https://static.mydealz.de/threads/raw/BPLb8/2894648_1/re/768x768/qt/55/2894648_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T12:05:04.470Z"
+  },
+  {
     "id": "auto-b0g2yvkf16",
     "asin": "B0G2YVKF16",
     "title": "STANLEY 1913 IceFlow Flip Straw 2.0 Trinkflasche mit Strohhalm",
@@ -797,27 +821,5 @@
     "image": "https://static.mydealz.de/threads/raw/KXEFb/2894152_1/re/768x768/qt/55/2894152_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-12T12:24:32.350Z"
-  },
-  {
-    "id": "auto-b0gys2t8rm",
-    "asin": "B0GYS2T8RM",
-    "title": "Vileda Duschabzieher 25,5 cm mit Aufhängung, streifenfrei, weiche …",
-    "category": "Tech",
-    "price": 6.64,
-    "checkedAt": "2026-12-12T11:54:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GYS2T8RM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T12:09:50.841Z"
-  },
-  {
-    "id": "auto-b0dt4729kh",
-    "asin": "B0DT4729KH",
-    "title": "FALKEN Chormappe Gloria DIN A4 ergonomischer Griff extrem leicht",
-    "category": "Tech",
-    "price": 22.53,
-    "checkedAt": "2026-12-12T11:52:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DT4729KH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T11:54:49.747Z"
   }
 ]
