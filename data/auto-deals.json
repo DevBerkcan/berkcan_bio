@@ -821,17 +821,6 @@
     "telegramPostedAt": "2026-12-12T11:54:49.747Z"
   },
   {
-    "id": "auto-b0ftftdtgr",
-    "asin": "B0FTFTDTGR",
-    "title": "LEGO Editions 43018 Lionel Messi – Torjubel",
-    "category": "Spielzeug & LEGO",
-    "price": 89.9,
-    "checkedAt": "2026-12-12T10:44:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FTFTDTGR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T11:40:08.565Z"
-  },
-  {
     "id": "auto-b000wili42",
     "asin": "B000WILI42",
     "title": "Technoline BC700, Ladegerät Batterien AA, AAA",
@@ -876,16 +865,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GSH9Z1JM.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-12T10:55:49.896Z"
-  },
-  {
-    "id": "auto-b07rl8h55z",
-    "asin": "B07RL8H55Z",
-    "title": "Elgato Streamdeck XL",
-    "category": "Tech",
-    "price": 189.95,
-    "checkedAt": "2026-12-12T10:37:19.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07RL8H55Z.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T10:40:55.679Z"
   }
 ]
