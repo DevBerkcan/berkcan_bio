@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0dc3hbdbx",
+    "asin": "B0DC3HBDBX",
+    "title": "Transformers 7-Movie Collection [7 Blu-rays]",
+    "category": "Bücher & Filme",
+    "price": 46.07,
+    "oldPrice": 129.97,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-13T09:49:58.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DC3HBDBX.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T09:53:04.925Z"
+  },
+  {
     "id": "auto-b08cy66gp4",
     "asin": "B08CY66GP4",
     "title": "CRAZE Bibi & Tina Mobile Tierarzt Station Dr. Eichhorn Spielset",
@@ -898,30 +911,6 @@
     "image": "https://m.media-amazon.com/images/P/B0DTJ8THWD.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-12T10:40:50.291Z"
-  },
-  {
-    "id": "auto-b001cfcfve",
-    "asin": "B001CFCFVE",
-    "title": "Manfrotto 244N Magic Arm Foto-Arm mit Feststellrad",
-    "category": "Tech",
-    "price": 82.99,
-    "checkedAt": "2026-12-12T09:43:24.000Z",
-    "image": "https://m.media-amazon.com/images/P/B001CFCFVE.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T09:57:03.406Z"
-  },
-  {
-    "id": "auto-b09l53j8j2",
-    "asin": "B09L53J8J2",
-    "title": "FUXTEC FX-WB 5-in-1 Universal-Werkbank, klappbar, bis 150 kg, mit …",
-    "subtitle": "🔥 105° bei mydealz",
-    "category": "Tech",
-    "price": 99.45,
-    "checkedAt": "2026-12-12T09:45:19.000Z",
-    "image": "https://static.mydealz.de/threads/raw/l9miV/2888948_1/re/768x768/qt/55/2888948_1.jpg",
-    "temperature": 105,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T09:56:58.212Z"
   },
   {
     "id": "auto-b09cg711dq",
