@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "asin": "B0BRXZXWLQ",
+    "title": "ASUS PRIME B760M-A WIFI Mainboard (mATX, DDR5)",
+    "price": 54.66,
+    "note": "LGA 1700 für Intel Gen 12–14, mit Wi-Fi 6, PCIe 4.0 und 2x M.2.",
+    "category": "Computer",
+    "image": "https://static.mydealz.de/threads/raw/sQ5mn/2894732_1/re/768x768/qt/55/2894732_1.jpg",
+    "addedAt": "2026-12-13T14:39:48.000Z"
+  },
+  {
+    "asin": "B0F45BXJ1C",
+    "title": "Xiaomi TV 50\" 4K UHD Smart TV mit Fire OS 8",
+    "price": 279,
+    "note": "50 Zoll 4K-Fernseher mit HDR10 und integriertem Fire OS 8.",
+    "category": "TV",
+    "image": "https://static.mydealz.de/threads/raw/My4yU/2894829_1/re/768x768/qt/55/2894829_1.jpg",
+    "addedAt": "2026-12-13T17:48:31.000Z"
+  },
+  {
+    "asin": "B0DDXZMYF2",
+    "title": "Einhell TE-CD 18/44 Li-i Akku-Schlagbohrschrauber",
+    "price": 49.99,
+    "note": "2-Gang-Getriebe mit 44 Nm Drehmoment, inklusive 2,5-Ah-Akku.",
+    "category": "Werkzeug",
+    "image": "https://static.mydealz.de/threads/raw/ESEQE/2894475_1/re/768x768/qt/55/2894475_1.jpg",
+    "addedAt": "2026-12-13T06:35:44.000Z"
+  },
+  {
+    "asin": "B0DPHT4KB1",
+    "title": "Roborock F25 GT Gen 2 Nass-Trockensauger, 20.000 Pa",
+    "price": 113.48,
+    "note": "Akku-Wischsauger mit Heiß-Selbstreinigung und 180°-Flachmodus.",
+    "category": "Haushalt",
+    "image": "https://static.mydealz.de/threads/raw/XfgN1/2894454_1/re/768x768/qt/55/2894454_1.jpg",
+    "addedAt": "2026-12-13T04:28:54.000Z"
+  },
+  {
+    "asin": "B0FGD6JN7Y",
+    "title": "OSRAM smarte Außensteckdose IP44",
+    "price": 11.99,
+    "note": "Wetterfeste smarte Steckdose für Garten, Balkon und Terrasse.",
+    "category": "Smart Home",
+    "image": "https://static.mydealz.de/threads/raw/oL0H7/2894799_1/re/768x768/qt/55/2894799_1.jpg",
+    "addedAt": "2026-12-13T16:44:14.000Z"
+  }
+]
