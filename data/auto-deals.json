@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0b73prnjj",
+    "asin": "B0B73PRNJJ",
+    "title": "The King's Man - The Beginning ~14,93",
+    "category": "Tech",
+    "price": 14.93,
+    "checkedAt": "2026-12-13T06:20:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0B73PRNJJ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T06:27:05.406Z"
+  },
+  {
     "id": "auto-b0cbrh9v19",
     "asin": "B0CBRH9V19",
     "title": "Mission: Impossible Dead Reckoning [4K Ultra HD] + [Blu-ray] + [Bonus …",
@@ -642,18 +653,6 @@
     "image": "https://m.media-amazon.com/images/P/B0GSH9Z1JM.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-12T10:55:49.896Z"
-  },
-  {
-    "id": "queue-b0d1csn1qr",
-    "asin": "B0D1CSN1QR",
-    "title": "Bose SoundLink Max Bluetooth-Lautsprecher, wasserdicht",
-    "subtitle": "Große tragbare Boombox mit 20 h Akku, wasserdicht und USB-C.",
-    "category": "Audio",
-    "price": 222,
-    "checkedAt": "2026-12-12T06:25:08.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D1CSN1QR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T10:55:27.325Z"
   },
   {
     "id": "auto-b0ctcwmhr2",
