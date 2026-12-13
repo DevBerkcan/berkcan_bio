@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0h3c1prgv",
+    "asin": "B0H3C1PRGV",
+    "title": "The Cat in the Hat: Regentagwahnsinn - PS5",
+    "category": "Gaming",
+    "price": 19.99,
+    "checkedAt": "2026-12-13T11:13:36.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H3C1PRGV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T11:21:05.881Z"
+  },
+  {
     "id": "auto-b0bp2rbssh",
     "asin": "B0BP2RBSSH",
     "title": "adidas Unisex Linear Crew Cushioned Socks 3 Pairs 6,49€ Gr 37 bis 48 / …",
@@ -832,27 +843,5 @@
     "temperature": 104,
     "source": "auto",
     "telegramPostedAt": "2026-12-12T11:40:02.652Z"
-  },
-  {
-    "id": "auto-b07s5883hk",
-    "asin": "B07S5883HK",
-    "title": "Stanley Nass und Trockensauger SXVC25PTDE mit Steckdose & …",
-    "category": "Smart Home",
-    "price": 56.65,
-    "checkedAt": "2026-12-12T11:13:55.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07S5883HK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T11:25:23.450Z"
-  },
-  {
-    "id": "auto-b00o2vqvho",
-    "asin": "B00O2VQVHO",
-    "title": "Café HAG Ganze Bohnen entkoffeiniert, 500 g",
-    "category": "Tech",
-    "price": 9.99,
-    "checkedAt": "2026-12-12T11:19:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00O2VQVHO.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T11:25:14.410Z"
   }
 ]
