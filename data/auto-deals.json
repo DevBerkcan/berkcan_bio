@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0c8yqtb62",
+    "asin": "B0C8YQTB62",
+    "title": "SEVERIN KA 9307 Filterkaffeemaschine mit 2 Thermokannen, jeweils 8 …",
+    "category": "Küche",
+    "price": 38.99,
+    "oldPrice": 48.95,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-13T13:35:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C8YQTB62.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T13:48:21.579Z"
+  },
+  {
     "id": "auto-b0dnk7bwwb",
     "asin": "B0DNK7BWWB",
     "title": "FRANZIS 67232 - Experimentierspaß mit der Maus mit 19 spannenden …",
@@ -779,16 +792,5 @@
     "image": "https://m.media-amazon.com/images/P/B06Y2K7SR6.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-12T14:51:34.948Z"
-  },
-  {
-    "id": "auto-b0b12tttf2",
-    "asin": "B0B12TTTF2",
-    "title": "Philips Sonicare DiamondClean elektrische Zahnbürste der 9000er Serie …",
-    "category": "Beauty & Pflege",
-    "price": 119.99,
-    "checkedAt": "2026-12-12T13:34:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0B12TTTF2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T13:38:31.250Z"
   }
 ]
