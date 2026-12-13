@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0cbrh9v19",
+    "asin": "B0CBRH9V19",
+    "title": "Mission: Impossible Dead Reckoning [4K Ultra HD] + [Blu-ray] + [Bonus …",
+    "category": "Bücher & Filme",
+    "price": 13.97,
+    "checkedAt": "2026-12-13T06:09:34.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CBRH9V19.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T06:12:11.608Z"
+  },
+  {
     "id": "auto-b09zbxzpth",
     "asin": "B09ZBXZPTH",
     "title": "Francois Montand ICE Rosé Sekt - Traditionelle Methode - ICE Rosé …",
@@ -7,7 +18,8 @@
     "price": 5.3,
     "checkedAt": "2026-12-13T05:20:32.000Z",
     "image": "https://m.media-amazon.com/images/P/B09ZBXZPTH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T06:12:16.590Z"
   },
   {
     "id": "auto-b0ghsbx655",
@@ -17,7 +29,8 @@
     "price": 69.99,
     "checkedAt": "2026-12-13T05:12:47.000Z",
     "image": "https://m.media-amazon.com/images/P/B0GHSBX655.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T06:12:21.130Z"
   },
   {
     "id": "auto-b084bq87t1",
@@ -27,7 +40,8 @@
     "price": 11.99,
     "checkedAt": "2026-12-13T01:34:21.000Z",
     "image": "https://m.media-amazon.com/images/P/B084BQ87T1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T06:12:29.288Z"
   },
   {
     "id": "auto-b08z7ndl7s",
@@ -914,17 +928,6 @@
     "telegramPostedAt": "2026-12-12T07:43:29.702Z"
   },
   {
-    "id": "auto-b0g43r2f1c",
-    "asin": "B0G43R2F1C",
-    "title": "Hot Wheels City Ultimative T-Rex Garage inkl. 2 Autos, Platz für 50+ …",
-    "category": "Spielzeug & LEGO",
-    "price": 89.95,
-    "checkedAt": "2026-12-12T06:03:05.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G43R2F1C.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T09:13:07.850Z"
-  },
-  {
     "id": "auto-b0792w7hld",
     "asin": "B0792W7HLD",
     "title": "Wahl Home Pro Haarschneidemaschine mit Kabel und einstellbarem …",
@@ -956,19 +959,6 @@
     "image": "https://m.media-amazon.com/images/P/B01BNJ0DEY.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-12T07:28:43.586Z"
-  },
-  {
-    "id": "auto-b01m9alfty",
-    "asin": "B01M9ALFTY",
-    "title": "LENA 65828 Hammerspiel Baustelle Nagelspiel 64 Teile Korkplatte ab 3 …",
-    "category": "Spielzeug & LEGO",
-    "price": 11.89,
-    "oldPrice": 18.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-12T06:03:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01M9ALFTY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T07:28:38.119Z"
   },
   {
     "id": "auto-b084bg4wpg",
@@ -1061,18 +1051,5 @@
     "temperature": 229,
     "source": "auto",
     "telegramPostedAt": "2026-12-12T06:58:48.565Z"
-  },
-  {
-    "id": "auto-b009slyycw",
-    "asin": "B009SLYYCW",
-    "title": "Johnnie Walker Gold Label Whisky 40% Vol, 700ml",
-    "subtitle": "🔥 102° bei mydealz",
-    "category": "Lebensmittel & Drinks",
-    "price": 24.98,
-    "checkedAt": "2026-12-12T05:58:13.000Z",
-    "image": "https://m.media-amazon.com/images/P/B009SLYYCW.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 102,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T06:14:10.495Z"
   }
 ]
