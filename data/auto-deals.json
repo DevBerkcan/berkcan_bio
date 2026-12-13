@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0d5cjqkg6",
+    "asin": "B0D5CJQKG6",
+    "title": "Terminator II | Arnold Schwarzenegger | 4K Ultra HD + Blu-Ray |",
+    "category": "Bücher & Filme",
+    "price": 24.99,
+    "checkedAt": "2026-12-13T19:49:08.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D5CJQKG6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T19:57:50.382Z"
+  },
+  {
     "id": "auto-b0fpxh3k4k",
     "asin": "B0FPXH3K4K",
     "title": "LEGO Botanical Collection - Bauset \"Rosen\" (40460)",
@@ -1083,38 +1094,5 @@
     "image": "https://m.media-amazon.com/images/P/B005LRKF7U.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-12T20:58:27.587Z"
-  },
-  {
-    "id": "auto-b0bcxblpjs",
-    "asin": "B0BCXBLPJS",
-    "title": "Prime: Nickelback - Get Rollin transparent orange Vinyl LP",
-    "category": "Tech",
-    "price": 13.99,
-    "checkedAt": "2026-12-12T19:47:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BCXBLPJS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T19:59:31.066Z"
-  },
-  {
-    "id": "auto-b089wbhn3r",
-    "asin": "B089WBHN3R",
-    "title": "Makita JR001GZ Akku-Reciprosäge 40V max., Petrol",
-    "category": "Werkzeug",
-    "price": 125.54,
-    "checkedAt": "2026-12-12T19:52:55.000Z",
-    "image": "https://m.media-amazon.com/images/P/B089WBHN3R.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T19:59:24.523Z"
-  },
-  {
-    "id": "auto-b075gjlfty",
-    "asin": "B075GJLFTY",
-    "title": "Das fünfte Element ~ 6,07€",
-    "category": "Tech",
-    "price": 6.07,
-    "checkedAt": "2026-12-12T19:43:23.000Z",
-    "image": "https://m.media-amazon.com/images/P/B075GJLFTY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T19:44:34.273Z"
   }
 ]
