@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0hjcxw89s",
+    "asin": "B0HJCXW89S",
+    "title": "Brennenstuhl PL 210 AC/LED",
+    "category": "Tech",
+    "price": 11.99,
+    "checkedAt": "2026-12-13T16:01:46.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HJCXW89S.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T16:16:24.690Z"
+  },
+  {
+    "id": "auto-b09mqm1p6s",
+    "asin": "B09MQM1P6S",
+    "title": "deuter Junior Kinderrucksack",
+    "category": "Sport & Outdoor",
+    "price": 30,
+    "oldPrice": 43.6,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-13T16:04:39.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09MQM1P6S.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T16:16:15.416Z"
+  },
+  {
     "id": "auto-b01exdg2mo",
     "asin": "B01EXDG2MO",
     "title": "TP-Link TL-SG108 – 8-Port-Gigabit-Switch mit lüfterlosem Metallgehäuse",
