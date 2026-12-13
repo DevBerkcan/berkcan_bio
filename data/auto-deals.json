@@ -1,5 +1,68 @@
 [
   {
+    "id": "auto-b0cqchs2qs",
+    "asin": "B0CQCHS2QS",
+    "title": "Shelly 1 Mini Gen3 – WLAN & Matter Smart Relaisschalter, 8A, …",
+    "category": "Smart Home",
+    "price": 9.4,
+    "checkedAt": "2026-12-13T15:45:10.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CQCHS2QS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T15:46:54.358Z"
+  },
+  {
+    "id": "auto-b0h8yy7xfh",
+    "asin": "B0H8YY7XFH",
+    "title": "PLAYMOBIL 72578 Knights Festung des Burnham Raiders Ritterburg NEU OVP",
+    "category": "Spielzeug & LEGO",
+    "price": 109.99,
+    "oldPrice": 134.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-13T14:48:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H8YY7XFH.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T15:46:47.480Z"
+  },
+  {
+    "id": "auto-b0cx4lg6p4",
+    "asin": "B0CX4LG6P4",
+    "title": "Overmont Emaille-Gusseisen-Bräter 26 cm / 5,2 l in Rosa",
+    "subtitle": "🔥 123° bei mydealz",
+    "category": "Tech",
+    "price": 50.49,
+    "checkedAt": "2026-12-13T15:39:43.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CX4LG6P4.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 123,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T15:46:42.128Z"
+  },
+  {
+    "id": "auto-b0dq22htfr",
+    "asin": "B0DQ22HTFR",
+    "title": "Klarstein CGCH7-Alina-F-60BK „Alina“ Dunstabzugshaube",
+    "category": "Tech",
+    "price": 114.21,
+    "oldPrice": 155.03,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-13T15:35:16.000Z",
+    "image": "https://static.mydealz.de/threads/raw/yFPz7/2894764_1/re/768x768/qt/55/2894764_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T15:46:36.568Z"
+  },
+  {
+    "id": "auto-b09rlqd521",
+    "asin": "B09RLQD521",
+    "title": "Paladone Harry Potter Hedwig Nachtlicht LED Stimmungslicht",
+    "category": "Spielzeug & LEGO",
+    "price": 15.1,
+    "oldPrice": 21.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-13T14:42:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09RLQD521.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T15:46:24.845Z"
+  },
+  {
     "id": "auto-b075fc8zj3",
     "asin": "B075FC8ZJ3",
     "title": "Philips Wasserkocher Daily Collection, Edelstahl, 1,7 L Tiefstpreis …",
@@ -910,16 +973,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GZQDJYN3.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-12T16:04:42.518Z"
-  },
-  {
-    "id": "auto-b0hjb8zjt5",
-    "asin": "B0HJB8ZJT5",
-    "title": "Apple Airpods 5 mit kabellosem Ladecase ( Magsafe )",
-    "category": "Zubehör & Laden",
-    "price": 139.65,
-    "checkedAt": "2026-12-12T15:31:30.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HJB8ZJT5.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T15:49:58.089Z"
   }
 ]
