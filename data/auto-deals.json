@@ -1,5 +1,39 @@
 [
   {
+    "id": "auto-b0dqvgzqfd",
+    "asin": "B0DQVGZQFD",
+    "title": "KOSMOS EXIT - Das Spiel: Abenteuer auf Catan",
+    "category": "Spielzeug & LEGO",
+    "price": 7.37,
+    "checkedAt": "2026-12-13T18:03:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DQVGZQFD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T19:13:37.748Z"
+  },
+  {
+    "id": "auto-b08kg78xdc",
+    "asin": "B08KG78XDC",
+    "title": "Panasonic Haartrockner EH-NA63",
+    "category": "Haushalt",
+    "price": 48,
+    "checkedAt": "2026-12-13T19:07:23.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08KG78XDC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T19:13:28.095Z"
+  },
+  {
+    "id": "queue-b0fgd6jn7y",
+    "asin": "B0FGD6JN7Y",
+    "title": "OSRAM smarte Außensteckdose IP44",
+    "subtitle": "Wetterfeste smarte Steckdose für Garten, Balkon und Terrasse.",
+    "category": "Smart Home",
+    "price": 11.99,
+    "checkedAt": "2026-12-13T16:44:14.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FGD6JN7Y.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T19:13:08.034Z"
+  },
+  {
     "id": "auto-b0fbgvyvjn",
     "asin": "B0FBGVYVJN",
     "title": "Jacobs Kapsel Adventskalender, 24 Espresso/Lungo Kapseln, Nespresso* …",
@@ -959,19 +993,6 @@
     "telegramPostedAt": "2026-12-12T22:11:38.231Z"
   },
   {
-    "id": "auto-b0fpxdy3x2",
-    "asin": "B0FPXDY3X2",
-    "title": "LEGO Botanicals Gänseblümchen (11508)",
-    "category": "Spielzeug & LEGO",
-    "price": 8.49,
-    "oldPrice": 14.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-12T19:11:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPXDY3X2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T22:11:29.658Z"
-  },
-  {
     "id": "auto-b0f9ybt2c5",
     "asin": "B0F9YBT2C5",
     "title": "Govee Eiszapfen Lichterkette 10M, 400 LED, RGBIC, WiFi und Matter …",
@@ -1073,16 +1094,5 @@
     "image": "https://m.media-amazon.com/images/P/B014JC14GS.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-12T19:29:51.252Z"
-  },
-  {
-    "id": "auto-b0fvg4gqdj",
-    "asin": "B0FVG4GQDJ",
-    "title": "TARGET DARTS Star Wars Sale",
-    "category": "Tech",
-    "price": 66.95,
-    "checkedAt": "2026-12-12T19:07:03.000Z",
-    "image": "https://static.mydealz.de/threads/raw/ZUjov/2894303_1/re/768x768/qt/55/2894303_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T19:15:17.350Z"
   }
 ]
