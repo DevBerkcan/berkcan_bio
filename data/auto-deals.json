@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0f6cj93gs",
+    "asin": "B0F6CJ93GS",
+    "title": "Aqara Video Türklingel mit Kamera G410",
+    "category": "Smart Home",
+    "price": 99.99,
+    "oldPrice": 144.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-13T12:16:01.000Z",
+    "image": "https://static.mydealz.de/threads/raw/KdDcJ/2894660_1/re/768x768/qt/55/2894660_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-13T12:19:45.098Z"
+  },
+  {
     "id": "auto-b00ujene0k",
     "asin": "B00UJENE0K",
     "title": "Nestlè Lion Cereals 8 × 400g",
@@ -716,17 +729,6 @@
     "telegramPostedAt": "2026-12-12T13:38:31.250Z"
   },
   {
-    "id": "auto-b0f93m4jkm",
-    "asin": "B0F93M4JKM",
-    "title": "Theo Klein Bosch Kinder-Handmixer Rollenspielzeug ab 3 Jahren …",
-    "category": "Küche",
-    "price": 7.99,
-    "checkedAt": "2026-12-12T12:05:59.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F93M4JKM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T13:23:52.149Z"
-  },
-  {
     "id": "auto-b0cv4v486q",
     "asin": "B0CV4V486Q",
     "title": "eSUN PLA Basic Filament 1.75mm, Schwarz, 4KG",
@@ -808,18 +810,5 @@
     "image": "https://m.media-amazon.com/images/P/B001ILDCMS.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-12T12:39:11.325Z"
-  },
-  {
-    "id": "auto-b0c4l59nlj",
-    "asin": "B0C4L59NLJ",
-    "title": "Blukar LED Taschenlampe – zoombar",
-    "category": "Tech",
-    "price": 10.99,
-    "oldPrice": 17.74,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-12T12:12:45.000Z",
-    "image": "https://static.mydealz.de/threads/raw/KXEFb/2894152_1/re/768x768/qt/55/2894152_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-12T12:24:32.350Z"
   }
 ]
