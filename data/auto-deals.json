@@ -1,5 +1,31 @@
 [
   {
+    "id": "auto-b0fg7jfdn8",
+    "asin": "B0FG7JFDN8",
+    "title": "UGREEN Bluetooth-Transmitter für Flugzeug & TV",
+    "category": "TV & Heimkino",
+    "price": 16.13,
+    "oldPrice": 20.3,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-14T11:07:32.000Z",
+    "image": "https://static.mydealz.de/threads/raw/EUiSO/2872479_1/re/768x768/qt/55/2872479_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T17:07:14.797Z"
+  },
+  {
+    "id": "auto-b0fkbrdqy5",
+    "asin": "B0FKBRDQY5",
+    "title": "LTB Jeans Tinman Herren Jeans hergestellt aus Baumwollmischung - Größe …",
+    "category": "Mode & Reise",
+    "price": 20,
+    "oldPrice": 46.04,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-14T16:56:43.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FKBRDQY5.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T17:07:08.010Z"
+  },
+  {
     "id": "auto-b095c4pv3t",
     "asin": "B095C4PV3T",
     "title": "Franzis 67270-4 - Sendung mit der Maus Musikalischer Adventskalender",
@@ -7,7 +33,8 @@
     "price": 9.99,
     "checkedAt": "2026-12-14T16:46:41.000Z",
     "image": "https://m.media-amazon.com/images/P/B095C4PV3T.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T17:07:28.415Z"
   },
   {
     "id": "auto-b0h2fj9b6g",
@@ -17,7 +44,8 @@
     "price": 21.52,
     "checkedAt": "2026-12-14T16:47:00.000Z",
     "image": "https://m.media-amazon.com/images/P/B0H2FJ9B6G.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T17:07:23.218Z"
   },
   {
     "id": "auto-b0dlck15kh",
@@ -66,7 +94,8 @@
     "price": 14.99,
     "checkedAt": "2026-12-14T15:44:08.000Z",
     "image": "https://static.mydealz.de/threads/raw/d1Ndn/2895429_1/re/768x768/qt/55/2895429_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T17:07:38.708Z"
   },
   {
     "id": "auto-b0dyf4m48r",
@@ -1840,18 +1869,5 @@
     "image": "https://m.media-amazon.com/images/P/B0HGFM4D3Y.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-13T17:29:50.847Z"
-  },
-  {
-    "id": "auto-b0cflgttzc",
-    "asin": "B0CFLGTTZC",
-    "title": "Duschdas Care Duschgel Kokos & Sheabutter 6 x 225 ml",
-    "subtitle": "🔥 246° bei mydealz",
-    "category": "Beauty & Pflege",
-    "price": 5.7,
-    "checkedAt": "2026-12-13T16:58:16.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CFLGTTZC.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 246,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T17:00:35.787Z"
   }
 ]
