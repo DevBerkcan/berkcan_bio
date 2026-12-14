@@ -1,5 +1,17 @@
 [
   {
+    "id": "queue-b09nqhm64v",
+    "asin": "B09NQHM64V",
+    "title": "Einhell GE-ST 36/40 Li E Akku-Schneefräse (ohne Akku)",
+    "subtitle": "Akku-Schneefräse von Einhell – Achtung: Akku nicht im Lieferumfang.",
+    "category": "Werkzeug",
+    "price": 199.99,
+    "checkedAt": "2026-12-14T01:04:24.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09NQHM64V.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T08:25:08.135Z"
+  },
+  {
     "id": "auto-b0crjx8t67",
     "asin": "B0CRJX8T67",
     "title": "Turtle Beach VelocityOne Race Direct-Drive-SIM-Lenkrad & Pedale, Xbox …",
@@ -276,17 +288,6 @@
     "telegramPostedAt": "2026-12-14T07:26:19.381Z"
   },
   {
-    "id": "auto-b09nqhm64v",
-    "asin": "B09NQHM64V",
-    "title": "Einhell GE-ST 36/40 Li E Akku-Schneefräse",
-    "category": "Werkzeug",
-    "price": 199,
-    "checkedAt": "2026-12-14T01:04:24.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09NQHM64V.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T07:41:13.384Z"
-  },
-  {
     "id": "auto-b07ykxllmx",
     "asin": "B07YKXLLMX",
     "title": "Prophete Fahrrad LED-Scheinwerfer – 15 Lux, mit EIN-/Ausschalter & …",
@@ -294,7 +295,8 @@
     "price": 5.94,
     "checkedAt": "2026-12-14T00:07:35.000Z",
     "image": "https://m.media-amazon.com/images/P/B07YKXLLMX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T08:25:22.196Z"
   },
   {
     "id": "auto-b08gypl6x9",
