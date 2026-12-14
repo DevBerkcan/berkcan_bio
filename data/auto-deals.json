@@ -1,5 +1,45 @@
 [
   {
+    "id": "auto-b0f8qt2bfc",
+    "asin": "B0F8QT2BFC",
+    "title": "Löwenzahn - Gesamtedition mit Peter Lustig / 73 Folgen der Kult-Reihe …",
+    "category": "Tech",
+    "price": 49,
+    "checkedAt": "2026-12-14T05:00:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F8QT2BFC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0bc15pbx7",
+    "asin": "B0BC15PBX7",
+    "title": "Thor - Love And Thunder 4K Blu-ray >>",
+    "category": "Bücher & Filme",
+    "price": 16.07,
+    "checkedAt": "2026-12-14T05:10:30.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BC15PBX7.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0d8tj8y26",
+    "asin": "B0D8TJ8Y26",
+    "title": "KreativeKraft Golf Adventskalender 2026 Männer Teenager, 24 …",
+    "category": "Tech",
+    "price": 10.82,
+    "checkedAt": "2026-12-14T05:10:56.000Z",
+    "image": "https://static.mydealz.de/threads/raw/wZ7b7/2894977_1/re/768x768/qt/55/2894977_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0c4bc51xc",
+    "asin": "B0C4BC51XC",
+    "title": "Duschdas 2-in-1 Duschgel & Shampoo Ice Kick 6x 225 ml",
+    "category": "Beauty & Pflege",
+    "price": 5.36,
+    "checkedAt": "2026-12-14T05:12:49.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C4BC51XC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b00k3lhjzk",
     "asin": "B00K3LHJZK",
     "title": "Victorinox Taschenmesser Evolution 10 Multitool 13",
@@ -1165,16 +1205,5 @@
     "image": "https://m.media-amazon.com/images/P/B09ZBXZPTH.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-13T06:12:16.590Z"
-  },
-  {
-    "id": "auto-b0ghsbx655",
-    "asin": "B0GHSBX655",
-    "title": "Google Fitbit Air Lavender- Bestpreis?",
-    "category": "Tech",
-    "price": 69.99,
-    "checkedAt": "2026-12-13T05:12:47.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GHSBX655.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T06:12:21.130Z"
   }
 ]
