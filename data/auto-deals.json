@@ -1,5 +1,25 @@
 [
   {
+    "id": "auto-b001nlokf6",
+    "asin": "B001NLOKF6",
+    "title": "Falke Cozyshoe Herren Merino Hausschuhe (Gr. 43/44)",
+    "category": "Mode & Reise",
+    "price": 21.1,
+    "checkedAt": "2026-12-14T05:13:46.000Z",
+    "image": "https://m.media-amazon.com/images/P/B001NLOKF6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b07zf9gtcj",
+    "asin": "B07ZF9GTCJ",
+    "title": "AIDEA Mikrofasertücher, streifenfreie Reinigungstücher, 24 Stück …",
+    "category": "Tech",
+    "price": 6.99,
+    "checkedAt": "2026-12-14T05:13:59.000Z",
+    "image": "https://static.mydealz.de/threads/raw/ph8P3/2894983_1/re/768x768/qt/55/2894983_1.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0f8qt2bfc",
     "asin": "B0F8QT2BFC",
     "title": "Löwenzahn - Gesamtedition mit Peter Lustig / 73 Folgen der Kult-Reihe …",
@@ -1194,16 +1214,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CBRH9V19.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-13T06:12:11.608Z"
-  },
-  {
-    "id": "auto-b09zbxzpth",
-    "asin": "B09ZBXZPTH",
-    "title": "Francois Montand ICE Rosé Sekt - Traditionelle Methode - ICE Rosé …",
-    "category": "Tech",
-    "price": 5.3,
-    "checkedAt": "2026-12-13T05:20:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09ZBXZPTH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T06:12:16.590Z"
   }
 ]
