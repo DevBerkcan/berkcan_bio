@@ -1,5 +1,48 @@
 [
   {
+    "id": "auto-b0g6cyh895",
+    "asin": "B0G6CYH895",
+    "title": "UGREEN Nexode Air 45W USB-C Ladegerät – 1,2 cm ultraflach, faltbar, …",
+    "category": "Zubehör & Laden",
+    "price": 21.98,
+    "checkedAt": "2026-12-14T13:22:44.000Z",
+    "image": "https://static.mydealz.de/threads/raw/bGNV3/2895339_1/re/768x768/qt/55/2895339_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0f5wmskk4",
+    "asin": "B0F5WMSKK4",
+    "title": "Cyberpunk 2077 Ultimate Edition",
+    "category": "Tech",
+    "price": 42.99,
+    "checkedAt": "2026-12-14T13:30:16.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F5WMSKK4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T13:38:10.438Z"
+  },
+  {
+    "id": "auto-b0gmgt447q",
+    "asin": "B0GMGT447Q",
+    "title": "Roborock Qrevo Edge 2 Staubsauger- und Wischroboter, 25.000 Pa, …",
+    "category": "Haushalt",
+    "price": 499.99,
+    "checkedAt": "2026-12-14T13:32:02.000Z",
+    "image": "https://static.mydealz.de/threads/raw/lhMXW/2895342_1/re/768x768/qt/55/2895342_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T13:38:05.225Z"
+  },
+  {
+    "id": "auto-b0c8zsfm7l",
+    "asin": "B0C8ZSFM7L",
+    "title": "Prime/Mediamarkt: Slipknot - Live At MSG 2 Vinyl LPs",
+    "category": "Tech",
+    "price": 19.99,
+    "checkedAt": "2026-12-14T13:33:45.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C8ZSFM7L.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T13:37:58.822Z"
+  },
+  {
     "id": "auto-b0fskwfz13",
     "asin": "B0FSKWFZ13",
     "title": "Sharkoon Skiller SGM30W – Kabellose Gaming-Maus, 6.000 DPI, RGB, …",
@@ -1718,29 +1761,5 @@
     "image": "https://m.media-amazon.com/images/P/B09WYVY187.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-13T14:03:13.596Z"
-  },
-  {
-    "id": "auto-b0c8yqtb62",
-    "asin": "B0C8YQTB62",
-    "title": "SEVERIN KA 9307 Filterkaffeemaschine mit 2 Thermokannen, jeweils 8 …",
-    "category": "Küche",
-    "price": 38.99,
-    "oldPrice": 48.95,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-13T13:35:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C8YQTB62.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T13:48:21.579Z"
-  },
-  {
-    "id": "auto-b0dnk7bwwb",
-    "asin": "B0DNK7BWWB",
-    "title": "FRANZIS 67232 - Experimentierspaß mit der Maus mit 19 spannenden …",
-    "category": "Computer",
-    "price": 14.99,
-    "checkedAt": "2026-12-13T13:30:45.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DNK7BWWB.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T13:33:31.943Z"
   }
 ]
