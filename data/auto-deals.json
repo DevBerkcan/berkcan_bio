@@ -1,5 +1,74 @@
 [
   {
+    "id": "auto-b0g44t37x8",
+    "asin": "B0G44T37X8",
+    "title": "NICI Kuscheltier Leopard Ichiro 8cm Baseballkostüm & Ball - beige - …",
+    "category": "Spielzeug & LEGO",
+    "price": 7,
+    "checkedAt": "2026-12-14T07:35:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G44T37X8.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0cnryg8t1",
+    "asin": "B0CNRYG8T1",
+    "title": "CYBERPUNK 2077 (Ultimate Edition) PS5 Playstation |",
+    "category": "Gaming",
+    "price": 24.99,
+    "checkedAt": "2026-12-14T08:47:49.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CNRYG8T1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0cnsybqf1",
+    "asin": "B0CNSYBQF1",
+    "title": "ROCKBROS Polarisierte Kinder Fahrradbrille UV400",
+    "category": "Sport & Outdoor",
+    "price": 21.59,
+    "checkedAt": "2026-12-14T08:54:52.000Z",
+    "image": "https://static.mydealz.de/threads/raw/0TO0C/2895135_1/re/768x768/qt/55/2895135_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0dq8jx367",
+    "asin": "B0DQ8JX367",
+    "title": "ASUS X870 MAX Gaming WIFI7 W Mainboard",
+    "category": "Computer",
+    "price": 189.9,
+    "oldPrice": 230.22,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-14T08:53:23.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DQ8JX367.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T08:55:31.254Z"
+  },
+  {
+    "id": "auto-b0gx6ym1gg",
+    "asin": "B0GX6YM1GG",
+    "title": "Echo Show 8 (2025) + Ring Battery Video Doorbell 2K (2. Gen.) im …",
+    "category": "Amazon-Geräte",
+    "price": 139.99,
+    "oldPrice": 196.85,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-14T08:48:11.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GX6YM1GG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T08:55:25.046Z"
+  },
+  {
+    "id": "auto-b0f3p7v2kh",
+    "asin": "B0F3P7V2KH",
+    "title": "FRANZIS 67247 – Porsche 911 „Build your Legend“ Modellbausatz",
+    "category": "Tech",
+    "price": 71.99,
+    "oldPrice": 129.95,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-14T08:51:09.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F3P7V2KH.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T08:55:15.833Z"
+  },
+  {
     "id": "auto-b0fw4prvb1",
     "asin": "B0FW4PRVB1",
     "title": "Amazon Essentials Herren 100% Baumwolle Truckerjacke mit …",
@@ -1296,29 +1365,5 @@
     "image": "https://m.media-amazon.com/images/P/B07RDRK1YV.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-13T09:23:35.985Z"
-  },
-  {
-    "id": "auto-b07flz9w2x",
-    "asin": "B07FLZ9W2X",
-    "title": "Jack Link's Beef Jerky Original – 12er-Pack",
-    "subtitle": "🔥 109° bei mydealz",
-    "category": "Tech",
-    "price": 23.98,
-    "checkedAt": "2026-12-13T08:53:49.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07FLZ9W2X.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 109,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T09:08:49.054Z"
-  },
-  {
-    "id": "auto-b0dfjxd27f",
-    "asin": "B0DFJXD27F",
-    "title": "nedura Schwarzkümmelöl kaltgepresst (ungefiltert) 100ml – mit hohem …",
-    "category": "Tech",
-    "price": 6.69,
-    "checkedAt": "2026-12-13T08:51:59.000Z",
-    "image": "https://static.mydealz.de/threads/raw/IaWLI/2894533_1/re/768x768/qt/55/2894533_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T08:54:08.774Z"
   }
 ]
