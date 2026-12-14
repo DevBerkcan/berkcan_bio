@@ -55,7 +55,8 @@
     "price": 9.99,
     "checkedAt": "2026-12-14T13:16:34.000Z",
     "image": "https://m.media-amazon.com/images/P/B009RGPJ90.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T14:53:03.297Z"
   },
   {
     "id": "auto-b0dyjg773n",
@@ -99,7 +100,8 @@
     "price": 49.99,
     "checkedAt": "2026-12-14T13:38:31.000Z",
     "image": "https://static.mydealz.de/threads/raw/uxiM1/2895349_1/re/768x768/qt/55/2895349_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T14:52:49.735Z"
   },
   {
     "id": "auto-b0f31pw86g",
@@ -166,7 +168,8 @@
     "price": 21.98,
     "checkedAt": "2026-12-14T13:22:44.000Z",
     "image": "https://static.mydealz.de/threads/raw/bGNV3/2895339_1/re/768x768/qt/55/2895339_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T14:52:54.587Z"
   },
   {
     "id": "auto-b0f5wmskk4",
@@ -1541,18 +1544,6 @@
     "telegramPostedAt": "2026-12-13T18:28:38.967Z"
   },
   {
-    "id": "queue-b0brxzxwlq",
-    "asin": "B0BRXZXWLQ",
-    "title": "ASUS PRIME B760M-A WIFI Mainboard (mATX, DDR5)",
-    "subtitle": "LGA 1700 für Intel Gen 12–14, mit Wi-Fi 6, PCIe 4.0 und 2x M.2.",
-    "category": "Computer",
-    "price": 54.66,
-    "checkedAt": "2026-12-13T14:39:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BRXZXWLQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T18:14:00.552Z"
-  },
-  {
     "id": "queue-b0flcyjwry",
     "asin": "B0FLCYJWRY",
     "title": "eufy HydroJet S2 Saug- und Wischroboter",
@@ -1730,19 +1721,6 @@
     "telegramPostedAt": "2026-12-13T15:46:54.358Z"
   },
   {
-    "id": "auto-b0h8yy7xfh",
-    "asin": "B0H8YY7XFH",
-    "title": "PLAYMOBIL 72578 Knights Festung des Burnham Raiders Ritterburg NEU OVP",
-    "category": "Spielzeug & LEGO",
-    "price": 109.99,
-    "oldPrice": 134.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-13T14:48:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H8YY7XFH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T15:46:47.480Z"
-  },
-  {
     "id": "auto-b0cx4lg6p4",
     "asin": "B0CX4LG6P4",
     "title": "Overmont Emaille-Gusseisen-Bräter 26 cm / 5,2 l in Rosa",
@@ -1767,19 +1745,6 @@
     "image": "https://static.mydealz.de/threads/raw/yFPz7/2894764_1/re/768x768/qt/55/2894764_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-13T15:46:36.568Z"
-  },
-  {
-    "id": "auto-b09rlqd521",
-    "asin": "B09RLQD521",
-    "title": "Paladone Harry Potter Hedwig Nachtlicht LED Stimmungslicht",
-    "category": "Spielzeug & LEGO",
-    "price": 15.1,
-    "oldPrice": 21.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-13T14:42:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09RLQD521.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T15:46:24.845Z"
   },
   {
     "id": "auto-b075fc8zj3",
@@ -1826,27 +1791,5 @@
     "temperature": 136,
     "source": "auto",
     "telegramPostedAt": "2026-12-13T15:16:48.157Z"
-  },
-  {
-    "id": "auto-b075stw6hv",
-    "asin": "B075STW6HV",
-    "title": "Prime/Mediamarkt: Offspring - Smash Vinyl LP",
-    "category": "Tech",
-    "price": 19.99,
-    "checkedAt": "2026-12-13T14:51:19.000Z",
-    "image": "https://m.media-amazon.com/images/P/B075STW6HV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T15:02:06.229Z"
-  },
-  {
-    "id": "auto-b0f95ph39s",
-    "asin": "B0F95PH39S",
-    "title": "link Außenkamera 2K+ – Kabellose, intelligente Sicherheitskamera, …",
-    "category": "Smart Home",
-    "price": 107.99,
-    "checkedAt": "2026-12-13T14:42:08.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F95PH39S.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T14:47:28.618Z"
   }
 ]
