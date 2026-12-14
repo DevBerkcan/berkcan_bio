@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b00bq6rsde",
+    "asin": "B00BQ6RSDE",
+    "title": "Snickers Schokoriegel, Schokolade mit Karamell und Erdnüssen, 32 x 50 …",
+    "category": "Lebensmittel & Drinks",
+    "price": 17.89,
+    "checkedAt": "2026-12-14T15:51:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00BQ6RSDE.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T15:52:35.868Z"
+  },
+  {
+    "id": "auto-b0dlgn1sc5",
+    "asin": "B0DLGN1SC5",
+    "title": "Xenoblade Chronicles X: Definitive Edition – Nintendo Switch",
+    "category": "Gaming",
+    "price": 31.27,
+    "oldPrice": 43.61,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-14T15:46:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DLGN1SC5.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T15:52:24.447Z"
+  },
+  {
     "id": "auto-b0ggym2n93",
     "asin": "B0GGYM2N93",
     "title": "The Last Kingdom - Die komplette Serie inkl. Spielfilm",
@@ -1682,32 +1706,6 @@
     "telegramPostedAt": "2026-12-13T16:45:44.846Z"
   },
   {
-    "id": "auto-b0frk1jygl",
-    "asin": "B0FRK1JYGL",
-    "title": "Masters of the Universe Chronicles He-Man Actionfigur 16,5 cm Film …",
-    "category": "Spielzeug & LEGO",
-    "price": 20.89,
-    "oldPrice": 32.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-13T15:41:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FRK1JYGL.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T16:45:38.599Z"
-  },
-  {
-    "id": "auto-b07t4kbbkb",
-    "asin": "B07T4KBBKB",
-    "title": "BANDAI Dragon Ball Super Dragon Stars Figur Super Saiyan 2 Gohan 17 cm …",
-    "category": "Spielzeug & LEGO",
-    "price": 18.99,
-    "oldPrice": 24.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-13T15:39:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07T4KBBKB.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T16:31:05.326Z"
-  },
-  {
     "id": "auto-b0hjcxw89s",
     "asin": "B0HJCXW89S",
     "title": "Brennenstuhl PL 210 AC/LED",
@@ -1754,29 +1752,5 @@
     "image": "https://m.media-amazon.com/images/P/B08LP148YT.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-13T16:01:33.035Z"
-  },
-  {
-    "id": "auto-b0cqchs2qs",
-    "asin": "B0CQCHS2QS",
-    "title": "Shelly 1 Mini Gen3 – WLAN & Matter Smart Relaisschalter, 8A, …",
-    "category": "Smart Home",
-    "price": 9.4,
-    "checkedAt": "2026-12-13T15:45:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CQCHS2QS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T15:46:54.358Z"
-  },
-  {
-    "id": "auto-b0cx4lg6p4",
-    "asin": "B0CX4LG6P4",
-    "title": "Overmont Emaille-Gusseisen-Bräter 26 cm / 5,2 l in Rosa",
-    "subtitle": "🔥 123° bei mydealz",
-    "category": "Tech",
-    "price": 50.49,
-    "checkedAt": "2026-12-13T15:39:43.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CX4LG6P4.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 123,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T15:46:42.128Z"
   }
 ]
