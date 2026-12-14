@@ -497,7 +497,8 @@
     "price": 6.79,
     "checkedAt": "2026-12-14T08:25:39.000Z",
     "image": "https://static.mydealz.de/threads/raw/QS69C/2895118_1/re/768x768/qt/55/2895118_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T12:23:58.498Z"
   },
   {
     "id": "auto-b0f6mwnj6j",
@@ -1444,17 +1445,6 @@
     "telegramPostedAt": "2026-12-13T15:31:45.063Z"
   },
   {
-    "id": "auto-b0cfw21mg7",
-    "asin": "B0CFW21MG7",
-    "title": "LEGO Harry Potter Fliegender Ford Anglia 76424, 165 Teile",
-    "category": "Spielzeug & LEGO",
-    "price": 9.99,
-    "checkedAt": "2026-12-13T12:10:47.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CFW21MG7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T15:17:03.869Z"
-  },
-  {
     "id": "auto-b0hscn99fg",
     "asin": "B0HSCN99FG",
     "title": "Xbox Series X - 1TB Digital Edition + Grand Theft Auto VI (GTA 6) …",
@@ -1608,19 +1598,6 @@
     "telegramPostedAt": "2026-12-13T13:33:31.943Z"
   },
   {
-    "id": "auto-b0dqbn9pry",
-    "asin": "B0DQBN9PRY",
-    "title": "Rubble & Crew Chargers 2-in-1 Mega-Kran-Fahrzeug – Bagger- & …",
-    "category": "Zubehör & Laden",
-    "price": 10.77,
-    "oldPrice": 24.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-13T12:13:02.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DQBN9PRY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T13:33:22.650Z"
-  },
-  {
     "id": "auto-b0gv1ln76x",
     "asin": "B0GV1LN76X",
     "title": "adidas Unisex Real Madrid Heimrucksack",
@@ -1656,18 +1633,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FNNF7CXR.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-13T12:49:10.214Z"
-  },
-  {
-    "id": "auto-b0f6cj93gs",
-    "asin": "B0F6CJ93GS",
-    "title": "Aqara Video Türklingel mit Kamera G410",
-    "category": "Smart Home",
-    "price": 99.99,
-    "oldPrice": 144.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-13T12:16:01.000Z",
-    "image": "https://static.mydealz.de/threads/raw/KdDcJ/2894660_1/re/768x768/qt/55/2894660_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T12:19:45.098Z"
   }
 ]
