@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0fb8z8nf9",
+    "asin": "B0FB8Z8NF9",
+    "title": "Tenda Nova ME3 Pro Wi-Fi 7 Mesh System 3X Gigabit-Ports, VPN, NFC, …",
+    "category": "Tech",
+    "price": 158,
+    "checkedAt": "2026-12-14T07:09:14.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FB8Z8NF9.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T07:11:27.597Z"
+  },
+  {
     "id": "auto-b0cd23bmn4",
     "asin": "B0CD23BMN4",
     "title": "Govee Outdoor Neon LED Strip 10m (H61A8), RGBIC, IP67, Matter, Alexa & …",
@@ -44,7 +55,8 @@
     "price": 74.3,
     "checkedAt": "2026-12-14T05:00:55.000Z",
     "image": "https://m.media-amazon.com/images/P/B0FLF24Y3Z.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T07:11:35.776Z"
   },
   {
     "id": "auto-b0fjm331jn",
@@ -1266,16 +1278,5 @@
     "image": "https://static.mydealz.de/threads/raw/fm1tl/2894493_1/re/768x768/qt/55/2894493_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-13T07:25:42.202Z"
-  },
-  {
-    "id": "auto-b0ggjjvw8n",
-    "asin": "B0GGJJVW8N",
-    "title": "Motorola Moto Sound Flow Smart Speaker, 30W, WLAN, Bluetooth, Google …",
-    "category": "Audio",
-    "price": 49.99,
-    "checkedAt": "2026-12-13T07:09:24.000Z",
-    "image": "https://static.mydealz.de/threads/raw/TgA3Q/2894488_1/re/768x768/qt/55/2894488_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T07:11:07.552Z"
   }
 ]
