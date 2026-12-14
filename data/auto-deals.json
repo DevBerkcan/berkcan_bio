@@ -1,5 +1,37 @@
 [
   {
+    "id": "auto-b0fhkvphzz",
+    "asin": "B0FHKVPHZZ",
+    "title": "Bicycle Stargazer 203, Grey",
+    "category": "Spielzeug & LEGO",
+    "price": 7.46,
+    "checkedAt": "2026-12-14T09:18:39.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FHKVPHZZ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0btdqflx8",
+    "asin": "B0BTDQFLX8",
+    "title": "CHERRY MX 2.0S, Mechanische Gaming-Tastatur, Deutsch QWERTZ, MX RED, …",
+    "category": "Computer",
+    "price": 29.99,
+    "checkedAt": "2026-12-14T09:55:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BTDQFLX8.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T10:10:05.395Z"
+  },
+  {
+    "id": "auto-b0c34437sn",
+    "asin": "B0C34437SN",
+    "title": "Duschdas 3-in-1 Duschgel & Shampoo Noire",
+    "category": "Beauty & Pflege",
+    "price": 5.58,
+    "checkedAt": "2026-12-14T09:55:53.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C34437SN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T10:09:55.682Z"
+  },
+  {
     "id": "auto-b0h872htrs",
     "asin": "B0H872HTRS",
     "title": "Paw Patrol: Dinowelt [Switch 2] |",
