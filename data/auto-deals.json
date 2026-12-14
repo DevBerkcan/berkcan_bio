@@ -1,5 +1,60 @@
 [
   {
+    "id": "auto-b0g4984yk6",
+    "asin": "B0G4984YK6",
+    "title": "Fatal Frame II: Crimson Butterfly REMAKE [PS5] |",
+    "category": "Gaming",
+    "price": 24.99,
+    "checkedAt": "2026-12-14T09:14:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G4984YK6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0gsgwzzh9",
+    "asin": "B0GSGWZZH9",
+    "title": "LG OLED48B68LA 48 Zoll 4K OLED AI TV",
+    "category": "TV & Heimkino",
+    "price": 706.3,
+    "checkedAt": "2026-12-14T09:19:23.000Z",
+    "image": "https://static.mydealz.de/threads/raw/scgiI/2895156_1/re/768x768/qt/55/2895156_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0gp8x176f",
+    "asin": "B0GP8X176F",
+    "title": "SodaStream Crystal 3.0 Set",
+    "category": "Tech",
+    "price": 89.99,
+    "checkedAt": "2026-12-14T09:20:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GP8X176F.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T09:25:34.582Z"
+  },
+  {
+    "id": "auto-b0d45rhlsd",
+    "asin": "B0D45RHLSD",
+    "title": "De'Longhi Magnifica Evo Kaffeevollautomat ECAM292.81.SB – 7 Rezepte & …",
+    "category": "Küche",
+    "price": 399,
+    "checkedAt": "2026-12-14T09:23:46.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D45RHLSD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T09:25:29.138Z"
+  },
+  {
+    "id": "auto-b00fjj0f84",
+    "asin": "B00FJJ0F84",
+    "title": "Bud Spencer – Die große Plattfuß-Box [Blu-ray]",
+    "category": "Bücher & Filme",
+    "price": 21.07,
+    "oldPrice": 32.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-14T09:15:48.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00FJJ0F84.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T09:25:18.896Z"
+  },
+  {
     "id": "auto-b0bj7mzrs8",
     "asin": "B0BJ7MZRS8",
     "title": "POP Funko Bitty 4 Pack: Harry Potter - Dumbledore & More |",
@@ -1387,27 +1442,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DC3HBDBX.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-13T09:53:04.925Z"
-  },
-  {
-    "id": "auto-b0cvdw6rlg",
-    "asin": "B0CVDW6RLG",
-    "title": "Fire HD 8 Tablet (2024) – 8 Zoll HD, 64 GB Speicher, 4 GB RAM, USB-C, …",
-    "category": "Amazon-Geräte",
-    "price": 54.99,
-    "checkedAt": "2026-12-13T09:13:26.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CVDW6RLG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T09:23:41.786Z"
-  },
-  {
-    "id": "auto-b07rdrk1yv",
-    "asin": "B07RDRK1YV",
-    "title": "Forrest Gump - Remastered [Blu-ray]",
-    "category": "Bücher & Filme",
-    "price": 8.07,
-    "checkedAt": "2026-12-13T09:18:37.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07RDRK1YV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T09:23:35.985Z"
   }
 ]
