@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0h872htrs",
+    "asin": "B0H872HTRS",
+    "title": "Paw Patrol: Dinowelt [Switch 2] |",
+    "category": "Gaming",
+    "price": 26.99,
+    "checkedAt": "2026-12-14T09:47:34.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H872HTRS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T09:55:20.073Z"
+  },
+  {
+    "id": "auto-b077crkhll",
+    "asin": "B077CRKHLL",
+    "title": "GAUDER Magnetband selbstklebend, Magnetklebeband (3 m x 15 mm) -",
+    "category": "Tech",
+    "price": 8.49,
+    "checkedAt": "2026-12-14T09:48:42.000Z",
+    "image": "https://static.mydealz.de/threads/raw/TPDm4/2895181_1/re/768x768/qt/55/2895181_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T09:55:14.754Z"
+  },
+  {
+    "id": "auto-b0f6l79cxs",
+    "asin": "B0F6L79CXS",
+    "title": "SONGMICS Ergonomischer Bürostuhl OBN066BH01",
+    "category": "Tech",
+    "price": 56.49,
+    "oldPrice": 109.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-14T09:44:56.000Z",
+    "image": "https://static.mydealz.de/threads/raw/Eu1d1/2895175_1/re/768x768/qt/55/2895175_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T09:55:07.495Z"
+  },
+  {
     "id": "auto-b0g4984yk6",
     "asin": "B0G4984YK6",
     "title": "Fatal Frame II: Crimson Butterfly REMAKE [PS5] |",
@@ -1432,18 +1467,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DJW9KBXW.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-13T10:22:15.926Z"
-  },
-  {
-    "id": "auto-b0dc3hbdbx",
-    "asin": "B0DC3HBDBX",
-    "title": "Transformers 7-Movie Collection [7 Blu-rays]",
-    "category": "Bücher & Filme",
-    "price": 46.07,
-    "oldPrice": 129.97,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-13T09:49:58.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DC3HBDBX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T09:53:04.925Z"
   }
 ]
