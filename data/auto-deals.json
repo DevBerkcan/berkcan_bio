@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0h4ldq14x",
+    "asin": "B0H4LDQ14X",
+    "title": "SONGMICS Drehstuhl aus Cord in Beige mit höhenverstellbarem Sitz, …",
+    "category": "Tech",
+    "price": 34.19,
+    "checkedAt": "2026-12-14T12:38:26.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H4LDQ14X.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T12:54:00.690Z"
+  },
+  {
+    "id": "auto-b0hhj4ynj3",
+    "asin": "B0HHJ4YNJ3",
+    "title": "Metaphor: ReFantazio Steelbook Edition - Nintendo Switch 2",
+    "category": "Gaming",
+    "price": 39.99,
+    "checkedAt": "2026-12-14T12:40:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HHJ4YNJ3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T12:53:51.544Z"
+  },
+  {
+    "id": "auto-b07p9dqxxs",
+    "asin": "B07P9DQXXS",
+    "title": "BANDAI Dragon Ball Super – Dragon Stars Actionfigur „Super Saiyan 3 …",
+    "category": "Spielzeug & LEGO",
+    "price": 18.99,
+    "oldPrice": 35.02,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-14T11:51:14.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07P9DQXXS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T12:53:45.718Z"
+  },
+  {
     "id": "auto-b0gz455f6q",
     "asin": "B0GZ455F6Q",
     "title": "Star Wars: Galactic Racer - Playstation 5 & Xbox Series X",
