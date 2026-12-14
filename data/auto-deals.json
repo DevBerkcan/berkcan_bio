@@ -1769,19 +1769,6 @@
     "telegramPostedAt": "2026-12-13T19:57:50.382Z"
   },
   {
-    "id": "auto-b0fpxh3k4k",
-    "asin": "B0FPXH3K4K",
-    "title": "LEGO Botanical Collection - Bauset \"Rosen\" (40460)",
-    "category": "Spielzeug & LEGO",
-    "price": 9.19,
-    "oldPrice": 14.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-13T18:24:45.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPXH3K4K.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T19:43:11.649Z"
-  },
-  {
     "id": "auto-b0bpzxm6x3",
     "asin": "B0BPZXM6X3",
     "title": "Cecotec PowerGyro 3500 Angle Set Akku-Schraubendreher",
@@ -1841,17 +1828,6 @@
     "telegramPostedAt": "2026-12-13T18:58:41.814Z"
   },
   {
-    "id": "auto-b0b2vq462z",
-    "asin": "B0B2VQ462Z",
-    "title": "Anker 30W USB C Ladegerät, GaN 511 Nano 3, PIQ 3.0 PPS …",
-    "category": "Zubehör & Laden",
-    "price": 12.97,
-    "checkedAt": "2026-12-13T18:31:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0B2VQ462Z.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T18:43:55.949Z"
-  },
-  {
     "id": "auto-b0h1pvl35p",
     "asin": "B0H1PVL35P",
     "title": "Völlig Banane - in Zeiten von Gold vs. Speicherpreis - 8er …",
@@ -1874,16 +1850,5 @@
     "temperature": 329,
     "source": "auto",
     "telegramPostedAt": "2026-12-13T18:43:42.262Z"
-  },
-  {
-    "id": "auto-b0b3jbyxg8",
-    "asin": "B0B3JBYXG8",
-    "title": "Braun Rasierer Herren Elektrisch Series 5, Rasierapparat, 51-B1000s, …",
-    "category": "Beauty & Pflege",
-    "price": 49.99,
-    "checkedAt": "2026-12-13T18:25:15.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0B3JBYXG8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T18:28:54.048Z"
   }
 ]
