@@ -1,5 +1,49 @@
 [
   {
+    "id": "auto-b0flf24y3z",
+    "asin": "B0FLF24Y3Z",
+    "title": "Twilight Imperium 4. Edition - Thunder’s Edge, Brettspiel, Erweiterung",
+    "category": "Spielzeug & LEGO",
+    "price": 74.3,
+    "checkedAt": "2026-12-14T05:00:55.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FLF24Y3Z.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0fjm331jn",
+    "asin": "B0FJM331JN",
+    "title": "PHILIPS Multigroom Series 9000 All-in-One 23-teiliger Barttrimmer, …",
+    "category": "Tech",
+    "price": 79.99,
+    "checkedAt": "2026-12-14T06:02:08.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FJM331JN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0d6845n5z",
+    "asin": "B0D6845N5Z",
+    "title": "ASTRO BOT PS5 [Prime]",
+    "category": "Gaming",
+    "price": 29.99,
+    "checkedAt": "2026-12-14T06:04:21.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D6845N5Z.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T06:12:17.819Z"
+  },
+  {
+    "id": "auto-b0c4db8mll",
+    "asin": "B0C4DB8MLL",
+    "title": "UGREEN USB C auf DisplayPort Kabel 2m DP 1.4 8K 60Hz 4K 240Hz 144Hz …",
+    "subtitle": "🔥 221° bei mydealz",
+    "category": "Tech",
+    "price": 13.67,
+    "checkedAt": "2026-12-14T05:58:54.000Z",
+    "image": "https://static.mydealz.de/threads/raw/szVkl/2872481_1/re/768x768/qt/55/2872481_1.jpg",
+    "temperature": 221,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T06:12:03.607Z"
+  },
+  {
     "id": "auto-b0fqw7ppz9",
     "asin": "B0FQW7PPZ9",
     "title": "Dragon Quest VII: Reimagined",
@@ -47,7 +91,8 @@
     "price": 49,
     "checkedAt": "2026-12-14T05:00:00.000Z",
     "image": "https://m.media-amazon.com/images/P/B0F8QT2BFC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T06:12:12.514Z"
   },
   {
     "id": "auto-b0bc15pbx7",
@@ -1223,16 +1268,5 @@
     "image": "https://m.media-amazon.com/images/P/B0B73PRNJJ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-13T06:27:05.406Z"
-  },
-  {
-    "id": "auto-b0cbrh9v19",
-    "asin": "B0CBRH9V19",
-    "title": "Mission: Impossible Dead Reckoning [4K Ultra HD] + [Blu-ray] + [Bonus …",
-    "category": "Bücher & Filme",
-    "price": 13.97,
-    "checkedAt": "2026-12-13T06:09:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CBRH9V19.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T06:12:11.608Z"
   }
 ]
