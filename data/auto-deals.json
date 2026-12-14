@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0fpdcmbds",
+    "asin": "B0FPDCMBDS",
+    "title": "Canon PIXMA TS4150I -WLAN-Multifunktionsdrucker Duplexdruck Kabelloses …",
+    "category": "Computer",
+    "price": 37.81,
+    "checkedAt": "2026-12-14T11:11:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPDCMBDS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T11:25:16.439Z"
+  },
+  {
+    "id": "auto-b0fc2sy56k",
+    "asin": "B0FC2SY56K",
+    "title": "Final Fantasy Tactics: The Ivalice Chronicles",
+    "subtitle": "🔥 365° bei mydealz",
+    "category": "Tech",
+    "price": 29.99,
+    "checkedAt": "2026-12-14T11:10:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FC2SY56K.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 365,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T11:25:06.122Z"
+  },
+  {
     "id": "auto-b0hg8tm5fw",
     "asin": "B0HG8TM5FW",
     "title": "TOSY Magnet Pyramid Splash, 12-teiliges Magnetpuzzle, 243 Magnete, …",
@@ -119,7 +143,8 @@
     "price": 9.3,
     "checkedAt": "2026-12-14T07:59:20.000Z",
     "image": "https://m.media-amazon.com/images/P/B0B5VLR6N5.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T11:25:20.989Z"
   },
   {
     "id": "auto-b07tpw789g",
@@ -379,7 +404,8 @@
     "price": 7,
     "checkedAt": "2026-12-14T07:35:31.000Z",
     "image": "https://m.media-amazon.com/images/P/B0G44T37X8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T11:25:25.908Z"
   },
   {
     "id": "auto-b0cnryg8t1",
@@ -1610,19 +1636,6 @@
     "telegramPostedAt": "2026-12-13T12:49:10.214Z"
   },
   {
-    "id": "auto-b0fpxdx74v",
-    "asin": "B0FPXDX74V",
-    "title": "LEGO Harry Potter Schloss Hogwarts: Auswahlzeremonie mit dem …",
-    "category": "Spielzeug & LEGO",
-    "price": 9.99,
-    "oldPrice": 14.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-13T11:22:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPXDX74V.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T12:34:30.155Z"
-  },
-  {
     "id": "auto-b0f6cj93gs",
     "asin": "B0F6CJ93GS",
     "title": "Aqara Video Türklingel mit Kamera G410",
@@ -1669,16 +1682,5 @@
     "image": "https://m.media-amazon.com/images/P/B0G2YVKF16.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-13T11:50:25.038Z"
-  },
-  {
-    "id": "auto-b0h3c1prgv",
-    "asin": "B0H3C1PRGV",
-    "title": "The Cat in the Hat: Regentagwahnsinn - PS5",
-    "category": "Gaming",
-    "price": 19.99,
-    "checkedAt": "2026-12-13T11:13:36.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H3C1PRGV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T11:21:05.881Z"
   }
 ]
