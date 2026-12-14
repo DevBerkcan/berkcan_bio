@@ -1,5 +1,51 @@
 [
   {
+    "id": "auto-b0gz455f6q",
+    "asin": "B0GZ455F6Q",
+    "title": "Star Wars: Galactic Racer - Playstation 5 & Xbox Series X",
+    "category": "Gaming",
+    "price": 39.99,
+    "checkedAt": "2026-12-14T12:26:02.000Z",
+    "image": "https://static.mydealz.de/threads/raw/lWluK/2895301_1/re/768x768/qt/55/2895301_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T12:39:04.187Z"
+  },
+  {
+    "id": "auto-b004eahjlk",
+    "asin": "B004EAHJLK",
+    "title": "Dailuaine 16 Jahre Flora und Fauna Kollektion Single Malt Scotch …",
+    "category": "Tech",
+    "price": 49.78,
+    "checkedAt": "2026-12-14T12:31:10.000Z",
+    "image": "https://m.media-amazon.com/images/P/B004EAHJLK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T12:38:57.538Z"
+  },
+  {
+    "id": "auto-b01czsoajg",
+    "asin": "B01CZSOAJG",
+    "title": "Jim Beam Double Oak Whiskey 0,7l 43% ( Spar-Abo)",
+    "category": "Lebensmittel & Drinks",
+    "price": 13.99,
+    "checkedAt": "2026-12-14T12:38:20.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01CZSOAJG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T12:38:52.170Z"
+  },
+  {
+    "id": "auto-b0gxzhzd2z",
+    "asin": "B0GXZHZD2Z",
+    "title": "Samsung Mini LED M80H 4K UHD Fernseher (55\", 75\", 85\") – 144 Hz, Mini …",
+    "subtitle": "🔥 105° bei mydealz",
+    "category": "TV & Heimkino",
+    "price": 479,
+    "checkedAt": "2026-12-14T12:28:58.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GXZHZD2Z.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 105,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T12:38:42.665Z"
+  },
+  {
     "id": "auto-b09r2ghdj3",
     "asin": "B09R2GHDJ3",
     "title": "Marc OߴPolo Herren Steppjacke Übergangsjacke wasserabweisend",
@@ -1622,16 +1668,5 @@
     "temperature": 100,
     "source": "auto",
     "telegramPostedAt": "2026-12-13T13:03:52.938Z"
-  },
-  {
-    "id": "auto-b0fnnf7cxr",
-    "asin": "B0FNNF7CXR",
-    "title": "Haier HAF3AFW 011 Heißluftfritteuse Air Fryer 7L mit 360° …",
-    "category": "Küche",
-    "price": 59.99,
-    "checkedAt": "2026-12-13T12:33:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FNNF7CXR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T12:49:10.214Z"
   }
 ]
