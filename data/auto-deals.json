@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0dq5w7j7m",
+    "asin": "B0DQ5W7J7M",
+    "title": "Split Fiction | Disc | je",
+    "category": "Tech",
+    "price": 28.99,
+    "checkedAt": "2026-12-14T23:05:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DQ5W7J7M.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T23:15:01.628Z"
+  },
+  {
+    "id": "auto-b007zzgmb4",
+    "asin": "B007ZZGMB4",
+    "title": "FALKE Herren TK2 Wool Wandersocken in Blau Jeans akteull in allen …",
+    "category": "Mode & Reise",
+    "price": 13.3,
+    "checkedAt": "2026-12-14T23:12:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B007ZZGMB4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T23:14:51.866Z"
+  },
+  {
     "id": "auto-b0hv26n2gq",
     "asin": "B0HV26N2GQ",
     "title": "5 Editionen von „Kalles Wortkettenreaktion“ reduziert – z. B. Sport, …",
@@ -1807,16 +1829,5 @@
     "image": "https://m.media-amazon.com/images/P/B0H3PSTZXX.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-13T23:52:04.386Z"
-  },
-  {
-    "id": "auto-b0ffhh8csr",
-    "asin": "B0FFHH8CSR",
-    "title": "Little Nightmares III [PS5] PlayStation 5",
-    "category": "Gaming",
-    "price": 16.3,
-    "checkedAt": "2026-12-13T23:11:12.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FFHH8CSR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T23:22:48.160Z"
   }
 ]
