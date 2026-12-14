@@ -1,5 +1,39 @@
 [
   {
+    "id": "auto-b0b5vlr6n5",
+    "asin": "B0B5VLR6N5",
+    "title": "Eichhorn Holzeisenbahn Schienen-Set, 10 Teile, ab 3 Jahren |",
+    "category": "Spielzeug & LEGO",
+    "price": 9.3,
+    "checkedAt": "2026-12-14T07:59:20.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0B5VLR6N5.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b07tpw789g",
+    "asin": "B07TPW789G",
+    "title": "Philips HC5630/15 Haarschneider mit 28 Längeneinstellungen",
+    "category": "Beauty & Pflege",
+    "price": 31.99,
+    "checkedAt": "2026-12-14T10:31:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07TPW789G.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T10:39:41.297Z"
+  },
+  {
+    "id": "auto-b0h1wmhnl1",
+    "asin": "B0H1WMHNL1",
+    "title": "Flip 7 Voll Fies!",
+    "category": "Spielzeug & LEGO",
+    "price": 9.99,
+    "oldPrice": 15.65,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-14T08:12:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H1WMHNL1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T10:39:31.696Z"
+  },
+  {
     "id": "auto-b00gjkdx0y",
     "asin": "B00GJKDX0Y",
     "title": "Trangia Alu Brotdose - klein - mit Griff (Mess Tin 210)",
@@ -17,7 +51,8 @@
     "price": 12.74,
     "checkedAt": "2026-12-14T10:16:02.000Z",
     "image": "https://m.media-amazon.com/images/P/B0851Z6S6H.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T10:39:45.676Z"
   },
   {
     "id": "auto-b0h8784g78",
@@ -1530,18 +1565,5 @@
     "image": "https://m.media-amazon.com/images/P/B0H3C1PRGV.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-13T11:21:05.881Z"
-  },
-  {
-    "id": "auto-b0bp2rbssh",
-    "asin": "B0BP2RBSSH",
-    "title": "adidas Unisex Linear Crew Cushioned Socks 3 Pairs 6,49€ Gr 37 bis 48 / …",
-    "subtitle": "🔥 374° bei mydealz",
-    "category": "Audio",
-    "price": 6.49,
-    "checkedAt": "2026-12-13T10:25:53.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BP2RBSSH.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 374,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T10:36:58.622Z"
   }
 ]
