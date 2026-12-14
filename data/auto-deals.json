@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0ggym2n93",
+    "asin": "B0GGYM2N93",
+    "title": "The Last Kingdom - Die komplette Serie inkl. Spielfilm",
+    "category": "Bücher & Filme",
+    "price": 74.4,
+    "checkedAt": "2026-12-14T15:36:53.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GGYM2N93.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T15:37:36.065Z"
+  },
+  {
     "id": "auto-b07gs6zs8j",
     "asin": "B07GS6ZS8J",
     "title": "Logitech G G502 HERO High-Performance Gaming-Maus",
@@ -269,7 +280,8 @@
     "price": 19.99,
     "checkedAt": "2026-12-14T13:13:27.000Z",
     "image": "https://m.media-amazon.com/images/P/B0FSKWFZ13.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T15:37:42.847Z"
   },
   {
     "id": "auto-b0cqjsmj3j",
@@ -303,7 +315,8 @@
     "price": 129.99,
     "checkedAt": "2026-12-14T13:02:04.000Z",
     "image": "https://m.media-amazon.com/images/P/B0H97V9GDV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T15:37:48.661Z"
   },
   {
     "id": "auto-b0bn7whvnb",
@@ -1601,19 +1614,6 @@
     "telegramPostedAt": "2026-12-13T18:28:38.967Z"
   },
   {
-    "id": "queue-b0flcyjwry",
-    "asin": "B0FLCYJWRY",
-    "title": "eufy HydroJet S2 Saug- und Wischroboter",
-    "subtitle": "Selbstreinigende 29-cm-Mop-Rolle mit 60 °C Heißwasserwäsche nach jedem Durchgang.",
-    "category": "Haushalt",
-    "price": 1099,
-    "oldPrice": 1399,
-    "checkedAt": "2026-12-13T15:29:09.000Z",
-    "image": "https://static.mydealz.de/threads/raw/LEYKC/2894760_1/re/768x768/qt/55/2894760_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T17:59:14.737Z"
-  },
-  {
     "id": "auto-b0c2yprf7r",
     "asin": "B0C2YPRF7R",
     "title": "ASUS TUF Gaming LC III 360 ARGB All-in-One-Flüssig-CPU-Kühler",
@@ -1778,29 +1778,5 @@
     "temperature": 123,
     "source": "auto",
     "telegramPostedAt": "2026-12-13T15:46:42.128Z"
-  },
-  {
-    "id": "auto-b0dq22htfr",
-    "asin": "B0DQ22HTFR",
-    "title": "Klarstein CGCH7-Alina-F-60BK „Alina“ Dunstabzugshaube",
-    "category": "Tech",
-    "price": 114.21,
-    "oldPrice": 155.03,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-13T15:35:16.000Z",
-    "image": "https://static.mydealz.de/threads/raw/yFPz7/2894764_1/re/768x768/qt/55/2894764_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T15:46:36.568Z"
-  },
-  {
-    "id": "auto-b075fc8zj3",
-    "asin": "B075FC8ZJ3",
-    "title": "Philips Wasserkocher Daily Collection, Edelstahl, 1,7 L Tiefstpreis …",
-    "category": "Küche",
-    "price": 24.69,
-    "checkedAt": "2026-12-13T15:25:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B075FC8ZJ3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T15:31:45.063Z"
   }
 ]
