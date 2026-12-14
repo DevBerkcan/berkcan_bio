@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b09hv3329d",
+    "asin": "B09HV3329D",
+    "title": "BLACKROLL FASCIA GUN Massagepistole",
+    "category": "Tech",
+    "price": 109.89,
+    "checkedAt": "2026-12-14T07:16:16.000Z",
+    "image": "https://static.mydealz.de/threads/raw/LJqfe/2895088_1/re/768x768/qt/55/2895088_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T07:26:25.867Z"
+  },
+  {
+    "id": "auto-b0f32tyhxy",
+    "asin": "B0F32TYHXY",
+    "title": "ESN Magnesiumbisglycinat 120 Kapseln -",
+    "category": "Lebensmittel & Drinks",
+    "price": 8.92,
+    "oldPrice": 11.89,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-14T07:06:08.000Z",
+    "image": "https://static.mydealz.de/threads/raw/zqDIy/2895082_1/re/768x768/qt/55/2895082_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T07:26:11.170Z"
+  },
+  {
     "id": "auto-b0fb8z8nf9",
     "asin": "B0FB8Z8NF9",
     "title": "Tenda Nova ME3 Pro Wi-Fi 7 Mesh System 3X Gigabit-Ports, VPN, NFC, …",
@@ -187,7 +211,8 @@
     "price": 20.86,
     "checkedAt": "2026-12-14T04:53:14.000Z",
     "image": "https://m.media-amazon.com/images/P/B00K3LHJZK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T07:26:19.381Z"
   },
   {
     "id": "auto-b09nqhm64v",
@@ -1256,27 +1281,5 @@
     "temperature": 243,
     "source": "auto",
     "telegramPostedAt": "2026-12-13T07:55:02.951Z"
-  },
-  {
-    "id": "auto-b0ghsnqkxx",
-    "asin": "B0GHSNQKXX",
-    "title": "Fitbit Google Air",
-    "category": "Tech",
-    "price": 69.99,
-    "checkedAt": "2026-12-13T07:12:31.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GHSNQKXX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T07:25:51.675Z"
-  },
-  {
-    "id": "auto-b08qm7tnf5",
-    "asin": "B08QM7TNF5",
-    "title": "2PCS Sparschäler Edelstahl Zweischeidig Pendelklinge Rostfrei",
-    "category": "Tech",
-    "price": 6.36,
-    "checkedAt": "2026-12-13T07:22:45.000Z",
-    "image": "https://static.mydealz.de/threads/raw/fm1tl/2894493_1/re/768x768/qt/55/2894493_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T07:25:42.202Z"
   }
 ]
