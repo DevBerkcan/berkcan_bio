@@ -1,5 +1,64 @@
 [
   {
+    "id": "auto-b095c4pv3t",
+    "asin": "B095C4PV3T",
+    "title": "Franzis 67270-4 - Sendung mit der Maus Musikalischer Adventskalender",
+    "category": "Computer",
+    "price": 9.99,
+    "checkedAt": "2026-12-14T16:46:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B095C4PV3T.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0h2fj9b6g",
+    "asin": "B0H2FJ9B6G",
+    "title": "2x Jim Beam Black, Aged 7 Years, Kentucky Straight Bourbon Whiskey …",
+    "category": "Tech",
+    "price": 21.52,
+    "checkedAt": "2026-12-14T16:47:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H2FJ9B6G.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0dlck15kh",
+    "asin": "B0DLCK15KH",
+    "title": "Hitster Film- & Serien-Soundtracks – Deutsche Erweiterung",
+    "category": "Spielzeug & LEGO",
+    "price": 6.99,
+    "oldPrice": 7.98,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-14T15:47:06.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DLCK15KH.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T16:52:18.656Z"
+  },
+  {
+    "id": "auto-b0ggqm4v1g",
+    "asin": "B0GGQM4V1G",
+    "title": "UGREEN Magnetische Kabelhalter, 6 Stück, selbstklebend, 360° drehbar, …",
+    "subtitle": "🔥 293° bei mydealz",
+    "category": "Tech",
+    "price": 6.65,
+    "checkedAt": "2026-12-14T16:37:19.000Z",
+    "image": "https://static.mydealz.de/threads/raw/570t5/2880261_1/re/768x768/qt/55/2880261_1.jpg",
+    "temperature": 293,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T16:52:11.599Z"
+  },
+  {
+    "id": "auto-b077mksxdl",
+    "asin": "B077MKSXDL",
+    "title": "PUMA Unisex ST Runner v2 Full L Sneaker, White-White, 44 EU",
+    "category": "Mode & Reise",
+    "price": 30.95,
+    "oldPrice": 59.95,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-14T16:41:58.000Z",
+    "image": "https://m.media-amazon.com/images/P/B077MKSXDL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T16:51:59.820Z"
+  },
+  {
     "id": "auto-b0bw426jyg",
     "asin": "B0BW426JYG",
     "title": "DENKRIESEN Stadt Land VOLLPFOSTEN Kartenspiel Sonderedition 240 …",
@@ -1668,18 +1727,6 @@
     "telegramPostedAt": "2026-12-13T19:13:28.095Z"
   },
   {
-    "id": "queue-b0fgd6jn7y",
-    "asin": "B0FGD6JN7Y",
-    "title": "OSRAM smarte Außensteckdose IP44",
-    "subtitle": "Wetterfeste smarte Steckdose für Garten, Balkon und Terrasse.",
-    "category": "Smart Home",
-    "price": 11.99,
-    "checkedAt": "2026-12-13T16:44:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FGD6JN7Y.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T19:13:08.034Z"
-  },
-  {
     "id": "auto-b0fbgvyvjn",
     "asin": "B0FBGVYVJN",
     "title": "Jacobs Kapsel Adventskalender, 24 Espresso/Lungo Kapseln, Nespresso* …",
@@ -1806,16 +1853,5 @@
     "temperature": 246,
     "source": "auto",
     "telegramPostedAt": "2026-12-13T17:00:35.787Z"
-  },
-  {
-    "id": "auto-b0gvgcsxgp",
-    "asin": "B0GVGCSXGP",
-    "title": "adidas Herren Galaxy 8 M Laufschuhe / Sneaker für 34,99 [Prime]",
-    "category": "Mode & Reise",
-    "price": 34.99,
-    "checkedAt": "2026-12-13T16:44:08.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GVGCSXGP.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T16:45:44.846Z"
   }
 ]
