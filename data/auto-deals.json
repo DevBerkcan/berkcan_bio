@@ -1,5 +1,39 @@
 [
   {
+    "id": "auto-b0fskwfz13",
+    "asin": "B0FSKWFZ13",
+    "title": "Sharkoon Skiller SGM30W – Kabellose Gaming-Maus, 6.000 DPI, RGB, …",
+    "category": "Computer",
+    "price": 19.99,
+    "checkedAt": "2026-12-14T13:13:27.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FSKWFZ13.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0cqjsmj3j",
+    "asin": "B0CQJSMJ3J",
+    "title": "Suzume - Collectors Edition - [Blu-ray & DVD]",
+    "category": "Bücher & Filme",
+    "price": 23.97,
+    "checkedAt": "2026-12-14T13:17:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CQJSMJ3J.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T13:23:25.169Z"
+  },
+  {
+    "id": "auto-b09g9fxf8l",
+    "asin": "B09G9FXF8L",
+    "title": "Pastewka - Die komplette Serie: Staffel 1-10 & Weihnachtsspecial …",
+    "subtitle": "🔥 249° bei mydealz",
+    "category": "Tech",
+    "price": 45.89,
+    "checkedAt": "2026-12-14T13:20:30.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09G9FXF8L.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 249,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T13:23:19.971Z"
+  },
+  {
     "id": "auto-b0h97v9gdv",
     "asin": "B0H97V9GDV",
     "title": "Meross Matter Rolladen Gurtwickler Elektrisch Unterputz",
