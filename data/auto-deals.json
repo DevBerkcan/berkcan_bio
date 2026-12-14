@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b06xdg76lc",
+    "asin": "B06XDG76LC",
+    "title": "VICTORINOX Forester Wood",
+    "category": "Tech",
+    "price": 43.28,
+    "checkedAt": "2026-12-14T19:31:13.000Z",
+    "image": "https://m.media-amazon.com/images/P/B06XDG76LC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T19:34:37.229Z"
+  },
+  {
+    "id": "auto-b0fzpwyp5q",
+    "asin": "B0FZPWYP5Q",
+    "title": "Ring Außenkamera 2K, Akku",
+    "category": "Foto & Video",
+    "price": 49.99,
+    "checkedAt": "2026-12-14T19:33:19.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FZPWYP5Q.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T19:34:31.818Z"
+  },
+  {
     "id": "auto-b0cfkmwxbr",
     "asin": "B0CFKMWXBR",
     "title": "Treedix USB-Kabeltester mit LEDs für Typ-C, Typ A/B,…",
@@ -1793,29 +1815,5 @@
     "image": "https://m.media-amazon.com/images/P/B0D5CJQKG6.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-13T19:57:50.382Z"
-  },
-  {
-    "id": "auto-b0bpzxm6x3",
-    "asin": "B0BPZXM6X3",
-    "title": "Cecotec PowerGyro 3500 Angle Set Akku-Schraubendreher",
-    "category": "Tech",
-    "price": 15.69,
-    "oldPrice": 30.09,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-13T19:28:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BPZXM6X3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T19:43:06.104Z"
-  },
-  {
-    "id": "auto-b075vw6zzs",
-    "asin": "B075VW6ZZS",
-    "title": "„Nur ein toter Bug ist ein guter Bug!“ - Starship Troopers (Blu-ray) …",
-    "category": "Bücher & Filme",
-    "price": 8.07,
-    "checkedAt": "2026-12-13T19:23:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B075VW6ZZS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T19:28:15.389Z"
   }
 ]
