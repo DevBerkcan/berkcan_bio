@@ -1,5 +1,19 @@
 [
   {
+    "id": "queue-b0dkkh9h5v",
+    "asin": "B0DKKH9H5V",
+    "title": "Philips Airfryer 1000 NA154/00 – 7,1 L, 2 Garzonen",
+    "subtitle": "Heißluftfritteuse mit 2450 W, flexiblem 7,1-L-Korb und zwei Garzonen.",
+    "category": "Küche",
+    "price": 79.78,
+    "oldPrice": 90.99,
+    "checkedAt": "2026-12-14T06:59:36.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DKKH9H5V.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 117,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T07:40:46.389Z"
+  },
+  {
     "id": "auto-b09hv3329d",
     "asin": "B09HV3329D",
     "title": "BLACKROLL FASCIA GUN Massagepistole",
@@ -222,7 +236,8 @@
     "price": 199,
     "checkedAt": "2026-12-14T01:04:24.000Z",
     "image": "https://m.media-amazon.com/images/P/B09NQHM64V.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T07:41:13.384Z"
   },
   {
     "id": "auto-b0gr5znhrz",
@@ -252,7 +267,8 @@
     "price": 66,
     "checkedAt": "2026-12-14T00:07:56.000Z",
     "image": "https://static.mydealz.de/threads/raw/A8uN9/2894981_1/re/768x768/qt/55/2894981_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T07:41:08.647Z"
   },
   {
     "id": "auto-b0h3pstzxx",
