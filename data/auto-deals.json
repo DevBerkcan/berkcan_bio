@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b01d8ik55k",
+    "asin": "B01D8IK55K",
+    "title": "MUSTANG Herren Jeans Hose Oregon Tapered Blau 583 98% Baumwolle …",
+    "category": "Mode & Reise",
+    "price": 44.92,
+    "checkedAt": "2026-12-14T19:02:10.000Z",
+    "image": "https://static.mydealz.de/threads/raw/L7lT1/2895543_1/re/768x768/qt/55/2895543_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T19:05:08.604Z"
+  },
+  {
     "id": "auto-b0fkgt9yn6",
     "asin": "B0FKGT9YN6",
     "title": "Xbox Wireless Controller Heart Breaker Special Edition",
@@ -1657,17 +1668,6 @@
     "telegramPostedAt": "2026-12-13T22:39:20.079Z"
   },
   {
-    "id": "auto-b01n7dwpkk",
-    "asin": "B01N7DWPKK",
-    "title": "LEGO Icons Star Trek: U.S.S. Enterprise NCC-1701-D - 10356",
-    "category": "Spielzeug & LEGO",
-    "price": 303.99,
-    "checkedAt": "2026-12-13T19:01:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01N7DWPKK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T22:10:12.647Z"
-  },
-  {
     "id": "auto-b0dhys957b",
     "asin": "B0DHYS957B",
     "title": "SimsalaGrimm - Die komplette Serie - Special Edition ~ 35,20€",
@@ -1712,17 +1712,6 @@
     "image": "https://m.media-amazon.com/images/P/B0F2NC69KK.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-13T20:42:21.072Z"
-  },
-  {
-    "id": "auto-b0h4m5frzy",
-    "asin": "B0H4M5FRZY",
-    "title": "PLAYMOBIL | WWE Figuren | Wrestling-Stars mit Hulk Hogan, Stone Cold …",
-    "category": "Spielzeug & LEGO",
-    "price": 39.99,
-    "checkedAt": "2026-12-13T18:58:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H4M5FRZY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T20:27:43.331Z"
   },
   {
     "id": "auto-b01cgw16uw",
@@ -1813,18 +1802,5 @@
     "image": "https://m.media-amazon.com/images/P/B08KG78XDC.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-13T19:13:28.095Z"
-  },
-  {
-    "id": "auto-b0fbgvyvjn",
-    "asin": "B0FBGVYVJN",
-    "title": "Jacobs Kapsel Adventskalender, 24 Espresso/Lungo Kapseln, Nespresso* …",
-    "category": "Küche",
-    "price": 6.99,
-    "oldPrice": 14.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-13T18:53:39.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FBGVYVJN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T18:58:41.814Z"
   }
 ]
