@@ -1,5 +1,60 @@
 [
   {
+    "id": "auto-b00gjkdx0y",
+    "asin": "B00GJKDX0Y",
+    "title": "Trangia Alu Brotdose - klein - mit Griff (Mess Tin 210)",
+    "category": "Tech",
+    "price": 7.95,
+    "checkedAt": "2026-12-14T10:14:23.000Z",
+    "image": "https://static.mydealz.de/threads/raw/Qrbti/2895203_1/re/768x768/qt/55/2895203_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0851z6s6h",
+    "asin": "B0851Z6S6H",
+    "title": "Paladone Super Mario Super Stern",
+    "category": "Tech",
+    "price": 12.74,
+    "checkedAt": "2026-12-14T10:16:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0851Z6S6H.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0h8784g78",
+    "asin": "B0H8784G78",
+    "title": "The Crew Motorfest - [Nintendo Switch 2 - Key Card] |",
+    "category": "Gaming",
+    "price": 29.99,
+    "checkedAt": "2026-12-14T10:18:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H8784G78.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T10:24:55.805Z"
+  },
+  {
+    "id": "auto-b0fkmjjgnc",
+    "asin": "B0FKMJJGNC",
+    "title": "DREAM PAIRS Damen Outdoor Winter Schneestiefel [Prime] Größen 38-43;",
+    "category": "Tech",
+    "price": 29.99,
+    "checkedAt": "2026-12-14T10:21:56.000Z",
+    "image": "https://static.mydealz.de/threads/raw/pezDH/2895212_1/re/768x768/qt/55/2895212_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T10:24:50.984Z"
+  },
+  {
+    "id": "auto-b0d5ywbp5n",
+    "asin": "B0D5YWBP5N",
+    "title": "RING Intercom Audio & VIdeo Weihnachts-Sale",
+    "subtitle": "🔥 365° bei mydealz",
+    "category": "Amazon-Geräte",
+    "price": 29.99,
+    "checkedAt": "2026-12-14T10:07:26.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D5YWBP5N.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 365,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T10:24:44.792Z"
+  },
+  {
     "id": "auto-b0fhkvphzz",
     "asin": "B0FHKVPHZZ",
     "title": "Bicycle Stargazer 203, Grey",
@@ -1488,16 +1543,5 @@
     "temperature": 374,
     "source": "auto",
     "telegramPostedAt": "2026-12-13T10:36:58.622Z"
-  },
-  {
-    "id": "auto-b0djw9kbxw",
-    "asin": "B0DJW9KBXW",
-    "title": "BRILONER Boja LED Akku-Tischlampe",
-    "category": "Tech",
-    "price": 7.95,
-    "checkedAt": "2026-12-13T10:12:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DJW9KBXW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T10:22:15.926Z"
   }
 ]
