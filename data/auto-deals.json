@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b0cfkmwxbr",
+    "asin": "B0CFKMWXBR",
+    "title": "Treedix USB-Kabeltester mit LEDs für Typ-C, Typ A/B,…",
+    "category": "Tech",
+    "price": 13.59,
+    "checkedAt": "2026-12-14T19:11:33.000Z",
+    "image": "https://static.mydealz.de/threads/raw/8uqOj/2895549_1/re/768x768/qt/55/2895549_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T19:19:55.399Z"
+  },
+  {
+    "id": "auto-b07w5jkfqc",
+    "asin": "B07W5JKFQC",
+    "title": "Logitech G203 LIGHTSYNC Gaming-Maus",
+    "category": "Computer",
+    "price": 16.9,
+    "oldPrice": 39.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-14T19:09:09.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07W5JKFQC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T19:19:48.566Z"
+  },
+  {
+    "id": "auto-b0dttrmbty",
+    "asin": "B0DTTRMBTY",
+    "title": "Princess Dampfbügeleisen 01.322890.01.001",
+    "category": "Haushalt",
+    "price": 13.01,
+    "oldPrice": 31.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-14T19:07:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DTTRMBTY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T19:19:42.834Z"
+  },
+  {
     "id": "auto-b01d8ik55k",
     "asin": "B01D8IK55K",
     "title": "MUSTANG Herren Jeans Hose Oregon Tapered Blau 583 98% Baumwolle …",
@@ -1771,17 +1808,6 @@
     "telegramPostedAt": "2026-12-13T19:43:06.104Z"
   },
   {
-    "id": "auto-b0b2dqznhs",
-    "asin": "B0B2DQZNHS",
-    "title": "JJC 6-Slot-SSD Speicherkarten Etui Tasche Aufbewahrung für M.2 …",
-    "category": "Computer",
-    "price": 12.29,
-    "checkedAt": "2026-12-13T19:17:48.000Z",
-    "image": "https://static.mydealz.de/threads/raw/nnVNo/2894874_1/re/768x768/qt/55/2894874_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T19:28:23.215Z"
-  },
-  {
     "id": "auto-b075vw6zzs",
     "asin": "B075VW6ZZS",
     "title": "„Nur ein toter Bug ist ein guter Bug!“ - Starship Troopers (Blu-ray) …",
@@ -1791,16 +1817,5 @@
     "image": "https://m.media-amazon.com/images/P/B075VW6ZZS.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-13T19:28:15.389Z"
-  },
-  {
-    "id": "auto-b08kg78xdc",
-    "asin": "B08KG78XDC",
-    "title": "Panasonic Haartrockner EH-NA63",
-    "category": "Haushalt",
-    "price": 48,
-    "checkedAt": "2026-12-13T19:07:23.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08KG78XDC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T19:13:28.095Z"
   }
 ]
