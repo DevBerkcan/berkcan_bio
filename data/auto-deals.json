@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b00hnrp5nk",
+    "asin": "B00HNRP5NK",
+    "title": "Scheppach elektrischer Seilzug HRS400 Flaschenzug Kettenzug mit …",
+    "category": "Tech",
+    "price": 109,
+    "checkedAt": "2026-12-14T14:20:52.000Z",
+    "image": "https://static.mydealz.de/threads/raw/CkODf/2895373_1/re/768x768/qt/55/2895373_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T14:37:57.959Z"
+  },
+  {
+    "id": "auto-b0966vykg3",
+    "asin": "B0966VYKG3",
+    "title": "SteelSeries Aerox 3 (2022)8.500 DPI Farbe: Snow oder Schwarz",
+    "category": "Tech",
+    "price": 35,
+    "checkedAt": "2026-12-14T14:27:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0966VYKG3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T14:37:51.508Z"
+  },
+  {
+    "id": "auto-b0g6156269",
+    "asin": "B0G6156269",
+    "title": "Corsair Galleon 100 SD Mechanische Gaming-Tastatur Gaming Tastatur",
+    "category": "Computer",
+    "price": 279,
+    "oldPrice": 349.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-14T14:35:04.000Z",
+    "image": "https://static.mydealz.de/threads/raw/qwMa0/2895382_1/re/768x768/qt/55/2895382_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T14:37:40.149Z"
+  },
+  {
     "id": "auto-b0cwvzrmcx",
     "asin": "B0CWVZRMCX",
     "title": "Amazon Fire TV Soundbar, 2.0-Lautsprecher mit DTS Virtual:X und Dolby …",
@@ -1813,40 +1848,5 @@
     "image": "https://m.media-amazon.com/images/P/B0F95PH39S.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-13T14:47:28.618Z"
-  },
-  {
-    "id": "auto-b0fscbslxr",
-    "asin": "B0FSCBSLXR",
-    "title": "Emsa oneClick, Vorratsdosen, 5-tlg. 1,2L",
-    "category": "Tech",
-    "price": 27.77,
-    "checkedAt": "2026-12-13T14:29:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FSCBSLXR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T14:32:51.991Z"
-  },
-  {
-    "id": "auto-b07nwt6yld",
-    "asin": "B07NWT6YLD",
-    "title": "Amazon Basics 12er-Pack wiederaufladbare AA-NiMH-Batterien, 2400 mAh, …",
-    "category": "Tech",
-    "price": 10.03,
-    "checkedAt": "2026-12-13T14:30:27.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07NWT6YLD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T14:32:46.779Z"
-  },
-  {
-    "id": "auto-b0gt4zrdxw",
-    "asin": "B0GT4ZRDXW",
-    "title": "Tefal Ingenio Comfort Max: 8-teiliges Kochgeschirr mit 2 abnehmbaren …",
-    "subtitle": "🔥 160° bei mydealz",
-    "category": "Küche",
-    "price": 85.49,
-    "checkedAt": "2026-12-13T14:29:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GT4ZRDXW.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 160,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T14:32:37.710Z"
   }
 ]
