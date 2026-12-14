@@ -1,5 +1,28 @@
 [
   {
+    "id": "auto-b0crjx8t67",
+    "asin": "B0CRJX8T67",
+    "title": "Turtle Beach VelocityOne Race Direct-Drive-SIM-Lenkrad & Pedale, Xbox …",
+    "category": "Gaming",
+    "price": 322.6,
+    "checkedAt": "2026-12-14T07:59:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CRJX8T67.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T08:10:43.599Z"
+  },
+  {
+    "id": "queue-b0002bacb4",
+    "asin": "B0002BACB4",
+    "title": "Shure Beta 58A dynamisches Gesangsmikrofon",
+    "subtitle": "Bühnenklassiker mit Supernieren-Charakteristik für Gesang und Streaming.",
+    "category": "Audio",
+    "price": 151.13,
+    "checkedAt": "2026-12-14T06:55:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0002BACB4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T08:10:24.250Z"
+  },
+  {
     "id": "auto-b0b9hld439",
     "asin": "B0B9HLD439",
     "title": "Alone in the Dark [2024] - Playstation 5",
@@ -1263,40 +1286,5 @@
     "image": "https://static.mydealz.de/threads/raw/lRs3N/2894518_1/re/768x768/qt/55/2894518_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-13T08:39:04.797Z"
-  },
-  {
-    "id": "auto-b0gfn1tqsd",
-    "asin": "B0GFN1TQSD",
-    "title": "Ninja HyperHeat 9-in-1 Schnellkochtopf & Reiskocher",
-    "category": "Küche",
-    "price": 89.99,
-    "checkedAt": "2026-12-13T07:58:23.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GFN1TQSD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T08:09:52.437Z"
-  },
-  {
-    "id": "auto-b0h62mftg7",
-    "asin": "B0H62MFTG7",
-    "title": "Google Pixel Watch 5 (41 mm) - Smartwatch - Pyrite Case/Olive Band, …",
-    "category": "Smartphone & Tablet",
-    "price": 349,
-    "checkedAt": "2026-12-13T08:07:36.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H62MFTG7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T08:09:42.807Z"
-  },
-  {
-    "id": "auto-b0fjxxwwyb",
-    "asin": "B0FJXXWWYB",
-    "title": "Battlefield 6 - PS5 Playstation - Disc - EA/BF Studios - USK 18",
-    "subtitle": "🔥 376° bei mydealz",
-    "category": "Gaming",
-    "price": 22.82,
-    "checkedAt": "2026-12-13T07:59:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FJXXWWYB.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 376,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T08:09:36.610Z"
   }
 ]
