@@ -1,0 +1,40 @@
+[
+  {
+    "asin": "B0DKKH9H5V",
+    "title": "Philips Airfryer 1000 NA154/00 – 7,1 L, 2 Garzonen",
+    "price": 79.78,
+    "oldPrice": 90.99,
+    "note": "Heißluftfritteuse mit 2450 W, flexiblem 7,1-L-Korb und zwei Garzonen.",
+    "category": "Haushalt",
+    "temperature": 117,
+    "image": "https://static.mydealz.de/threads/raw/KKIRq/2894573_1/re/768x768/qt/55/2894573_1.jpg",
+    "addedAt": "2026-12-14T06:59:36.000Z"
+  },
+  {
+    "asin": "B0GR5ZNHRZ",
+    "title": "Xbox Wireless Controller – Forza Horizon 6 Limited Edition",
+    "price": 64.99,
+    "note": "Limitierter Controller für Xbox Series X|S, Xbox One, PC und Cloud-Geräte.",
+    "category": "Gaming",
+    "image": "https://static.mydealz.de/threads/raw/6iAwx/2894980_1/re/768x768/qt/55/2894980_1.jpg",
+    "addedAt": "2026-12-14T00:07:19.000Z"
+  },
+  {
+    "asin": "B0002BACB4",
+    "title": "Shure Beta 58A dynamisches Gesangsmikrofon",
+    "price": 151.13,
+    "note": "Bühnenklassiker mit Supernieren-Charakteristik für Gesang und Streaming.",
+    "category": "Audio",
+    "image": "https://static.mydealz.de/threads/raw/t00xD/2895077_1/re/768x768/qt/55/2895077_1.jpg",
+    "addedAt": "2026-12-14T06:55:41.000Z"
+  },
+  {
+    "asin": "B09NQHM64V",
+    "title": "Einhell GE-ST 36/40 Li E Akku-Schneefräse (ohne Akku)",
+    "price": 199.99,
+    "note": "Akku-Schneefräse von Einhell – Achtung: Akku nicht im Lieferumfang.",
+    "category": "Werkzeug",
+    "image": "https://static.mydealz.de/threads/raw/norRq/2894997_1/re/768x768/qt/55/2894997_1.jpg",
+    "addedAt": "2026-12-14T01:04:24.000Z"
+  }
+]
