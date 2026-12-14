@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0fr9fc68h",
+    "asin": "B0FR9FC68H",
+    "title": "LEGO Bluey: Blueys Familie Steinen",
+    "category": "Spielzeug & LEGO",
+    "price": 41.99,
+    "oldPrice": 69.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-14T19:12:34.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FR9FC68H.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-14T20:48:01.898Z"
+  },
+  {
     "id": "auto-b075x6wrjv",
     "asin": "B075X6WRJV",
     "title": "WMF 1-Ei-Eierkocher MyEgg mit Eierbecher - Härtegradeinstellung, …",
@@ -1748,51 +1761,5 @@
     "image": "https://m.media-amazon.com/images/P/B081KJ1NJY.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-13T22:39:20.079Z"
-  },
-  {
-    "id": "auto-b0dhys957b",
-    "asin": "B0DHYS957B",
-    "title": "SimsalaGrimm - Die komplette Serie - Special Edition ~ 35,20€",
-    "category": "Tech",
-    "price": 35.2,
-    "checkedAt": "2026-12-13T20:43:36.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DHYS957B.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T20:57:15.525Z"
-  },
-  {
-    "id": "auto-b005cttuau",
-    "asin": "B005CTTUAU",
-    "title": "Schott NYC LC1259 B3 Lammfell-Fliegerjacke in Braun oder Schwarz",
-    "category": "Mode & Reise",
-    "price": 354.16,
-    "checkedAt": "2026-12-13T20:47:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B005CTTUAU.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T20:57:10.177Z"
-  },
-  {
-    "id": "auto-b0fc2795dt",
-    "asin": "B0FC2795DT",
-    "title": "Amazon - Technics EAH-AZ-100 - True Wireless Earbuds TWS Kopfhörer in …",
-    "subtitle": "🔥 112° bei mydealz",
-    "category": "Audio",
-    "price": 199,
-    "checkedAt": "2026-12-13T20:39:40.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FC2795DT.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 112,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T20:56:59.956Z"
-  },
-  {
-    "id": "auto-b0f2nc69kk",
-    "asin": "B0F2NC69KK",
-    "title": "Xbox Wireless Controller – Carbon Black Series X|S, One, PCs, TVs, …",
-    "category": "Gaming",
-    "price": 53.89,
-    "checkedAt": "2026-12-13T20:33:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F2NC69KK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-13T20:42:21.072Z"
   }
 ]
