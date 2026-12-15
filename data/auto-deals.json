@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0hhmp8hbz",
+    "asin": "B0HHMP8HBZ",
+    "title": "Xiaomi 18 Pro 12+512GB Red",
+    "category": "Smartphone & Tablet",
+    "price": 1359.9,
+    "checkedAt": "2026-12-15T15:05:48.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HHMP8HBZ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T15:11:35.621Z"
+  },
+  {
     "id": "auto-b001bpdrte",
     "asin": "B001BPDRTE",
     "title": "ABUS Kettenschloss Steel-O-Chain 880 – Fahrradschloss aus gehärtetem …",
@@ -1409,16 +1420,5 @@
     "image": "https://m.media-amazon.com/images/P/B006MF37YI.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-14T15:22:45.211Z"
-  },
-  {
-    "id": "auto-b0f5b9sygt",
-    "asin": "B0F5B9SYGT",
-    "title": "6 Paar Adidas Cushioned Crew Socken • 31 - 51 |",
-    "category": "Tech",
-    "price": 14.38,
-    "checkedAt": "2026-12-14T15:03:55.000Z",
-    "image": "https://static.mydealz.de/threads/raw/ywyDD/2895401_1/re/768x768/qt/55/2895401_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T15:07:44.435Z"
   }
 ]
