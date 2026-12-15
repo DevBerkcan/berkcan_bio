@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0djmrpqfc",
+    "asin": "B0DJMRPQFC",
+    "title": "WINMAU Plasma Dartboard-Lichtpaket - Schwarzes 360-Grad-Licht mit …",
+    "category": "Tech",
+    "price": 89.95,
+    "checkedAt": "2026-12-15T09:18:22.000Z",
+    "image": "https://static.mydealz.de/threads/raw/X1Cwi/2895836_1/re/768x768/qt/55/2895836_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T09:31:31.953Z"
+  },
+  {
     "id": "auto-b09kb8ggn1",
     "asin": "B09KB8GGN1",
     "title": "ASUS PROART X870E-Creator WiFi Mainboard Sockel AM5",
@@ -1595,17 +1606,6 @@
     "telegramPostedAt": "2026-12-14T10:24:44.792Z"
   },
   {
-    "id": "auto-b0fhkvphzz",
-    "asin": "B0FHKVPHZZ",
-    "title": "Bicycle Stargazer 203, Grey",
-    "category": "Spielzeug & LEGO",
-    "price": 7.46,
-    "checkedAt": "2026-12-14T09:18:39.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FHKVPHZZ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T11:10:14.632Z"
-  },
-  {
     "id": "auto-b0btdqflx8",
     "asin": "B0BTDQFLX8",
     "title": "CHERRY MX 2.0S, Mechanische Gaming-Tastatur, Deutsch QWERTZ, MX RED, …",
@@ -1661,38 +1661,5 @@
     "image": "https://static.mydealz.de/threads/raw/Eu1d1/2895175_1/re/768x768/qt/55/2895175_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-14T09:55:07.495Z"
-  },
-  {
-    "id": "auto-b0gsgwzzh9",
-    "asin": "B0GSGWZZH9",
-    "title": "LG OLED48B68LA 48 Zoll 4K OLED AI TV",
-    "category": "TV & Heimkino",
-    "price": 706.3,
-    "checkedAt": "2026-12-14T09:19:23.000Z",
-    "image": "https://static.mydealz.de/threads/raw/scgiI/2895156_1/re/768x768/qt/55/2895156_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T09:40:16.138Z"
-  },
-  {
-    "id": "auto-b0gp8x176f",
-    "asin": "B0GP8X176F",
-    "title": "SodaStream Crystal 3.0 Set",
-    "category": "Tech",
-    "price": 89.99,
-    "checkedAt": "2026-12-14T09:20:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GP8X176F.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T09:25:34.582Z"
-  },
-  {
-    "id": "auto-b0d45rhlsd",
-    "asin": "B0D45RHLSD",
-    "title": "De'Longhi Magnifica Evo Kaffeevollautomat ECAM292.81.SB – 7 Rezepte & …",
-    "category": "Küche",
-    "price": 399,
-    "checkedAt": "2026-12-14T09:23:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D45RHLSD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T09:25:29.138Z"
   }
 ]
