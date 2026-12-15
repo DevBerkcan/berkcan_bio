@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0h7jqz3wc",
+    "asin": "B0H7JQZ3WC",
+    "title": "EA FC 27 PS5 [PRIME]",
+    "category": "Gaming",
+    "price": 37.99,
+    "checkedAt": "2026-12-15T07:36:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H7JQZ3WC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T08:17:08.276Z"
+  },
+  {
     "id": "auto-b00jld4m24",
     "asin": "B00JLD4M24",
     "title": "Einhell TH-OS 1016 Multischleifer",
@@ -1397,19 +1408,6 @@
     "image": "https://m.media-amazon.com/images/P/B07TPW789G.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-14T10:39:41.297Z"
-  },
-  {
-    "id": "auto-b0h1wmhnl1",
-    "asin": "B0H1WMHNL1",
-    "title": "Flip 7 Voll Fies!",
-    "category": "Spielzeug & LEGO",
-    "price": 9.99,
-    "oldPrice": 15.65,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-14T08:12:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H1WMHNL1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T10:39:31.696Z"
   },
   {
     "id": "auto-b00gjkdx0y",
