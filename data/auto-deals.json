@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0gmytn2ym",
+    "asin": "B0GMYTN2YM",
+    "title": "Prime: Die Ärzte: Live - Nach Uns die Sintflut 3 Vinyl LP",
+    "category": "Tech",
+    "price": 26.58,
+    "checkedAt": "2026-12-15T15:45:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GMYTN2YM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T15:55:55.228Z"
+  },
+  {
+    "id": "auto-b0hd64pv1x",
+    "asin": "B0HD64PV1X",
+    "title": "Baseus VC2 Flex Ultra Handyhalterung Auto mit elektronischem …",
+    "category": "Tech",
+    "price": 29.99,
+    "checkedAt": "2026-12-15T15:53:01.000Z",
+    "image": "https://static.mydealz.de/threads/raw/McvIg/2896055_1/re/768x768/qt/55/2896055_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T15:55:43.755Z"
+  },
+  {
     "id": "auto-b0fk5xzmgv",
     "asin": "B0FK5XZMGV",
     "title": "Philips Body Groomer 7000 Series BG7485/30 Körperrasierer & Trimmer",
@@ -1232,19 +1254,6 @@
     "telegramPostedAt": "2026-12-14T17:07:23.218Z"
   },
   {
-    "id": "auto-b0dlck15kh",
-    "asin": "B0DLCK15KH",
-    "title": "Hitster Film- & Serien-Soundtracks – Deutsche Erweiterung",
-    "category": "Spielzeug & LEGO",
-    "price": 6.99,
-    "oldPrice": 7.98,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-14T15:47:06.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DLCK15KH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T16:52:18.656Z"
-  },
-  {
     "id": "auto-b0ggqm4v1g",
     "asin": "B0GGQM4V1G",
     "title": "UGREEN Magnetische Kabelhalter, 6 Stück, selbstklebend, 360° drehbar, …",
@@ -1269,28 +1278,6 @@
     "image": "https://m.media-amazon.com/images/P/B077MKSXDL.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-14T16:51:59.820Z"
-  },
-  {
-    "id": "auto-b0bw426jyg",
-    "asin": "B0BW426JYG",
-    "title": "DENKRIESEN Stadt Land VOLLPFOSTEN Kartenspiel Sonderedition 240 …",
-    "category": "Spielzeug & LEGO",
-    "price": 14.99,
-    "checkedAt": "2026-12-14T15:44:08.000Z",
-    "image": "https://static.mydealz.de/threads/raw/d1Ndn/2895429_1/re/768x768/qt/55/2895429_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T17:07:38.708Z"
-  },
-  {
-    "id": "auto-b0dyf4m48r",
-    "asin": "B0DYF4M48R",
-    "title": "Ravensburger Lotti Karotti - Kinderspiel inklusive Quartett …",
-    "category": "Spielzeug & LEGO",
-    "price": 20.99,
-    "checkedAt": "2026-12-14T15:44:12.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DYF4M48R.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T16:37:22.414Z"
   },
   {
     "id": "auto-b0d6p3rlxp",
@@ -1350,17 +1337,6 @@
     "telegramPostedAt": "2026-12-14T16:22:08.999Z"
   },
   {
-    "id": "auto-b00xkof05s",
-    "asin": "B00XKOF05S",
-    "title": "MacGyver (1985-92) - Komplette Serie - Richard Dean Anderson - IMDb …",
-    "category": "Tech",
-    "price": 55.85,
-    "checkedAt": "2026-12-14T15:53:27.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00XKOF05S.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T16:07:34.313Z"
-  },
-  {
     "id": "auto-b019rewcyg",
     "asin": "B019REWCYG",
     "title": "Con Air (Uncut) ~7,07€",
@@ -1383,29 +1359,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GRBPC311.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-14T16:07:17.270Z"
-  },
-  {
-    "id": "auto-b00bq6rsde",
-    "asin": "B00BQ6RSDE",
-    "title": "Snickers Schokoriegel, Schokolade mit Karamell und Erdnüssen, 32 x 50 …",
-    "category": "Lebensmittel & Drinks",
-    "price": 17.89,
-    "checkedAt": "2026-12-14T15:51:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00BQ6RSDE.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T15:52:35.868Z"
-  },
-  {
-    "id": "auto-b0dlgn1sc5",
-    "asin": "B0DLGN1SC5",
-    "title": "Xenoblade Chronicles X: Definitive Edition – Nintendo Switch",
-    "category": "Gaming",
-    "price": 31.27,
-    "oldPrice": 43.61,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-14T15:46:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DLGN1SC5.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T15:52:24.447Z"
   }
 ]
