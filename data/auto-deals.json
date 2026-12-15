@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b00jld4m24",
+    "asin": "B00JLD4M24",
+    "title": "Einhell TH-OS 1016 Multischleifer",
+    "category": "Werkzeug",
+    "price": 22.8,
+    "checkedAt": "2026-12-15T07:48:39.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00JLD4M24.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T08:02:33.912Z"
+  },
+  {
+    "id": "auto-b09ztxvnvd",
+    "asin": "B09ZTXVNVD",
+    "title": "Metapen A8 iPad Stift 2018-2026, Magnetisch, Schnellladung",
+    "category": "Smartphone & Tablet",
+    "price": 16.99,
+    "checkedAt": "2026-12-15T07:50:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09ZTXVNVD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T08:02:28.439Z"
+  },
+  {
+    "id": "auto-b0c3hcd34r",
+    "asin": "B0C3HCD34R",
+    "title": "soundcore by Anker Q20i kabelloser Bluetooth Over-Ear-Kopfhörer",
+    "category": "Audio",
+    "price": 29.99,
+    "checkedAt": "2026-12-15T08:01:10.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C3HCD34R.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T08:02:19.341Z"
+  },
+  {
     "id": "auto-b000wknjba",
     "asin": "B000WKNJBA",
     "title": "tesafilm Klebeband – 33 m x 19 mm – 8 Rollen transparent",
@@ -1355,17 +1388,6 @@
     "telegramPostedAt": "2026-12-14T10:54:28.822Z"
   },
   {
-    "id": "auto-b0b5vlr6n5",
-    "asin": "B0B5VLR6N5",
-    "title": "Eichhorn Holzeisenbahn Schienen-Set, 10 Teile, ab 3 Jahren |",
-    "category": "Spielzeug & LEGO",
-    "price": 9.3,
-    "checkedAt": "2026-12-14T07:59:20.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0B5VLR6N5.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T11:25:20.989Z"
-  },
-  {
     "id": "auto-b07tpw789g",
     "asin": "B07TPW789G",
     "title": "Philips HC5630/15 Haarschneider mit 28 Längeneinstellungen",
@@ -1717,16 +1739,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GYT5QRZ6.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-14T08:40:20.280Z"
-  },
-  {
-    "id": "auto-b0crjx8t67",
-    "asin": "B0CRJX8T67",
-    "title": "Turtle Beach VelocityOne Race Direct-Drive-SIM-Lenkrad & Pedale, Xbox …",
-    "category": "Gaming",
-    "price": 322.6,
-    "checkedAt": "2026-12-14T07:59:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CRJX8T67.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T08:10:43.599Z"
   }
 ]
