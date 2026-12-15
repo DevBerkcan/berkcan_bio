@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0dsc7c6xj",
+    "asin": "B0DSC7C6XJ",
+    "title": "Touhou Spell Carnival – Standard Edition (PS5)",
+    "category": "Gaming",
+    "price": 13.24,
+    "checkedAt": "2026-12-15T09:49:20.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DSC7C6XJ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T10:00:55.938Z"
+  },
+  {
     "id": "auto-b0fqp5whsc",
     "asin": "B0FQP5WHSC",
     "title": "Amazon LEGO Disney Princess - Arielles Königliches Hochzeitsboot 43299",
@@ -1626,49 +1637,5 @@
     "temperature": 365,
     "source": "auto",
     "telegramPostedAt": "2026-12-14T10:24:44.792Z"
-  },
-  {
-    "id": "auto-b0btdqflx8",
-    "asin": "B0BTDQFLX8",
-    "title": "CHERRY MX 2.0S, Mechanische Gaming-Tastatur, Deutsch QWERTZ, MX RED, …",
-    "category": "Computer",
-    "price": 29.99,
-    "checkedAt": "2026-12-14T09:55:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BTDQFLX8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T10:10:05.395Z"
-  },
-  {
-    "id": "auto-b0c34437sn",
-    "asin": "B0C34437SN",
-    "title": "Duschdas 3-in-1 Duschgel & Shampoo Noire",
-    "category": "Beauty & Pflege",
-    "price": 5.58,
-    "checkedAt": "2026-12-14T09:55:53.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C34437SN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T10:09:55.682Z"
-  },
-  {
-    "id": "auto-b0h872htrs",
-    "asin": "B0H872HTRS",
-    "title": "Paw Patrol: Dinowelt [Switch 2] |",
-    "category": "Gaming",
-    "price": 26.99,
-    "checkedAt": "2026-12-14T09:47:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H872HTRS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T09:55:20.073Z"
-  },
-  {
-    "id": "auto-b077crkhll",
-    "asin": "B077CRKHLL",
-    "title": "GAUDER Magnetband selbstklebend, Magnetklebeband (3 m x 15 mm) -",
-    "category": "Tech",
-    "price": 8.49,
-    "checkedAt": "2026-12-14T09:48:42.000Z",
-    "image": "https://static.mydealz.de/threads/raw/TPDm4/2895181_1/re/768x768/qt/55/2895181_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T09:55:14.754Z"
   }
 ]
