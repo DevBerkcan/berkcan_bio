@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b07x45yht5",
+    "asin": "B07X45YHT5",
+    "title": "Victorinox Schweizer Taschenmesser Spartan Wood, 10 Funktionen, …",
+    "category": "Küche",
+    "price": 27.3,
+    "checkedAt": "2026-12-15T18:53:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07X45YHT5.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T19:07:33.334Z"
+  },
+  {
+    "id": "auto-b0f12qcj4w",
+    "asin": "B0F12QCJ4W",
+    "title": "Bloom Naturals Magnesium Komplex – 200 Kapseln",
+    "category": "Tech",
+    "price": 8.45,
+    "oldPrice": 12.95,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-15T18:54:32.000Z",
+    "image": "https://static.mydealz.de/threads/raw/vK6kw/2896142_1/re/768x768/qt/55/2896142_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T19:07:27.515Z"
+  },
+  {
     "id": "auto-b07qd5hkfz",
     "asin": "B07QD5HKFZ",
     "title": "Kopfkissen 40x80 cm, PARADIES Softy Top, medium",
@@ -1303,29 +1327,5 @@
     "image": "https://m.media-amazon.com/images/P/B07W5JKFQC.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-14T19:19:48.566Z"
-  },
-  {
-    "id": "auto-b0dttrmbty",
-    "asin": "B0DTTRMBTY",
-    "title": "Princess Dampfbügeleisen 01.322890.01.001",
-    "category": "Haushalt",
-    "price": 13.01,
-    "oldPrice": 31.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-14T19:07:02.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DTTRMBTY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T19:19:42.834Z"
-  },
-  {
-    "id": "auto-b01d8ik55k",
-    "asin": "B01D8IK55K",
-    "title": "MUSTANG Herren Jeans Hose Oregon Tapered Blau 583 98% Baumwolle …",
-    "category": "Mode & Reise",
-    "price": 44.92,
-    "checkedAt": "2026-12-14T19:02:10.000Z",
-    "image": "https://static.mydealz.de/threads/raw/L7lT1/2895543_1/re/768x768/qt/55/2895543_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T19:05:08.604Z"
   }
 ]
