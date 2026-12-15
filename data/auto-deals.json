@@ -1,5 +1,51 @@
 [
   {
+    "id": "auto-b007ttspzm",
+    "asin": "B007TTSPZM",
+    "title": "WIHA Drehmoment Schraubendreher easyTorque (36229) I fix eingestellt I …",
+    "category": "Tech",
+    "price": 17.99,
+    "checkedAt": "2026-12-15T07:17:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B007TTSPZM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T07:32:35.824Z"
+  },
+  {
+    "id": "auto-b07hwwbcmg",
+    "asin": "B07HWWBCMG",
+    "title": "Victorinox Taschenmesser Navy Camouflage, Klein, Classic SD, …",
+    "category": "Küche",
+    "price": 17.78,
+    "checkedAt": "2026-12-15T07:17:56.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07HWWBCMG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T07:32:30.530Z"
+  },
+  {
+    "id": "auto-b094tjkhc3",
+    "asin": "B094TJKHC3",
+    "title": "Testament - The Legacy - Vinyl LP",
+    "category": "Tech",
+    "price": 14.99,
+    "checkedAt": "2026-12-15T07:24:47.000Z",
+    "image": "https://m.media-amazon.com/images/P/B094TJKHC3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T07:32:20.831Z"
+  },
+  {
+    "id": "queue-b0fh9sjj5k",
+    "asin": "B0FH9SJJ5K",
+    "title": "ECOVACS WINBOT W2S OMNI Fensterputzroboter mit Station",
+    "subtitle": "6-in-1-Station, TruEdge-Randreinigung und 110 Minuten Akkulaufzeit.",
+    "category": "Haushalt",
+    "price": 278.55,
+    "oldPrice": 332.9,
+    "checkedAt": "2026-12-15T04:40:06.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FH9SJJ5K.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T07:32:04.680Z"
+  },
+  {
     "id": "auto-b0bx6f4gm4",
     "asin": "B0BX6F4GM4",
     "title": "ROCKBROS Fahrradklingel Retro Fahrrad Glocke 120 dB",
@@ -1647,32 +1693,6 @@
     "image": "https://m.media-amazon.com/images/P/B0GYT5QRZ6.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-14T08:40:20.280Z"
-  },
-  {
-    "id": "auto-b0c2cgk6gc",
-    "asin": "B0C2CGK6GC",
-    "title": "Super Mario Bowser Plüschfigur 27 cm",
-    "category": "Spielzeug & LEGO",
-    "price": 31.89,
-    "oldPrice": 49.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-14T07:18:28.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C2CGK6GC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T08:40:15.245Z"
-  },
-  {
-    "id": "auto-b0dpqv18th",
-    "asin": "B0DPQV18TH",
-    "title": "Mattel Disney Princess Ultimate Princess 13er Set mit 13 beweglichen …",
-    "category": "Spielzeug & LEGO",
-    "price": 122.19,
-    "oldPrice": 194.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-14T07:20:16.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DPQV18TH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T08:40:10.074Z"
   },
   {
     "id": "auto-b0crjx8t67",
