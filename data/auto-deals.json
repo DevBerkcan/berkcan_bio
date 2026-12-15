@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0dxfbqql4",
+    "asin": "B0DXFBQQL4",
+    "title": "SIKA - Epoxidharz Bodenbeschichtung - Sikafloor Garage - Kieselgrau - …",
+    "subtitle": "🔥 359° bei mydealz",
+    "category": "Tech",
+    "price": 126.65,
+    "checkedAt": "2026-12-15T21:26:54.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DXFBQQL4.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 359,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T21:34:54.137Z"
+  },
+  {
     "id": "auto-b0btycrjss",
     "asin": "B0BTYCRJSS",
     "title": "Soundcore by Anker P20i Kabellose Bluetooth Kopfhörer in-Ear, 10mm …",
@@ -1323,16 +1336,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GZQSBXGR.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-14T21:46:50.164Z"
-  },
-  {
-    "id": "auto-b0dzj3tbsv",
-    "asin": "B0DZJ3TBSV",
-    "title": "Samsung Galaxy S10 FE+ grau AI-Tablet, Android Tablet, 128 GB …",
-    "category": "Smartphone & Tablet",
-    "price": 385,
-    "checkedAt": "2026-12-14T21:24:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DZJ3TBSV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T21:32:16.325Z"
   }
 ]
