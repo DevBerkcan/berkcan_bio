@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b095m8whcr",
+    "asin": "B095M8WHCR",
+    "title": "KitchenAid Schneebesen, manueller Schaumschläger aus Edelstahl – …",
+    "category": "Tech",
+    "price": 10.19,
+    "checkedAt": "2026-12-15T04:52:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B095M8WHCR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0hfzxcpqt",
     "asin": "B0HFZXCPQT",
     "title": "Philips Hair Clipper Series 7000 HC7733/15 Haarschneider, 28 …",
@@ -1706,17 +1716,6 @@
     "telegramPostedAt": "2026-12-14T06:26:53.118Z"
   },
   {
-    "id": "auto-b0flf24y3z",
-    "asin": "B0FLF24Y3Z",
-    "title": "Twilight Imperium 4. Edition - Thunder’s Edge, Brettspiel, Erweiterung",
-    "category": "Spielzeug & LEGO",
-    "price": 74.3,
-    "checkedAt": "2026-12-14T05:00:55.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FLF24Y3Z.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T07:11:35.776Z"
-  },
-  {
     "id": "auto-b0fjm331jn",
     "asin": "B0FJM331JN",
     "title": "PHILIPS Multigroom Series 9000 All-in-One 23-teiliger Barttrimmer, …",
@@ -1796,17 +1795,6 @@
     "telegramPostedAt": "2026-12-14T07:55:55.142Z"
   },
   {
-    "id": "auto-b0f8qt2bfc",
-    "asin": "B0F8QT2BFC",
-    "title": "Löwenzahn - Gesamtedition mit Peter Lustig / 73 Folgen der Kult-Reihe …",
-    "category": "Tech",
-    "price": 49,
-    "checkedAt": "2026-12-14T05:00:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F8QT2BFC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T06:12:12.514Z"
-  },
-  {
     "id": "auto-b0bc15pbx7",
     "asin": "B0BC15PBX7",
     "title": "Thor - Love And Thunder 4K Blu-ray >>",
@@ -1837,16 +1825,5 @@
     "image": "https://m.media-amazon.com/images/P/B0C4BC51XC.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-14T06:56:47.187Z"
-  },
-  {
-    "id": "auto-b00k3lhjzk",
-    "asin": "B00K3LHJZK",
-    "title": "Victorinox Taschenmesser Evolution 10 Multitool 13",
-    "category": "Küche",
-    "price": 20.86,
-    "checkedAt": "2026-12-14T04:53:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00K3LHJZK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T07:26:19.381Z"
   }
 ]
