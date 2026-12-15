@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0f4kx6fyy",
+    "asin": "B0F4KX6FYY",
+    "title": "No Sleep For Kaname Date - From AI The Somnium Files Aiba Edition - …",
+    "category": "Tech",
+    "price": 19.47,
+    "checkedAt": "2026-12-15T11:03:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F4KX6FYY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T11:15:09.506Z"
+  },
+  {
+    "id": "auto-b0bzpqkwn3",
+    "asin": "B0BZPQKWN3",
+    "title": "Blumfeldt Feuerschalen & Feuerkörbe im Angebot z.B. Blumfeldt …",
+    "category": "Tech",
+    "price": 119.99,
+    "checkedAt": "2026-12-15T11:03:27.000Z",
+    "image": "https://static.mydealz.de/threads/raw/peWeg/2895901_1/re/768x768/qt/55/2895901_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T11:15:03.766Z"
+  },
+  {
+    "id": "auto-b09wywh49h",
+    "asin": "B09WYWH49H",
+    "title": "VAUDE Bike Facemask Warm II – Winddichte Gesichtsmaske mit Fleece für …",
+    "category": "Tech",
+    "price": 20.93,
+    "checkedAt": "2026-12-15T11:07:42.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09WYWH49H.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T11:14:52.281Z"
+  },
+  {
     "id": "auto-b097jsnf22",
     "asin": "B097JSNF22",
     "title": "Braun Elektrorasierer Scherkopf Series 5 54B",
@@ -855,19 +888,6 @@
     "telegramPostedAt": "2026-12-14T17:22:36.126Z"
   },
   {
-    "id": "auto-b0fg7jfdn8",
-    "asin": "B0FG7JFDN8",
-    "title": "UGREEN Bluetooth-Transmitter für Flugzeug & TV",
-    "category": "TV & Heimkino",
-    "price": 16.13,
-    "oldPrice": 20.3,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-14T11:07:32.000Z",
-    "image": "https://static.mydealz.de/threads/raw/EUiSO/2872479_1/re/768x768/qt/55/2872479_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T17:07:14.797Z"
-  },
-  {
     "id": "auto-b0fkbrdqy5",
     "asin": "B0FKBRDQY5",
     "title": "LTB Jeans Tinman Herren Jeans hergestellt aus Baumwollmischung - Größe …",
@@ -1522,75 +1542,5 @@
     "image": "https://static.mydealz.de/threads/raw/jbkj1/2895284_1/re/768x768/qt/55/2895284_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-14T11:54:35.668Z"
-  },
-  {
-    "id": "auto-b0fpdcmbds",
-    "asin": "B0FPDCMBDS",
-    "title": "Canon PIXMA TS4150I -WLAN-Multifunktionsdrucker Duplexdruck Kabelloses …",
-    "category": "Computer",
-    "price": 37.81,
-    "checkedAt": "2026-12-14T11:11:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPDCMBDS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T11:25:16.439Z"
-  },
-  {
-    "id": "auto-b0fc2sy56k",
-    "asin": "B0FC2SY56K",
-    "title": "Final Fantasy Tactics: The Ivalice Chronicles",
-    "subtitle": "🔥 365° bei mydealz",
-    "category": "Tech",
-    "price": 29.99,
-    "checkedAt": "2026-12-14T11:10:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FC2SY56K.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 365,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T11:25:06.122Z"
-  },
-  {
-    "id": "auto-b0hfmppyhz",
-    "asin": "B0HFMPPYHZ",
-    "title": "UGREEN Nexode Pro 45W GaN USB-C Ladegerät mit Smart Display + Gratis …",
-    "category": "Zubehör & Laden",
-    "price": 25.99,
-    "checkedAt": "2026-12-14T11:00:56.000Z",
-    "image": "https://static.mydealz.de/threads/raw/yTUH9/2895248_1/re/768x768/qt/55/2895248_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T11:09:52.811Z"
-  },
-  {
-    "id": "auto-b09kc1vklt",
-    "asin": "B09KC1VKLT",
-    "title": "Amazon Primer Bosch Sammy's Kräuterknochen mit Lamm Hunde Leckerlis …",
-    "category": "Tech",
-    "price": 12.99,
-    "checkedAt": "2026-12-14T11:06:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09KC1VKLT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T11:09:45.736Z"
-  },
-  {
-    "id": "auto-b0cdh7gdrn",
-    "asin": "B0CDH7GDRN",
-    "title": "Hue Festavia Lichterkette 20 m, 250 LEDs",
-    "category": "Smart Home",
-    "price": 139.9,
-    "checkedAt": "2026-12-14T11:08:24.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CDH7GDRN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T11:09:36.390Z"
-  },
-  {
-    "id": "auto-b0gvk3sw2p",
-    "asin": "B0GVK3SW2P",
-    "title": "EZVIZ CB8 Lite 4K (8 MP) – Akku-Überwachungskamera mit 360°-PTZ, …",
-    "subtitle": "🔥 179° bei mydealz",
-    "category": "Smart Home",
-    "price": 89.99,
-    "checkedAt": "2026-12-14T11:06:12.000Z",
-    "image": "https://static.mydealz.de/threads/raw/AAzMh/2839075_1/re/768x768/qt/55/2839075_1.jpg",
-    "temperature": 179,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T11:09:27.241Z"
   }
 ]
