@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0gkqslqr1",
+    "asin": "B0GKQSLQR1",
+    "title": "CETAPHIL Feuchtigkeitslotion für trockene & empfindliche Haut - …",
+    "category": "Tech",
+    "price": 14.06,
+    "checkedAt": "2026-12-15T19:41:53.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GKQSLQR1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T19:51:55.815Z"
+  },
+  {
+    "id": "auto-b00sv17qe8",
+    "asin": "B00SV17QE8",
+    "title": "Stabiles Schwerlastregal aus Stahl, verchromt, Lager-/Regal mit 5 …",
+    "category": "Tech",
+    "price": 29.9,
+    "checkedAt": "2026-12-15T19:42:53.000Z",
+    "image": "https://static.mydealz.de/threads/raw/FBhhl/2896161_1/re/768x768/qt/55/2896161_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T19:51:46.440Z"
+  },
+  {
     "id": "auto-b000s7zryy",
     "asin": "B000S7ZRYY",
     "title": "PROXXON 23349 Drehmomentschlüssel MC30 6-30Nm Antrieb 6,3mm",
@@ -1257,27 +1279,5 @@
     "temperature": 707,
     "source": "auto",
     "telegramPostedAt": "2026-12-14T21:02:48.422Z"
-  },
-  {
-    "id": "auto-b075x6wrjv",
-    "asin": "B075X6WRJV",
-    "title": "WMF 1-Ei-Eierkocher MyEgg mit Eierbecher - Härtegradeinstellung, …",
-    "category": "Tech",
-    "price": 17.49,
-    "checkedAt": "2026-12-14T19:49:07.000Z",
-    "image": "https://m.media-amazon.com/images/P/B075X6WRJV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T20:04:10.066Z"
-  },
-  {
-    "id": "auto-b0frftjkv8",
-    "asin": "B0FRFTJKV8",
-    "title": "EasySMX X05PRO Wireless Controller PC, Gaming Controller mit leise …",
-    "category": "Gaming",
-    "price": 29.74,
-    "checkedAt": "2026-12-14T19:47:17.000Z",
-    "image": "https://static.mydealz.de/threads/raw/K3m5M/2895567_1/re/768x768/qt/55/2895567_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T19:49:28.324Z"
   }
 ]
