@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0glyy7drj",
+    "asin": "B0GLYY7DRJ",
+    "title": "Midea V5 Waschmaschine 10 kg – WiFi & Schnellwäsche",
+    "category": "Haushalt",
+    "price": 400.98,
+    "checkedAt": "2026-12-15T10:16:26.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GLYY7DRJ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T10:30:32.802Z"
+  },
+  {
+    "id": "auto-b0dt9wshg6",
+    "asin": "B0DT9WSHG6",
+    "title": "Brennenstuhl Ecolor Steckdosenleiste 3-Fach mit Countdown Timer USB A …",
+    "category": "Smart Home",
+    "price": 13.19,
+    "checkedAt": "2026-12-15T10:16:45.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DT9WSHG6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T10:30:27.390Z"
+  },
+  {
+    "id": "auto-b0gxf9mtfb",
+    "asin": "B0GXF9MTFB",
+    "title": "Baseus Enerfill 100W + 240W Kabel Aktion USB-C Ladegerät …",
+    "category": "Zubehör & Laden",
+    "price": 28.99,
+    "checkedAt": "2026-12-15T10:20:33.000Z",
+    "image": "https://static.mydealz.de/threads/raw/7vqK5/2895872_1/re/768x768/qt/55/2895872_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T10:30:17.760Z"
+  },
+  {
     "id": "auto-b0d6qxcv21",
     "asin": "B0D6QXCV21",
     "title": "WORKPRO Japansäge 250 mm mit 0,6 mm SK5-Klinge, doppelseitiger Zahnung …",
@@ -1471,17 +1504,6 @@
     "telegramPostedAt": "2026-12-14T11:25:06.122Z"
   },
   {
-    "id": "auto-b0hg8tm5fw",
-    "asin": "B0HG8TM5FW",
-    "title": "TOSY Magnet Pyramid Splash, 12-teiliges Magnetpuzzle, 243 Magnete, …",
-    "category": "Spielzeug & LEGO",
-    "price": 17.99,
-    "checkedAt": "2026-12-14T10:23:47.000Z",
-    "image": "https://static.mydealz.de/threads/raw/Ob8MO/2895214_1/re/768x768/qt/55/2895214_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T11:10:10.209Z"
-  },
-  {
     "id": "auto-b0ft8xjzlx",
     "asin": "B0FT8XJZLX",
     "title": "Weihnachtlich-grüner Quartz-Chrono m. Stahlband: TIMEX Waterbury Ace …",
@@ -1592,38 +1614,5 @@
     "image": "https://m.media-amazon.com/images/P/B07TPW789G.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-14T10:39:41.297Z"
-  },
-  {
-    "id": "auto-b0851z6s6h",
-    "asin": "B0851Z6S6H",
-    "title": "Paladone Super Mario Super Stern",
-    "category": "Tech",
-    "price": 12.74,
-    "checkedAt": "2026-12-14T10:16:02.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0851Z6S6H.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T10:39:45.676Z"
-  },
-  {
-    "id": "auto-b0h8784g78",
-    "asin": "B0H8784G78",
-    "title": "The Crew Motorfest - [Nintendo Switch 2 - Key Card] |",
-    "category": "Gaming",
-    "price": 29.99,
-    "checkedAt": "2026-12-14T10:18:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H8784G78.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T10:24:55.805Z"
-  },
-  {
-    "id": "auto-b0fkmjjgnc",
-    "asin": "B0FKMJJGNC",
-    "title": "DREAM PAIRS Damen Outdoor Winter Schneestiefel [Prime] Größen 38-43;",
-    "category": "Tech",
-    "price": 29.99,
-    "checkedAt": "2026-12-14T10:21:56.000Z",
-    "image": "https://static.mydealz.de/threads/raw/pezDH/2895212_1/re/768x768/qt/55/2895212_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T10:24:50.984Z"
   }
 ]
