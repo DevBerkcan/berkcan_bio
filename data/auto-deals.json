@@ -1316,29 +1316,5 @@
     "temperature": 436,
     "source": "auto",
     "telegramPostedAt": "2026-12-14T18:06:43.402Z"
-  },
-  {
-    "id": "auto-b09hg2jymg",
-    "asin": "B09HG2JYMG",
-    "title": "Kevin - Allein zu Haus & Kevin - Allein in New York",
-    "category": "Tech",
-    "price": 8.74,
-    "checkedAt": "2026-12-14T17:32:40.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09HG2JYMG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T17:37:32.026Z"
-  },
-  {
-    "id": "auto-b0f6y9kw9j",
-    "asin": "B0F6Y9KW9J",
-    "title": "Braun Series 3 Elektrorasierer Scherkopf, 32B, Kompatibel mit Braun …",
-    "subtitle": "🔥 237° bei mydealz",
-    "category": "Beauty & Pflege",
-    "price": 18.7,
-    "checkedAt": "2026-12-14T17:25:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F6Y9KW9J.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 237,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T17:37:26.797Z"
   }
 ]
