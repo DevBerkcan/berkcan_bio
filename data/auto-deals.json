@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b09kb8ggn1",
+    "asin": "B09KB8GGN1",
+    "title": "ASUS PROART X870E-Creator WiFi Mainboard Sockel AM5",
+    "category": "Computer",
+    "price": 369,
+    "checkedAt": "2026-12-15T09:07:23.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09KB8GGN1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T09:16:46.992Z"
+  },
+  {
+    "id": "auto-b0btt5bhx3",
+    "asin": "B0BTT5BHX3",
+    "title": "Mepal Müslibecher Ellipse 300 ml – Joghurtbecher to go",
+    "category": "Lebensmittel & Drinks",
+    "price": 10.49,
+    "oldPrice": 12.06,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-15T09:09:52.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BTT5BHX3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T09:16:41.835Z"
+  },
+  {
+    "id": "auto-b0h1hktnjd",
+    "asin": "B0H1HKTNJD",
+    "title": "UGREEN FineTrack MagCards Kartenhalter & Tracker Karte",
+    "category": "Tech",
+    "price": 35.99,
+    "oldPrice": 47.8,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-15T09:05:53.000Z",
+    "image": "https://static.mydealz.de/threads/raw/0NF5p/2895825_1/re/768x768/qt/55/2895825_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T09:16:36.294Z"
+  },
+  {
     "id": "auto-b0d8ljwzpb",
     "asin": "B0D8LJWZPB",
     "title": "Amazon Luna Controller",
@@ -1626,16 +1663,6 @@
     "telegramPostedAt": "2026-12-14T09:55:07.495Z"
   },
   {
-    "id": "auto-b0g4984yk6",
-    "asin": "B0G4984YK6",
-    "title": "Fatal Frame II: Crimson Butterfly REMAKE [PS5] |",
-    "category": "Gaming",
-    "price": 24.99,
-    "checkedAt": "2026-12-14T09:14:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G4984YK6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
-  },
-  {
     "id": "auto-b0gsgwzzh9",
     "asin": "B0GSGWZZH9",
     "title": "LG OLED48B68LA 48 Zoll 4K OLED AI TV",
@@ -1667,42 +1694,5 @@
     "image": "https://m.media-amazon.com/images/P/B0D45RHLSD.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-14T09:25:29.138Z"
-  },
-  {
-    "id": "auto-b00fjj0f84",
-    "asin": "B00FJJ0F84",
-    "title": "Bud Spencer – Die große Plattfuß-Box [Blu-ray]",
-    "category": "Bücher & Filme",
-    "price": 21.07,
-    "oldPrice": 32.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-14T09:15:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00FJJ0F84.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T09:25:18.896Z"
-  },
-  {
-    "id": "auto-b08cxtzf5h",
-    "asin": "B08CXTZF5H",
-    "title": "Philips Wasserkocher, Schwarz, 1,7 L",
-    "category": "Küche",
-    "price": 24.68,
-    "checkedAt": "2026-12-14T09:08:52.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08CXTZF5H.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T09:10:16.087Z"
-  },
-  {
-    "id": "auto-b08ffhgyrp",
-    "asin": "B08FFHGYRP",
-    "title": "Hugo Boss Bottled 2020 Eau de Parfum",
-    "category": "Beauty & Pflege",
-    "price": 33.12,
-    "oldPrice": 50.63,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-14T09:03:43.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08FFHGYRP.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T09:10:10.835Z"
   }
 ]
