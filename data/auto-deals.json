@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0bx6f4gm4",
+    "asin": "B0BX6F4GM4",
+    "title": "ROCKBROS Fahrradklingel Retro Fahrrad Glocke 120 dB",
+    "category": "Sport & Outdoor",
+    "price": 10.99,
+    "checkedAt": "2026-12-15T07:02:45.000Z",
+    "image": "https://static.mydealz.de/threads/raw/uilTL/2895756_1/re/768x768/qt/55/2895756_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T07:17:42.609Z"
+  },
+  {
     "id": "auto-b0fpxdnxzh",
     "asin": "B0FPXDNXZH",
     "title": "LEGO Technic Bugatti Chiron Pur Sport Hypercar 42222",
@@ -1664,19 +1675,6 @@
     "telegramPostedAt": "2026-12-14T08:40:10.074Z"
   },
   {
-    "id": "auto-b0d8vq8f6y",
-    "asin": "B0D8VQ8F6Y",
-    "title": "PAW PATROL Air Rescue Pup Squad Flughafentower mit Chase Racer und …",
-    "category": "Spielzeug & LEGO",
-    "price": 16.8,
-    "oldPrice": 39.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-14T07:16:20.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D8VQ8F6Y.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T08:39:55.498Z"
-  },
-  {
     "id": "auto-b0crjx8t67",
     "asin": "B0CRJX8T67",
     "title": "Turtle Beach VelocityOne Race Direct-Drive-SIM-Lenkrad & Pedale, Xbox …",
@@ -1697,40 +1695,5 @@
     "image": "https://m.media-amazon.com/images/P/B0B9HLD439.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-14T07:56:00.601Z"
-  },
-  {
-    "id": "auto-b09hv3329d",
-    "asin": "B09HV3329D",
-    "title": "BLACKROLL FASCIA GUN Massagepistole",
-    "category": "Tech",
-    "price": 109.89,
-    "checkedAt": "2026-12-14T07:16:16.000Z",
-    "image": "https://static.mydealz.de/threads/raw/LJqfe/2895088_1/re/768x768/qt/55/2895088_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T07:26:25.867Z"
-  },
-  {
-    "id": "auto-b0f32tyhxy",
-    "asin": "B0F32TYHXY",
-    "title": "ESN Magnesiumbisglycinat 120 Kapseln -",
-    "category": "Lebensmittel & Drinks",
-    "price": 8.92,
-    "oldPrice": 11.89,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-14T07:06:08.000Z",
-    "image": "https://static.mydealz.de/threads/raw/zqDIy/2895082_1/re/768x768/qt/55/2895082_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T07:26:11.170Z"
-  },
-  {
-    "id": "auto-b0fb8z8nf9",
-    "asin": "B0FB8Z8NF9",
-    "title": "Tenda Nova ME3 Pro Wi-Fi 7 Mesh System 3X Gigabit-Ports, VPN, NFC, …",
-    "category": "Tech",
-    "price": 158,
-    "checkedAt": "2026-12-14T07:09:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FB8Z8NF9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T07:11:27.597Z"
   }
 ]
