@@ -1,5 +1,35 @@
 [
   {
+    "id": "auto-b0h7k5t17c",
+    "asin": "B0H7K5T17C",
+    "title": "EA Sports FC 27 / FC27 - Nintendo Switch ~25,89€ / Switch 2 ~32,99€",
+    "category": "Gaming",
+    "price": 25.89,
+    "checkedAt": "2026-12-15T05:50:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H7K5T17C.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0d3m23wnv",
+    "asin": "B0D3M23WNV",
+    "title": "MORE Chunky Flavour, Blueberry Cheesecake, 150 g",
+    "category": "Tech",
+    "price": 9.97,
+    "checkedAt": "2026-12-15T05:51:56.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D3M23WNV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0d3m1jndg",
+    "asin": "B0D3M1JNDG",
+    "title": "MORE Nutrition Chunky Flavour Geschmackspulver per",
+    "category": "Tech",
+    "price": 8.54,
+    "checkedAt": "2026-12-15T05:59:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D3M1JNDG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0blzl6qlk",
     "asin": "B0BLZL6QLK",
     "title": "Bosch Smart Home Controller Generation II (8750002101) - …",
@@ -29,7 +59,8 @@
     "oldPriceLabel": "Vergleichspreis",
     "checkedAt": "2026-12-15T04:38:48.000Z",
     "image": "https://m.media-amazon.com/images/P/B0HFZXCPQT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T06:03:15.024Z"
   },
   {
     "id": "auto-b01naekpww",
@@ -41,7 +72,8 @@
     "oldPriceLabel": "Vergleichspreis",
     "checkedAt": "2026-12-14T23:17:10.000Z",
     "image": "https://m.media-amazon.com/images/P/B01NAEKPWW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T06:03:06.456Z"
   },
   {
     "id": "auto-b009vd3ja0",
@@ -1726,17 +1758,6 @@
     "telegramPostedAt": "2026-12-14T06:26:53.118Z"
   },
   {
-    "id": "auto-b0fjm331jn",
-    "asin": "B0FJM331JN",
-    "title": "PHILIPS Multigroom Series 9000 All-in-One 23-teiliger Barttrimmer, …",
-    "category": "Tech",
-    "price": 79.99,
-    "checkedAt": "2026-12-14T06:02:08.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FJM331JN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T06:41:54.976Z"
-  },
-  {
     "id": "auto-b0d6845n5z",
     "asin": "B0D6845N5Z",
     "title": "ASTRO BOT PS5 [Prime]",
@@ -1746,29 +1767,5 @@
     "image": "https://m.media-amazon.com/images/P/B0D6845N5Z.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-14T06:12:17.819Z"
-  },
-  {
-    "id": "auto-b0c4db8mll",
-    "asin": "B0C4DB8MLL",
-    "title": "UGREEN USB C auf DisplayPort Kabel 2m DP 1.4 8K 60Hz 4K 240Hz 144Hz …",
-    "subtitle": "🔥 221° bei mydealz",
-    "category": "Tech",
-    "price": 13.67,
-    "checkedAt": "2026-12-14T05:58:54.000Z",
-    "image": "https://static.mydealz.de/threads/raw/szVkl/2872481_1/re/768x768/qt/55/2872481_1.jpg",
-    "temperature": 221,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T06:12:03.607Z"
-  },
-  {
-    "id": "auto-b0cfffsffn",
-    "asin": "B0CFFFSFFN",
-    "title": "UGREEN HDMI 2.1 Kabel, 8K",
-    "category": "Tech",
-    "price": 8.98,
-    "checkedAt": "2026-12-14T05:50:29.000Z",
-    "image": "https://static.mydealz.de/threads/raw/uqifa/2895054_1/re/768x768/qt/55/2895054_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T06:42:00.231Z"
   }
 ]
