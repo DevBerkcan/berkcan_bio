@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0cym4y8qz",
+    "asin": "B0CYM4Y8QZ",
+    "title": "Kingston FURY Beast Schwarz RGB XMP 32GB 6000MT/s DDR5 CL30",
+    "category": "Computer",
+    "price": 172.05,
+    "checkedAt": "2026-12-15T14:06:58.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CYM4Y8QZ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T14:12:37.352Z"
+  },
+  {
+    "id": "auto-b0gttzytpy",
+    "asin": "B0GTTZYTPY",
+    "title": "EasySMX S10C Switch 2 Controller Pro mit Wake-up, Hall-Joysticks, …",
+    "category": "Gaming",
+    "price": 29.99,
+    "checkedAt": "2026-12-15T14:07:25.000Z",
+    "image": "https://static.mydealz.de/threads/raw/ACfHp/2896000_1/re/768x768/qt/55/2896000_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T14:12:31.910Z"
+  },
+  {
     "id": "auto-b0fqwpp19t",
     "asin": "B0FQWPP19T",
     "title": "Metroid Prime 4: Beyond - Nintendo Switch 2 Edition",
@@ -1435,18 +1457,5 @@
     "temperature": 484,
     "source": "auto",
     "telegramPostedAt": "2026-12-14T14:22:47.452Z"
-  },
-  {
-    "id": "auto-b0fgdqk542",
-    "asin": "B0FGDQK542",
-    "title": "Victorinox Swiss Classic Schäl- und Gemüsemesser-Set, 2tlg, 8 cm, Grün",
-    "subtitle": "🔥 254° bei mydealz",
-    "category": "Küche",
-    "price": 6.93,
-    "checkedAt": "2026-12-14T14:06:42.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FGDQK542.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 254,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T14:07:49.706Z"
   }
 ]
