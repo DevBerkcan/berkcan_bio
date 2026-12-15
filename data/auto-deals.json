@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b091czb2qv",
+    "asin": "B091CZB2QV",
+    "title": "Record II Kurzarm-T-Shirt Fluorid Türkis, 102223.013.M",
+    "category": "Mode & Reise",
+    "price": 7.49,
+    "checkedAt": "2026-12-15T11:50:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B091CZB2QV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T11:59:23.624Z"
+  },
+  {
+    "id": "auto-b0c5jwwwp3",
+    "asin": "B0C5JWWWP3",
+    "title": "Home Pilot RolloTron Classic Minigurt: Elektrischer Gurtwickler für …",
+    "subtitle": "🔥 151° bei mydealz",
+    "category": "Tech",
+    "price": 58.51,
+    "checkedAt": "2026-12-15T11:49:11.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C5JWWWP3.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 151,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T11:59:13.768Z"
+  },
+  {
     "id": "auto-b0bc1t5x4m",
     "asin": "B0BC1T5X4M",
     "title": "Klarstein 2in1 Induktionskochfeld mit integriertem Dunstabzug",
@@ -1485,19 +1509,6 @@
     "telegramPostedAt": "2026-12-14T12:53:51.544Z"
   },
   {
-    "id": "auto-b07p9dqxxs",
-    "asin": "B07P9DQXXS",
-    "title": "BANDAI Dragon Ball Super – Dragon Stars Actionfigur „Super Saiyan 3 …",
-    "category": "Spielzeug & LEGO",
-    "price": 18.99,
-    "oldPrice": 35.02,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-14T11:51:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07P9DQXXS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T12:53:45.718Z"
-  },
-  {
     "id": "auto-b0gz455f6q",
     "asin": "B0GZ455F6Q",
     "title": "Star Wars: Galactic Racer - Playstation 5 & Xbox Series X",
@@ -1542,27 +1553,5 @@
     "temperature": 105,
     "source": "auto",
     "telegramPostedAt": "2026-12-14T12:38:42.665Z"
-  },
-  {
-    "id": "auto-b09r2ghdj3",
-    "asin": "B09R2GHDJ3",
-    "title": "Marc OߴPolo Herren Steppjacke Übergangsjacke wasserabweisend",
-    "category": "Mode & Reise",
-    "price": 80.41,
-    "checkedAt": "2026-12-14T11:47:13.000Z",
-    "image": "https://static.mydealz.de/threads/raw/RFUFE/2895282_1/re/768x768/qt/55/2895282_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T11:54:46.081Z"
-  },
-  {
-    "id": "auto-b0773jx38x",
-    "asin": "B0773JX38X",
-    "title": "ROCKBROS Schweißfänger für Fahrrad Rollentrainer",
-    "category": "Sport & Outdoor",
-    "price": 9.74,
-    "checkedAt": "2026-12-14T11:49:43.000Z",
-    "image": "https://static.mydealz.de/threads/raw/jbkj1/2895284_1/re/768x768/qt/55/2895284_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T11:54:35.668Z"
   }
 ]
