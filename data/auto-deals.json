@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b001j8c5pu",
+    "asin": "B001J8C5PU",
+    "title": "tesafilm Transparent Klebeband Vorratspack per Spar-Abo",
+    "category": "Tech",
+    "price": 7.44,
+    "checkedAt": "2026-12-15T06:18:20.000Z",
+    "image": "https://m.media-amazon.com/images/P/B001J8C5PU.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T06:32:58.695Z"
+  },
+  {
     "id": "auto-b0d1cgnkzk",
     "asin": "B0D1CGNKZK",
     "title": "JACK & JONES Male Chino Hose Relaxed Fit",
@@ -27,7 +38,8 @@
     "price": 9.97,
     "checkedAt": "2026-12-15T05:51:56.000Z",
     "image": "https://m.media-amazon.com/images/P/B0D3M23WNV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T06:33:11.745Z"
   },
   {
     "id": "auto-b0d3m1jndg",
@@ -37,7 +49,8 @@
     "price": 8.54,
     "checkedAt": "2026-12-15T05:59:04.000Z",
     "image": "https://m.media-amazon.com/images/P/B0D3M1JNDG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T06:33:07.356Z"
   },
   {
     "id": "auto-b0blzl6qlk",
@@ -1718,31 +1731,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FB8Z8NF9.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-14T07:11:27.597Z"
-  },
-  {
-    "id": "auto-b0cd23bmn4",
-    "asin": "B0CD23BMN4",
-    "title": "Govee Outdoor Neon LED Strip 10m (H61A8), RGBIC, IP67, Matter, Alexa & …",
-    "category": "Tech",
-    "price": 119.99,
-    "oldPrice": 149.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-14T06:28:31.000Z",
-    "image": "https://static.mydealz.de/threads/raw/l8bJu/2895067_1/re/768x768/qt/55/2895067_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T06:41:45.973Z"
-  },
-  {
-    "id": "auto-b0gj51j7tm",
-    "asin": "B0GJ51J7TM",
-    "title": "Comfee 60L Mini-Gefrierschrank RCU60WH3EU(C)",
-    "category": "Tech",
-    "price": 120.65,
-    "oldPrice": 194.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-14T06:18:31.000Z",
-    "image": "https://static.mydealz.de/threads/raw/EMl14/2895064_1/re/768x768/qt/55/2895064_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T06:26:53.118Z"
   }
 ]
