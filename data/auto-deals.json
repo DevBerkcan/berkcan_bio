@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b0d1cgnkzk",
+    "asin": "B0D1CGNKZK",
+    "title": "JACK & JONES Male Chino Hose Relaxed Fit",
+    "category": "Tech",
+    "price": 23.99,
+    "checkedAt": "2026-12-15T06:17:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D1CGNKZK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0h7k5t17c",
     "asin": "B0H7K5T17C",
     "title": "EA Sports FC 27 / FC27 - Nintendo Switch ~25,89€ / Switch 2 ~32,99€",
@@ -115,7 +125,8 @@
     "price": 84.99,
     "checkedAt": "2026-12-15T00:35:05.000Z",
     "image": "https://m.media-amazon.com/images/P/B0CXL5RV2F.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T06:18:09.278Z"
   },
   {
     "id": "auto-b0hj6mlzh3",
@@ -125,7 +136,8 @@
     "price": 28.99,
     "checkedAt": "2026-12-15T00:12:29.000Z",
     "image": "https://m.media-amazon.com/images/P/B0HJ6MLZH3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T06:18:17.141Z"
   },
   {
     "id": "auto-b0dq5w7j7m",
@@ -1612,19 +1624,6 @@
     "telegramPostedAt": "2026-12-14T08:40:10.074Z"
   },
   {
-    "id": "auto-b0fpxfkgqr",
-    "asin": "B0FPXFKGQR",
-    "title": "LEGO Technic BMW M4 GT3 EVO Rennwagen",
-    "category": "Spielzeug & LEGO",
-    "price": 39.99,
-    "oldPrice": 64.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-14T06:16:28.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPXFKGQR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T08:40:04.708Z"
-  },
-  {
     "id": "auto-b0d8vq8f6y",
     "asin": "B0D8VQ8F6Y",
     "title": "PAW PATROL Air Rescue Pup Squad Flughafentower mit Chase Racer und …",
@@ -1734,17 +1733,6 @@
     "telegramPostedAt": "2026-12-14T06:41:45.973Z"
   },
   {
-    "id": "auto-b0ghxzrdmk",
-    "asin": "B0GHXZRDMK",
-    "title": "Life is Strange: Reunion Xbox Series X",
-    "category": "Gaming",
-    "price": 24.99,
-    "checkedAt": "2026-12-14T06:16:40.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GHXZRDMK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T06:27:02.133Z"
-  },
-  {
     "id": "auto-b0gj51j7tm",
     "asin": "B0GJ51J7TM",
     "title": "Comfee 60L Mini-Gefrierschrank RCU60WH3EU(C)",
@@ -1756,16 +1744,5 @@
     "image": "https://static.mydealz.de/threads/raw/EMl14/2895064_1/re/768x768/qt/55/2895064_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-14T06:26:53.118Z"
-  },
-  {
-    "id": "auto-b0d6845n5z",
-    "asin": "B0D6845N5Z",
-    "title": "ASTRO BOT PS5 [Prime]",
-    "category": "Gaming",
-    "price": 29.99,
-    "checkedAt": "2026-12-14T06:04:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D6845N5Z.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T06:12:17.819Z"
   }
 ]
