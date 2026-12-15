@@ -1466,19 +1466,6 @@
     "telegramPostedAt": "2026-12-14T13:53:03.665Z"
   },
   {
-    "id": "auto-b0cp3rdmzd",
-    "asin": "B0CP3RDMZD",
-    "title": "TECKNET Schreibtischunterlage 80 x 40 cm aus PU-Leder – wasserdicht, …",
-    "subtitle": "🔥 101° bei mydealz",
-    "category": "Computer",
-    "price": 7.64,
-    "checkedAt": "2026-12-14T13:08:24.000Z",
-    "image": "https://static.mydealz.de/threads/raw/PHw6P/2888209_1/re/768x768/qt/55/2888209_1.jpg",
-    "temperature": 101,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T13:52:53.421Z"
-  },
-  {
     "id": "auto-b0g6cyh895",
     "asin": "B0G6CYH895",
     "title": "UGREEN Nexode Air 45W USB-C Ladegerät – 1,2 cm ultraflach, faltbar, …",
@@ -1556,37 +1543,5 @@
     "temperature": 249,
     "source": "auto",
     "telegramPostedAt": "2026-12-14T13:23:19.971Z"
-  },
-  {
-    "id": "auto-b0h97v9gdv",
-    "asin": "B0H97V9GDV",
-    "title": "Meross Matter Rolladen Gurtwickler Elektrisch Unterputz",
-    "category": "Tech",
-    "price": 129.99,
-    "checkedAt": "2026-12-14T13:02:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H97V9GDV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T15:37:48.661Z"
-  },
-  {
-    "id": "auto-b0bn7whvnb",
-    "asin": "B0BN7WHVNB",
-    "title": "SONGMICS Schmuckkästchen, stapelbar, mit Glasdeckel, 4 Ebenen",
-    "category": "Tech",
-    "price": 16.56,
-    "checkedAt": "2026-12-14T13:04:13.000Z",
-    "image": "https://static.mydealz.de/threads/raw/Wvsr1/2895327_1/re/768x768/qt/55/2895327_1.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b0g6zrftdk",
-    "asin": "B0G6ZRFTDK",
-    "title": "SONGMICS Reisekoffer – Hartschalen-Trolley (65–80L), …",
-    "category": "Mode & Reise",
-    "price": 27.99,
-    "checkedAt": "2026-12-14T13:07:02.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G6ZRFTDK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T13:08:41.831Z"
   }
 ]
