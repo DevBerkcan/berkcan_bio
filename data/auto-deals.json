@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b0blzl6qlk",
+    "asin": "B0BLZL6QLK",
+    "title": "Bosch Smart Home Controller Generation II (8750002101) - …",
+    "category": "Gaming",
+    "price": 64.85,
+    "checkedAt": "2026-12-15T05:13:55.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BLZL6QLK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b095m8whcr",
     "asin": "B095M8WHCR",
     "title": "KitchenAid Schneebesen, manueller Schaumschläger aus Edelstahl – …",
@@ -1771,59 +1781,5 @@
     "image": "https://static.mydealz.de/threads/raw/uqifa/2895054_1/re/768x768/qt/55/2895054_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-14T06:42:00.231Z"
-  },
-  {
-    "id": "auto-b001nlokf6",
-    "asin": "B001NLOKF6",
-    "title": "Falke Cozyshoe Herren Merino Hausschuhe (Gr. 43/44)",
-    "category": "Mode & Reise",
-    "price": 21.1,
-    "checkedAt": "2026-12-14T05:13:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B001NLOKF6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T06:26:57.390Z"
-  },
-  {
-    "id": "auto-b07zf9gtcj",
-    "asin": "B07ZF9GTCJ",
-    "title": "AIDEA Mikrofasertücher, streifenfreie Reinigungstücher, 24 Stück …",
-    "category": "Tech",
-    "price": 6.99,
-    "checkedAt": "2026-12-14T05:13:59.000Z",
-    "image": "https://static.mydealz.de/threads/raw/ph8P3/2894983_1/re/768x768/qt/55/2894983_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T07:55:55.142Z"
-  },
-  {
-    "id": "auto-b0bc15pbx7",
-    "asin": "B0BC15PBX7",
-    "title": "Thor - Love And Thunder 4K Blu-ray >>",
-    "category": "Bücher & Filme",
-    "price": 16.07,
-    "checkedAt": "2026-12-14T05:10:30.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BC15PBX7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T06:56:51.508Z"
-  },
-  {
-    "id": "auto-b0d8tj8y26",
-    "asin": "B0D8TJ8Y26",
-    "title": "KreativeKraft Golf Adventskalender 2026 Männer Teenager, 24 …",
-    "category": "Tech",
-    "price": 10.82,
-    "checkedAt": "2026-12-14T05:10:56.000Z",
-    "image": "https://static.mydealz.de/threads/raw/wZ7b7/2894977_1/re/768x768/qt/55/2894977_1.jpg",
-    "source": "auto"
-  },
-  {
-    "id": "auto-b0c4bc51xc",
-    "asin": "B0C4BC51XC",
-    "title": "Duschdas 2-in-1 Duschgel & Shampoo Ice Kick 6x 225 ml",
-    "category": "Beauty & Pflege",
-    "price": 5.36,
-    "checkedAt": "2026-12-14T05:12:49.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C4BC51XC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T06:56:47.187Z"
   }
 ]
