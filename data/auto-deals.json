@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b07v4tfwfz",
+    "asin": "B07V4TFWFZ",
+    "title": "Amazon Basics Ratschenschraubendreher-Bit-Set, 73-teilig, mit …",
+    "category": "Werkzeug",
+    "price": 11.19,
+    "checkedAt": "2026-12-15T10:30:43.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07V4TFWFZ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T10:45:22.944Z"
+  },
+  {
+    "id": "auto-b0g4m22fn5",
+    "asin": "B0G4M22FN5",
+    "title": "ANOTHER HENDRICK’S – Premium‑Gin – mit Orangenblüte & Kakao- …",
+    "category": "Lebensmittel & Drinks",
+    "price": 24.72,
+    "checkedAt": "2026-12-15T10:32:51.000Z",
+    "image": "https://static.mydealz.de/threads/raw/q8QsR/2895883_1/re/768x768/qt/55/2895883_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T10:45:13.670Z"
+  },
+  {
     "id": "auto-b0glyy7drj",
     "asin": "B0GLYY7DRJ",
     "title": "Midea V5 Waschmaschine 10 kg – WiFi & Schnellwäsche",
@@ -1572,28 +1594,6 @@
     "telegramPostedAt": "2026-12-14T11:09:27.241Z"
   },
   {
-    "id": "auto-b0h2d6bzjb",
-    "asin": "B0H2D6BZJB",
-    "title": "Samsung Galaxy Z Fold8 Ultra Smartphone, 256 GB Speicher, Cream",
-    "category": "Smartphone & Tablet",
-    "price": 1397.9,
-    "checkedAt": "2026-12-14T10:42:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H2D6BZJB.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T10:54:46.115Z"
-  },
-  {
-    "id": "auto-b01lyb1ryf",
-    "asin": "B01LYB1RYF",
-    "title": "WEHLE Collagen Pulver 500 g, Kollagenhydrolysat Typ 1, 2 & 3, …",
-    "category": "Tech",
-    "price": 11.99,
-    "checkedAt": "2026-12-14T10:43:55.000Z",
-    "image": "https://static.mydealz.de/threads/raw/H9KOY/2895239_1/re/768x768/qt/55/2895239_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T10:54:36.016Z"
-  },
-  {
     "id": "auto-b0g4shxznz",
     "asin": "B0G4SHXZNZ",
     "title": "Amazon Kindle 16 GB (Neueste Generation)",
@@ -1603,16 +1603,5 @@
     "image": "https://m.media-amazon.com/images/P/B0G4SHXZNZ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-14T10:54:28.822Z"
-  },
-  {
-    "id": "auto-b07tpw789g",
-    "asin": "B07TPW789G",
-    "title": "Philips HC5630/15 Haarschneider mit 28 Längeneinstellungen",
-    "category": "Beauty & Pflege",
-    "price": 31.99,
-    "checkedAt": "2026-12-14T10:31:02.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07TPW789G.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T10:39:41.297Z"
   }
 ]
