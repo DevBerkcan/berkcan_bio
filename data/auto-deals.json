@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b000s7zryy",
+    "asin": "B000S7ZRYY",
+    "title": "PROXXON 23349 Drehmomentschlüssel MC30 6-30Nm Antrieb 6,3mm",
+    "category": "Tech",
+    "price": 50.99,
+    "checkedAt": "2026-12-15T19:03:59.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000S7ZRYY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T19:22:23.824Z"
+  },
+  {
     "id": "auto-b07x45yht5",
     "asin": "B07X45YHT5",
     "title": "Victorinox Schweizer Taschenmesser Spartan Wood, 10 Funktionen, …",
@@ -1248,19 +1259,6 @@
     "telegramPostedAt": "2026-12-14T21:02:48.422Z"
   },
   {
-    "id": "auto-b0fr9fc68h",
-    "asin": "B0FR9FC68H",
-    "title": "LEGO Bluey: Blueys Familie Steinen",
-    "category": "Spielzeug & LEGO",
-    "price": 41.99,
-    "oldPrice": 69.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-14T19:12:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FR9FC68H.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T20:48:01.898Z"
-  },
-  {
     "id": "auto-b075x6wrjv",
     "asin": "B075X6WRJV",
     "title": "WMF 1-Ei-Eierkocher MyEgg mit Eierbecher - Härtegradeinstellung, …",
@@ -1303,29 +1301,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FZPWYP5Q.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-14T19:34:31.818Z"
-  },
-  {
-    "id": "auto-b0cfkmwxbr",
-    "asin": "B0CFKMWXBR",
-    "title": "Treedix USB-Kabeltester mit LEDs für Typ-C, Typ A/B,…",
-    "category": "Tech",
-    "price": 13.59,
-    "checkedAt": "2026-12-14T19:11:33.000Z",
-    "image": "https://static.mydealz.de/threads/raw/8uqOj/2895549_1/re/768x768/qt/55/2895549_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T19:19:55.399Z"
-  },
-  {
-    "id": "auto-b07w5jkfqc",
-    "asin": "B07W5JKFQC",
-    "title": "Logitech G203 LIGHTSYNC Gaming-Maus",
-    "category": "Computer",
-    "price": 16.9,
-    "oldPrice": 39.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-14T19:09:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07W5JKFQC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T19:19:48.566Z"
   }
 ]
