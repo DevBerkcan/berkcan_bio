@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b00vslabz4",
+    "asin": "B00VSLABZ4",
+    "title": "WMF Nuova Tee-/ Kaffeelöffel Set 6-teilig, 13,5 cm",
+    "category": "Lebensmittel & Drinks",
+    "price": 10.19,
+    "checkedAt": "2026-12-15T14:31:53.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00VSLABZ4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T14:41:47.088Z"
+  },
+  {
     "id": "auto-b0cym4y8qz",
     "asin": "B0CYM4Y8QZ",
     "title": "Kingston FURY Beast Schwarz RGB XMP 32GB 6000MT/s DDR5 CL30",
@@ -1409,29 +1420,5 @@
     "image": "https://static.mydealz.de/threads/raw/ywyDD/2895401_1/re/768x768/qt/55/2895401_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-14T15:07:44.435Z"
-  },
-  {
-    "id": "auto-b0966vykg3",
-    "asin": "B0966VYKG3",
-    "title": "SteelSeries Aerox 3 (2022)8.500 DPI Farbe: Snow oder Schwarz",
-    "category": "Tech",
-    "price": 35,
-    "checkedAt": "2026-12-14T14:27:25.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0966VYKG3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T14:37:51.508Z"
-  },
-  {
-    "id": "auto-b0g6156269",
-    "asin": "B0G6156269",
-    "title": "Corsair Galleon 100 SD Mechanische Gaming-Tastatur Gaming Tastatur",
-    "category": "Computer",
-    "price": 279,
-    "oldPrice": 349.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-14T14:35:04.000Z",
-    "image": "https://static.mydealz.de/threads/raw/qwMa0/2895382_1/re/768x768/qt/55/2895382_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T14:37:40.149Z"
   }
 ]
