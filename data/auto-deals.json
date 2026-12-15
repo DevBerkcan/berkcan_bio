@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b097jsnf22",
+    "asin": "B097JSNF22",
+    "title": "Braun Elektrorasierer Scherkopf Series 5 54B",
+    "category": "Beauty & Pflege",
+    "price": 17.59,
+    "checkedAt": "2026-12-15T10:36:59.000Z",
+    "image": "https://m.media-amazon.com/images/P/B097JSNF22.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T11:00:01.936Z"
+  },
+  {
+    "id": "auto-b0fgyb7c8l",
+    "asin": "B0FGYB7C8L",
+    "title": "Paladone Fortnite RGB-Logo-Lampe mit Farbwechsel",
+    "category": "Tech",
+    "price": 17.49,
+    "checkedAt": "2026-12-15T10:49:37.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FGYB7C8L.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T10:59:56.560Z"
+  },
+  {
     "id": "auto-b07v4tfwfz",
     "asin": "B07V4TFWFZ",
     "title": "Amazon Basics Ratschenschraubendreher-Bit-Set, 73-teilig, mit …",
@@ -1526,28 +1548,6 @@
     "telegramPostedAt": "2026-12-14T11:25:06.122Z"
   },
   {
-    "id": "auto-b0ft8xjzlx",
-    "asin": "B0FT8XJZLX",
-    "title": "Weihnachtlich-grüner Quartz-Chrono m. Stahlband: TIMEX Waterbury Ace …",
-    "category": "Tech",
-    "price": 109.99,
-    "checkedAt": "2026-12-14T10:56:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FT8XJZLX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T11:10:03.878Z"
-  },
-  {
-    "id": "auto-b0fdgcft5h",
-    "asin": "B0FDGCFT5H",
-    "title": "Illusion of Itehari (Nintendo Switch) |",
-    "category": "Gaming",
-    "price": 40.2,
-    "checkedAt": "2026-12-14T10:58:26.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FDGCFT5H.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T11:09:58.304Z"
-  },
-  {
     "id": "auto-b0hfmppyhz",
     "asin": "B0HFMPPYHZ",
     "title": "UGREEN Nexode Pro 45W GaN USB-C Ladegerät mit Smart Display + Gratis …",
@@ -1592,16 +1592,5 @@
     "temperature": 179,
     "source": "auto",
     "telegramPostedAt": "2026-12-14T11:09:27.241Z"
-  },
-  {
-    "id": "auto-b0g4shxznz",
-    "asin": "B0G4SHXZNZ",
-    "title": "Amazon Kindle 16 GB (Neueste Generation)",
-    "category": "Amazon-Geräte",
-    "price": 124.99,
-    "checkedAt": "2026-12-14T10:51:58.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G4SHXZNZ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T10:54:28.822Z"
   }
 ]
