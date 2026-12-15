@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0fbwyv6p3",
+    "asin": "B0FBWYV6P3",
+    "title": "Scar-Lead Salvation (Xbox Series X)",
+    "category": "Gaming",
+    "price": 11.6,
+    "checkedAt": "2026-12-15T16:08:53.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FBWYV6P3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T16:10:36.873Z"
+  },
+  {
+    "id": "auto-b0gytbfyl1",
+    "asin": "B0GYTBFYL1",
+    "title": "The Blood of Dawnwalker Collector Edition - PC",
+    "subtitle": "🔥 146° bei mydealz",
+    "category": "Tech",
+    "price": 105,
+    "checkedAt": "2026-12-15T16:06:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GYTBFYL1.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 146,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T16:10:26.225Z"
+  },
+  {
     "id": "auto-b0gmytn2ym",
     "asin": "B0GMYTN2YM",
     "title": "Prime: Die Ärzte: Live - Nach Uns die Sintflut 3 Vinyl LP",
@@ -1335,29 +1359,5 @@
     "image": "https://static.mydealz.de/threads/raw/Rq3tD/2895453_1/re/768x768/qt/55/2895453_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-14T16:22:08.999Z"
-  },
-  {
-    "id": "auto-b019rewcyg",
-    "asin": "B019REWCYG",
-    "title": "Con Air (Uncut) ~7,07€",
-    "category": "Tech",
-    "price": 7.07,
-    "checkedAt": "2026-12-14T16:00:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B019REWCYG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T16:07:27.410Z"
-  },
-  {
-    "id": "auto-b0grbpc311",
-    "asin": "B0GRBPC311",
-    "title": "Death Note – Gesamtausgabe: Komplette Anime-Serie + Relight 1 & 2",
-    "category": "Tech",
-    "price": 61.27,
-    "oldPrice": 73.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-14T15:57:15.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GRBPC311.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T16:07:17.270Z"
   }
 ]
