@@ -1,5 +1,60 @@
 [
   {
+    "id": "auto-b0dfrykbhf",
+    "asin": "B0DFRYKBHF",
+    "title": "PHILIPS TAA6709 True Wireless Open-Ear-Sport-Kopfhörer mit Bluetooth",
+    "category": "Audio",
+    "price": 45.93,
+    "checkedAt": "2026-12-15T21:51:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DFRYKBHF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T22:04:48.094Z"
+  },
+  {
+    "id": "auto-b0hs5641qy",
+    "asin": "B0HS5641QY",
+    "title": "LG AI Magic Remote MR26GB; 2026er Modell Fernbedienung",
+    "category": "Tech",
+    "price": 26.99,
+    "checkedAt": "2026-12-15T21:53:28.000Z",
+    "image": "https://static.mydealz.de/threads/raw/WMKH7/2896212_1/re/768x768/qt/55/2896212_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T22:04:38.943Z"
+  },
+  {
+    "id": "auto-b0cp1927qy",
+    "asin": "B0CP1927QY",
+    "title": "Paladone Minecraft Diamantschwert LED-Lampe",
+    "category": "Licht & Garten",
+    "price": 16.99,
+    "checkedAt": "2026-12-15T21:53:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CP1927QY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T22:04:33.003Z"
+  },
+  {
+    "id": "auto-b075rcpz3p",
+    "asin": "B075RCPZ3P",
+    "title": "Multivitamin Tabletten - alle A-Z Nährstoffe im Komplex - Vorrat +14 …",
+    "category": "Smartphone & Tablet",
+    "price": 10.99,
+    "checkedAt": "2026-12-15T21:57:00.000Z",
+    "image": "https://static.mydealz.de/threads/raw/NDqZ2/2896214_1/re/768x768/qt/55/2896214_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T22:04:23.955Z"
+  },
+  {
+    "id": "auto-b0dtmx997y",
+    "asin": "B0DTMX997Y",
+    "title": "Skechers Slip-Ins Mokassins/Hausschuhe MURETTE SCOFIELD, warm …",
+    "category": "Mode & Reise",
+    "price": 36.99,
+    "checkedAt": "2026-12-15T22:03:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DTMX997Y.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T22:04:16.988Z"
+  },
+  {
     "id": "auto-b0f5hdqprv",
     "asin": "B0F5HDQPRV",
     "title": "XGIMI MoGo 4 LED Full-HD-Beamer inkl. PowerBase-Akkuständer",
@@ -1316,27 +1371,5 @@
     "image": "https://m.media-amazon.com/images/P/B007ZZGMB4.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-14T23:14:51.866Z"
-  },
-  {
-    "id": "auto-b0hv26n2gq",
-    "asin": "B0HV26N2GQ",
-    "title": "5 Editionen von „Kalles Wortkettenreaktion“ reduziert – z. B. Sport, …",
-    "category": "Tech",
-    "price": 7.98,
-    "checkedAt": "2026-12-14T22:01:24.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HV26N2GQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T22:16:07.840Z"
-  },
-  {
-    "id": "auto-b0dc6tdbl8",
-    "asin": "B0DC6TDBL8",
-    "title": "Bosch Stubby Schraubendreher Set 6-teilig; PH/PZ/TX/SL; S2-Stahl; …",
-    "category": "Werkzeug",
-    "price": 9.73,
-    "checkedAt": "2026-12-14T22:00:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DC6TDBL8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T22:01:26.940Z"
   }
 ]
