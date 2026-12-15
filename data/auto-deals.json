@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0fqp5whsc",
+    "asin": "B0FQP5WHSC",
+    "title": "Amazon LEGO Disney Princess - Arielles Königliches Hochzeitsboot 43299",
+    "category": "Spielzeug & LEGO",
+    "price": 43.99,
+    "checkedAt": "2026-12-15T08:46:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FQP5WHSC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T09:46:15.995Z"
+  },
+  {
+    "id": "auto-b07gsylysm",
+    "asin": "B07GSYLYSM",
+    "title": "WMF Lono Crêperie",
+    "category": "Tech",
+    "price": 55.99,
+    "checkedAt": "2026-12-15T09:38:39.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07GSYLYSM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T09:46:10.486Z"
+  },
+  {
     "id": "auto-b0djmrpqfc",
     "asin": "B0DJMRPQFC",
     "title": "WINMAU Plasma Dartboard-Lichtpaket - Schwarzes 360-Grad-Licht mit …",
@@ -1648,18 +1670,5 @@
     "image": "https://static.mydealz.de/threads/raw/TPDm4/2895181_1/re/768x768/qt/55/2895181_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-14T09:55:14.754Z"
-  },
-  {
-    "id": "auto-b0f6l79cxs",
-    "asin": "B0F6L79CXS",
-    "title": "SONGMICS Ergonomischer Bürostuhl OBN066BH01",
-    "category": "Tech",
-    "price": 56.49,
-    "oldPrice": 109.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-14T09:44:56.000Z",
-    "image": "https://static.mydealz.de/threads/raw/Eu1d1/2895175_1/re/768x768/qt/55/2895175_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T09:55:07.495Z"
   }
 ]
