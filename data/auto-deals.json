@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b000cfwfym",
+    "asin": "B000CFWFYM",
+    "title": "Mattel Games K0888 - UNO Deluxe, in exklusiver Verpackung mit …",
+    "category": "Spielzeug & LEGO",
+    "price": 8.99,
+    "checkedAt": "2026-12-15T16:15:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000CFWFYM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T17:10:27.135Z"
+  },
+  {
+    "id": "auto-b01gnexvkw",
+    "asin": "B01GNEXVKW",
+    "title": "Antonio Rossi 12er-Pack Boxershorts Herren Baumwolle, Stretch-Bund, …",
+    "category": "Tech",
+    "price": 28.9,
+    "checkedAt": "2026-12-15T16:58:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01GNEXVKW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T17:10:17.373Z"
+  },
+  {
+    "id": "auto-b0d6dnftgl",
+    "asin": "B0D6DNFTGL",
+    "title": "Linkin Park - Hybrid Theory LP, transluzentes gelbes Vinyl",
+    "category": "Tech",
+    "price": 29.49,
+    "checkedAt": "2026-12-15T17:01:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D6DNFTGL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T17:10:07.749Z"
+  },
+  {
     "id": "auto-b0b2psdnv1",
     "asin": "B0B2PSDNV1",
     "title": "Philips Hue Tap Dial Schalter, Schwarz 5€ Coupon",
@@ -1307,42 +1340,5 @@
     "temperature": 237,
     "source": "auto",
     "telegramPostedAt": "2026-12-14T17:37:26.797Z"
-  },
-  {
-    "id": "auto-b00008xva3",
-    "asin": "B00008XVA3",
-    "title": "WMF Classic Line Brotmesser Wellenschliff 34 cm, Klinge 21 cm …",
-    "category": "Küche",
-    "price": 16.09,
-    "checkedAt": "2026-12-14T17:08:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00008XVA3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T17:22:45.376Z"
-  },
-  {
-    "id": "auto-b07hzcgkl9",
-    "asin": "B07HZCGKL9",
-    "title": "STABILO Pastel Collection Stifte-Set, 13-teilig, 6 Textmarker, 3 …",
-    "category": "Tech",
-    "price": 13,
-    "oldPrice": 19.95,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-14T17:09:39.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07HZCGKL9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T17:22:36.126Z"
-  },
-  {
-    "id": "auto-b0fkbrdqy5",
-    "asin": "B0FKBRDQY5",
-    "title": "LTB Jeans Tinman Herren Jeans hergestellt aus Baumwollmischung - Größe …",
-    "category": "Mode & Reise",
-    "price": 20,
-    "oldPrice": 46.04,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-14T16:56:43.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FKBRDQY5.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T17:07:08.010Z"
   }
 ]
