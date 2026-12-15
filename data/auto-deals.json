@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0fk5xzmgv",
+    "asin": "B0FK5XZMGV",
+    "title": "Philips Body Groomer 7000 Series BG7485/30 Körperrasierer & Trimmer",
+    "category": "Beauty & Pflege",
+    "price": 72.99,
+    "checkedAt": "2026-12-15T15:19:09.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FK5XZMGV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T15:26:27.215Z"
+  },
+  {
+    "id": "auto-b0fzd6tj29",
+    "asin": "B0FZD6TJ29",
+    "title": "Nicktoons & The Dice of Destiny - Nintendo Switch 2",
+    "category": "Gaming",
+    "price": 14.99,
+    "checkedAt": "2026-12-15T15:21:50.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FZD6TJ29.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-15T15:26:15.647Z"
+  },
+  {
     "id": "auto-b0hhmp8hbz",
     "asin": "B0HHMP8HBZ",
     "title": "Xiaomi 18 Pro 12+512GB Red",
@@ -1396,29 +1418,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GGYM2N93.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-14T15:37:36.065Z"
-  },
-  {
-    "id": "auto-b07gs6zs8j",
-    "asin": "B07GS6ZS8J",
-    "title": "Logitech G G502 HERO High-Performance Gaming-Maus",
-    "category": "Computer",
-    "price": 27.9,
-    "checkedAt": "2026-12-14T15:13:57.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07GS6ZS8J.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T15:22:56.407Z"
-  },
-  {
-    "id": "auto-b006mf37yi",
-    "asin": "B006MF37YI",
-    "title": "Faber-Castell Grip Finepen Set mit 20 Finelinern",
-    "category": "Tech",
-    "price": 6.41,
-    "oldPrice": 10.38,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-14T15:15:59.000Z",
-    "image": "https://m.media-amazon.com/images/P/B006MF37YI.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-14T15:22:45.211Z"
   }
 ]
