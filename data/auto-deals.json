@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0b4skmyjt",
+    "asin": "B0B4SKMYJT",
+    "title": "Lian Li UNI FAN SL-INF 120 ARGB PWM Lüfter, 3er Pack inkl. Controller …",
+    "category": "Gaming",
+    "price": 67.85,
+    "checkedAt": "2026-12-16T21:25:24.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0B4SKMYJT.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T21:37:46.094Z"
+  },
+  {
     "id": "auto-b0g4n24tw3",
     "asin": "B0G4N24TW3",
     "title": "JACK & JONES Herren Jjesoho Sweat Crew Neck 2pk Mp Jjesoho Sweat Crew …",
@@ -1133,31 +1144,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DTMX997Y.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-15T22:04:16.988Z"
-  },
-  {
-    "id": "auto-b0f5hdqprv",
-    "asin": "B0F5HDQPRV",
-    "title": "XGIMI MoGo 4 LED Full-HD-Beamer inkl. PowerBase-Akkuständer",
-    "subtitle": "🔥 104° bei mydealz",
-    "category": "TV & Heimkino",
-    "price": 439,
-    "checkedAt": "2026-12-15T21:37:08.000Z",
-    "image": "https://static.mydealz.de/threads/raw/EODGH/2878380_1/re/768x768/qt/55/2878380_1.jpg",
-    "temperature": 104,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T21:49:39.542Z"
-  },
-  {
-    "id": "auto-b0dxfbqql4",
-    "asin": "B0DXFBQQL4",
-    "title": "SIKA - Epoxidharz Bodenbeschichtung - Sikafloor Garage - Kieselgrau - …",
-    "subtitle": "🔥 359° bei mydealz",
-    "category": "Tech",
-    "price": 126.65,
-    "checkedAt": "2026-12-15T21:26:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DXFBQQL4.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 359,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T21:34:54.137Z"
   }
 ]
