@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b09kp21q1f",
+    "asin": "B09KP21Q1F",
+    "title": "PNY Performance 8GB DDR4 3200MHz Desktop-Speicher RAM PC4-25600, CL22, …",
+    "category": "Computer",
+    "price": 59.99,
+    "checkedAt": "2026-12-16T07:31:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09KP21Q1F.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T07:35:05.407Z"
+  },
+  {
     "id": "queue-b0gxzlj1t4",
     "asin": "B0GXZLJ1T4",
     "title": "Samsung Neo QLED QN80H 85 Zoll 4K Smart TV (2026)",
@@ -1292,16 +1303,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GCNLKFBJ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-15T07:47:32.340Z"
-  },
-  {
-    "id": "auto-b094tjkhc3",
-    "asin": "B094TJKHC3",
-    "title": "Testament - The Legacy - Vinyl LP",
-    "category": "Tech",
-    "price": 14.99,
-    "checkedAt": "2026-12-15T07:24:47.000Z",
-    "image": "https://m.media-amazon.com/images/P/B094TJKHC3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T07:32:20.831Z"
   }
 ]
