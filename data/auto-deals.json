@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0fygf4jlr",
+    "asin": "B0FYGF4JLR",
+    "title": "Sackkarre klappbar 2 in 1 Pallit",
+    "category": "Tech",
+    "price": 50.92,
+    "checkedAt": "2026-12-16T06:37:03.000Z",
+    "image": "https://static.mydealz.de/threads/raw/9Ait4/2896333_1/re/768x768/qt/55/2896333_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T06:51:18.399Z"
+  },
+  {
+    "id": "auto-b0gy8qvczs",
+    "asin": "B0GY8QVCZS",
+    "title": "Meross Smart Heizkörperthermostat Matter - Over Thread …",
+    "category": "Smart Home",
+    "price": 39.99,
+    "checkedAt": "2026-12-16T06:44:10.000Z",
+    "image": "https://static.mydealz.de/threads/raw/aLF0w/2896335_1/re/768x768/qt/55/2896335_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T06:51:11.993Z"
+  },
+  {
     "id": "auto-b07vry1qkt",
     "asin": "B07VRY1QKT",
     "title": "Amazon Basics AAA-Alkalibatterien, Industriequalität per Spar-Abo",
@@ -18,7 +40,8 @@
     "price": 99.24,
     "checkedAt": "2026-12-16T05:24:04.000Z",
     "image": "https://m.media-amazon.com/images/P/B01LZY6NQC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T06:51:22.891Z"
   },
   {
     "id": "auto-b0g1l9q7wk",
@@ -1258,18 +1281,6 @@
     "telegramPostedAt": "2026-12-15T07:47:32.340Z"
   },
   {
-    "id": "queue-b000mls842",
-    "asin": "B000MLS842",
-    "title": "Victorinox Swiss Champ Taschenmesser, 33 Funktionen, blau",
-    "subtitle": "33 Funktionen in einem Messer – vom Abisolieren bis zum Sägen von Metall.",
-    "category": "Küche",
-    "price": 63.84,
-    "checkedAt": "2026-12-15T06:45:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000MLS842.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T07:46:57.971Z"
-  },
-  {
     "id": "auto-b007ttspzm",
     "asin": "B007TTSPZM",
     "title": "WIHA Drehmoment Schraubendreher easyTorque (36229) I fix eingestellt I …",
@@ -1312,18 +1323,5 @@
     "image": "https://static.mydealz.de/threads/raw/uilTL/2895756_1/re/768x768/qt/55/2895756_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-15T07:17:42.609Z"
-  },
-  {
-    "id": "auto-b00kf56g4e",
-    "asin": "B00KF56G4E",
-    "title": "Laphroaig Oak Select Islay Single Malt Scotch Whisky",
-    "subtitle": "🔥 344° bei mydealz",
-    "category": "Lebensmittel & Drinks",
-    "price": 21.84,
-    "checkedAt": "2026-12-15T06:49:45.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00KF56G4E.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 344,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T07:02:38.904Z"
   }
 ]
