@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b003jkkzvc",
+    "asin": "B003JKKZVC",
+    "title": "Wera Bit-Sortiment, Bit-Check 7 Universal 1, 7-teilig",
+    "category": "Werkzeug",
+    "price": 8.99,
+    "checkedAt": "2026-12-16T13:15:40.000Z",
+    "image": "https://m.media-amazon.com/images/P/B003JKKZVC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T13:29:06.069Z"
+  },
+  {
+    "id": "auto-b0dwzbqccb",
+    "asin": "B0DWZBQCCB",
+    "title": "[Prime) ZSK - Feuer & Papier - Vinyl LP",
+    "category": "Tech",
+    "price": 15.9,
+    "checkedAt": "2026-12-16T13:19:49.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DWZBQCCB.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T13:28:56.120Z"
+  },
+  {
     "id": "auto-b0h9wp9s24",
     "asin": "B0H9WP9S24",
     "title": "FAMIVAC Saugroboter mit Wischfunktion & Absaugstation, 20.000 Pa & 350 …",
@@ -1156,18 +1178,5 @@
     "temperature": 103,
     "source": "auto",
     "telegramPostedAt": "2026-12-15T13:57:26.431Z"
-  },
-  {
-    "id": "auto-b08vqp698d",
-    "asin": "B08VQP698D",
-    "title": "Everlast 1910 Classic Boxhandschuhe – Leder-Trainingshandschuhe für …",
-    "category": "Mode & Reise",
-    "price": 63.89,
-    "oldPrice": 104,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-15T13:23:07.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08VQP698D.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T13:28:14.933Z"
   }
 ]
