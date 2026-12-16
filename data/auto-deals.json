@@ -1204,17 +1204,6 @@
     "telegramPostedAt": "2026-12-15T09:01:50.291Z"
   },
   {
-    "id": "auto-b0fjs9jmjh",
-    "asin": "B0FJS9JMJH",
-    "title": "Samsung Galaxy Tab S10 Lite AI Tablet mit 3 Jahren Garantie 128 GB",
-    "category": "Smartphone & Tablet",
-    "price": 313,
-    "checkedAt": "2026-12-15T08:29:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FJS9JMJH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T08:47:08.778Z"
-  },
-  {
     "id": "auto-b07dj63scq",
     "asin": "B07DJ63SCQ",
     "title": "eSUN Wasserlösliches PVA Filament 1.75 mm 0,5kg [Prime]",
@@ -1246,29 +1235,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CQ2CSB7Q.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-15T08:46:45.744Z"
-  },
-  {
-    "id": "auto-b07k785mzn",
-    "asin": "B07K785MZN",
-    "title": "Brennenstuhl Bremounta Steckdosenleiste 5-fach mit USB-Ladefunktion - …",
-    "category": "Smart Home",
-    "price": 7.56,
-    "checkedAt": "2026-12-15T08:29:55.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07K785MZN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T08:31:53.107Z"
-  },
-  {
-    "id": "auto-b0h5qvddnd",
-    "asin": "B0H5QVDDND",
-    "title": "UGREEN Displayport Dummy Plug 4K",
-    "subtitle": "🔥 218° bei mydealz",
-    "category": "Tech",
-    "price": 8.39,
-    "checkedAt": "2026-12-15T08:22:43.000Z",
-    "image": "https://static.mydealz.de/threads/raw/BYAGk/2872678_1/re/768x768/qt/55/2872678_1.jpg",
-    "temperature": 218,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T08:31:47.845Z"
   }
 ]
