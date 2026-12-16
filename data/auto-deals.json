@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0gj5pq5xf",
+    "asin": "B0GJ5PQ5XF",
+    "title": "INIU 65W Schnellladung Laptop Powerbank 20000mAh",
+    "category": "Computer",
+    "price": 44.99,
+    "checkedAt": "2026-12-16T16:20:55.000Z",
+    "image": "https://static.mydealz.de/threads/raw/cBuXg/2896652_1/re/768x768/qt/55/2896652_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T16:26:43.015Z"
+  },
+  {
     "id": "auto-b0cl5kn4kd",
     "asin": "B0CL5KN4KD",
     "title": "Ring Stick Up Cam Battery (Außenkamera) + Ring Indoor Cam …",
@@ -1042,17 +1053,6 @@
     "telegramPostedAt": "2026-12-15T17:54:01.916Z"
   },
   {
-    "id": "auto-b000cfwfym",
-    "asin": "B000CFWFYM",
-    "title": "Mattel Games K0888 - UNO Deluxe, in exklusiver Verpackung mit …",
-    "category": "Spielzeug & LEGO",
-    "price": 8.99,
-    "checkedAt": "2026-12-15T16:15:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000CFWFYM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T17:10:27.135Z"
-  },
-  {
     "id": "auto-b01gnexvkw",
     "asin": "B01GNEXVKW",
     "title": "Antonio Rossi 12er-Pack Boxershorts Herren Baumwolle, Stretch-Bund, …",
@@ -1119,38 +1119,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DK5SN2TL.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-15T16:40:31.407Z"
-  },
-  {
-    "id": "auto-b0dgpzcmg6",
-    "asin": "B0DGPZCMG6",
-    "title": "PHILIPS LED Classic Lampe, A60, E27, 6er Pack Warmweißes Licht, 100 W, …",
-    "category": "Tech",
-    "price": 14.09,
-    "checkedAt": "2026-12-15T16:15:53.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DGPZCMG6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T16:25:40.035Z"
-  },
-  {
-    "id": "auto-b09nhq1srt",
-    "asin": "B09NHQ1SRT",
-    "title": "PHILIPS LED SuperSlim Außenleuchte (15W), kaltweißes Licht, IP54 …",
-    "category": "Tech",
-    "price": 25.99,
-    "checkedAt": "2026-12-15T16:17:42.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09NHQ1SRT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T16:25:34.203Z"
-  },
-  {
-    "id": "auto-b0h4js3c4j",
-    "asin": "B0H4JS3C4J",
-    "title": "UGREEN NVMe M.2 SSD-Gehäuse, USB 3.2 Gen 2, 10 Gbps, Aluminium, mit …",
-    "category": "Computer",
-    "price": 19.79,
-    "checkedAt": "2026-12-15T16:20:05.000Z",
-    "image": "https://static.mydealz.de/threads/raw/SXtvh/2896073_1/re/768x768/qt/55/2896073_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T16:25:23.026Z"
   }
 ]
