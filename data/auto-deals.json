@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0hgqb7rkw",
+    "asin": "B0HGQB7RKW",
+    "title": "Jamjake Stift für Apple iPad 2018-2026, mit 2X Schnellladung",
+    "category": "Smartphone & Tablet",
+    "price": 9.99,
+    "checkedAt": "2026-12-16T10:29:14.000Z",
+    "image": "https://static.mydealz.de/threads/raw/ITYrM/2896454_1/re/768x768/qt/55/2896454_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T10:31:54.379Z"
+  },
+  {
+    "id": "auto-b00ssu65sa",
+    "asin": "B00SSU65SA",
+    "title": "Nintendo amiibo – Super Mario Collection: Mario - Prime/Joyplus",
+    "category": "Gaming",
+    "price": 11.99,
+    "checkedAt": "2026-12-16T10:30:13.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00SSU65SA.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T10:31:47.958Z"
+  },
+  {
     "id": "auto-b07mgrnkbt",
     "asin": "B07MGRNKBT",
     "title": "Spin Master Games Perplexus Epic 3D-Kugellabyrinth, ab 8 Jahren",
@@ -1169,17 +1191,6 @@
     "telegramPostedAt": "2026-12-15T10:59:56.560Z"
   },
   {
-    "id": "auto-b07v4tfwfz",
-    "asin": "B07V4TFWFZ",
-    "title": "Amazon Basics Ratschenschraubendreher-Bit-Set, 73-teilig, mit …",
-    "category": "Werkzeug",
-    "price": 11.19,
-    "checkedAt": "2026-12-15T10:30:43.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07V4TFWFZ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T10:45:22.944Z"
-  },
-  {
     "id": "auto-b0g4m22fn5",
     "asin": "B0G4M22FN5",
     "title": "ANOTHER HENDRICK’S – Premium‑Gin – mit Orangenblüte & Kakao- …",
@@ -1189,16 +1200,5 @@
     "image": "https://static.mydealz.de/threads/raw/q8QsR/2895883_1/re/768x768/qt/55/2895883_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-15T10:45:13.670Z"
-  },
-  {
-    "id": "auto-b0gxf9mtfb",
-    "asin": "B0GXF9MTFB",
-    "title": "Baseus Enerfill 100W + 240W Kabel Aktion USB-C Ladegerät …",
-    "category": "Zubehör & Laden",
-    "price": 28.99,
-    "checkedAt": "2026-12-15T10:20:33.000Z",
-    "image": "https://static.mydealz.de/threads/raw/7vqK5/2895872_1/re/768x768/qt/55/2895872_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T10:30:17.760Z"
   }
 ]
