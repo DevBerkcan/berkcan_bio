@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0fpxcrr93",
+    "asin": "B0FPXCRR93",
+    "title": "LEGO City 60505 Kombinationsset",
+    "category": "Spielzeug & LEGO",
+    "price": 42.63,
+    "checkedAt": "2026-12-16T14:27:09.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXCRR93.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T15:13:10.804Z"
+  },
+  {
+    "id": "auto-b0fdwrf6x4",
+    "asin": "B0FDWRF6X4",
+    "title": "Sharkoon VK4 Rainbow Schwarz, ATX PC-Gehäuse |",
+    "category": "Tech",
+    "price": 34.99,
+    "checkedAt": "2026-12-16T15:03:08.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FDWRF6X4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T15:13:05.245Z"
+  },
+  {
+    "id": "auto-b0dtqf1mqt",
+    "asin": "B0DTQF1MQT",
+    "title": "Amazon Echo Show 8, 8,7\" HD-Display, 3D-Audio, Smart-Home-Hub, Graphit …",
+    "category": "Amazon-Geräte",
+    "price": 109.99,
+    "checkedAt": "2026-12-16T15:05:16.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DTQF1MQT.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T15:12:55.497Z"
+  },
+  {
     "id": "auto-b005hdlgqw",
     "asin": "B005HDLGQW",
     "title": "Beurer TL 80 Tageslichtlampe, Tageslicht-Simulation, stufenlose …",
@@ -1174,16 +1207,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FZD6TJ29.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-15T15:26:15.647Z"
-  },
-  {
-    "id": "auto-b0hhmp8hbz",
-    "asin": "B0HHMP8HBZ",
-    "title": "Xiaomi 18 Pro 12+512GB Red",
-    "category": "Smartphone & Tablet",
-    "price": 1359.9,
-    "checkedAt": "2026-12-15T15:05:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HHMP8HBZ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T15:11:35.621Z"
   }
 ]
