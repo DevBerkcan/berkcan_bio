@@ -1089,29 +1089,5 @@
     "image": "https://m.media-amazon.com/images/P/B0002YYM62.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-16T06:06:41.218Z"
-  },
-  {
-    "id": "auto-b07w6jny7t",
-    "asin": "B07W6JNY7T",
-    "title": "Logitech G G502 X Lightspeed Kabellose Gaming-Maus",
-    "category": "Computer",
-    "price": 71.9,
-    "checkedAt": "2026-12-15T23:44:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07W6JNY7T.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T23:47:17.620Z"
-  },
-  {
-    "id": "auto-b0df7wq3k3",
-    "asin": "B0DF7WQ3K3",
-    "title": "Sid Meier's Civilization VII - Playstation 5",
-    "subtitle": "🔥 549° bei mydealz",
-    "category": "Gaming",
-    "price": 12.85,
-    "checkedAt": "2026-12-15T23:43:19.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DF7WQ3K3.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 549,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T23:47:08.528Z"
   }
 ]
