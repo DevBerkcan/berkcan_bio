@@ -1,5 +1,25 @@
 [
   {
+    "id": "auto-b093qgmf4s",
+    "asin": "B093QGMF4S",
+    "title": "INBUS Flow Schraubendreher inkl. 12 Bits",
+    "category": "Tech",
+    "price": 29.95,
+    "checkedAt": "2026-12-16T05:12:01.000Z",
+    "image": "https://static.mydealz.de/threads/raw/M6cqm/2896293_1/re/768x768/qt/55/2896293_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b00b2kf2j6",
+    "asin": "B00B2KF2J6",
+    "title": "VELTINS Pilsener, Pfandfrei (1 x 5 l Partyfass)",
+    "category": "Lebensmittel & Drinks",
+    "price": 6.25,
+    "checkedAt": "2026-12-16T05:22:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00B2KF2J6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0g751jbm9",
     "asin": "B0G751JBM9",
     "title": "Eichhorn Musik Xylophon, 3-teilig, ab 2 Jahren Birke und Sperrholz, …",
@@ -1303,16 +1323,5 @@
     "image": "https://m.media-amazon.com/images/P/B0D3M1JNDG.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-15T06:33:07.356Z"
-  },
-  {
-    "id": "auto-b0blzl6qlk",
-    "asin": "B0BLZL6QLK",
-    "title": "Bosch Smart Home Controller Generation II (8750002101) - …",
-    "category": "Gaming",
-    "price": 64.85,
-    "checkedAt": "2026-12-15T05:13:55.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BLZL6QLK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T06:47:58.816Z"
   }
 ]
