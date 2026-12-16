@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0cl5kn4kd",
+    "asin": "B0CL5KN4KD",
+    "title": "Ring Stick Up Cam Battery (Außenkamera) + Ring Indoor Cam …",
+    "category": "Amazon-Geräte",
+    "price": 39.99,
+    "oldPrice": 57,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-16T16:03:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CL5KN4KD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T16:11:50.516Z"
+  },
+  {
     "id": "auto-b0cd2vwflt",
     "asin": "B0CD2VWFLT",
     "title": "Linkin Park - Meteora (Vinyl)",
@@ -1108,17 +1121,6 @@
     "telegramPostedAt": "2026-12-15T16:40:31.407Z"
   },
   {
-    "id": "auto-b00cwnmv4g",
-    "asin": "B00CWNMV4G",
-    "title": "Basics 8er-Pack wiederaufladbare AA-NiMH-Batterien, 2000 mAh, 1,2 V",
-    "category": "Tech",
-    "price": 7.32,
-    "checkedAt": "2026-12-15T16:11:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00CWNMV4G.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T16:25:49.264Z"
-  },
-  {
     "id": "auto-b0dgpzcmg6",
     "asin": "B0DGPZCMG6",
     "title": "PHILIPS LED Classic Lampe, A60, E27, 6er Pack Warmweißes Licht, 100 W, …",
@@ -1150,29 +1152,5 @@
     "image": "https://static.mydealz.de/threads/raw/SXtvh/2896073_1/re/768x768/qt/55/2896073_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-15T16:25:23.026Z"
-  },
-  {
-    "id": "auto-b0fbwyv6p3",
-    "asin": "B0FBWYV6P3",
-    "title": "Scar-Lead Salvation (Xbox Series X)",
-    "category": "Gaming",
-    "price": 11.6,
-    "checkedAt": "2026-12-15T16:08:53.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FBWYV6P3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T16:10:36.873Z"
-  },
-  {
-    "id": "auto-b0gytbfyl1",
-    "asin": "B0GYTBFYL1",
-    "title": "The Blood of Dawnwalker Collector Edition - PC",
-    "subtitle": "🔥 146° bei mydealz",
-    "category": "Tech",
-    "price": 105,
-    "checkedAt": "2026-12-15T16:06:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GYTBFYL1.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 146,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T16:10:26.225Z"
   }
 ]
