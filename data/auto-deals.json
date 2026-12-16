@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0dj9jfdy6",
+    "asin": "B0DJ9JFDY6",
+    "title": "Wahl 2-in-1 Clip and Shave Haarschneider",
+    "category": "Beauty & Pflege",
+    "price": 42.99,
+    "checkedAt": "2026-12-16T11:50:26.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DJ9JFDY6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T12:00:30.002Z"
+  },
+  {
+    "id": "auto-b0gttbpzfb",
+    "asin": "B0GTTBPZFB",
+    "title": "Gigabyte MO27Q28GR 27” Glossy WOLED QHD Gaming-Monitor",
+    "category": "Computer",
+    "price": 429,
+    "checkedAt": "2026-12-16T11:59:08.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GTTBPZFB.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T12:00:24.680Z"
+  },
+  {
+    "id": "auto-b0ckspsypv",
+    "asin": "B0CKSPSYPV",
+    "title": "Everlast Elite 2 Boxhandschuhe – 12 oz",
+    "category": "Mode & Reise",
+    "price": 33.55,
+    "oldPrice": 55.28,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-16T11:58:10.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CKSPSYPV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T12:00:15.431Z"
+  },
+  {
     "id": "auto-b0fhwmsqdb",
     "asin": "B0FHWMSQDB",
     "title": "ABUS Fahrradhelm Youn-I 2.0 gelb S",
@@ -1193,29 +1228,5 @@
     "image": "https://m.media-amazon.com/images/P/B0B9N93BTH.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-15T12:14:02.923Z"
-  },
-  {
-    "id": "auto-b091czb2qv",
-    "asin": "B091CZB2QV",
-    "title": "Record II Kurzarm-T-Shirt Fluorid Türkis, 102223.013.M",
-    "category": "Mode & Reise",
-    "price": 7.49,
-    "checkedAt": "2026-12-15T11:50:25.000Z",
-    "image": "https://m.media-amazon.com/images/P/B091CZB2QV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T11:59:23.624Z"
-  },
-  {
-    "id": "auto-b0c5jwwwp3",
-    "asin": "B0C5JWWWP3",
-    "title": "Home Pilot RolloTron Classic Minigurt: Elektrischer Gurtwickler für …",
-    "subtitle": "🔥 151° bei mydealz",
-    "category": "Tech",
-    "price": 58.51,
-    "checkedAt": "2026-12-15T11:49:11.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C5JWWWP3.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 151,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T11:59:13.768Z"
   }
 ]
