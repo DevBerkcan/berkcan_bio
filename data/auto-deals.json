@@ -1193,19 +1193,6 @@
     "telegramPostedAt": "2026-12-15T07:32:20.831Z"
   },
   {
-    "id": "queue-b0fh9sjj5k",
-    "asin": "B0FH9SJJ5K",
-    "title": "ECOVACS WINBOT W2S OMNI Fensterputzroboter mit Station",
-    "subtitle": "6-in-1-Station, TruEdge-Randreinigung und 110 Minuten Akkulaufzeit.",
-    "category": "Haushalt",
-    "price": 278.55,
-    "oldPrice": 332.9,
-    "checkedAt": "2026-12-15T04:40:06.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FH9SJJ5K.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T07:32:04.680Z"
-  },
-  {
     "id": "auto-b0bx6f4gm4",
     "asin": "B0BX6F4GM4",
     "title": "ROCKBROS Fahrradklingel Retro Fahrrad Glocke 120 dB",
@@ -1305,15 +1292,5 @@
     "image": "https://m.media-amazon.com/images/P/B0BLZL6QLK.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-15T06:47:58.816Z"
-  },
-  {
-    "id": "auto-b095m8whcr",
-    "asin": "B095M8WHCR",
-    "title": "KitchenAid Schneebesen, manueller Schaumschläger aus Edelstahl – …",
-    "category": "Tech",
-    "price": 10.19,
-    "checkedAt": "2026-12-15T04:52:02.000Z",
-    "image": "https://m.media-amazon.com/images/P/B095M8WHCR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
   }
 ]
