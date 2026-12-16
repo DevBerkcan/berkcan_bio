@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b09b8x9rgm",
+    "asin": "B09B8X9RGM",
+    "title": "Amazon Echo Dot (5. Gen.), Anthrazit",
+    "category": "Amazon-Geräte",
+    "price": 34.99,
+    "checkedAt": "2026-12-16T10:38:28.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09B8X9RGM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T10:46:45.721Z"
+  },
+  {
+    "id": "auto-b0g1mk2kdg",
+    "asin": "B0G1MK2KDG",
+    "title": "The Last Ninja Collection + Bonus Games (7 Spiele)",
+    "subtitle": "🔥 710° bei mydealz",
+    "category": "Tech",
+    "price": 23.54,
+    "checkedAt": "2026-12-16T10:43:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G1MK2KDG.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 710,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T10:46:36.748Z"
+  },
+  {
+    "id": "auto-b0cq7zw76k",
+    "asin": "B0CQ7ZW76K",
+    "title": "Ravensburger Puzzle 1000 Teile – Weihnachtszeit",
+    "category": "Spielzeug & LEGO",
+    "price": 8.49,
+    "oldPrice": 16.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-16T09:47:27.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CQ7ZW76K.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T10:46:31.004Z"
+  },
+  {
     "id": "auto-b0hgqb7rkw",
     "asin": "B0HGQB7RKW",
     "title": "Jamjake Stift für Apple iPad 2018-2026, mit 2X Schnellladung",
@@ -1169,17 +1206,6 @@
     "telegramPostedAt": "2026-12-15T11:14:52.281Z"
   },
   {
-    "id": "auto-b097jsnf22",
-    "asin": "B097JSNF22",
-    "title": "Braun Elektrorasierer Scherkopf Series 5 54B",
-    "category": "Beauty & Pflege",
-    "price": 17.59,
-    "checkedAt": "2026-12-15T10:36:59.000Z",
-    "image": "https://m.media-amazon.com/images/P/B097JSNF22.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T11:00:01.936Z"
-  },
-  {
     "id": "auto-b0fgyb7c8l",
     "asin": "B0FGYB7C8L",
     "title": "Paladone Fortnite RGB-Logo-Lampe mit Farbwechsel",
@@ -1189,16 +1215,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FGYB7C8L.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-15T10:59:56.560Z"
-  },
-  {
-    "id": "auto-b0g4m22fn5",
-    "asin": "B0G4M22FN5",
-    "title": "ANOTHER HENDRICK’S – Premium‑Gin – mit Orangenblüte & Kakao- …",
-    "category": "Lebensmittel & Drinks",
-    "price": 24.72,
-    "checkedAt": "2026-12-15T10:32:51.000Z",
-    "image": "https://static.mydealz.de/threads/raw/q8QsR/2895883_1/re/768x768/qt/55/2895883_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T10:45:13.670Z"
   }
 ]
