@@ -1,5 +1,55 @@
 [
   {
+    "id": "auto-b01lzy6nqc",
+    "asin": "B01LZY6NQC",
+    "title": "VAUDE Paar Aqua Back Plus Fahrradtaschen",
+    "category": "Sport & Outdoor",
+    "price": 99.24,
+    "checkedAt": "2026-12-16T05:24:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01LZY6NQC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0g1l9q7wk",
+    "asin": "B0G1L9Q7WK",
+    "title": "Amiga 1200 (TheA1200 by Retro Games) *prime*",
+    "category": "Tech",
+    "price": 189.99,
+    "checkedAt": "2026-12-16T05:28:19.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G1L9Q7WK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0bnjnlyn7",
+    "asin": "B0BNJNLYN7",
+    "title": "Dartpfeile RED DRAGON Darts - Javelin Spectron - 85% Wolfram - 24g",
+    "category": "Tech",
+    "price": 21.24,
+    "checkedAt": "2026-12-16T05:28:33.000Z",
+    "image": "https://static.mydealz.de/threads/raw/UYX3A/2896299_1/re/768x768/qt/55/2896299_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0hsz3tls3",
+    "asin": "B0HSZ3TLS3",
+    "title": "Beurer FT 66 Black Fieberthermometer Ohr/Stirn, für Babys & Erwachsene",
+    "category": "Tech",
+    "price": 27.99,
+    "checkedAt": "2026-12-16T05:30:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HSZ3TLS3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0bdl8kzd3",
+    "asin": "B0BDL8KZD3",
+    "title": "New Joe & Mac: Caveman Ninja - T-Rex Edition (Switch)",
+    "category": "Gaming",
+    "price": 19.95,
+    "checkedAt": "2026-12-16T05:32:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BDL8KZD3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b093qgmf4s",
     "asin": "B093QGMF4S",
     "title": "INBUS Flow Schraubendreher inkl. 12 Bits",
