@@ -630,18 +630,6 @@
     "telegramPostedAt": "2026-12-16T07:35:05.407Z"
   },
   {
-    "id": "queue-b0gxzlj1t4",
-    "asin": "B0GXZLJ1T4",
-    "title": "Samsung Neo QLED QN80H 85 Zoll 4K Smart TV (2026)",
-    "subtitle": "Riesige 85 Zoll (214 cm) mit Neo QLED und 4K aus dem Modelljahr 2026.",
-    "category": "TV & Heimkino",
-    "price": 1678.9,
-    "checkedAt": "2026-12-15T17:34:59.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GXZLJ1T4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T07:20:16.134Z"
-  },
-  {
     "id": "auto-b0fygf4jlr",
     "asin": "B0FYGF4JLR",
     "title": "Sackkarre klappbar 2 in 1 Pallit",
@@ -1073,16 +1061,5 @@
     "temperature": 104,
     "source": "auto",
     "telegramPostedAt": "2026-12-15T18:23:33.306Z"
-  },
-  {
-    "id": "auto-b091gb1np1",
-    "asin": "B091GB1NP1",
-    "title": "WeightWorld Vitamin D3 K2 - 365 Tabletten mit 2000 IE D3 + 200 µg K2",
-    "category": "Smartphone & Tablet",
-    "price": 7.89,
-    "checkedAt": "2026-12-15T17:39:32.000Z",
-    "image": "https://static.mydealz.de/threads/raw/jdNiB/2896111_1/re/768x768/qt/55/2896111_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T17:54:01.916Z"
   }
 ]
