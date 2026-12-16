@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b007ci4ptu",
+    "asin": "B007CI4PTU",
+    "title": "Nestlé KITKAT Classic Schokoriegel, 24er Pack (24 x 41,5g) - eff. 50 …",
+    "category": "Lebensmittel & Drinks",
+    "price": 11.99,
+    "checkedAt": "2026-12-16T08:02:36.000Z",
+    "image": "https://m.media-amazon.com/images/P/B007CI4PTU.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T08:04:35.692Z"
+  },
+  {
     "id": "auto-b0dbhdkqt7",
     "asin": "B0DBHDKQT7",
     "title": "HUANUO Höhenverstellbarer Schreibtisch Gestell mit Bürstenlosem Motor",
@@ -1248,27 +1259,5 @@
     "temperature": 218,
     "source": "auto",
     "telegramPostedAt": "2026-12-15T08:31:47.845Z"
-  },
-  {
-    "id": "auto-b09ztxvnvd",
-    "asin": "B09ZTXVNVD",
-    "title": "Metapen A8 iPad Stift 2018-2026, Magnetisch, Schnellladung",
-    "category": "Smartphone & Tablet",
-    "price": 16.99,
-    "checkedAt": "2026-12-15T07:50:15.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09ZTXVNVD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T08:02:28.439Z"
-  },
-  {
-    "id": "auto-b0c3hcd34r",
-    "asin": "B0C3HCD34R",
-    "title": "soundcore by Anker Q20i kabelloser Bluetooth Over-Ear-Kopfhörer",
-    "category": "Audio",
-    "price": 29.99,
-    "checkedAt": "2026-12-15T08:01:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C3HCD34R.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T08:02:19.341Z"
   }
 ]
