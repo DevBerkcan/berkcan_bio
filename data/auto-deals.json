@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b086d1j1tg",
+    "asin": "B086D1J1TG",
+    "title": "Paladone Super Mario Shy Guy Lampe – 10 cm LED Charakter Licht, …",
+    "category": "Gaming",
+    "price": 11.78,
+    "checkedAt": "2026-12-16T16:42:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B086D1J1TG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T18:10:48.555Z"
+  },
+  {
+    "id": "auto-b0dn1nfkqw",
+    "asin": "B0DN1NFKQW",
+    "title": "Hot Wheels Mario Kart Bowsers Schloss Spielset und Kamek |",
+    "category": "Spielzeug & LEGO",
+    "price": 54.55,
+    "checkedAt": "2026-12-16T16:45:53.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DN1NFKQW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T18:10:43.204Z"
+  },
+  {
+    "id": "auto-b0d3155c7m",
+    "asin": "B0D3155C7M",
+    "title": "PUMA PUMA BUZZ, Unisex, grosser Rucksäcke, OSFA - 091153",
+    "category": "Tech",
+    "price": 22.95,
+    "checkedAt": "2026-12-16T18:07:20.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D3155C7M.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T18:10:32.442Z"
+  },
+  {
     "id": "auto-b082kk8xl3",
     "asin": "B082KK8XL3",
     "title": "Oakley Meta HSTN als Schnapper",
@@ -1061,29 +1094,5 @@
     "image": "https://static.mydealz.de/threads/raw/Tf8M4/2896127_1/re/768x768/qt/55/2896127_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-15T18:38:19.920Z"
-  },
-  {
-    "id": "auto-b0gvnwxksk",
-    "asin": "B0GVNWXKSK",
-    "title": "travelite NFL Kulturtasche Kansas City Chiefs, 3 Liter",
-    "category": "Tech",
-    "price": 9.23,
-    "checkedAt": "2026-12-15T18:09:47.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GVNWXKSK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T18:23:39.212Z"
-  },
-  {
-    "id": "auto-b0fnrz4hpc",
-    "asin": "B0FNRZ4HPC",
-    "title": "CORSAIR VANGUARD PRO 96 mit Hall Effect Switches – kabelgebundene …",
-    "subtitle": "🔥 104° bei mydealz",
-    "category": "Tech",
-    "price": 169.99,
-    "checkedAt": "2026-12-15T18:07:02.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FNRZ4HPC.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 104,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T18:23:33.306Z"
   }
 ]
