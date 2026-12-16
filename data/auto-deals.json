@@ -1,5 +1,31 @@
 [
   {
+    "id": "auto-b0fpgs4tzl",
+    "asin": "B0FPGS4TZL",
+    "title": "Stanley 1913 Quencher H2.0 FlowState Trinkbecher 0.89L - Azure, …",
+    "subtitle": "🔥 1187° bei mydealz",
+    "category": "Tech",
+    "price": 25,
+    "checkedAt": "2026-12-16T20:30:42.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPGS4TZL.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 1187,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T20:39:21.317Z"
+  },
+  {
+    "id": "auto-b0fpxgbpr6",
+    "asin": "B0FPXGBPR6",
+    "title": "LEGO Creator 3-in-1 - Legendäres Piratenschiff (31387)",
+    "category": "Spielzeug & LEGO",
+    "price": 59.49,
+    "oldPrice": 99.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-16T18:45:59.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXGBPR6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T20:39:15.678Z"
+  },
+  {
     "id": "auto-b00obwj3ec",
     "asin": "B00OBWJ3EC",
     "title": "nimm2 soft Brause Kaubonbons mit Brausefüllung Vorratspack",
@@ -1142,27 +1168,5 @@
     "image": "https://m.media-amazon.com/images/P/B004BEMD5Q.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-15T20:50:18.377Z"
-  },
-  {
-    "id": "auto-b0d6yvr68k",
-    "asin": "B0D6YVR68K",
-    "title": "Target Luke Littler The Nuke Steeldarts 23 g",
-    "category": "Tech",
-    "price": 28.95,
-    "checkedAt": "2026-12-15T20:29:18.000Z",
-    "image": "https://static.mydealz.de/threads/raw/EaLGH/2896181_1/re/768x768/qt/55/2896181_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T20:35:39.681Z"
-  },
-  {
-    "id": "auto-b003io05u0",
-    "asin": "B003IO05U0",
-    "title": "CETAPHIL Feuchtigkeitscreme, 453g, Für trockene, empfindliche Haut …",
-    "category": "Beauty & Pflege",
-    "price": 16.62,
-    "checkedAt": "2026-12-15T20:32:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B003IO05U0.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T20:35:33.044Z"
   }
 ]
