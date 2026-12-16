@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0cyqc7zzx",
+    "asin": "B0CYQC7ZZX",
+    "title": "Thermaltake | TH280 V2 Ultra EX ARGB Sync | 280mm AIO CPU …",
+    "category": "Tech",
+    "price": 102.79,
+    "checkedAt": "2026-12-16T18:37:19.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CYQC7ZZX.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T18:40:10.241Z"
+  },
+  {
+    "id": "auto-b0cmqtw6mh",
+    "asin": "B0CMQTW6MH",
+    "title": "Severin AS 3912 Allesschneider",
+    "category": "Tech",
+    "price": 32.99,
+    "checkedAt": "2026-12-16T18:37:19.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CMQTW6MH.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T18:40:04.113Z"
+  },
+  {
     "id": "auto-b0czlnwr73",
     "asin": "B0CZLNWR73",
     "title": "adidas Unisex Linear Backpack, olive strata/black, One Size 18,5l",
@@ -1094,16 +1116,5 @@
     "image": "https://static.mydealz.de/threads/raw/vK6kw/2896142_1/re/768x768/qt/55/2896142_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-15T19:07:27.515Z"
-  },
-  {
-    "id": "auto-b07qd5hkfz",
-    "asin": "B07QD5HKFZ",
-    "title": "Kopfkissen 40x80 cm, PARADIES Softy Top, medium",
-    "category": "Tech",
-    "price": 23.96,
-    "checkedAt": "2026-12-15T18:30:08.000Z",
-    "image": "https://static.mydealz.de/threads/raw/Tf8M4/2896127_1/re/768x768/qt/55/2896127_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T18:38:19.920Z"
   }
 ]
