@@ -117,7 +117,8 @@
     "price": 11.21,
     "checkedAt": "2026-12-15T22:29:17.000Z",
     "image": "https://m.media-amazon.com/images/P/B0G751JBM9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T07:05:52.885Z"
   },
   {
     "id": "auto-b0cbn4z2hk",
@@ -1312,16 +1313,5 @@
     "image": "https://m.media-amazon.com/images/P/B094TJKHC3.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-15T07:32:20.831Z"
-  },
-  {
-    "id": "auto-b0bx6f4gm4",
-    "asin": "B0BX6F4GM4",
-    "title": "ROCKBROS Fahrradklingel Retro Fahrrad Glocke 120 dB",
-    "category": "Sport & Outdoor",
-    "price": 10.99,
-    "checkedAt": "2026-12-15T07:02:45.000Z",
-    "image": "https://static.mydealz.de/threads/raw/uilTL/2895756_1/re/768x768/qt/55/2895756_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T07:17:42.609Z"
   }
 ]
