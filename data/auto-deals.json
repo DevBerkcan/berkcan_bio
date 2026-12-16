@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0gw3f6qb1",
+    "asin": "B0GW3F6QB1",
+    "title": "Lenor Pods Blütentraum Waschmittel, 120 Wäschen",
+    "category": "Tech",
+    "price": 24.99,
+    "checkedAt": "2026-12-16T18:42:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GW3F6QB1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T18:55:02.337Z"
+  },
+  {
+    "id": "auto-b0f6ygbs42",
+    "asin": "B0F6YGBS42",
+    "title": "Braun Series 7 Elektrorasierer 72-N1200si, 360° SkinFlex, …",
+    "category": "Beauty & Pflege",
+    "price": 99.99,
+    "oldPrice": 143,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-16T18:39:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F6YGBS42.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T18:54:52.103Z"
+  },
+  {
     "id": "auto-b0cyqc7zzx",
     "asin": "B0CYQC7ZZX",
     "title": "Thermaltake | TH280 V2 Ultra EX ARGB Sync | 280mm AIO CPU …",
@@ -1092,17 +1116,6 @@
     "image": "https://m.media-amazon.com/images/P/B000S7ZRYY.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-15T19:22:23.824Z"
-  },
-  {
-    "id": "auto-b07x45yht5",
-    "asin": "B07X45YHT5",
-    "title": "Victorinox Schweizer Taschenmesser Spartan Wood, 10 Funktionen, …",
-    "category": "Küche",
-    "price": 27.3,
-    "checkedAt": "2026-12-15T18:53:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07X45YHT5.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T19:07:33.334Z"
   },
   {
     "id": "auto-b0f12qcj4w",
