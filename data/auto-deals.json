@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0cz9lh53b",
+    "asin": "B0CZ9LH53B",
+    "title": "Anker Zolo Powerbank 20.000 mAh / 30W mit integriertem USB-C-Kabel",
+    "category": "Zubehör & Laden",
+    "price": 27.99,
+    "checkedAt": "2026-12-16T14:36:44.000Z",
+    "image": "https://static.mydealz.de/threads/raw/hC1gs/2896591_1/re/768x768/qt/55/2896591_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T14:43:13.721Z"
+  },
+  {
+    "id": "auto-b0frlzrq7z",
+    "asin": "B0FRLZRQ7Z",
+    "title": "UGREEN Bluetooth-Maus (Schwarz), BT 5.4 + 2.4G, USB-C, 500-mAh-Akku, …",
+    "category": "Computer",
+    "price": 12.99,
+    "checkedAt": "2026-12-16T14:37:15.000Z",
+    "image": "https://static.mydealz.de/threads/raw/HyoGW/2896593_1/re/768x768/qt/55/2896593_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T14:43:06.935Z"
+  },
+  {
     "id": "auto-b0hjb5dwpb",
     "asin": "B0HJB5DWPB",
     "title": "Apple iPhone 18 Pro Silikon Case mit MagSafe - Olive und Magenta",
@@ -1130,16 +1152,5 @@
     "image": "https://m.media-amazon.com/images/P/B0HF8D6HJZ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-15T14:56:38.291Z"
-  },
-  {
-    "id": "auto-b00vslabz4",
-    "asin": "B00VSLABZ4",
-    "title": "WMF Nuova Tee-/ Kaffeelöffel Set 6-teilig, 13,5 cm",
-    "category": "Lebensmittel & Drinks",
-    "price": 10.19,
-    "checkedAt": "2026-12-15T14:31:53.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00VSLABZ4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T14:41:47.088Z"
   }
 ]
