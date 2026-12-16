@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0hjrwzlc7",
+    "asin": "B0HJRWZLC7",
+    "title": "Gutscheingold Fashion-Geschenkkarte mit 15% Rabatt",
+    "category": "Tech",
+    "price": 42.5,
+    "checkedAt": "2026-12-16T11:28:11.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HJRWZLC7.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T11:30:53.721Z"
+  },
+  {
     "id": "auto-b00ivwxaym",
     "asin": "B00IVWXAYM",
     "title": "Beurer FT 90 Infrarot-Fieberthermometer – kontaktlos, für Babys, …",
@@ -1195,27 +1206,5 @@
     "temperature": 151,
     "source": "auto",
     "telegramPostedAt": "2026-12-15T11:59:13.768Z"
-  },
-  {
-    "id": "auto-b0bc1t5x4m",
-    "asin": "B0BC1T5X4M",
-    "title": "Klarstein 2in1 Induktionskochfeld mit integriertem Dunstabzug",
-    "category": "Tech",
-    "price": 369.99,
-    "checkedAt": "2026-12-15T11:16:03.000Z",
-    "image": "https://static.mydealz.de/threads/raw/AWhiE/2895904_1/re/768x768/qt/55/2895904_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T11:29:50.790Z"
-  },
-  {
-    "id": "auto-b0dv5ll7dl",
-    "asin": "B0DV5LL7DL",
-    "title": "Let’s School – PlayStation 5 Schul-Simulation",
-    "category": "Gaming",
-    "price": 6.97,
-    "checkedAt": "2026-12-15T11:25:42.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DV5LL7DL.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T11:29:44.656Z"
   }
 ]
