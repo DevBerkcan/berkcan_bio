@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0dbhdkqt7",
+    "asin": "B0DBHDKQT7",
+    "title": "HUANUO Höhenverstellbarer Schreibtisch Gestell mit Bürstenlosem Motor",
+    "category": "Computer",
+    "price": 123.46,
+    "checkedAt": "2026-12-16T07:33:43.000Z",
+    "image": "https://static.mydealz.de/threads/raw/O1SJy/2896354_1/re/768x768/qt/55/2896354_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T07:49:51.284Z"
+  },
+  {
     "id": "auto-b09kp21q1f",
     "asin": "B09KP21Q1F",
     "title": "PNY Performance 8GB DDR4 3200MHz Desktop-Speicher RAM PC4-25600, CL22, …",
@@ -1239,28 +1250,6 @@
     "telegramPostedAt": "2026-12-15T08:31:47.845Z"
   },
   {
-    "id": "auto-b0h7jqz3wc",
-    "asin": "B0H7JQZ3WC",
-    "title": "EA FC 27 PS5 [PRIME]",
-    "category": "Gaming",
-    "price": 37.99,
-    "checkedAt": "2026-12-15T07:36:31.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H7JQZ3WC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T08:17:08.276Z"
-  },
-  {
-    "id": "auto-b00jld4m24",
-    "asin": "B00JLD4M24",
-    "title": "Einhell TH-OS 1016 Multischleifer",
-    "category": "Werkzeug",
-    "price": 22.8,
-    "checkedAt": "2026-12-15T07:48:39.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00JLD4M24.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T08:02:33.912Z"
-  },
-  {
     "id": "auto-b09ztxvnvd",
     "asin": "B09ZTXVNVD",
     "title": "Metapen A8 iPad Stift 2018-2026, Magnetisch, Schnellladung",
@@ -1281,27 +1270,5 @@
     "image": "https://m.media-amazon.com/images/P/B0C3HCD34R.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-15T08:02:19.341Z"
-  },
-  {
-    "id": "auto-b000wknjba",
-    "asin": "B000WKNJBA",
-    "title": "tesafilm Klebeband – 33 m x 19 mm – 8 Rollen transparent",
-    "category": "Tech",
-    "price": 6.99,
-    "checkedAt": "2026-12-15T07:37:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000WKNJBA.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T07:47:38.299Z"
-  },
-  {
-    "id": "auto-b0gcnlkfbj",
-    "asin": "B0GCNLKFBJ",
-    "title": "Mammut Alto Guide HS Hooded Jacket Herren",
-    "category": "Mode & Reise",
-    "price": 153.1,
-    "checkedAt": "2026-12-15T07:39:37.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GCNLKFBJ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T07:47:32.340Z"
   }
 ]
