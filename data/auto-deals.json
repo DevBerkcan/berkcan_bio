@@ -1,5 +1,17 @@
 [
   {
+    "id": "queue-b0gxzlj1t4",
+    "asin": "B0GXZLJ1T4",
+    "title": "Samsung Neo QLED QN80H 85 Zoll 4K Smart TV (2026)",
+    "subtitle": "Riesige 85 Zoll (214 cm) mit Neo QLED und 4K aus dem Modelljahr 2026.",
+    "category": "TV & Heimkino",
+    "price": 1678.9,
+    "checkedAt": "2026-12-15T17:34:59.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GXZLJ1T4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T07:20:16.134Z"
+  },
+  {
     "id": "auto-b0fygf4jlr",
     "asin": "B0FYGF4JLR",
     "title": "Sackkarre klappbar 2 in 1 Pallit",
@@ -1280,28 +1292,6 @@
     "image": "https://m.media-amazon.com/images/P/B0GCNLKFBJ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-15T07:47:32.340Z"
-  },
-  {
-    "id": "auto-b007ttspzm",
-    "asin": "B007TTSPZM",
-    "title": "WIHA Drehmoment Schraubendreher easyTorque (36229) I fix eingestellt I …",
-    "category": "Tech",
-    "price": 17.99,
-    "checkedAt": "2026-12-15T07:17:15.000Z",
-    "image": "https://m.media-amazon.com/images/P/B007TTSPZM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T07:32:35.824Z"
-  },
-  {
-    "id": "auto-b07hwwbcmg",
-    "asin": "B07HWWBCMG",
-    "title": "Victorinox Taschenmesser Navy Camouflage, Klein, Classic SD, …",
-    "category": "Küche",
-    "price": 17.78,
-    "checkedAt": "2026-12-15T07:17:56.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07HWWBCMG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T07:32:30.530Z"
   },
   {
     "id": "auto-b094tjkhc3",
