@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b073wgysf9",
+    "asin": "B073WGYSF9",
+    "title": "Waterpik Ultra Professional WP-660EU Munddusche, weiß, mit 7 Aufsätzen",
+    "category": "Tech",
+    "price": 59.99,
+    "checkedAt": "2026-12-16T09:56:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B073WGYSF9.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T10:02:18.965Z"
+  },
+  {
     "id": "auto-b0f2frgyx4",
     "asin": "B0F2FRGYX4",
     "title": "MagFlip Magnetisches Geschicklichkeitsspiel",
@@ -1198,16 +1209,5 @@
     "image": "https://static.mydealz.de/threads/raw/GDH96/2895864_1/re/768x768/qt/55/2895864_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-15T10:15:40.944Z"
-  },
-  {
-    "id": "auto-b0dsc7c6xj",
-    "asin": "B0DSC7C6XJ",
-    "title": "Touhou Spell Carnival – Standard Edition (PS5)",
-    "category": "Gaming",
-    "price": 13.24,
-    "checkedAt": "2026-12-15T09:49:20.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DSC7C6XJ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T10:00:55.938Z"
   }
 ]
