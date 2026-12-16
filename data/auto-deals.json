@@ -1,5 +1,53 @@
 [
   {
+    "id": "auto-b00obwj3ec",
+    "asin": "B00OBWJ3EC",
+    "title": "nimm2 soft Brause Kaubonbons mit Brausefüllung Vorratspack",
+    "category": "Tech",
+    "price": 21.16,
+    "checkedAt": "2026-12-16T20:10:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00OBWJ3EC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T20:24:01.275Z"
+  },
+  {
+    "id": "auto-b0dpn4sjcy",
+    "asin": "B0DPN4SJCY",
+    "title": "Worx WG733E Akku-Rasenmäher inkl. 4-Ah-Akku & Ladegerät, 33 cm,",
+    "category": "Licht & Garten",
+    "price": 149.5,
+    "checkedAt": "2026-12-16T20:16:52.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DPN4SJCY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T20:23:55.926Z"
+  },
+  {
+    "id": "auto-b07w5jhm12",
+    "asin": "B07W5JHM12",
+    "title": "Logitech Signature M650 L Kabellose Maus für große Hände [Prime]",
+    "subtitle": "🔥 128° bei mydealz",
+    "category": "Computer",
+    "price": 21.99,
+    "checkedAt": "2026-12-16T20:14:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07W5JHM12.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 128,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T20:23:50.515Z"
+  },
+  {
+    "id": "auto-b0dwdt5bq9",
+    "asin": "B0DWDT5BQ9",
+    "title": "LEGO Creator 3-in-1 - Ritterburg im Mittelalter (31168)",
+    "category": "Spielzeug & LEGO",
+    "price": 76.49,
+    "oldPrice": 119.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-16T18:56:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DWDT5BQ9.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T20:23:44.628Z"
+  },
+  {
     "id": "auto-b07fpnj53d",
     "asin": "B07FPNJ53D",
     "title": "JACK & JONES Jeans Herren Tim Original Blue Denim Slim Fit (Viele …",
@@ -1116,16 +1164,5 @@
     "image": "https://m.media-amazon.com/images/P/B003IO05U0.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-15T20:35:33.044Z"
-  },
-  {
-    "id": "auto-b0gqvbyhhz",
-    "asin": "B0GQVBYHHZ",
-    "title": "Apple 13\" iPad Air 128GB M4 2026 Wi‑Fi + Cellular WLAN 7 N1 5G …",
-    "category": "Smartphone & Tablet",
-    "price": 899,
-    "checkedAt": "2026-12-15T20:15:31.000Z",
-    "image": "https://static.mydealz.de/threads/raw/LW2i2/2896171_1/re/768x768/qt/55/2896171_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T20:20:59.412Z"
   }
 ]
