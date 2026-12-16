@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b00qja9dxk",
+    "asin": "B00QJA9DXK",
+    "title": "Brandit - US Cooper - Rucksack 25 l - Black",
+    "category": "Sport & Outdoor",
+    "price": 22.89,
+    "checkedAt": "2026-12-16T16:49:30.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00QJA9DXK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T16:56:04.716Z"
+  },
+  {
     "id": "auto-b0gj5pq5xf",
     "asin": "B0GJ5PQ5XF",
     "title": "INIU 65W Schnellladung Laptop Powerbank 20000mAh",
@@ -1073,38 +1084,5 @@
     "image": "https://m.media-amazon.com/images/P/B0D6DNFTGL.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-15T17:10:07.749Z"
-  },
-  {
-    "id": "auto-b0b2psdnv1",
-    "asin": "B0B2PSDNV1",
-    "title": "Philips Hue Tap Dial Schalter, Schwarz 5€ Coupon",
-    "category": "Smart Home",
-    "price": 32.45,
-    "checkedAt": "2026-12-15T16:45:30.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0B2PSDNV1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T16:55:31.000Z"
-  },
-  {
-    "id": "auto-b0bdml8h3n",
-    "asin": "B0BDML8H3N",
-    "title": "ABUS Faltschloss Bordo Granit 6500K mit SH-Schlosshalter, …",
-    "category": "Tech",
-    "price": 116.87,
-    "checkedAt": "2026-12-15T16:47:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BDML8H3N.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T16:55:20.823Z"
-  },
-  {
-    "id": "auto-b0002hahuy",
-    "asin": "B0002HAHUY",
-    "title": "EMEET C960 1080P Webcam mit Dual Mikrofon",
-    "category": "Computer",
-    "price": 23.99,
-    "checkedAt": "2026-12-15T16:53:35.000Z",
-    "image": "https://static.mydealz.de/threads/raw/qqO2l/2896095_1/re/768x768/qt/55/2896095_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T16:55:15.327Z"
   }
 ]
