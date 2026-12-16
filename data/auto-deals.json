@@ -1,5 +1,62 @@
 [
   {
+    "id": "auto-b0ckxhqyg3",
+    "asin": "B0CKXHQYG3",
+    "title": "Amazon - Goldrausch Galaxie Spiel von Hasbro",
+    "category": "Spielzeug & LEGO",
+    "price": 5.64,
+    "checkedAt": "2026-12-16T08:24:59.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CKXHQYG3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T09:18:06.796Z"
+  },
+  {
+    "id": "auto-b0gfxfksr1",
+    "asin": "B0GFXFKSR1",
+    "title": "ASUS Prime 750W Gold Black Edition Gaming PC Netzteil – 750W, 80 Plus …",
+    "category": "Gaming",
+    "price": 59.9,
+    "checkedAt": "2026-12-16T09:00:10.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GFXFKSR1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T09:18:00.903Z"
+  },
+  {
+    "id": "auto-b0hdd11yzl",
+    "asin": "B0HDD11YZL",
+    "title": "Philips OneBlade Intimate für Frauen, Rasieren und Trimmen mit extra …",
+    "category": "Tech",
+    "price": 29.99,
+    "checkedAt": "2026-12-16T09:05:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HDD11YZL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T09:17:51.630Z"
+  },
+  {
+    "id": "auto-b0bbmpbxby",
+    "asin": "B0BBMPBXBY",
+    "title": "Oxmox Leder Geldbörse Leather RFID Protect",
+    "category": "Mode & Reise",
+    "price": 12.77,
+    "checkedAt": "2026-12-16T09:07:48.000Z",
+    "image": "https://static.mydealz.de/threads/raw/mNNDG/2896402_1/re/768x768/qt/55/2896402_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T09:17:46.220Z"
+  },
+  {
+    "id": "auto-b0hjb781ty",
+    "asin": "B0HJB781TY",
+    "title": "Apple AirPods 5 - Kabellose In Ear Kopfhörer - ANC - USB C",
+    "subtitle": "🔥 2375° bei mydealz",
+    "category": "Audio",
+    "price": 129.99,
+    "checkedAt": "2026-12-16T09:14:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HJB781TY.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 2375,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T09:17:38.548Z"
+  },
+  {
     "id": "auto-b0fvmd6bpw",
     "asin": "B0FVMD6BPW",
     "title": "Vinsun Edelstahl Trinkflasche 750ml mit Strohhalm Deckel - 3 Deckel …",
@@ -1141,42 +1198,5 @@
     "image": "https://static.mydealz.de/threads/raw/X1Cwi/2895836_1/re/768x768/qt/55/2895836_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-15T09:31:31.953Z"
-  },
-  {
-    "id": "auto-b09kb8ggn1",
-    "asin": "B09KB8GGN1",
-    "title": "ASUS PROART X870E-Creator WiFi Mainboard Sockel AM5",
-    "category": "Computer",
-    "price": 369,
-    "checkedAt": "2026-12-15T09:07:23.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09KB8GGN1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T09:16:46.992Z"
-  },
-  {
-    "id": "auto-b0btt5bhx3",
-    "asin": "B0BTT5BHX3",
-    "title": "Mepal Müslibecher Ellipse 300 ml – Joghurtbecher to go",
-    "category": "Lebensmittel & Drinks",
-    "price": 10.49,
-    "oldPrice": 12.06,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-15T09:09:52.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BTT5BHX3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T09:16:41.835Z"
-  },
-  {
-    "id": "auto-b0h1hktnjd",
-    "asin": "B0H1HKTNJD",
-    "title": "UGREEN FineTrack MagCards Kartenhalter & Tracker Karte",
-    "category": "Tech",
-    "price": 35.99,
-    "oldPrice": 47.8,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-15T09:05:53.000Z",
-    "image": "https://static.mydealz.de/threads/raw/0NF5p/2895825_1/re/768x768/qt/55/2895825_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T09:16:36.294Z"
   }
 ]
