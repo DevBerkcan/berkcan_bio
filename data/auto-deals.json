@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0fvmd6bpw",
+    "asin": "B0FVMD6BPW",
+    "title": "Vinsun Edelstahl Trinkflasche 750ml mit Strohhalm Deckel - 3 Deckel …",
+    "category": "Haushalt",
+    "price": 11.99,
+    "checkedAt": "2026-12-16T08:47:55.000Z",
+    "image": "https://static.mydealz.de/threads/raw/asqGh/2896390_1/re/768x768/qt/55/2896390_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T09:02:55.790Z"
+  },
+  {
     "id": "auto-b091hp1y87",
     "asin": "B091HP1Y87",
     "title": "Beko Einbaubackofen BBIE12000X/Halogenbeleuchtung/SteamShine/6 …",
@@ -1167,29 +1178,5 @@
     "image": "https://static.mydealz.de/threads/raw/0NF5p/2895825_1/re/768x768/qt/55/2895825_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-15T09:16:36.294Z"
-  },
-  {
-    "id": "auto-b0d8ljwzpb",
-    "asin": "B0D8LJWZPB",
-    "title": "Amazon Luna Controller",
-    "category": "Gaming",
-    "price": 44.99,
-    "checkedAt": "2026-12-15T08:50:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D8LJWZPB.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T09:01:56.384Z"
-  },
-  {
-    "id": "auto-b0cqcbmyjt",
-    "asin": "B0CQCBMYJT",
-    "title": "Jack & Jones 2er-Pack",
-    "subtitle": "🔥 425° bei mydealz",
-    "category": "Tech",
-    "price": 26.6,
-    "checkedAt": "2026-12-15T08:52:20.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CQCBMYJT.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 425,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T09:01:50.291Z"
   }
 ]
