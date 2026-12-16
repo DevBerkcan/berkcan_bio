@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0hpkc33rc",
+    "asin": "B0HPKC33RC",
+    "title": "SONGMICS Höhenverstellbarer Schreibtisch Gestell, Dual-Motor&3-stufig",
+    "category": "Computer",
+    "price": 159.99,
+    "checkedAt": "2026-12-16T13:54:40.000Z",
+    "image": "https://static.mydealz.de/threads/raw/hSg9X/2896563_1/re/768x768/qt/55/2896563_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T13:58:33.725Z"
+  },
+  {
     "id": "auto-b003sfxtkw",
     "asin": "B003SFXTKW",
     "title": "Sammeldeal Ültje zB ültje Studentenfutter, original 1.000g",
@@ -1130,64 +1141,5 @@
     "image": "https://static.mydealz.de/threads/raw/ACfHp/2896000_1/re/768x768/qt/55/2896000_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-15T14:12:31.910Z"
-  },
-  {
-    "id": "auto-b0fqwpp19t",
-    "asin": "B0FQWPP19T",
-    "title": "Metroid Prime 4: Beyond - Nintendo Switch 2 Edition",
-    "category": "Gaming",
-    "price": 34.35,
-    "checkedAt": "2026-12-15T13:44:59.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FQWPP19T.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T13:57:51.609Z"
-  },
-  {
-    "id": "auto-b0fm8gf16p",
-    "asin": "B0FM8GF16P",
-    "title": "Trigema Troyer Waffeloptik Saphir",
-    "category": "Tech",
-    "price": 55.38,
-    "checkedAt": "2026-12-15T13:46:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FM8GF16P.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T13:57:46.645Z"
-  },
-  {
-    "id": "auto-b0cr36vc6k",
-    "asin": "B0CR36VC6K",
-    "title": "NORTIV 8 Herren Lederstiefel",
-    "category": "Tech",
-    "price": 37.79,
-    "checkedAt": "2026-12-15T13:47:15.000Z",
-    "image": "https://static.mydealz.de/threads/raw/p6QsM/2895984_1/re/768x768/qt/55/2895984_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T13:57:41.474Z"
-  },
-  {
-    "id": "auto-b0dqv3lcz1",
-    "asin": "B0DQV3LCZ1",
-    "title": "Bosch PRO Akku-Winkelschleifer GWS 18V-8",
-    "subtitle": "🔥 102° bei mydealz",
-    "category": "Werkzeug",
-    "price": 91.65,
-    "checkedAt": "2026-12-15T13:46:56.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DQV3LCZ1.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 102,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T13:57:35.428Z"
-  },
-  {
-    "id": "auto-b09xqx5gt5",
-    "asin": "B09XQX5GT5",
-    "title": "HUDORA Vario Turnreck - 7-fach höhenverstellbar",
-    "subtitle": "🔥 103° bei mydealz",
-    "category": "Tech",
-    "price": 84.3,
-    "checkedAt": "2026-12-15T13:48:27.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09XQX5GT5.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 103,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T13:57:26.431Z"
   }
 ]
