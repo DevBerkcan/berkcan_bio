@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b07mgrnkbt",
+    "asin": "B07MGRNKBT",
+    "title": "Spin Master Games Perplexus Epic 3D-Kugellabyrinth, ab 8 Jahren",
+    "category": "Spielzeug & LEGO",
+    "price": 18.89,
+    "checkedAt": "2026-12-16T07:24:37.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07MGRNKBT.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T10:17:14.979Z"
+  },
+  {
+    "id": "auto-b07b35pcf6",
+    "asin": "B07B35PCF6",
+    "title": "Paladone Super Mario Lampe Pilz / Mushroom Icon Light - Figurenlicht …",
+    "subtitle": "🔥 1079° bei mydealz",
+    "category": "Tech",
+    "price": 6.6,
+    "checkedAt": "2026-12-16T10:03:49.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07B35PCF6.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 1079,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-16T10:17:04.897Z"
+  },
+  {
     "id": "auto-b073wgysf9",
     "asin": "B073WGYSF9",
     "title": "Waterpik Ultra Professional WP-660EU Munddusche, weiß, mit 7 Aufsätzen",
@@ -1167,28 +1191,6 @@
     "telegramPostedAt": "2026-12-15T10:45:13.670Z"
   },
   {
-    "id": "auto-b0glyy7drj",
-    "asin": "B0GLYY7DRJ",
-    "title": "Midea V5 Waschmaschine 10 kg – WiFi & Schnellwäsche",
-    "category": "Haushalt",
-    "price": 400.98,
-    "checkedAt": "2026-12-15T10:16:26.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GLYY7DRJ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T10:30:32.802Z"
-  },
-  {
-    "id": "auto-b0dt9wshg6",
-    "asin": "B0DT9WSHG6",
-    "title": "Brennenstuhl Ecolor Steckdosenleiste 3-Fach mit Countdown Timer USB A …",
-    "category": "Smart Home",
-    "price": 13.19,
-    "checkedAt": "2026-12-15T10:16:45.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DT9WSHG6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T10:30:27.390Z"
-  },
-  {
     "id": "auto-b0gxf9mtfb",
     "asin": "B0GXF9MTFB",
     "title": "Baseus Enerfill 100W + 240W Kabel Aktion USB-C Ladegerät …",
@@ -1198,16 +1200,5 @@
     "image": "https://static.mydealz.de/threads/raw/7vqK5/2895872_1/re/768x768/qt/55/2895872_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-15T10:30:17.760Z"
-  },
-  {
-    "id": "auto-b0d6qxcv21",
-    "asin": "B0D6QXCV21",
-    "title": "WORKPRO Japansäge 250 mm mit 0,6 mm SK5-Klinge, doppelseitiger Zahnung …",
-    "category": "Tech",
-    "price": 13.7,
-    "checkedAt": "2026-12-15T10:09:48.000Z",
-    "image": "https://static.mydealz.de/threads/raw/GDH96/2895864_1/re/768x768/qt/55/2895864_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T10:15:40.944Z"
   }
 ]
