@@ -1110,17 +1110,6 @@
     "telegramPostedAt": "2026-12-15T10:00:55.938Z"
   },
   {
-    "id": "auto-b0fqp5whsc",
-    "asin": "B0FQP5WHSC",
-    "title": "Amazon LEGO Disney Princess - Arielles Königliches Hochzeitsboot 43299",
-    "category": "Spielzeug & LEGO",
-    "price": 43.99,
-    "checkedAt": "2026-12-15T08:46:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FQP5WHSC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T09:46:15.995Z"
-  },
-  {
     "id": "auto-b07gsylysm",
     "asin": "B07GSYLYSM",
     "title": "WMF Lono Crêperie",
@@ -1202,38 +1191,5 @@
     "temperature": 425,
     "source": "auto",
     "telegramPostedAt": "2026-12-15T09:01:50.291Z"
-  },
-  {
-    "id": "auto-b07dj63scq",
-    "asin": "B07DJ63SCQ",
-    "title": "eSUN Wasserlösliches PVA Filament 1.75 mm 0,5kg [Prime]",
-    "category": "Tech",
-    "price": 20.39,
-    "checkedAt": "2026-12-15T08:35:41.000Z",
-    "image": "https://static.mydealz.de/threads/raw/wrVW4/2895808_1/re/768x768/qt/55/2895808_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T08:47:03.065Z"
-  },
-  {
-    "id": "auto-b0fjg7b3sv",
-    "asin": "B0FJG7B3SV",
-    "title": "The Elf on the Shelf: Weihnachtshelden",
-    "category": "Tech",
-    "price": 9.99,
-    "checkedAt": "2026-12-15T08:36:05.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FJG7B3SV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T08:46:56.228Z"
-  },
-  {
-    "id": "auto-b0cq2csb7q",
-    "asin": "B0CQ2CSB7Q",
-    "title": "Premier Protein Riegel - High Protein Bar 50% - Crispy Peach - 16x40g",
-    "category": "Lebensmittel & Drinks",
-    "price": 15.91,
-    "checkedAt": "2026-12-15T08:43:11.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CQ2CSB7Q.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-15T08:46:45.744Z"
   }
 ]
