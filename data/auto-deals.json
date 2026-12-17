@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0f3cts2l1",
+    "asin": "B0F3CTS2L1",
+    "title": "Joola White Infinity Carbon Tischtennisschläger, ITTF",
+    "category": "Tech",
+    "price": 73.54,
+    "checkedAt": "2026-12-17T10:12:10.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F3CTS2L1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T10:18:20.134Z"
+  },
+  {
     "id": "auto-b0byzp8nk2",
     "asin": "B0BYZP8NK2",
     "title": "SONOFF SNZB-02D Zigbee Temperatur- und Feuchtigkeitssensor mit …",
@@ -1009,19 +1020,6 @@
     "telegramPostedAt": "2026-12-16T11:16:18.831Z"
   },
   {
-    "id": "auto-b0dnfybf18",
-    "asin": "B0DNFYBF18",
-    "title": "Mattel Jurassic World Rebirth Distortus Rex Rumble N Rampage …",
-    "category": "Spielzeug & LEGO",
-    "price": 38.39,
-    "oldPrice": 64.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-16T10:04:36.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DNFYBF18.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T11:16:13.401Z"
-  },
-  {
     "id": "auto-b0162xa64i",
     "asin": "B0162XA64I",
     "title": "TECKNET Kabellose Maus, 2.4G Optische Funkmaus mit USB Empfänger, Grau",
@@ -1088,18 +1086,5 @@
     "image": "https://m.media-amazon.com/images/P/B00SSU65SA.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-16T10:31:47.958Z"
-  },
-  {
-    "id": "auto-b07b35pcf6",
-    "asin": "B07B35PCF6",
-    "title": "Paladone Super Mario Lampe Pilz / Mushroom Icon Light - Figurenlicht …",
-    "subtitle": "🔥 1079° bei mydealz",
-    "category": "Tech",
-    "price": 6.6,
-    "checkedAt": "2026-12-16T10:03:49.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07B35PCF6.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 1079,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T10:17:04.897Z"
   }
 ]
