@@ -1,5 +1,51 @@
 [
   {
+    "id": "auto-b0grh2mr6y",
+    "asin": "B0GRH2MR6Y",
+    "title": "FC Bayern München Allianz Arena Klemmbausteine großes Set (Rot) I 1152 …",
+    "category": "Spielzeug & LEGO",
+    "price": 48,
+    "checkedAt": "2026-12-17T09:51:49.000Z",
+    "image": "https://static.mydealz.de/threads/raw/AEyx7/2897008_1/re/768x768/qt/55/2897008_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T10:48:04.075Z"
+  },
+  {
+    "id": "auto-b0djh94vwq",
+    "asin": "B0DJH94VWQ",
+    "title": "Romancing SaGa -Minstrel Song- Remastered International - Nintendo …",
+    "category": "Gaming",
+    "price": 19.99,
+    "checkedAt": "2026-12-17T10:37:16.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DJH94VWQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T10:47:57.824Z"
+  },
+  {
+    "id": "auto-b07l6r2lxx",
+    "asin": "B07L6R2LXX",
+    "title": "Amazon adidas Geschenkkarten mit 15% für alle die kein CB haben",
+    "category": "Sport & Outdoor",
+    "price": 25,
+    "checkedAt": "2026-12-17T10:45:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07L6R2LXX.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T10:47:47.936Z"
+  },
+  {
+    "id": "auto-b0c6161h1h",
+    "asin": "B0C6161H1H",
+    "title": "Mortal Kombat 1 Premium Edition",
+    "category": "Tech",
+    "price": 34.29,
+    "oldPrice": 59.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-17T10:39:39.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C6161H1H.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T10:47:42.408Z"
+  },
+  {
     "id": "auto-b0ccxvg3dd",
     "asin": "B0CCXVG3DD",
     "title": "UGREEN Nexode Pro 100 W USB-C Ladegerät, GaN, 3 Ports, kompakt, Space …",
@@ -1033,17 +1079,6 @@
     "telegramPostedAt": "2026-12-16T11:16:18.831Z"
   },
   {
-    "id": "auto-b0162xa64i",
-    "asin": "B0162XA64I",
-    "title": "TECKNET Kabellose Maus, 2.4G Optische Funkmaus mit USB Empfänger, Grau",
-    "category": "Computer",
-    "price": 9.99,
-    "checkedAt": "2026-12-16T10:44:51.000Z",
-    "image": "https://static.mydealz.de/threads/raw/CNAsr/2896464_1/re/768x768/qt/55/2896464_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T11:01:36.971Z"
-  },
-  {
     "id": "auto-b0d7crxrnw",
     "asin": "B0D7CRXRNW",
     "title": "Klarstein Master Jerky 700 Dörrautomat aus Edelstahl – …",
@@ -1053,29 +1088,5 @@
     "image": "https://static.mydealz.de/threads/raw/95vaH/2896467_1/re/768x768/qt/55/2896467_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-16T11:01:29.963Z"
-  },
-  {
-    "id": "auto-b09b8x9rgm",
-    "asin": "B09B8X9RGM",
-    "title": "Amazon Echo Dot (5. Gen.), Anthrazit",
-    "category": "Amazon-Geräte",
-    "price": 34.99,
-    "checkedAt": "2026-12-16T10:38:28.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09B8X9RGM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T10:46:45.721Z"
-  },
-  {
-    "id": "auto-b0g1mk2kdg",
-    "asin": "B0G1MK2KDG",
-    "title": "The Last Ninja Collection + Bonus Games (7 Spiele)",
-    "subtitle": "🔥 710° bei mydealz",
-    "category": "Tech",
-    "price": 23.54,
-    "checkedAt": "2026-12-16T10:43:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G1MK2KDG.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 710,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T10:46:36.748Z"
   }
 ]
