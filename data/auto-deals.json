@@ -1,5 +1,31 @@
 [
   {
+    "id": "auto-b0fw548v1p",
+    "asin": "B0FW548V1P",
+    "title": "adidas Unisex Kids TENSAUR Sport 3.0 Kleinkinder Schuh Größe 26 1/2 EU …",
+    "subtitle": "🔥 117° bei mydealz",
+    "category": "Tech",
+    "price": 14.85,
+    "checkedAt": "2026-12-17T20:54:13.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FW548V1P.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 117,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T21:09:29.037Z"
+  },
+  {
+    "id": "auto-b00ducimci",
+    "asin": "B00DUCIMCI",
+    "title": "Fossil Coachman CH2891 Herren-Chronograph mit braunem Lederarmband",
+    "subtitle": "🔥 120° bei mydealz",
+    "category": "Tech",
+    "price": 67.99,
+    "checkedAt": "2026-12-17T20:54:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00DUCIMCI.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 120,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T21:09:23.934Z"
+  },
+  {
     "id": "auto-b0dhcvmcrg",
     "asin": "B0DHCVMCRG",
     "title": "CHERRY XTRFY K4V2 TKL – Mechanische Gaming-Tastatur",
@@ -992,18 +1018,5 @@
     "image": "https://m.media-amazon.com/images/P/B0G4N24TW3.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-16T21:23:10.068Z"
-  },
-  {
-    "id": "auto-b0gdwyqm8j",
-    "asin": "B0GDWYQM8J",
-    "title": "UGREEN Nexode Air 100W AVS USB C Ladegerät - Handy / Laptop / …",
-    "subtitle": "🔥 108° bei mydealz",
-    "category": "Computer",
-    "price": 26.99,
-    "checkedAt": "2026-12-16T20:57:17.000Z",
-    "image": "https://static.mydealz.de/threads/raw/eOsPO/2892309_1/re/768x768/qt/55/2892309_1.jpg",
-    "temperature": 108,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T21:08:36.463Z"
   }
 ]
