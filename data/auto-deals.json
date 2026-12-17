@@ -1,5 +1,53 @@
 [
   {
+    "id": "auto-b0gpy9df57",
+    "asin": "B0GPY9DF57",
+    "title": "Levi's Kapuzen-Sweatshirt, Oversize, Batwing Patch auch in Rosa von …",
+    "category": "Mode & Reise",
+    "price": 17.95,
+    "checkedAt": "2026-12-17T11:09:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GPY9DF57.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T11:17:52.204Z"
+  },
+  {
+    "id": "auto-b0gbzfqg6z",
+    "asin": "B0GBZFQG6Z",
+    "title": "Sony LinkBuds Clip Open-Ear-Kopfhörer (Grün)",
+    "category": "Audio",
+    "price": 94.9,
+    "checkedAt": "2026-12-17T11:09:21.000Z",
+    "image": "https://static.mydealz.de/threads/raw/CGJFA/2897066_1/re/768x768/qt/55/2897066_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T11:17:42.219Z"
+  },
+  {
+    "id": "auto-b0fk4w6tvt",
+    "asin": "B0FK4W6TVT",
+    "title": "Old Spice Urban Traveller Geschenkset mit Captain Deostick, Deospray, …",
+    "subtitle": "🔥 159° bei mydealz",
+    "category": "Tech",
+    "price": 6.83,
+    "checkedAt": "2026-12-17T11:15:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FK4W6TVT.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 159,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T11:17:35.494Z"
+  },
+  {
+    "id": "auto-b0fm7xpdmw",
+    "asin": "B0FM7XPDMW",
+    "title": "Baseus Security S1 Lite 3er-Set – Solar Überwachungskamera außen",
+    "category": "Smart Home",
+    "price": 93.49,
+    "oldPrice": 136.32,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-17T11:03:32.000Z",
+    "image": "https://static.mydealz.de/threads/raw/YYW80/2897061_1/re/768x768/qt/55/2897061_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T11:17:29.726Z"
+  },
+  {
     "id": "auto-b0cw4hd359",
     "asin": "B0CW4HD359",
     "title": "Amazon Fire TV Stick 4K Max (neueste generation)",
@@ -1088,16 +1136,5 @@
     "image": "https://m.media-amazon.com/images/P/B0HJRWZLC7.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-16T11:30:53.721Z"
-  },
-  {
-    "id": "auto-b00ivwxaym",
-    "asin": "B00IVWXAYM",
-    "title": "Beurer FT 90 Infrarot-Fieberthermometer – kontaktlos, für Babys, …",
-    "category": "Tech",
-    "price": 13.17,
-    "checkedAt": "2026-12-16T11:02:45.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00IVWXAYM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T11:16:18.831Z"
   }
 ]
