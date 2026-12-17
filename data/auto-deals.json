@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0byzp8nk2",
+    "asin": "B0BYZP8NK2",
+    "title": "SONOFF SNZB-02D Zigbee Temperatur- und Feuchtigkeitssensor mit …",
+    "category": "Tech",
+    "price": 10.71,
+    "checkedAt": "2026-12-17T09:35:45.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BYZP8NK2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T09:48:56.301Z"
+  },
+  {
+    "id": "auto-b0chn2bsy3",
+    "asin": "B0CHN2BSY3",
+    "title": "Stahl-Faust Steckschlüsselsatz Knarrenkasten 171-teilig 1/4, 3/8, 1/2",
+    "category": "Werkzeug",
+    "price": 39.99,
+    "checkedAt": "2026-12-17T09:47:15.000Z",
+    "image": "https://static.mydealz.de/threads/raw/EUE3E/2897007_1/re/768x768/qt/55/2897007_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T09:48:46.878Z"
+  },
+  {
     "id": "auto-b0dp2y83qh",
     "asin": "B0DP2Y83QH",
     "title": "deuter Duffel Pro Roller 90 – faltbare Reisetasche mit Rollen",
@@ -1046,19 +1068,6 @@
     "telegramPostedAt": "2026-12-16T10:46:36.748Z"
   },
   {
-    "id": "auto-b0cq7zw76k",
-    "asin": "B0CQ7ZW76K",
-    "title": "Ravensburger Puzzle 1000 Teile – Weihnachtszeit",
-    "category": "Spielzeug & LEGO",
-    "price": 8.49,
-    "oldPrice": 16.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-16T09:47:27.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CQ7ZW76K.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T10:46:31.004Z"
-  },
-  {
     "id": "auto-b0hgqb7rkw",
     "asin": "B0HGQB7RKW",
     "title": "Jamjake Stift für Apple iPad 2018-2026, mit 2X Schnellladung",
@@ -1103,16 +1112,5 @@
     "image": "https://m.media-amazon.com/images/P/B073WGYSF9.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-16T10:02:18.965Z"
-  },
-  {
-    "id": "auto-b08dd6lk5l",
-    "asin": "B08DD6LK5L",
-    "title": "Puma Herren Boxershorts (5er Pack) XL, XXL",
-    "category": "Tech",
-    "price": 22.57,
-    "checkedAt": "2026-12-16T09:43:31.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08DD6LK5L.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T09:47:29.514Z"
   }
 ]
