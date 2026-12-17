@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b083xqq87m",
+    "asin": "B083XQQ87M",
+    "title": "Kosmos 691486 - My City (Reiner Knizia)",
+    "category": "Spielzeug & LEGO",
+    "price": 20.1,
+    "checkedAt": "2026-12-17T12:03:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B083XQQ87M.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T13:16:07.248Z"
+  },
+  {
+    "id": "auto-b0fpvl2g3n",
+    "asin": "B0FPVL2G3N",
+    "title": "Boxershorts Herren 6er Pack HUSKSWARE",
+    "category": "Tech",
+    "price": 19.99,
+    "checkedAt": "2026-12-17T13:12:22.000Z",
+    "image": "https://static.mydealz.de/threads/raw/ulavw/2897133_1/re/768x768/qt/55/2897133_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T13:16:01.778Z"
+  },
+  {
+    "id": "auto-b0blx1y5zf",
+    "asin": "B0BLX1Y5ZF",
+    "title": "Solarway Balkonkraftwerk Halterung für 2 Solarmodule 59,99 € statt …",
+    "category": "Tech",
+    "price": 59.99,
+    "oldPrice": 79.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-17T13:10:34.000Z",
+    "image": "https://static.mydealz.de/threads/raw/O64k3/2897131_1/re/768x768/qt/55/2897131_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T13:15:51.249Z"
+  },
+  {
     "id": "auto-b07z8rrjkn",
     "asin": "B07Z8RRJKN",
     "title": "ROCKBROS Fahrrad-Rahmentasche 1L – wasserabweisend, reflektierend, …",
@@ -1082,16 +1117,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DWZBQCCB.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-16T13:28:56.120Z"
-  },
-  {
-    "id": "auto-b0h9wp9s24",
-    "asin": "B0H9WP9S24",
-    "title": "FAMIVAC Saugroboter mit Wischfunktion & Absaugstation, 20.000 Pa & 350 …",
-    "category": "Haushalt",
-    "price": 299.99,
-    "checkedAt": "2026-12-16T13:10:07.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H9WP9S24.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T13:14:14.695Z"
   }
 ]
