@@ -17,7 +17,8 @@
     "price": 34.99,
     "checkedAt": "2026-12-17T05:57:27.000Z",
     "image": "https://m.media-amazon.com/images/P/B09B94956P.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T06:22:27.668Z"
   },
   {
     "id": "auto-b08wvcf52b",
@@ -134,7 +135,8 @@
     "checkedAt": "2026-12-16T23:51:11.000Z",
     "image": "https://m.media-amazon.com/images/P/B004LR5JM2.03._SCLZZZZZZZ_SX500_.jpg",
     "temperature": 146,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T06:22:19.588Z"
   },
   {
     "id": "auto-b0dhdfpx38",
