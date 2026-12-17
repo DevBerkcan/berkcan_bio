@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b08ldfg96j",
+    "asin": "B08LDFG96J",
+    "title": "Bauknecht BFP 5O41 PLT X, freistehender Geschirrspüler, 60 cm, 14 …",
+    "category": "Küche",
+    "price": 369,
+    "checkedAt": "2026-12-17T07:57:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08LDFG96J.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T08:05:38.855Z"
+  },
+  {
     "id": "auto-b09x7bysfg",
     "asin": "B09X7BYSFG",
     "title": "SanDisk 64 GB Extreme PRO microSDXC-Karte + SD-Adapter + RescuePRO …",
@@ -1103,16 +1114,5 @@
     "image": "https://m.media-amazon.com/images/P/B091HP1Y87.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-16T08:19:12.017Z"
-  },
-  {
-    "id": "auto-b007ci4ptu",
-    "asin": "B007CI4PTU",
-    "title": "Nestlé KITKAT Classic Schokoriegel, 24er Pack (24 x 41,5g) - eff. 50 …",
-    "category": "Lebensmittel & Drinks",
-    "price": 11.99,
-    "checkedAt": "2026-12-16T08:02:36.000Z",
-    "image": "https://m.media-amazon.com/images/P/B007CI4PTU.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T08:04:35.692Z"
   }
 ]
