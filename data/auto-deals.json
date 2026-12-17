@@ -53,7 +53,8 @@
     "price": 14.07,
     "checkedAt": "2026-12-17T05:39:01.000Z",
     "image": "https://m.media-amazon.com/images/P/B0D9MXM86T.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T06:52:07.315Z"
   },
   {
     "id": "auto-b0dwf62z9x",
@@ -95,7 +96,8 @@
     "price": 90.55,
     "checkedAt": "2026-12-17T05:24:58.000Z",
     "image": "https://m.media-amazon.com/images/P/B0C3DD4WQ1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T06:52:20.927Z"
   },
   {
     "id": "auto-b07ld4mg4p",
@@ -105,7 +107,8 @@
     "price": 26.6,
     "checkedAt": "2026-12-17T05:37:11.000Z",
     "image": "https://m.media-amazon.com/images/P/B07LD4MG4P.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T06:52:11.962Z"
   },
   {
     "id": "auto-b08b6ycgcd",
@@ -1121,27 +1124,5 @@
     "image": "https://m.media-amazon.com/images/P/B09KP21Q1F.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-16T07:35:05.407Z"
-  },
-  {
-    "id": "auto-b0fygf4jlr",
-    "asin": "B0FYGF4JLR",
-    "title": "Sackkarre klappbar 2 in 1 Pallit",
-    "category": "Tech",
-    "price": 50.92,
-    "checkedAt": "2026-12-16T06:37:03.000Z",
-    "image": "https://static.mydealz.de/threads/raw/9Ait4/2896333_1/re/768x768/qt/55/2896333_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T06:51:18.399Z"
-  },
-  {
-    "id": "auto-b0gy8qvczs",
-    "asin": "B0GY8QVCZS",
-    "title": "Meross Smart Heizkörperthermostat Matter - Over Thread …",
-    "category": "Smart Home",
-    "price": 39.99,
-    "checkedAt": "2026-12-16T06:44:10.000Z",
-    "image": "https://static.mydealz.de/threads/raw/aLF0w/2896335_1/re/768x768/qt/55/2896335_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T06:51:11.993Z"
   }
 ]
