@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0ccxvg3dd",
+    "asin": "B0CCXVG3DD",
+    "title": "UGREEN Nexode Pro 100 W USB-C Ladegerät, GaN, 3 Ports, kompakt, Space …",
+    "subtitle": "🔥 105° bei mydealz",
+    "category": "Zubehör & Laden",
+    "price": 34.84,
+    "checkedAt": "2026-12-17T10:31:56.000Z",
+    "image": "https://static.mydealz.de/threads/raw/HM0di/2875282_1/re/768x768/qt/55/2875282_1.jpg",
+    "temperature": 105,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T10:32:58.007Z"
+  },
+  {
     "id": "auto-b0f3cts2l1",
     "asin": "B0F3CTS2L1",
     "title": "Joola White Infinity Carbon Tischtennisschläger, ITTF",
@@ -1064,27 +1077,5 @@
     "temperature": 710,
     "source": "auto",
     "telegramPostedAt": "2026-12-16T10:46:36.748Z"
-  },
-  {
-    "id": "auto-b0hgqb7rkw",
-    "asin": "B0HGQB7RKW",
-    "title": "Jamjake Stift für Apple iPad 2018-2026, mit 2X Schnellladung",
-    "category": "Smartphone & Tablet",
-    "price": 9.99,
-    "checkedAt": "2026-12-16T10:29:14.000Z",
-    "image": "https://static.mydealz.de/threads/raw/ITYrM/2896454_1/re/768x768/qt/55/2896454_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T10:31:54.379Z"
-  },
-  {
-    "id": "auto-b00ssu65sa",
-    "asin": "B00SSU65SA",
-    "title": "Nintendo amiibo – Super Mario Collection: Mario - Prime/Joyplus",
-    "category": "Gaming",
-    "price": 11.99,
-    "checkedAt": "2026-12-16T10:30:13.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00SSU65SA.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T10:31:47.958Z"
   }
 ]
