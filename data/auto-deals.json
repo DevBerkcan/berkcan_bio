@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b08b6ycgcd",
+    "asin": "B08B6YCGCD",
+    "title": "Ruf der Wildnis (Blu-ray)",
+    "category": "Bücher & Filme",
+    "price": 5.99,
+    "checkedAt": "2026-12-17T05:23:06.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08B6YCGCD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b09lmpslsl",
     "asin": "B09LMPSLSL",
     "title": "Nalgene 1l Flasche - glow in the dark",
@@ -1088,27 +1098,5 @@
     "image": "https://m.media-amazon.com/images/P/B0BDL8KZD3.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-16T06:21:31.991Z"
-  },
-  {
-    "id": "auto-b093qgmf4s",
-    "asin": "B093QGMF4S",
-    "title": "INBUS Flow Schraubendreher inkl. 12 Bits",
-    "category": "Tech",
-    "price": 29.95,
-    "checkedAt": "2026-12-16T05:12:01.000Z",
-    "image": "https://static.mydealz.de/threads/raw/M6cqm/2896293_1/re/768x768/qt/55/2896293_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T06:21:27.508Z"
-  },
-  {
-    "id": "auto-b00b2kf2j6",
-    "asin": "B00B2KF2J6",
-    "title": "VELTINS Pilsener, Pfandfrei (1 x 5 l Partyfass)",
-    "category": "Lebensmittel & Drinks",
-    "price": 6.25,
-    "checkedAt": "2026-12-16T05:22:02.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00B2KF2J6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T06:06:50.189Z"
   }
 ]
