@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b00tyh7siw",
+    "asin": "B00TYH7SIW",
+    "title": "Jada Toys - 97059 - Fast & Furious Dom's 1970 Dodge Charger R/T",
+    "category": "Zubehör & Laden",
+    "price": 18,
+    "checkedAt": "2026-12-17T12:37:11.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00TYH7SIW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T13:45:33.039Z"
+  },
+  {
+    "id": "auto-b0dnfkhh68",
+    "asin": "B0DNFKHH68",
+    "title": "deuter Kikki Kinderrucksack (8 L) Blossom-raspberry - auch Ahorn-umbra …",
+    "category": "Sport & Outdoor",
+    "price": 33.85,
+    "checkedAt": "2026-12-17T13:35:46.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DNFKHH68.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T13:45:27.470Z"
+  },
+  {
+    "id": "auto-b0c5d6zdfz",
+    "asin": "B0C5D6ZDFZ",
+    "title": "FM London 5er-Pack T-Shirts 100% Baumwolle, Premium-Qualität …",
+    "category": "Mode & Reise",
+    "price": 22.32,
+    "checkedAt": "2026-12-17T13:36:58.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C5D6ZDFZ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T13:45:21.316Z"
+  },
+  {
     "id": "auto-b0flx72yw9",
     "asin": "B0FLX72YW9",
     "title": "Depeche Mode M. 2CD & 2DVD",
@@ -1095,16 +1128,5 @@
     "image": "https://static.mydealz.de/threads/raw/hSg9X/2896563_1/re/768x768/qt/55/2896563_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-16T13:58:33.725Z"
-  },
-  {
-    "id": "auto-b003sfxtkw",
-    "asin": "B003SFXTKW",
-    "title": "Sammeldeal Ültje zB ültje Studentenfutter, original 1.000g",
-    "category": "Tech",
-    "price": 10.19,
-    "checkedAt": "2026-12-16T13:41:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B003SFXTKW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T13:43:51.724Z"
   }
 ]
