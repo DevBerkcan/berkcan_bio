@@ -460,7 +460,8 @@
     "price": 13.99,
     "checkedAt": "2026-12-17T04:22:48.000Z",
     "image": "https://static.mydealz.de/threads/raw/hkyJD/2896865_1/re/768x768/qt/55/2896865_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T11:47:30.499Z"
   },
   {
     "id": "auto-b004lr5jm2",
@@ -1138,16 +1139,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CKSPSYPV.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-16T12:00:15.431Z"
-  },
-  {
-    "id": "auto-b0fhwmsqdb",
-    "asin": "B0FHWMSQDB",
-    "title": "ABUS Fahrradhelm Youn-I 2.0 gelb S",
-    "category": "Sport & Outdoor",
-    "price": 32.16,
-    "checkedAt": "2026-12-16T11:38:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FHWMSQDB.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T11:45:31.772Z"
   }
 ]
