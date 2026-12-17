@@ -1,5 +1,57 @@
 [
   {
+    "id": "auto-b0dp2y83qh",
+    "asin": "B0DP2Y83QH",
+    "title": "deuter Duffel Pro Roller 90 – faltbare Reisetasche mit Rollen",
+    "category": "Mode & Reise",
+    "price": 117,
+    "oldPrice": 144.48,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-17T09:26:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DP2Y83QH.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T09:34:10.681Z"
+  },
+  {
+    "id": "auto-b0752v1xfg",
+    "asin": "B0752V1XFG",
+    "title": "FRITZ!Powerline 1260 WLAN Set Mesh Wi-Fi 5 bis zu 1,2 GBit/s Dualband …",
+    "subtitle": "🔥 296° bei mydealz",
+    "category": "Tech",
+    "price": 129.99,
+    "checkedAt": "2026-12-17T09:20:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0752V1XFG.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 296,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T09:34:05.491Z"
+  },
+  {
+    "id": "auto-b0dhs27gvv",
+    "asin": "B0DHS27GVV",
+    "title": "Lässig Kindergartenrucksack Rolltop –",
+    "category": "Sport & Outdoor",
+    "price": 28.32,
+    "oldPrice": 40.35,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-17T09:21:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DHS27GVV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T09:33:59.546Z"
+  },
+  {
+    "id": "auto-b0cmqt1m1l",
+    "asin": "B0CMQT1M1L",
+    "title": "CPU-Kühler low Profile ThermalRight AXP90 X53 Copper",
+    "subtitle": "🔥 346° bei mydealz",
+    "category": "Tech",
+    "price": 32.21,
+    "checkedAt": "2026-12-17T09:28:02.000Z",
+    "image": "https://static.mydealz.de/threads/raw/wn1kr/2890698_1/re/768x768/qt/55/2890698_1.jpg",
+    "temperature": 346,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T09:33:50.358Z"
+  },
+  {
     "id": "auto-b0h7k2nzj5",
     "asin": "B0H7K2NZJ5",
     "title": "Bosch Heißluftfritteuse, Serie 4, Flexschublade, MAFD490B0",
