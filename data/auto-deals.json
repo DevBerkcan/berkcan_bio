@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0fb95bw39",
+    "asin": "B0FB95BW39",
+    "title": "Belkin Gaming Nintendo Switch 2 Tasche – Travel Bag (Grün) mit …",
+    "category": "Gaming",
+    "price": 14.99,
+    "checkedAt": "2026-12-17T20:35:32.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FB95BW39.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T20:39:37.545Z"
+  },
+  {
     "id": "auto-b0059kpxas",
     "asin": "B0059KPXAS",
     "title": "Original Schiesser Doppelripp Boxershorts mit Eingriff",
@@ -939,18 +950,5 @@
     "temperature": 108,
     "source": "auto",
     "telegramPostedAt": "2026-12-16T21:08:36.463Z"
-  },
-  {
-    "id": "auto-b0fpgs4tzl",
-    "asin": "B0FPGS4TZL",
-    "title": "Stanley 1913 Quencher H2.0 FlowState Trinkbecher 0.89L - Azure, …",
-    "subtitle": "🔥 1187° bei mydealz",
-    "category": "Tech",
-    "price": 25,
-    "checkedAt": "2026-12-16T20:30:42.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPGS4TZL.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 1187,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T20:39:21.317Z"
   }
 ]
