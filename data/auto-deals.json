@@ -1,5 +1,31 @@
 [
   {
+    "id": "auto-b0059kpxas",
+    "asin": "B0059KPXAS",
+    "title": "Original Schiesser Doppelripp Boxershorts mit Eingriff",
+    "subtitle": "🔥 105° bei mydealz",
+    "category": "Tech",
+    "price": 7.27,
+    "checkedAt": "2026-12-17T20:23:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0059KPXAS.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 105,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T20:24:45.112Z"
+  },
+  {
+    "id": "auto-b09c62l43d",
+    "asin": "B09C62L43D",
+    "title": "Philips Hue Wandschalter (Batterie), Smart Switch, 2er-Pack , 8€ …",
+    "category": "Smart Home",
+    "price": 39,
+    "oldPrice": 79.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-17T20:10:27.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09C62L43D.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T20:24:35.583Z"
+  },
+  {
     "id": "auto-b001e5flt0",
     "asin": "B001E5FLT0",
     "title": "Zippo Benzin Feuerzeug Chrom Standard gebürstet Regular Sturmfeuerzeug",
@@ -926,40 +952,5 @@
     "temperature": 1187,
     "source": "auto",
     "telegramPostedAt": "2026-12-16T20:39:21.317Z"
-  },
-  {
-    "id": "auto-b00obwj3ec",
-    "asin": "B00OBWJ3EC",
-    "title": "nimm2 soft Brause Kaubonbons mit Brausefüllung Vorratspack",
-    "category": "Tech",
-    "price": 21.16,
-    "checkedAt": "2026-12-16T20:10:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00OBWJ3EC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T20:24:01.275Z"
-  },
-  {
-    "id": "auto-b0dpn4sjcy",
-    "asin": "B0DPN4SJCY",
-    "title": "Worx WG733E Akku-Rasenmäher inkl. 4-Ah-Akku & Ladegerät, 33 cm,",
-    "category": "Licht & Garten",
-    "price": 149.5,
-    "checkedAt": "2026-12-16T20:16:52.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DPN4SJCY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T20:23:55.926Z"
-  },
-  {
-    "id": "auto-b07w5jhm12",
-    "asin": "B07W5JHM12",
-    "title": "Logitech Signature M650 L Kabellose Maus für große Hände [Prime]",
-    "subtitle": "🔥 128° bei mydealz",
-    "category": "Computer",
-    "price": 21.99,
-    "checkedAt": "2026-12-16T20:14:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07W5JHM12.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 128,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T20:23:50.515Z"
   }
 ]
