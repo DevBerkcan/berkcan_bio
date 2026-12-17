@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0bfq9rd5b",
+    "asin": "B0BFQ9RD5B",
+    "title": "d'alba Piedmont Italienischer Weißer Trüffel First Spray Serum",
+    "category": "Tech",
+    "price": 15.19,
+    "checkedAt": "2026-12-17T11:26:05.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BFQ9RD5B.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T11:32:48.938Z"
+  },
+  {
+    "id": "auto-b0hg9r2j15",
+    "asin": "B0HG9R2J15",
+    "title": "Autodarts 12 Monate Mitgliedschaft+ Stativ",
+    "subtitle": "🔥 111° bei mydealz",
+    "category": "Tech",
+    "price": 64.79,
+    "checkedAt": "2026-12-17T11:28:56.000Z",
+    "image": "https://static.mydealz.de/threads/raw/SrHtB/2866314_1/re/768x768/qt/55/2866314_1.jpg",
+    "temperature": 111,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T11:32:43.055Z"
+  },
+  {
     "id": "auto-b0gpy9df57",
     "asin": "B0GPY9DF57",
     "title": "Levi's Kapuzen-Sweatshirt, Oversize, Batwing Patch auch in Rosa von …",
@@ -1125,16 +1149,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FHWMSQDB.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-16T11:45:31.772Z"
-  },
-  {
-    "id": "auto-b0hjrwzlc7",
-    "asin": "B0HJRWZLC7",
-    "title": "Gutscheingold Fashion-Geschenkkarte mit 15% Rabatt",
-    "category": "Tech",
-    "price": 42.5,
-    "checkedAt": "2026-12-16T11:28:11.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HJRWZLC7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T11:30:53.721Z"
   }
 ]
