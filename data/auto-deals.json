@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0h4rm9f2j",
+    "asin": "B0H4RM9F2J",
+    "title": "Switch Sports Resort (Switch 2)",
+    "category": "Gaming",
+    "price": 43.99,
+    "checkedAt": "2026-12-17T13:59:54.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H4RM9F2J.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T14:15:08.110Z"
+  },
+  {
+    "id": "auto-b07j586nw9",
+    "asin": "B07J586NW9",
+    "title": "Frantic von Game Factory - Brettspiel + Kartenspiel",
+    "category": "Spielzeug & LEGO",
+    "price": 18.88,
+    "checkedAt": "2026-12-17T14:13:36.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07J586NW9.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T14:14:57.599Z"
+  },
+  {
+    "id": "auto-b0fgxzwtqh",
+    "asin": "B0FGXZWTQH",
+    "title": "Osprey Hikelite LT Unisex-Wanderrucksack 16L Tundra Green",
+    "category": "Sport & Outdoor",
+    "price": 35.59,
+    "oldPrice": 49.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-17T14:04:34.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FGXZWTQH.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T14:14:51.897Z"
+  },
+  {
     "id": "auto-b0fzvx2pxv",
     "asin": "B0FZVX2PXV",
     "title": "Stanley 1913 Adventure Easy-Carry Outdoor Cooler 15,1 l",
@@ -1106,17 +1141,6 @@
     "image": "https://static.mydealz.de/threads/raw/HyoGW/2896593_1/re/768x768/qt/55/2896593_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-16T14:43:06.935Z"
-  },
-  {
-    "id": "auto-b0hjb5dwpb",
-    "asin": "B0HJB5DWPB",
-    "title": "Apple iPhone 18 Pro Silikon Case mit MagSafe - Olive und Magenta",
-    "category": "Smartphone & Tablet",
-    "price": 36.84,
-    "checkedAt": "2026-12-16T14:14:24.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HJB5DWPB.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T14:28:09.209Z"
   },
   {
     "id": "auto-b0grk44bbs",
