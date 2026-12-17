@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0f9z1lylz",
+    "asin": "B0F9Z1LYLZ",
+    "title": "PRIME Hot Wheels Premium: McLaren MasterCard Formel 1 Team Rennwagen",
+    "category": "Spielzeug & LEGO",
+    "price": 7.99,
+    "checkedAt": "2026-12-17T21:01:55.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F9Z1LYLZ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T22:38:56.421Z"
+  },
+  {
+    "id": "auto-b0fc2lc44j",
+    "asin": "B0FC2LC44J",
+    "title": "Roborock H60 Hub Akku Staubsauger mit Absaugstation, 27000Pa - 300W - …",
+    "category": "Haushalt",
+    "price": 108,
+    "checkedAt": "2026-12-17T22:26:18.000Z",
+    "image": "https://static.mydealz.de/threads/raw/qJsOF/2897454_1/re/768x768/qt/55/2897454_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T22:38:50.805Z"
+  },
+  {
     "id": "auto-b0bl16kr7j",
     "asin": "B0BL16KR7J",
     "title": "Dragon Ball – TV-Serie – Vol. 1 [DVD] – Relaunch",
@@ -983,18 +1005,5 @@
     "image": "https://m.media-amazon.com/images/P/B08894TD1H.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-16T23:20:06.794Z"
-  },
-  {
-    "id": "auto-b0cyjc2m7k",
-    "asin": "B0CYJC2M7K",
-    "title": "Bosch EXPERT 7X Hartmetall-Hammerbohrer SDS-plus, 10 Stück – ideal für …",
-    "subtitle": "🔥 180° bei mydealz",
-    "category": "Werkzeug",
-    "price": 30.58,
-    "checkedAt": "2026-12-16T22:25:02.000Z",
-    "image": "https://static.mydealz.de/threads/raw/Pzr8D/2871242_1/re/768x768/qt/55/2871242_1.jpg",
-    "temperature": 180,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T22:36:14.625Z"
   }
 ]
