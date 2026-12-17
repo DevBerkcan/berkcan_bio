@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b071d99b81",
+    "asin": "B071D99B81",
+    "title": "HARIBO - Maoam Cola Kracher - Kaubonbon - Dose mit 1,2 kg",
+    "category": "Lebensmittel & Drinks",
+    "price": 6.83,
+    "checkedAt": "2026-12-17T11:52:01.000Z",
+    "image": "https://static.mydealz.de/threads/raw/SBGeL/2897086_1/re/768x768/qt/55/2897086_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T12:02:08.607Z"
+  },
+  {
     "id": "auto-b0bfq9rd5b",
     "asin": "B0BFQ9RD5B",
     "title": "d'alba Piedmont Italienischer Weißer Trüffel First Spray Serum",
@@ -1104,40 +1115,5 @@
     "image": "https://m.media-amazon.com/images/P/B00DVCOB68.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-16T12:15:40.329Z"
-  },
-  {
-    "id": "auto-b0dj9jfdy6",
-    "asin": "B0DJ9JFDY6",
-    "title": "Wahl 2-in-1 Clip and Shave Haarschneider",
-    "category": "Beauty & Pflege",
-    "price": 42.99,
-    "checkedAt": "2026-12-16T11:50:26.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DJ9JFDY6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T12:00:30.002Z"
-  },
-  {
-    "id": "auto-b0gttbpzfb",
-    "asin": "B0GTTBPZFB",
-    "title": "Gigabyte MO27Q28GR 27” Glossy WOLED QHD Gaming-Monitor",
-    "category": "Computer",
-    "price": 429,
-    "checkedAt": "2026-12-16T11:59:08.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GTTBPZFB.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T12:00:24.680Z"
-  },
-  {
-    "id": "auto-b0ckspsypv",
-    "asin": "B0CKSPSYPV",
-    "title": "Everlast Elite 2 Boxhandschuhe – 12 oz",
-    "category": "Mode & Reise",
-    "price": 33.55,
-    "oldPrice": 55.28,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-16T11:58:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CKSPSYPV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T12:00:15.431Z"
   }
 ]
