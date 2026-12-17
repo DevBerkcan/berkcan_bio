@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0hbx2mbgt",
+    "asin": "B0HBX2MBGT",
+    "title": "Rotwild Glühwild alkoholfreier Glühwein Rot (6 x 0,75l)",
+    "category": "Tech",
+    "price": 12,
+    "checkedAt": "2026-12-17T05:57:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HBX2MBGT.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b09b94956p",
+    "asin": "B09B94956P",
+    "title": "Amazon Echo Dot (5. Gen.), Weiß",
+    "category": "Amazon-Geräte",
+    "price": 34.99,
+    "checkedAt": "2026-12-17T05:57:27.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09B94956P.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b08wvcf52b",
+    "asin": "B08WVCF52B",
+    "title": "Hachiko - Eine wunderbare Freundschaft IMDb 8,1",
+    "category": "Tech",
+    "price": 7.99,
+    "oldPrice": 11.46,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-17T05:58:18.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08WVCF52B.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T06:07:39.463Z"
+  },
+  {
     "id": "auto-b0d9mxm86t",
     "asin": "B0D9MXM86T",
     "title": "Der Junge und der Reiher [DVD] von Hayao Miyazaki",
@@ -27,7 +60,8 @@
     "price": 27.99,
     "checkedAt": "2026-12-17T05:50:49.000Z",
     "image": "https://static.mydealz.de/threads/raw/2hTwq/2863893_1/re/768x768/qt/55/2863893_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T06:07:33.689Z"
   },
   {
     "id": "auto-b01ielhkr2",
@@ -67,7 +101,8 @@
     "price": 5.99,
     "checkedAt": "2026-12-17T05:23:06.000Z",
     "image": "https://m.media-amazon.com/images/P/B08B6YCGCD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T06:07:43.689Z"
   },
   {
     "id": "auto-b09lmpslsl",
@@ -113,7 +148,8 @@
     "checkedAt": "2026-12-16T23:58:20.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DHDFPX38.03._SCLZZZZZZZ_SX500_.jpg",
     "temperature": 113,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T06:07:25.019Z"
   },
   {
     "id": "auto-b08894td1h",
