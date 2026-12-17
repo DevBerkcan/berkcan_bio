@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0f4l4r7wt",
+    "asin": "B0F4L4R7WT",
+    "title": "Prime: The Cure - Mixes of A Lost World",
+    "category": "Tech",
+    "price": 20.91,
+    "checkedAt": "2026-12-17T06:31:56.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F4L4R7WT.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T06:37:05.528Z"
+  },
+  {
     "id": "auto-b0hbx2mbgt",
     "asin": "B0HBX2MBGT",
     "title": "Rotwild Glühwild alkoholfreier Glühwein Rot (6 x 0,75l)",
@@ -7,7 +18,8 @@
     "price": 12,
     "checkedAt": "2026-12-17T05:57:03.000Z",
     "image": "https://m.media-amazon.com/images/P/B0HBX2MBGT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T06:37:10.008Z"
   },
   {
     "id": "auto-b09b94956p",
@@ -51,7 +63,8 @@
     "price": 25.49,
     "checkedAt": "2026-12-17T05:41:33.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DWF62Z9X.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T06:37:18.930Z"
   },
   {
     "id": "auto-b0dcnkds5b",
@@ -1130,16 +1143,5 @@
     "image": "https://static.mydealz.de/threads/raw/aLF0w/2896335_1/re/768x768/qt/55/2896335_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-16T06:51:11.993Z"
-  },
-  {
-    "id": "auto-b07vry1qkt",
-    "asin": "B07VRY1QKT",
-    "title": "Amazon Basics AAA-Alkalibatterien, Industriequalität per Spar-Abo",
-    "category": "Tech",
-    "price": 21.59,
-    "checkedAt": "2026-12-16T06:22:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07VRY1QKT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T06:36:18.335Z"
   }
 ]
