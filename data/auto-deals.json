@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0flx72yw9",
+    "asin": "B0FLX72YW9",
+    "title": "Depeche Mode M. 2CD & 2DVD",
+    "category": "Tech",
+    "price": 10.26,
+    "checkedAt": "2026-12-17T13:17:59.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FLX72YW9.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T13:30:44.712Z"
+  },
+  {
     "id": "auto-b083xqq87m",
     "asin": "B083XQQ87M",
     "title": "Kosmos 691486 - My City (Reiner Knizia)",
@@ -1095,27 +1106,5 @@
     "image": "https://m.media-amazon.com/images/P/B003SFXTKW.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-16T13:43:51.724Z"
-  },
-  {
-    "id": "auto-b003jkkzvc",
-    "asin": "B003JKKZVC",
-    "title": "Wera Bit-Sortiment, Bit-Check 7 Universal 1, 7-teilig",
-    "category": "Werkzeug",
-    "price": 8.99,
-    "checkedAt": "2026-12-16T13:15:40.000Z",
-    "image": "https://m.media-amazon.com/images/P/B003JKKZVC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T13:29:06.069Z"
-  },
-  {
-    "id": "auto-b0dwzbqccb",
-    "asin": "B0DWZBQCCB",
-    "title": "[Prime) ZSK - Feuer & Papier - Vinyl LP",
-    "category": "Tech",
-    "price": 15.9,
-    "checkedAt": "2026-12-16T13:19:49.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DWZBQCCB.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T13:28:56.120Z"
   }
 ]
