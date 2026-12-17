@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0cw4hd359",
+    "asin": "B0CW4HD359",
+    "title": "Amazon Fire TV Stick 4K Max (neueste generation)",
+    "category": "Amazon-Geräte",
+    "price": 54.99,
+    "checkedAt": "2026-12-17T10:47:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CW4HD359.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T11:02:48.658Z"
+  },
+  {
+    "id": "auto-b0dwngkkkg",
+    "asin": "B0DWNGKKKG",
+    "title": "Swiffer Staubmagnet Nachfüllpackung, 25 Tücher (5×5) mit Febreze-Duft",
+    "category": "Tech",
+    "price": 10.79,
+    "checkedAt": "2026-12-17T10:56:05.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DWNGKKKG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T11:02:43.417Z"
+  },
+  {
     "id": "auto-b0grh2mr6y",
     "asin": "B0GRH2MR6Y",
     "title": "FC Bayern München Allianz Arena Klemmbausteine großes Set (Rot) I 1152 …",
@@ -1077,16 +1099,5 @@
     "image": "https://m.media-amazon.com/images/P/B00IVWXAYM.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-16T11:16:18.831Z"
-  },
-  {
-    "id": "auto-b0d7crxrnw",
-    "asin": "B0D7CRXRNW",
-    "title": "Klarstein Master Jerky 700 Dörrautomat aus Edelstahl – …",
-    "category": "Tech",
-    "price": 717.99,
-    "checkedAt": "2026-12-16T10:51:14.000Z",
-    "image": "https://static.mydealz.de/threads/raw/95vaH/2896467_1/re/768x768/qt/55/2896467_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T11:01:29.963Z"
   }
 ]
