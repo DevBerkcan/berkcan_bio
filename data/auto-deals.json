@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b08f77mk3m",
+    "asin": "B08F77MK3M",
+    "title": "Bestron Filterkaffeemaschine mit 420-ml-Edelstahl-Isolierbecher und …",
+    "subtitle": "🔥 102° bei mydealz",
+    "category": "Küche",
+    "price": 21.99,
+    "checkedAt": "2026-12-17T15:15:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08F77MK3M.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 102,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-17T15:29:11.737Z"
+  },
+  {
     "id": "auto-b0fh45ms6p",
     "asin": "B0FH45MS6P",
     "title": "Prime/imusic: Orchestral Manoeuvres in the Dark - Crush",
@@ -1044,16 +1057,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CL5KN4KD.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-16T16:11:50.516Z"
-  },
-  {
-    "id": "auto-b0cd2vwflt",
-    "asin": "B0CD2VWFLT",
-    "title": "Linkin Park - Meteora (Vinyl)",
-    "category": "Tech",
-    "price": 16.49,
-    "checkedAt": "2026-12-16T15:24:26.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CD2VWFLT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-16T15:27:54.582Z"
   }
 ]
