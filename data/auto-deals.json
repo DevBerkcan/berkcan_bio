@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b07f5gjtl9",
+    "asin": "B07F5GJTL9",
+    "title": "LEIBNIZ Choco Edelherb 12er-Pack (12 x 125 g = 1,5 kg)",
+    "category": "Tech",
+    "price": 22.68,
+    "checkedAt": "2026-12-18T23:03:24.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07F5GJTL9.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-18T23:10:33.453Z"
+  },
+  {
     "id": "auto-3949608079",
     "asin": "3949608079",
     "title": "Carponizer Karpfenkalender 2027: Erotischer Angelkalender mit Karpfen …",
@@ -968,18 +979,6 @@
     "telegramPostedAt": "2026-12-18T07:16:54.127Z"
   },
   {
-    "id": "queue-b0fjfx6jk9",
-    "asin": "B0FJFX6JK9",
-    "title": "SwitchBot Matter LED Stehlampe RGBICWW",
-    "subtitle": "Smarte Stehlampe mit Matter und RGBICWW-Licht – ideal fürs Wohn- oder Gaming-Zimmer.",
-    "category": "Licht & Garten",
-    "price": 39.99,
-    "checkedAt": "2026-12-17T23:08:06.000Z",
-    "image": "https://static.mydealz.de/threads/raw/je6Mc/2897471_1/re/768x768/qt/55/2897471_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T07:16:39.655Z"
-  },
-  {
     "id": "auto-b000j27e6m",
     "asin": "B000J27E6M",
     "title": "Wahl 3-in-1 Nasen-, Ohren- und Augenbrauentrimmer mit 3 Aufsätzen",
@@ -1111,17 +1110,6 @@
     "telegramPostedAt": "2026-12-18T06:32:39.154Z"
   },
   {
-    "id": "auto-b09t3k9zc6",
-    "asin": "B09T3K9ZC6",
-    "title": "Hitster – Partyspiel für Erwachsene – Musikspiel zum Scannen & …",
-    "category": "Spielzeug & LEGO",
-    "price": 14.99,
-    "checkedAt": "2026-12-17T23:01:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09T3K9ZC6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T06:32:48.010Z"
-  },
-  {
     "id": "auto-b0d254pztg",
     "asin": "B0D254PZTG",
     "title": "Kingdom Come: Deliverance II - Day One Edition ~ 22,99€",
@@ -1133,16 +1121,5 @@
     "temperature": 652,
     "source": "auto",
     "telegramPostedAt": "2026-12-18T06:02:52.176Z"
-  },
-  {
-    "id": "auto-b019ow0nqu",
-    "asin": "B019OW0NQU",
-    "title": "Pattex Made at Home Heißklebepistole, Set mit 6 Klebesticks, 11mm",
-    "category": "Tech",
-    "price": 11.37,
-    "checkedAt": "2026-12-17T23:04:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B019OW0NQU.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T23:08:22.755Z"
   }
 ]
