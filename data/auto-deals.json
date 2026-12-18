@@ -1007,28 +1007,6 @@
     "telegramPostedAt": "2026-12-17T06:07:33.689Z"
   },
   {
-    "id": "auto-b01ielhkr2",
-    "asin": "B01IELHKR2",
-    "title": "Buff Lightweight Merino Wool Hat Wollmütze",
-    "category": "Tech",
-    "price": 15.95,
-    "checkedAt": "2026-12-17T05:21:49.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01IELHKR2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T08:35:41.788Z"
-  },
-  {
-    "id": "auto-b0c3dd4wq1",
-    "asin": "B0C3DD4WQ1",
-    "title": "Alienware AW720H Dual-Mode kabelloses Gaming Headset - Farbe Lunar …",
-    "category": "Gaming",
-    "price": 90.55,
-    "checkedAt": "2026-12-17T05:24:58.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C3DD4WQ1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T06:52:20.927Z"
-  },
-  {
     "id": "auto-b07ld4mg4p",
     "asin": "B07LD4MG4P",
     "title": "Louis de Funes - Gendarmen Blu-ray Box",
@@ -1038,16 +1016,5 @@
     "image": "https://m.media-amazon.com/images/P/B07LD4MG4P.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-17T06:52:11.962Z"
-  },
-  {
-    "id": "auto-b08b6ycgcd",
-    "asin": "B08B6YCGCD",
-    "title": "Ruf der Wildnis (Blu-ray)",
-    "category": "Bücher & Filme",
-    "price": 5.99,
-    "checkedAt": "2026-12-17T05:23:06.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08B6YCGCD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T06:07:43.689Z"
   }
 ]
