@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0dcwbt22y",
+    "asin": "B0DCWBT22Y",
+    "title": "SANDISK 256GB Extreme Go Micro SDXC Karte",
+    "category": "Tech",
+    "price": 56.1,
+    "checkedAt": "2026-12-18T07:48:42.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DCWBT22Y.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-18T08:01:51.896Z"
+  },
+  {
+    "id": "auto-b09wdqw98h",
+    "asin": "B09WDQW98H",
+    "title": "Thermalright AXP90-X53 Low Profile CPU-Luftkühler, 53mm Höhe, TL-9015 …",
+    "category": "Tech",
+    "price": 18.94,
+    "checkedAt": "2026-12-18T07:52:39.000Z",
+    "image": "https://static.mydealz.de/threads/raw/bPMFx/2897604_1/re/768x768/qt/55/2897604_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-18T08:01:46.340Z"
+  },
+  {
+    "id": "auto-b077pd6ctr",
+    "asin": "B077PD6CTR",
+    "title": "Victorinox Swiss Classic, Profi Schinkenmesser, Extra Scharfe Klinge, …",
+    "category": "Küche",
+    "price": 21.76,
+    "checkedAt": "2026-12-18T07:54:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B077PD6CTR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-18T08:01:35.680Z"
+  },
+  {
     "id": "auto-b0g8hnyqbt",
     "asin": "B0G8HNYQBT",
     "title": "Jumanji: Das ultimative Level Brettspiel für 2-4 Spieler",
@@ -1010,16 +1043,5 @@
     "image": "https://m.media-amazon.com/images/P/B00DGL2GC0.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-17T08:20:17.647Z"
-  },
-  {
-    "id": "auto-b08ldfg96j",
-    "asin": "B08LDFG96J",
-    "title": "Bauknecht BFP 5O41 PLT X, freistehender Geschirrspüler, 60 cm, 14 …",
-    "category": "Küche",
-    "price": 369,
-    "checkedAt": "2026-12-17T07:57:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08LDFG96J.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T08:05:38.855Z"
   }
 ]
