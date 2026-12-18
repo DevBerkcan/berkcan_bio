@@ -1,5 +1,66 @@
 [
   {
+    "id": "auto-b0cd2ycr9d",
+    "asin": "B0CD2YCR9D",
+    "title": "ZURU Snackles Super Sized Plüschtier – Hugh das Nilpferd mit Cinnabon",
+    "category": "Lebensmittel & Drinks",
+    "price": 6.49,
+    "checkedAt": "2026-12-18T19:28:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CD2YCR9D.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-18T20:56:34.688Z"
+  },
+  {
+    "id": "auto-b0dz5y5bpq",
+    "asin": "B0DZ5Y5BPQ",
+    "title": "DOOM: The Dark Ages Wearable Helmet Replica",
+    "category": "Tech",
+    "price": 88.87,
+    "checkedAt": "2026-12-18T20:49:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DZ5Y5BPQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-18T20:56:28.037Z"
+  },
+  {
+    "id": "auto-b01jbrnzli",
+    "asin": "B01JBRNZLI",
+    "title": "Drake - Views [Vinyl LP / 2 LPs] 2016 - mit \"One Dance\", \"Controlla\" & …",
+    "subtitle": "🔥 176° bei mydealz",
+    "category": "Tech",
+    "price": 29.99,
+    "checkedAt": "2026-12-18T20:48:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01JBRNZLI.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 176,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-18T20:56:21.126Z"
+  },
+  {
+    "id": "auto-b0cwp7m17b",
+    "asin": "B0CWP7M17B",
+    "title": "Philips Airfryer 2000 Series NA230/00",
+    "category": "Küche",
+    "price": 79.99,
+    "oldPrice": 107.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-18T20:49:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CWP7M17B.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-18T20:56:10.830Z"
+  },
+  {
+    "id": "auto-b0f6kf3v7y",
+    "asin": "B0F6KF3V7Y",
+    "title": "LEGO Pickup mit Halloweenkürbis (40822)",
+    "category": "Spielzeug & LEGO",
+    "price": 8.73,
+    "oldPrice": 14.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-18T18:24:54.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F6KF3V7Y.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-18T20:56:03.835Z"
+  },
+  {
     "id": "auto-b0fpxdcdnb",
     "asin": "B0FPXDCDNB",
     "title": "LEGO Speed Champions 77258 F1 ACADEMY",
@@ -1035,75 +1096,5 @@
     "image": "https://static.mydealz.de/threads/raw/ly1ao/2897432_1/re/768x768/qt/55/2897432_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-17T21:24:36.833Z"
-  },
-  {
-    "id": "auto-b0fw548v1p",
-    "asin": "B0FW548V1P",
-    "title": "adidas Unisex Kids TENSAUR Sport 3.0 Kleinkinder Schuh Größe 26 1/2 EU …",
-    "subtitle": "🔥 117° bei mydealz",
-    "category": "Tech",
-    "price": 14.85,
-    "checkedAt": "2026-12-17T20:54:13.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FW548V1P.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 117,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T21:09:29.037Z"
-  },
-  {
-    "id": "auto-b00ducimci",
-    "asin": "B00DUCIMCI",
-    "title": "Fossil Coachman CH2891 Herren-Chronograph mit braunem Lederarmband",
-    "subtitle": "🔥 120° bei mydealz",
-    "category": "Tech",
-    "price": 67.99,
-    "checkedAt": "2026-12-17T20:54:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00DUCIMCI.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 120,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T21:09:23.934Z"
-  },
-  {
-    "id": "auto-b0bjkkm31y",
-    "asin": "B0BJKKM31Y",
-    "title": "SP CONNECT Phone Case",
-    "category": "Tech",
-    "price": 29.63,
-    "checkedAt": "2026-12-17T20:41:50.000Z",
-    "image": "https://static.mydealz.de/threads/raw/YKNkn/2897414_1/re/768x768/qt/55/2897414_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T20:54:35.801Z"
-  },
-  {
-    "id": "auto-b000nnsxlm",
-    "asin": "B000NNSXLM",
-    "title": "Muc Off Nano-Tech Fahrradreiniger, 1 Liter - Hochwirksames, Biologisch …",
-    "category": "Sport & Outdoor",
-    "price": 8.95,
-    "checkedAt": "2026-12-17T20:44:59.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000NNSXLM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T20:54:29.344Z"
-  },
-  {
-    "id": "auto-b0dt48lylp",
-    "asin": "B0DT48LYLP",
-    "title": "tomtoc Slim Tasche für Nintendo Switch 2 – G05 Hartschalenetui mit 12 …",
-    "category": "Gaming",
-    "price": 17.54,
-    "checkedAt": "2026-12-17T20:47:53.000Z",
-    "image": "https://static.mydealz.de/threads/raw/DX7VP/2897418_1/re/768x768/qt/55/2897418_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T20:54:23.631Z"
-  },
-  {
-    "id": "auto-b0d7dkj75m",
-    "asin": "B0D7DKJ75M",
-    "title": "Anker MagGo Flache magnetische Powerbank 10000mAh Qi2 15W",
-    "category": "Zubehör & Laden",
-    "price": 51.99,
-    "checkedAt": "2026-12-17T20:47:57.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D7DKJ75M.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T20:54:13.199Z"
   }
 ]
