@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0h347dw2l",
+    "asin": "B0H347DW2L",
+    "title": "Pepsi Zero Fußball Multipack – 24x 330ml Dosen",
+    "category": "Tech",
+    "price": 12.19,
+    "checkedAt": "2026-12-18T11:12:26.000Z",
+    "image": "https://static.mydealz.de/threads/raw/5T53H/2897745_1/re/768x768/qt/55/2897745_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-18T11:15:25.853Z"
+  },
+  {
     "id": "auto-b0hp13ms1q",
     "asin": "B0HP13MS1Q",
     "title": "TP-Link Archer TX10U Nano USB WLAN Stick",
@@ -1018,28 +1029,6 @@
     "telegramPostedAt": "2026-12-17T11:32:43.055Z"
   },
   {
-    "id": "auto-b0gpy9df57",
-    "asin": "B0GPY9DF57",
-    "title": "Levi's Kapuzen-Sweatshirt, Oversize, Batwing Patch auch in Rosa von …",
-    "category": "Mode & Reise",
-    "price": 17.95,
-    "checkedAt": "2026-12-17T11:09:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GPY9DF57.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T11:17:52.204Z"
-  },
-  {
-    "id": "auto-b0gbzfqg6z",
-    "asin": "B0GBZFQG6Z",
-    "title": "Sony LinkBuds Clip Open-Ear-Kopfhörer (Grün)",
-    "category": "Audio",
-    "price": 94.9,
-    "checkedAt": "2026-12-17T11:09:21.000Z",
-    "image": "https://static.mydealz.de/threads/raw/CGJFA/2897066_1/re/768x768/qt/55/2897066_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T11:17:42.219Z"
-  },
-  {
     "id": "auto-b0fk4w6tvt",
     "asin": "B0FK4W6TVT",
     "title": "Old Spice Urban Traveller Geschenkset mit Captain Deostick, Deospray, …",
@@ -1051,18 +1040,5 @@
     "temperature": 159,
     "source": "auto",
     "telegramPostedAt": "2026-12-17T11:17:35.494Z"
-  },
-  {
-    "id": "auto-b0fm7xpdmw",
-    "asin": "B0FM7XPDMW",
-    "title": "Baseus Security S1 Lite 3er-Set – Solar Überwachungskamera außen",
-    "category": "Smart Home",
-    "price": 93.49,
-    "oldPrice": 136.32,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-17T11:03:32.000Z",
-    "image": "https://static.mydealz.de/threads/raw/YYW80/2897061_1/re/768x768/qt/55/2897061_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T11:17:29.726Z"
   }
 ]
