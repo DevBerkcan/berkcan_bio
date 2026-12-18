@@ -972,17 +972,6 @@
     "telegramPostedAt": "2026-12-17T14:44:45.828Z"
   },
   {
-    "id": "auto-b0h4rm9f2j",
-    "asin": "B0H4RM9F2J",
-    "title": "Switch Sports Resort (Switch 2)",
-    "category": "Gaming",
-    "price": 43.99,
-    "checkedAt": "2026-12-17T13:59:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H4RM9F2J.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T14:15:08.110Z"
-  },
-  {
     "id": "auto-b07j586nw9",
     "asin": "B07J586NW9",
     "title": "Frantic von Game Factory - Brettspiel + Kartenspiel",
@@ -992,18 +981,5 @@
     "image": "https://m.media-amazon.com/images/P/B07J586NW9.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-17T14:14:57.599Z"
-  },
-  {
-    "id": "auto-b0fgxzwtqh",
-    "asin": "B0FGXZWTQH",
-    "title": "Osprey Hikelite LT Unisex-Wanderrucksack 16L Tundra Green",
-    "category": "Sport & Outdoor",
-    "price": 35.59,
-    "oldPrice": 49.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-17T14:04:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FGXZWTQH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T14:14:51.897Z"
   }
 ]
