@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0fbgxspbt",
+    "asin": "B0FBGXSPBT",
+    "title": "OM System OM-5 Mark II Systemkamera Body",
+    "category": "Foto & Video",
+    "price": 935,
+    "checkedAt": "2026-12-18T10:11:43.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FBGXSPBT.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-18T10:15:33.890Z"
+  },
+  {
+    "id": "auto-b0bbrzzsmd",
+    "asin": "B0BBRZZSMD",
+    "title": "LEGO Creator 3-in-1 Magisches Einhorn 31140",
+    "category": "Spielzeug & LEGO",
+    "price": 5.99,
+    "checkedAt": "2026-12-18T10:15:14.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BBRZZSMD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-18T10:15:28.644Z"
+  },
+  {
     "id": "auto-b0f1c2p82s",
     "asin": "B0F1C2P82S",
     "title": "Hugo Boss Bottled Beyond 100 ml Eau de Parfum 44.87€ nachfüllbar !",
@@ -1009,16 +1031,5 @@
     "temperature": 105,
     "source": "auto",
     "telegramPostedAt": "2026-12-17T10:32:58.007Z"
-  },
-  {
-    "id": "auto-b0f3cts2l1",
-    "asin": "B0F3CTS2L1",
-    "title": "Joola White Infinity Carbon Tischtennisschläger, ITTF",
-    "category": "Tech",
-    "price": 73.54,
-    "checkedAt": "2026-12-17T10:12:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F3CTS2L1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T10:18:20.134Z"
   }
 ]
