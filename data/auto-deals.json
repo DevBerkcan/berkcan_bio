@@ -1,5 +1,53 @@
 [
   {
+    "id": "auto-b0hp13ms1q",
+    "asin": "B0HP13MS1Q",
+    "title": "TP-Link Archer TX10U Nano USB WLAN Stick",
+    "category": "Tech",
+    "price": 8.49,
+    "checkedAt": "2026-12-18T08:04:50.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HP13MS1Q.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-18T11:00:41.336Z"
+  },
+  {
+    "id": "auto-b092zhhdtz",
+    "asin": "B092ZHHDTZ",
+    "title": "Workpro Klappsäge Bimetall-Klinge, Dreiflankenschliff, …",
+    "category": "Tech",
+    "price": 6.2,
+    "checkedAt": "2026-12-18T10:53:36.000Z",
+    "image": "https://static.mydealz.de/threads/raw/tqVRk/2897735_1/re/768x768/qt/55/2897735_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-18T11:00:36.117Z"
+  },
+  {
+    "id": "auto-b0gpdh26xs",
+    "asin": "B0GPDH26XS",
+    "title": "Paladone Super Mario Super Star Buchlampe",
+    "category": "Tech",
+    "price": 14.94,
+    "oldPrice": 18.45,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-18T10:52:23.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GPDH26XS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-18T11:00:30.074Z"
+  },
+  {
+    "id": "auto-b0f8r8fpkq",
+    "asin": "B0F8R8FPKQ",
+    "title": "Victorinox Swiss Classic Frühstücksmesser / Brötchenmesser Set …",
+    "subtitle": "🔥 348° bei mydealz",
+    "category": "Küche",
+    "price": 22.99,
+    "checkedAt": "2026-12-18T10:49:21.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F8R8FPKQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 348,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-18T11:00:24.232Z"
+  },
+  {
     "id": "auto-b01d1j5q28",
     "asin": "B01D1J5Q28",
     "title": "afri cola / afri cola ohne Zucker (24 x 330 ml Dosen)",
@@ -1016,27 +1064,5 @@
     "image": "https://static.mydealz.de/threads/raw/YYW80/2897061_1/re/768x768/qt/55/2897061_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-17T11:17:29.726Z"
-  },
-  {
-    "id": "auto-b0cw4hd359",
-    "asin": "B0CW4HD359",
-    "title": "Amazon Fire TV Stick 4K Max (neueste generation)",
-    "category": "Amazon-Geräte",
-    "price": 54.99,
-    "checkedAt": "2026-12-17T10:47:31.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CW4HD359.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T11:02:48.658Z"
-  },
-  {
-    "id": "auto-b0dwngkkkg",
-    "asin": "B0DWNGKKKG",
-    "title": "Swiffer Staubmagnet Nachfüllpackung, 25 Tücher (5×5) mit Febreze-Duft",
-    "category": "Tech",
-    "price": 10.79,
-    "checkedAt": "2026-12-17T10:56:05.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DWNGKKKG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T11:02:43.417Z"
   }
 ]
