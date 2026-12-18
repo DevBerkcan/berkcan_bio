@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0fwklsgjt",
+    "asin": "B0FWKLSGJT",
+    "title": "Jack & Jones Herren Chino Hose (kein Slim) weite Form 100% Baumwolle …",
+    "category": "Tech",
+    "price": 13.65,
+    "checkedAt": "2026-12-18T13:30:06.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FWKLSGJT.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-18T13:43:42.984Z"
+  },
+  {
+    "id": "auto-b0dmp1kpz9",
+    "asin": "B0DMP1KPZ9",
+    "title": "Nikon Z50II Body - APS-C",
+    "category": "Foto & Video",
+    "price": 697,
+    "checkedAt": "2026-12-18T13:42:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DMP1KPZ9.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-18T13:43:32.782Z"
+  },
+  {
     "id": "auto-b004pyv5z6",
     "asin": "B004PYV5Z6",
     "title": "Wiha Wasserpumpenzange Industrial 300 mm (36041) – Druckknopf, extra …",
@@ -994,27 +1016,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FZVX2PXV.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-17T14:00:17.102Z"
-  },
-  {
-    "id": "auto-b0dnfkhh68",
-    "asin": "B0DNFKHH68",
-    "title": "deuter Kikki Kinderrucksack (8 L) Blossom-raspberry - auch Ahorn-umbra …",
-    "category": "Sport & Outdoor",
-    "price": 33.85,
-    "checkedAt": "2026-12-17T13:35:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DNFKHH68.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T13:45:27.470Z"
-  },
-  {
-    "id": "auto-b0c5d6zdfz",
-    "asin": "B0C5D6ZDFZ",
-    "title": "FM London 5er-Pack T-Shirts 100% Baumwolle, Premium-Qualität …",
-    "category": "Mode & Reise",
-    "price": 22.32,
-    "checkedAt": "2026-12-17T13:36:58.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C5D6ZDFZ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T13:45:21.316Z"
   }
 ]
