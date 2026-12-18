@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b07bxxtykr",
+    "asin": "B07BXXTYKR",
+    "title": "Utopia Bedding Spannbettlaken 90x200cm - Grau",
+    "category": "Tech",
+    "price": 7.99,
+    "checkedAt": "2026-12-18T08:02:05.000Z",
+    "image": "https://static.mydealz.de/threads/raw/obLuI/2897609_1/re/768x768/qt/55/2897609_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-18T08:16:44.240Z"
+  },
+  {
+    "id": "auto-b0g5zxl392",
+    "asin": "B0G5ZXL392",
+    "title": "Invincible VS Collector's Edition - (Playstation 5)",
+    "category": "Gaming",
+    "price": 67.2,
+    "checkedAt": "2026-12-18T08:14:06.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G5ZXL392.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-18T08:16:33.567Z"
+  },
+  {
     "id": "auto-b0dcwbt22y",
     "asin": "B0DCWBT22Y",
     "title": "SANDISK 256GB Extreme Go Micro SDXC Karte",
@@ -1021,27 +1043,5 @@
     "temperature": 116,
     "source": "auto",
     "telegramPostedAt": "2026-12-17T08:35:27.603Z"
-  },
-  {
-    "id": "auto-b0brq65gyq",
-    "asin": "B0BRQ65GYQ",
-    "title": "Levi's Unisex-Socken mit Batwing-Logo, Crew Cut, 6er-Pack, Prime, …",
-    "category": "Tech",
-    "price": 16.73,
-    "checkedAt": "2026-12-17T08:08:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BRQ65GYQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T08:20:26.897Z"
-  },
-  {
-    "id": "auto-b00dgl2gc0",
-    "asin": "B00DGL2GC0",
-    "title": "M&M'S Schokolinsen Peanut, Milchschokolade, Party-Mix, Großpackung, …",
-    "category": "Lebensmittel & Drinks",
-    "price": 7.65,
-    "checkedAt": "2026-12-17T08:13:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00DGL2GC0.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T08:20:17.647Z"
   }
 ]
