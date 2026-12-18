@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b01d1j5q28",
+    "asin": "B01D1J5Q28",
+    "title": "afri cola / afri cola ohne Zucker (24 x 330 ml Dosen)",
+    "category": "Tech",
+    "price": 14.36,
+    "checkedAt": "2026-12-18T10:33:23.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01D1J5Q28.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-18T10:45:38.889Z"
+  },
+  {
     "id": "auto-b0fkt8wlq8",
     "asin": "B0FKT8WLQ8",
     "title": "Fanttik C10 Pro elektrische Akku-Schere mit 2 Geschwindigkeiten, …",
@@ -1027,53 +1038,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DWNGKKKG.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-17T11:02:43.417Z"
-  },
-  {
-    "id": "auto-b0djh94vwq",
-    "asin": "B0DJH94VWQ",
-    "title": "Romancing SaGa -Minstrel Song- Remastered International - Nintendo …",
-    "category": "Gaming",
-    "price": 19.99,
-    "checkedAt": "2026-12-17T10:37:16.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DJH94VWQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T10:47:57.824Z"
-  },
-  {
-    "id": "auto-b07l6r2lxx",
-    "asin": "B07L6R2LXX",
-    "title": "Amazon adidas Geschenkkarten mit 15% für alle die kein CB haben",
-    "category": "Sport & Outdoor",
-    "price": 25,
-    "checkedAt": "2026-12-17T10:45:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07L6R2LXX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T10:47:47.936Z"
-  },
-  {
-    "id": "auto-b0c6161h1h",
-    "asin": "B0C6161H1H",
-    "title": "Mortal Kombat 1 Premium Edition",
-    "category": "Tech",
-    "price": 34.29,
-    "oldPrice": 59.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-17T10:39:39.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C6161H1H.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T10:47:42.408Z"
-  },
-  {
-    "id": "auto-b0ccxvg3dd",
-    "asin": "B0CCXVG3DD",
-    "title": "UGREEN Nexode Pro 100 W USB-C Ladegerät, GaN, 3 Ports, kompakt, Space …",
-    "subtitle": "🔥 105° bei mydealz",
-    "category": "Zubehör & Laden",
-    "price": 34.84,
-    "checkedAt": "2026-12-17T10:31:56.000Z",
-    "image": "https://static.mydealz.de/threads/raw/HM0di/2875282_1/re/768x768/qt/55/2875282_1.jpg",
-    "temperature": 105,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T10:32:58.007Z"
   }
 ]
