@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b06y37plv2",
+    "asin": "B06Y37PLV2",
+    "title": "Amazon Basics LED-Leuchtmittel, Globe-Form (G93), Edisongewinde (E27), …",
+    "category": "Tech",
+    "price": 6.81,
+    "checkedAt": "2026-12-18T14:56:19.000Z",
+    "image": "https://m.media-amazon.com/images/P/B06Y37PLV2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-18T14:57:40.209Z"
+  },
+  {
+    "id": "auto-b0ddtpcyjq",
+    "asin": "B0DDTPCYJQ",
+    "title": "AEG TR6PB50WSB 6000 SenseCook mit SteamCrisp / Einbaubackofen / …",
+    "subtitle": "🔥 106° bei mydealz",
+    "category": "Tech",
+    "price": 582.46,
+    "checkedAt": "2026-12-18T14:43:58.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DDTPCYJQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 106,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-18T14:57:34.759Z"
+  },
+  {
+    "id": "auto-b001qoe6dg",
+    "asin": "B001QOE6DG",
+    "title": "Levis 501 Jeanshose Sammeldeal versch. Farben & Größen",
+    "category": "Mode & Reise",
+    "price": 45.6,
+    "oldPrice": 78.84,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-18T14:52:13.000Z",
+    "image": "https://m.media-amazon.com/images/P/B001QOE6DG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-18T14:57:28.776Z"
+  },
+  {
     "id": "auto-b0cpq6xqqs",
     "asin": "B0CPQ6XQQS",
     "title": "Stadt Land Vollpfosten Wort- & Kategorienspiel - Levels Junior Edition …",
