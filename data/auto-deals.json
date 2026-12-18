@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0gsgz5489",
+    "asin": "B0GSGZ5489",
+    "title": "LG 65QNED83B6A TV 65 Zoll (165 cm) 4K QNED evo Mini LED AI TV",
+    "category": "TV & Heimkino",
+    "price": 666,
+    "checkedAt": "2026-12-18T12:57:30.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GSGZ5489.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-18T12:59:04.165Z"
+  },
+  {
     "id": "auto-b09rzlwjq8",
     "asin": "B09RZLWJQ8",
     "title": "Sennheiser Momentum True Wireless 3 (Graphit)",
@@ -1005,16 +1016,5 @@
     "image": "https://static.mydealz.de/threads/raw/O64k3/2897131_1/re/768x768/qt/55/2897131_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-17T13:15:51.249Z"
-  },
-  {
-    "id": "auto-b07z8rrjkn",
-    "asin": "B07Z8RRJKN",
-    "title": "ROCKBROS Fahrrad-Rahmentasche 1L – wasserabweisend, reflektierend, …",
-    "category": "Sport & Outdoor",
-    "price": 17.84,
-    "checkedAt": "2026-12-17T12:51:04.000Z",
-    "image": "https://static.mydealz.de/threads/raw/J7Mvm/2897121_1/re/768x768/qt/55/2897121_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T13:00:59.150Z"
   }
 ]
