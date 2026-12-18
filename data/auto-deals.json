@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0hdcv8fky",
+    "asin": "B0HDCV8FKY",
+    "title": "Osram SMART+ WiFi Heizkörperthermostat Gen2 – WLAN",
+    "category": "Smart Home",
+    "price": 23.41,
+    "oldPrice": 30.77,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-18T15:18:59.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HDCV8FKY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-18T15:27:34.786Z"
+  },
+  {
     "id": "auto-b0ddc1lp55",
     "asin": "B0DDC1LP55",
     "title": "Mars Gaming MPIII550P ATX-Netzteil, 550W, 80 Plus Bronze, Schwarz, 5 …",
@@ -1007,18 +1020,5 @@
     "image": "https://m.media-amazon.com/images/P/B07F221L6P.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-17T19:53:53.520Z"
-  },
-  {
-    "id": "auto-b08f77mk3m",
-    "asin": "B08F77MK3M",
-    "title": "Bestron Filterkaffeemaschine mit 420-ml-Edelstahl-Isolierbecher und …",
-    "subtitle": "🔥 102° bei mydealz",
-    "category": "Küche",
-    "price": 21.99,
-    "checkedAt": "2026-12-17T15:15:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08F77MK3M.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 102,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T15:29:11.737Z"
   }
 ]
