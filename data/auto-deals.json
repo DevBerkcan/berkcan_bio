@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b000j27e6m",
+    "asin": "B000J27E6M",
+    "title": "Wahl 3-in-1 Nasen-, Ohren- und Augenbrauentrimmer mit 3 Aufsätzen",
+    "category": "Beauty & Pflege",
+    "price": 6.95,
+    "checkedAt": "2026-12-18T07:00:05.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000J27E6M.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-18T07:02:16.359Z"
+  },
+  {
     "id": "auto-b07d5r2j3w",
     "asin": "B07D5R2J3W",
     "title": "Meister Werkzeugkoffer 131-teilig / Stabiler Alu-Koffer / Gefüllt / …",
@@ -965,16 +976,5 @@
     "image": "https://m.media-amazon.com/images/P/B09X7BYSFG.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-17T07:50:55.299Z"
-  },
-  {
-    "id": "auto-b0gjcp9fg2",
-    "asin": "B0GJCP9FG2",
-    "title": "INIU Zigarettenanzünder USB C, 90W [Dual 45W] Kfz Auto Ladegerät …",
-    "category": "Zubehör & Laden",
-    "price": 6.99,
-    "checkedAt": "2026-12-17T06:59:04.000Z",
-    "image": "https://static.mydealz.de/threads/raw/Rp87F/2896910_1/re/768x768/qt/55/2896910_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-17T07:07:01.720Z"
   }
 ]
