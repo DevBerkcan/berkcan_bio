@@ -1,5 +1,77 @@
 [
   {
+    "id": "auto-b0ctktgjyx",
+    "asin": "B0CTKTGJYX",
+    "title": "PLAYMOBIL Cars 71621 1969 Vespa 150 Sprint Veloce - verschiedene …",
+    "category": "Spielzeug & LEGO",
+    "price": 8.68,
+    "checkedAt": "2026-12-19T12:10:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CTKTGJYX.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T13:16:22.542Z"
+  },
+  {
+    "id": "auto-b0dczjdnll",
+    "asin": "B0DCZJDNLL",
+    "title": "Waschmaschiene Siemens iQ500",
+    "category": "Tech",
+    "price": 539.1,
+    "checkedAt": "2026-12-19T13:04:56.000Z",
+    "image": "https://static.mydealz.de/threads/raw/f4XwP/2898424_1/re/768x768/qt/55/2898424_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T13:16:16.776Z"
+  },
+  {
+    "id": "auto-b0gpqg81wf",
+    "asin": "B0GPQG81WF",
+    "title": "Perwoll Renew Color-Waschmittel für Helles",
+    "category": "Tech",
+    "price": 10.39,
+    "checkedAt": "2026-12-19T13:06:54.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GPQG81WF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T13:16:06.118Z"
+  },
+  {
+    "id": "auto-b0hpp65h9y",
+    "asin": "B0HPP65H9Y",
+    "title": "GameSir G7 Pro „Sunset BLVD“ Controller",
+    "category": "Gaming",
+    "price": 99.99,
+    "oldPrice": 123.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-19T13:04:02.000Z",
+    "image": "https://static.mydealz.de/threads/raw/ATvMW/2898423_1/re/768x768/qt/55/2898423_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T13:16:00.516Z"
+  },
+  {
+    "id": "auto-b0g5z4bz53",
+    "asin": "B0G5Z4BZ53",
+    "title": "Mattel Unterwasser Juwelenjagd – Familien-Brettspiel",
+    "category": "Spielzeug & LEGO",
+    "price": 12.89,
+    "oldPrice": 17.94,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-19T12:12:06.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G5Z4BZ53.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T13:15:54.042Z"
+  },
+  {
+    "id": "auto-b0dhsd643w",
+    "asin": "B0DHSD643W",
+    "title": "LEGO City 60454 Abenteuer-Wohnmobil (385 Teile)",
+    "category": "Spielzeug & LEGO",
+    "price": 17.59,
+    "oldPrice": 29.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-19T12:03:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DHSD643W.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T13:15:48.326Z"
+  },
+  {
     "id": "auto-b0gms2g4gq",
     "asin": "B0GMS2G4GQ",
     "title": "Turtle Beach Rematch Mario & Luigi Edition – kabelloser Controller",
@@ -1232,29 +1304,5 @@
     "image": "https://m.media-amazon.com/images/P/B004PYV5Z6.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-18T13:28:47.097Z"
-  },
-  {
-    "id": "auto-b0dxpbzjlz",
-    "asin": "B0DXPBZJLZ",
-    "title": "Ergonomisches Memory Foam Kissen für Damen",
-    "category": "Tech",
-    "price": 36.99,
-    "checkedAt": "2026-12-18T13:05:59.000Z",
-    "image": "https://static.mydealz.de/threads/raw/kjQDn/2897805_1/re/768x768/qt/55/2897805_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T13:14:04.136Z"
-  },
-  {
-    "id": "auto-b0f2n4bnyy",
-    "asin": "B0F2N4BNYY",
-    "title": "RÖSLE Deckelöffner für Schraubgläser & Flaschen, Edelstahl 18/10 …",
-    "category": "Tech",
-    "price": 15.59,
-    "oldPrice": 22.34,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-18T13:10:15.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F2N4BNYY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T13:13:52.999Z"
   }
 ]
