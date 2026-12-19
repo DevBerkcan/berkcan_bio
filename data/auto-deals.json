@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b0c65pjpfq",
+    "asin": "B0C65PJPFQ",
+    "title": "Einhell Akku-Fensterreiniger BRILLIANTO PXC",
+    "category": "Werkzeug",
+    "price": 36.99,
+    "checkedAt": "2026-12-19T03:55:59.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C65PJPFQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0d3qtllw1",
     "asin": "B0D3QTLLW1",
     "title": "Oclean Elektrische Zahnbürste X Series Pro Elite Premium 75,89€ / X …",
@@ -1136,15 +1146,5 @@
     "image": "https://m.media-amazon.com/images/P/B0HQ7F5Q75.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-18T06:03:01.047Z"
-  },
-  {
-    "id": "auto-b0h68xpvvx",
-    "asin": "B0H68XPVVX",
-    "title": "WoodWick Duftkerzen Geschenkset",
-    "category": "Tech",
-    "price": 38.99,
-    "checkedAt": "2026-12-18T03:58:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H68XPVVX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
   }
 ]
