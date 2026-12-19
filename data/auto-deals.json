@@ -1283,28 +1283,6 @@
     "telegramPostedAt": "2026-12-18T20:56:10.830Z"
   },
   {
-    "id": "auto-b0d1krqykc",
-    "asin": "B0D1KRQYKC",
-    "title": "BGS | VDE-Schraubendreher-Satz | 3-tlg.",
-    "category": "Tech",
-    "price": 5.39,
-    "checkedAt": "2026-12-18T19:45:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D1KRQYKC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T20:11:34.935Z"
-  },
-  {
-    "id": "auto-b0f842w6t5",
-    "asin": "B0F842W6T5",
-    "title": "Jurassic World - Steelbook Trilogy",
-    "category": "Bücher & Filme",
-    "price": 15.33,
-    "checkedAt": "2026-12-18T19:48:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F842W6T5.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T20:11:31.015Z"
-  },
-  {
     "id": "auto-b0g1zb5lbt",
     "asin": "B0G1ZB5LBT",
     "title": "Gardena Classic kompakte Multi-Brause",
@@ -1316,20 +1294,5 @@
     "image": "https://m.media-amazon.com/images/P/B0G1ZB5LBT.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-18T20:11:27.048Z"
-  },
-  {
-    "id": "auto-b0ghp2q3hc",
-    "asin": "B0GHP2Q3HC",
-    "title": "Vihado Lysin Tabletten 800 mg – 365 vegane Tabletten",
-    "subtitle": "🔥 107° bei mydealz",
-    "category": "Smartphone & Tablet",
-    "price": 10.78,
-    "oldPrice": 17.9,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-18T19:48:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GHP2Q3HC.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 107,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T20:11:17.648Z"
   }
 ]
