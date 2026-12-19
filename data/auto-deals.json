@@ -1,5 +1,49 @@
 [
   {
+    "id": "auto-b0d4mmv6j2",
+    "asin": "B0D4MMV6J2",
+    "title": "Edcua 3D Würfel Puzzle",
+    "category": "Spielzeug & LEGO",
+    "price": 21.15,
+    "checkedAt": "2026-12-19T10:06:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D4MMV6J2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T10:47:15.035Z"
+  },
+  {
+    "id": "auto-b0chncv8jk",
+    "asin": "B0CHNCV8JK",
+    "title": "Tatort Duisburg - 40 Jahre Schimanski - Gesamtedition: Alle 29 Folgen …",
+    "category": "Tech",
+    "price": 55.91,
+    "checkedAt": "2026-12-19T10:35:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CHNCV8JK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T10:47:08.425Z"
+  },
+  {
+    "id": "auto-b0883kjxwd",
+    "asin": "B0883KJXWD",
+    "title": "Sonos Five WLAN Speaker Five White",
+    "category": "Audio",
+    "price": 386.1,
+    "checkedAt": "2026-12-19T10:43:39.000Z",
+    "image": "https://static.mydealz.de/threads/raw/0ofWR/2898350_1/re/768x768/qt/55/2898350_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T10:47:02.953Z"
+  },
+  {
+    "id": "auto-b0fk587zz6",
+    "asin": "B0FK587ZZ6",
+    "title": "Belkin BoostCharge Pro 70 W 3-Port",
+    "category": "Tech",
+    "price": 24.99,
+    "checkedAt": "2026-12-19T10:44:39.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FK587ZZ6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T10:46:56.177Z"
+  },
+  {
     "id": "auto-b0fftk6gpl",
     "asin": "B0FFTK6GPL",
     "title": "Turok Trilogy - Nintendo Switch ~18,95€ / PS5 ~19,41",
@@ -1186,16 +1230,5 @@
     "temperature": 348,
     "source": "auto",
     "telegramPostedAt": "2026-12-18T11:00:24.232Z"
-  },
-  {
-    "id": "auto-b01d1j5q28",
-    "asin": "B01D1J5Q28",
-    "title": "afri cola / afri cola ohne Zucker (24 x 330 ml Dosen)",
-    "category": "Tech",
-    "price": 14.36,
-    "checkedAt": "2026-12-18T10:33:23.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01D1J5Q28.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T10:45:38.889Z"
   }
 ]
