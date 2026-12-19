@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b07t3kfdwf",
+    "asin": "B07T3KFDWF",
+    "title": "Die Bud Spencer Jumbo Box XXL",
+    "category": "Tech",
+    "price": 43.07,
+    "checkedAt": "2026-12-19T10:06:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07T3KFDWF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T10:17:03.002Z"
+  },
+  {
+    "id": "auto-b0gzvknp1j",
+    "asin": "B0GZVKNP1J",
+    "title": "Star Fox - Nintendo Switch 2",
+    "category": "Gaming",
+    "price": 40.89,
+    "checkedAt": "2026-12-19T10:08:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GZVKNP1J.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T10:16:53.455Z"
+  },
+  {
+    "id": "auto-b0cl7dzxb2",
+    "asin": "B0CL7DZXB2",
+    "title": "Apple Pencil (USB-C)",
+    "category": "Tech",
+    "price": 61.19,
+    "checkedAt": "2026-12-19T10:08:45.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CL7DZXB2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T10:16:44.547Z"
+  },
+  {
     "id": "auto-b08gcnh9jc",
     "asin": "B08GCNH9JC",
     "title": "Garmin Varia RTL516 StVZO, Fahrrad-Radar mit Rücklicht, Rennrad / …",
@@ -1133,17 +1166,6 @@
     "telegramPostedAt": "2026-12-18T10:45:38.889Z"
   },
   {
-    "id": "auto-b0fkt8wlq8",
-    "asin": "B0FKT8WLQ8",
-    "title": "Fanttik C10 Pro elektrische Akku-Schere mit 2 Geschwindigkeiten, …",
-    "category": "Tech",
-    "price": 47.99,
-    "checkedAt": "2026-12-18T10:15:34.000Z",
-    "image": "https://static.mydealz.de/threads/raw/a9qfl/2897707_1/re/768x768/qt/55/2897707_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T10:30:52.429Z"
-  },
-  {
     "id": "auto-b0flqnk99q",
     "asin": "B0FLQNK99Q",
     "title": "Amazon Prime / Sparabo elmex Zahnpasta Sensitive, bei …",
@@ -1175,27 +1197,5 @@
     "image": "https://m.media-amazon.com/images/P/B071KBX7CM.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-18T10:30:27.471Z"
-  },
-  {
-    "id": "auto-b0fbgxspbt",
-    "asin": "B0FBGXSPBT",
-    "title": "OM System OM-5 Mark II Systemkamera Body",
-    "category": "Foto & Video",
-    "price": 935,
-    "checkedAt": "2026-12-18T10:11:43.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FBGXSPBT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T10:15:33.890Z"
-  },
-  {
-    "id": "auto-b0bbrzzsmd",
-    "asin": "B0BBRZZSMD",
-    "title": "LEGO Creator 3-in-1 Magisches Einhorn 31140",
-    "category": "Spielzeug & LEGO",
-    "price": 5.99,
-    "checkedAt": "2026-12-18T10:15:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BBRZZSMD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T10:15:28.644Z"
   }
 ]
