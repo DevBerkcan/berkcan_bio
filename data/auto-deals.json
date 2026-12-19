@@ -1,5 +1,31 @@
 [
   {
+    "id": "auto-b0dgpqp5c1",
+    "asin": "B0DGPQP5C1",
+    "title": "Dead Island 2 Ultimate Edition (PlayStation 5)",
+    "subtitle": "🔥 351° bei mydealz",
+    "category": "Gaming",
+    "price": 11.67,
+    "checkedAt": "2026-12-19T08:03:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DGPQP5C1.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 351,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T08:17:45.763Z"
+  },
+  {
+    "id": "auto-b08t6xjdht",
+    "asin": "B08T6XJDHT",
+    "title": "Super Mario Plüschfigur 30 cm",
+    "category": "Spielzeug & LEGO",
+    "price": 5.99,
+    "oldPrice": 11.89,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-19T07:26:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08T6XJDHT.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T08:17:40.342Z"
+  },
+  {
     "id": "auto-b0hbr9sz58",
     "asin": "B0HBR9SZ58",
     "title": "Sony WH-CH530 Bluetooth-Kopfhörer (schwarz)",
@@ -901,17 +927,6 @@
     "telegramPostedAt": "2026-12-18T11:15:25.853Z"
   },
   {
-    "id": "auto-b0hp13ms1q",
-    "asin": "B0HP13MS1Q",
-    "title": "TP-Link Archer TX10U Nano USB WLAN Stick",
-    "category": "Tech",
-    "price": 8.49,
-    "checkedAt": "2026-12-18T08:04:50.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HP13MS1Q.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T11:00:41.336Z"
-  },
-  {
     "id": "auto-b092zhhdtz",
     "asin": "B092ZHHDTZ",
     "title": "Workpro Klappsäge Bimetall-Klinge, Dreiflankenschliff, …",
@@ -1112,27 +1127,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FTSXX7QR.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-18T08:31:27.184Z"
-  },
-  {
-    "id": "auto-b07bxxtykr",
-    "asin": "B07BXXTYKR",
-    "title": "Utopia Bedding Spannbettlaken 90x200cm - Grau",
-    "category": "Tech",
-    "price": 7.99,
-    "checkedAt": "2026-12-18T08:02:05.000Z",
-    "image": "https://static.mydealz.de/threads/raw/obLuI/2897609_1/re/768x768/qt/55/2897609_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T08:16:44.240Z"
-  },
-  {
-    "id": "auto-b0g5zxl392",
-    "asin": "B0G5ZXL392",
-    "title": "Invincible VS Collector's Edition - (Playstation 5)",
-    "category": "Gaming",
-    "price": 67.2,
-    "checkedAt": "2026-12-18T08:14:06.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G5ZXL392.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T08:16:33.567Z"
   }
 ]
