@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0gsvdt1wp",
+    "asin": "B0GSVDT1WP",
+    "title": "Resonance: A Plague Tale Legacy (Xbox Series X)",
+    "category": "Gaming",
+    "price": 31.49,
+    "checkedAt": "2026-12-19T11:12:42.000Z",
+    "image": "https://static.mydealz.de/threads/raw/k2b26/2898365_1/re/768x768/qt/55/2898365_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T11:17:17.113Z"
+  },
+  {
+    "id": "auto-b0dhsklkx4",
+    "asin": "B0DHSKLKX4",
+    "title": "Tommy Hilfiger Herren Lederarmband 2790262S",
+    "subtitle": "🔥 115° bei mydealz",
+    "category": "Tech",
+    "price": 28.49,
+    "checkedAt": "2026-12-19T11:00:38.000Z",
+    "image": "https://static.mydealz.de/threads/raw/0GFqq/2897354_1/re/768x768/qt/55/2897354_1.jpg",
+    "temperature": 115,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T11:17:06.187Z"
+  },
+  {
     "id": "auto-b079mjk5kd",
     "asin": "B079MJK5KD",
     "title": "Nintendo Super Mario Donkey Kong Tasse, Keramik, Mehrfarbig, 9 x 15 x …",
@@ -1219,16 +1243,5 @@
     "image": "https://m.media-amazon.com/images/P/B094RH9JMQ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-18T11:59:15.716Z"
-  },
-  {
-    "id": "auto-b0h347dw2l",
-    "asin": "B0H347DW2L",
-    "title": "Pepsi Zero Fußball Multipack – 24x 330ml Dosen",
-    "category": "Tech",
-    "price": 12.19,
-    "checkedAt": "2026-12-18T11:12:26.000Z",
-    "image": "https://static.mydealz.de/threads/raw/5T53H/2897745_1/re/768x768/qt/55/2897745_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T11:15:25.853Z"
   }
 ]
