@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0fdk15zh3",
+    "asin": "B0FDK15ZH3",
+    "title": "Mammut - Cargo 50 - Reisetasche / Duffle Bag, robuste …",
+    "category": "Mode & Reise",
+    "price": 72.4,
+    "checkedAt": "2026-12-19T17:27:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FDK15ZH3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T17:45:20.553Z"
+  },
+  {
     "id": "auto-b0fnkls6dc",
     "asin": "B0FNKLS6DC",
     "title": "Michael Jackson - Bad [Vinyl Schallplatte]",
@@ -1368,16 +1379,5 @@
     "image": "https://m.media-amazon.com/images/P/B00CKY0KJU.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-18T18:26:54.999Z"
-  },
-  {
-    "id": "auto-b07jqd7mhm",
-    "asin": "B07JQD7MHM",
-    "title": "Stanley Unterstellbock-Paar aus Metall Höhe 736mm belastbar bis 340 kg",
-    "category": "Tech",
-    "price": 35.99,
-    "checkedAt": "2026-12-18T17:43:45.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07JQD7MHM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T17:57:06.083Z"
   }
 ]
