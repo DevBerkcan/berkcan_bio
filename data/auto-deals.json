@@ -65,7 +65,8 @@
     "checkedAt": "2026-12-19T01:52:52.000Z",
     "image": "https://static.mydealz.de/threads/raw/8q6wJ/2890753_1/re/768x768/qt/55/2890753_1.jpg",
     "temperature": 107,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T06:17:59.322Z"
   },
   {
     "id": "auto-b0c36qmfmc",
@@ -90,7 +91,8 @@
     "checkedAt": "2026-12-19T01:50:42.000Z",
     "image": "https://m.media-amazon.com/images/P/B0CNNW1NH6.03._SCLZZZZZZZ_SX500_.jpg",
     "temperature": 100,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T06:18:03.985Z"
   },
   {
     "id": "auto-b07f5gjtl9",
@@ -1114,16 +1116,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CQ2SS9J9.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-18T06:32:34.712Z"
-  },
-  {
-    "id": "auto-b07b29bzxz",
-    "asin": "B07B29BZXZ",
-    "title": "HARIBO - Pasta Basta - Fruchtgummi - Apfel - Box mit 150 Stück",
-    "category": "Lebensmittel & Drinks",
-    "price": 12.07,
-    "checkedAt": "2026-12-18T06:05:30.000Z",
-    "image": "https://static.mydealz.de/threads/raw/oYUyt/2897536_1/re/768x768/qt/55/2897536_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T06:17:46.983Z"
   }
 ]
