@@ -1,5 +1,53 @@
 [
   {
+    "id": "auto-b0g44tylqx",
+    "asin": "B0G44TYLQX",
+    "title": "NICI Kuscheltier Otter Oda mit Fisch 25cm - grau",
+    "category": "Spielzeug & LEGO",
+    "price": 13.99,
+    "checkedAt": "2026-12-19T17:40:50.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G44TYLQX.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T20:44:09.123Z"
+  },
+  {
+    "id": "auto-b019omafb8",
+    "asin": "B019OMAFB8",
+    "title": "4x ültje Cashews & Erdnüsse, Honig und Salz per Spar-Abo + …",
+    "category": "Tech",
+    "price": 7.78,
+    "checkedAt": "2026-12-19T20:40:16.000Z",
+    "image": "https://m.media-amazon.com/images/P/B019OMAFB8.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T20:43:59.726Z"
+  },
+  {
+    "id": "auto-b0f6y4tklh",
+    "asin": "B0F6Y4TKLH",
+    "title": "Belkin 45W USB-C Ladegerät sehr kompakt inkl Power Delivery 3.1 - 2J …",
+    "subtitle": "🔥 263° bei mydealz",
+    "category": "Zubehör & Laden",
+    "price": 12.99,
+    "checkedAt": "2026-12-19T20:28:48.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F6Y4TKLH.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 263,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T20:43:54.477Z"
+  },
+  {
+    "id": "auto-b09bw4241f",
+    "asin": "B09BW4241F",
+    "title": "Hot Wheels Track Builder Unlimited Benzinkanister Stunt-Box Spielset …",
+    "category": "Spielzeug & LEGO",
+    "price": 19.99,
+    "oldPrice": 34.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-19T19:17:14.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09BW4241F.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T20:43:49.290Z"
+  },
+  {
     "id": "auto-b09r7zh58m",
     "asin": "B09R7ZH58M",
     "title": "BGS 2829 Drehmomentschlüssel, Drehmoment 60 - 330 Nm, Abtrieb …",
