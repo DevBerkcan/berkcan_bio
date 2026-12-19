@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0fftk6gpl",
+    "asin": "B0FFTK6GPL",
+    "title": "Turok Trilogy - Nintendo Switch ~18,95€ / PS5 ~19,41",
+    "category": "Gaming",
+    "price": 18.95,
+    "checkedAt": "2026-12-19T10:17:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FFTK6GPL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T10:32:09.329Z"
+  },
+  {
+    "id": "auto-b0crvrxmqy",
+    "asin": "B0CRVRXMQY",
+    "title": "Hänge-WC Lavita Sofi Slim Golden Never die Gold Spülrandlos Keramik …",
+    "category": "Tech",
+    "price": 256.39,
+    "checkedAt": "2026-12-19T10:21:17.000Z",
+    "image": "https://static.mydealz.de/threads/raw/nKy0Q/2898329_1/re/768x768/qt/55/2898329_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T10:32:03.799Z"
+  },
+  {
+    "id": "auto-b0dj9h1k74",
+    "asin": "B0DJ9H1K74",
+    "title": "Amazon | Sonos Arc Ultra weiß & schwarz",
+    "category": "Audio",
+    "price": 659.7,
+    "checkedAt": "2026-12-19T10:29:52.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DJ9H1K74.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T10:31:53.216Z"
+  },
+  {
     "id": "auto-b07t3kfdwf",
     "asin": "B07T3KFDWF",
     "title": "Die Bud Spencer Jumbo Box XXL",
@@ -1164,38 +1197,5 @@
     "image": "https://m.media-amazon.com/images/P/B01D1J5Q28.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-18T10:45:38.889Z"
-  },
-  {
-    "id": "auto-b0flqnk99q",
-    "asin": "B0FLQNK99Q",
-    "title": "Amazon Prime / Sparabo elmex Zahnpasta Sensitive, bei …",
-    "category": "Tech",
-    "price": 5.95,
-    "checkedAt": "2026-12-18T10:17:04.000Z",
-    "image": "https://static.mydealz.de/threads/raw/2dtI4/2897708_1/re/768x768/qt/55/2897708_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T10:30:46.403Z"
-  },
-  {
-    "id": "auto-b0c7xhy6ys",
-    "asin": "B0C7XHY6YS",
-    "title": "Amazon Echo Show 15, 15,6-Zoll-Full-HD-Smart-Display",
-    "category": "Amazon-Geräte",
-    "price": 175.99,
-    "checkedAt": "2026-12-18T10:17:49.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C7XHY6YS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T10:30:36.254Z"
-  },
-  {
-    "id": "auto-b071kbx7cm",
-    "asin": "B071KBX7CM",
-    "title": "Metroid Prime 4: Beyond",
-    "category": "Tech",
-    "price": 22.11,
-    "checkedAt": "2026-12-18T10:18:49.000Z",
-    "image": "https://m.media-amazon.com/images/P/B071KBX7CM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T10:30:27.471Z"
   }
 ]
