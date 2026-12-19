@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b099k52bq8",
+    "asin": "B099K52BQ8",
+    "title": "Azul – Der Sommerpavillon, Brettspiel, Familienspiel, BGG 7.6",
+    "category": "Spielzeug & LEGO",
+    "price": 19.99,
+    "checkedAt": "2026-12-19T16:34:08.000Z",
+    "image": "https://m.media-amazon.com/images/P/B099K52BQ8.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T18:29:41.455Z"
+  },
+  {
+    "id": "auto-b0gwn14mgx",
+    "asin": "B0GWN14MGX",
+    "title": "Achtsamkeitskalender 2027 – 365 Glücksimpulse & Sprüche im …",
+    "category": "Tech",
+    "price": 11.99,
+    "checkedAt": "2026-12-19T18:25:07.000Z",
+    "image": "https://static.mydealz.de/threads/raw/8ToJz/2898556_1/re/768x768/qt/55/2898556_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T18:29:35.371Z"
+  },
+  {
     "id": "auto-b0fsd5wgk7",
     "asin": "B0FSD5WGK7",
     "title": "Avatar: Frontiers of Pandora – From the Ashes Edition",
@@ -1215,19 +1237,6 @@
     "telegramPostedAt": "2026-12-18T20:56:10.830Z"
   },
   {
-    "id": "auto-b0f6kf3v7y",
-    "asin": "B0F6KF3V7Y",
-    "title": "LEGO Pickup mit Halloweenkürbis (40822)",
-    "category": "Spielzeug & LEGO",
-    "price": 8.73,
-    "oldPrice": 14.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-18T18:24:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F6KF3V7Y.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T20:56:03.835Z"
-  },
-  {
     "id": "auto-b0d1krqykc",
     "asin": "B0D1KRQYKC",
     "title": "BGS | VDE-Schraubendreher-Satz | 3-tlg.",
@@ -1331,38 +1340,5 @@
     "image": "https://m.media-amazon.com/images/P/B003D36SYI.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-18T18:56:48.748Z"
-  },
-  {
-    "id": "auto-b09417ydkf",
-    "asin": "B09417YDKF",
-    "title": "Bosch 1x EXPERT Multi Material Diamond Cutting Disc, 125 x 22,23 x 2,2 …",
-    "category": "Tech",
-    "price": 29.99,
-    "checkedAt": "2026-12-18T18:17:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09417YDKF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T18:27:20.195Z"
-  },
-  {
-    "id": "auto-b0dhztp342",
-    "asin": "B0DHZTP342",
-    "title": "adidas Run 70s 2.0 Sneaker",
-    "category": "Mode & Reise",
-    "price": 27.99,
-    "checkedAt": "2026-12-18T18:19:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DHZTP342.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T18:27:10.289Z"
-  },
-  {
-    "id": "auto-b07rbv3lzt",
-    "asin": "B07RBV3LZT",
-    "title": "WORKPRO Steckschlüsselsatz 39-tlg. Umschaltknarre 3/8\" Ratschen mit …",
-    "category": "Tech",
-    "price": 9.71,
-    "checkedAt": "2026-12-18T18:20:45.000Z",
-    "image": "https://static.mydealz.de/threads/raw/KGnc1/2897984_1/re/768x768/qt/55/2897984_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T18:27:04.815Z"
   }
 ]
