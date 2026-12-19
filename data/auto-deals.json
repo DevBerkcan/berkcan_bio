@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0f99x3pns",
+    "asin": "B0F99X3PNS",
+    "title": "Tomb Raider IV-VI Remastered Starring Lara Croft - PS5 PlayStation 5",
+    "category": "Gaming",
+    "price": 17.99,
+    "checkedAt": "2026-12-19T18:50:56.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F99X3PNS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T18:59:42.303Z"
+  },
+  {
     "id": "auto-b007ttuix4",
     "asin": "B007TTUIX4",
     "title": "Wiha Torx-Winkelschlüssel 366RHZ13 ErgoStar, 36503, 13-teilig, TX5 - …",
@@ -1329,38 +1340,5 @@
     "image": "https://m.media-amazon.com/images/P/B0170A47DI.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-18T19:26:34.999Z"
-  },
-  {
-    "id": "auto-b09hvtklpq",
-    "asin": "B09HVTKLPQ",
-    "title": "Adele – 30 | Limited Edition White Vinyl (2 LPs)",
-    "category": "Tech",
-    "price": 12.22,
-    "checkedAt": "2026-12-18T18:56:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09HVTKLPQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T19:11:42.788Z"
-  },
-  {
-    "id": "auto-b0cx8rqgp4",
-    "asin": "B0CX8RQGP4",
-    "title": "Amazon Kindle Colorsoft (Version 2024), 16 GB, generalüberholt",
-    "category": "Amazon-Geräte",
-    "price": 148.99,
-    "checkedAt": "2026-12-18T18:47:36.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CX8RQGP4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T18:56:57.868Z"
-  },
-  {
-    "id": "auto-b003d36syi",
-    "asin": "B003D36SYI",
-    "title": "Collateral - Blu-ray",
-    "category": "Bücher & Filme",
-    "price": 8.07,
-    "checkedAt": "2026-12-18T18:49:07.000Z",
-    "image": "https://m.media-amazon.com/images/P/B003D36SYI.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T18:56:48.748Z"
   }
 ]
