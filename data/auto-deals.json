@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b09r7zh58m",
+    "asin": "B09R7ZH58M",
+    "title": "BGS 2829 Drehmomentschlüssel, Drehmoment 60 - 330 Nm, Abtrieb …",
+    "category": "Tech",
+    "price": 56.89,
+    "checkedAt": "2026-12-19T20:13:56.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09R7ZH58M.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T20:29:00.590Z"
+  },
+  {
+    "id": "auto-b0dwdw4fwj",
+    "asin": "B0DWDW4FWJ",
+    "title": "LEGO Speed Champions Lamborghini Revuelto und Huracán STO",
+    "category": "Spielzeug & LEGO",
+    "price": 29.74,
+    "oldPrice": 49.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-19T19:05:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DWDW4FWJ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T20:28:55.156Z"
+  },
+  {
     "id": "auto-b08pkmt2dv",
     "asin": "B08PKMT2DV",
     "title": "Philips Hue Dimmer Switch v2 – Smarter Lichtschalter",
@@ -1209,19 +1233,6 @@
     "image": "https://m.media-amazon.com/images/P/B0DKH6Q1W7.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-18T22:11:07.452Z"
-  },
-  {
-    "id": "auto-b0gy47plfq",
-    "asin": "B0GY47PLFQ",
-    "title": "NICI Kuscheltier Otter Ophelio mit Fisch",
-    "category": "Spielzeug & LEGO",
-    "price": 9.99,
-    "oldPrice": 27.48,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-18T20:27:25.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GY47PLFQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T22:11:01.148Z"
   },
   {
     "id": "auto-b007vkvzkg",
