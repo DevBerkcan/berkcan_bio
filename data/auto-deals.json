@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0d47vw64n",
+    "asin": "B0D47VW64N",
+    "title": "Assassin's Creed Shadows",
+    "category": "Tech",
+    "price": 26.17,
+    "checkedAt": "2026-12-19T09:24:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D47VW64N.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T09:31:59.243Z"
+  },
+  {
+    "id": "auto-b0c65nrm12",
+    "asin": "B0C65NRM12",
+    "title": "Einhell Akku-Kompressor PRESSITO 18/25",
+    "category": "Werkzeug",
+    "price": 67.49,
+    "checkedAt": "2026-12-19T09:28:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C65NRM12.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T09:31:53.853Z"
+  },
+  {
     "id": "auto-b0dczgwbmd",
     "asin": "B0DCZGWBMD",
     "title": "Homematic IP Home Control Unit in weiß - Coupon 28,80€ aktivierbar",
@@ -1129,16 +1151,5 @@
     "image": "https://m.media-amazon.com/images/P/B09RLX5LX7.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-18T09:45:53.612Z"
-  },
-  {
-    "id": "auto-b089z8k2bc",
-    "asin": "B089Z8K2BC",
-    "title": "Puma Unisex Jogginghose Teamrise Poly Training Pants XL",
-    "category": "Sport & Outdoor",
-    "price": 10.89,
-    "checkedAt": "2026-12-18T09:29:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B089Z8K2BC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T09:30:51.434Z"
   }
 ]
