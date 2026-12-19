@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b079mjk5kd",
+    "asin": "B079MJK5KD",
+    "title": "Nintendo Super Mario Donkey Kong Tasse, Keramik, Mehrfarbig, 9 x 15 x …",
+    "category": "Gaming",
+    "price": 15.19,
+    "checkedAt": "2026-12-19T10:57:07.000Z",
+    "image": "https://m.media-amazon.com/images/P/B079MJK5KD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T11:02:20.605Z"
+  },
+  {
+    "id": "auto-b0f2fvlp14",
+    "asin": "B0F2FVLP14",
+    "title": "Death end re;Quest: Code Z - Day One Edition (PS5) - Prime - mit …",
+    "subtitle": "🔥 132° bei mydealz",
+    "category": "Gaming",
+    "price": 13.58,
+    "checkedAt": "2026-12-19T10:52:58.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F2FVLP14.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 132,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T11:02:14.990Z"
+  },
+  {
+    "id": "auto-b0fkgvk6kk",
+    "asin": "B0FKGVK6KK",
+    "title": "Xbox Wireless Controller – Ice Breaker Special Edition Series X|S, …",
+    "category": "Gaming",
+    "price": 49.49,
+    "oldPrice": 80,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-19T10:48:37.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FKGVK6KK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T11:02:05.546Z"
+  },
+  {
     "id": "auto-b0d4mmv6j2",
     "asin": "B0D4MMV6J2",
     "title": "Edcua 3D Würfel Puzzle",
@@ -1193,42 +1230,5 @@
     "image": "https://static.mydealz.de/threads/raw/5T53H/2897745_1/re/768x768/qt/55/2897745_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-18T11:15:25.853Z"
-  },
-  {
-    "id": "auto-b092zhhdtz",
-    "asin": "B092ZHHDTZ",
-    "title": "Workpro Klappsäge Bimetall-Klinge, Dreiflankenschliff, …",
-    "category": "Tech",
-    "price": 6.2,
-    "checkedAt": "2026-12-18T10:53:36.000Z",
-    "image": "https://static.mydealz.de/threads/raw/tqVRk/2897735_1/re/768x768/qt/55/2897735_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T11:00:36.117Z"
-  },
-  {
-    "id": "auto-b0gpdh26xs",
-    "asin": "B0GPDH26XS",
-    "title": "Paladone Super Mario Super Star Buchlampe",
-    "category": "Tech",
-    "price": 14.94,
-    "oldPrice": 18.45,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-18T10:52:23.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GPDH26XS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T11:00:30.074Z"
-  },
-  {
-    "id": "auto-b0f8r8fpkq",
-    "asin": "B0F8R8FPKQ",
-    "title": "Victorinox Swiss Classic Frühstücksmesser / Brötchenmesser Set …",
-    "subtitle": "🔥 348° bei mydealz",
-    "category": "Küche",
-    "price": 22.99,
-    "checkedAt": "2026-12-18T10:49:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F8R8FPKQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 348,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T11:00:24.232Z"
   }
 ]
