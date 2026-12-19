@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b07v3tf841",
+    "asin": "B07V3TF841",
+    "title": "Amazon Basics Schraubendreher-Set, 58 Stück, Präzisions-Schlitze, …",
+    "category": "Tech",
+    "price": 18.59,
+    "checkedAt": "2026-12-19T20:44:54.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07V3TF841.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T20:59:02.726Z"
+  },
+  {
+    "id": "auto-b0ddhgly48",
+    "asin": "B0DDHGLY48",
+    "title": "Prime/ Spar-Abo Magnesium Bisglycinat Kapseln - 240 Stück",
+    "category": "Tech",
+    "price": 16.1,
+    "checkedAt": "2026-12-19T20:50:34.000Z",
+    "image": "https://static.mydealz.de/threads/raw/o5t7n/2898622_1/re/768x768/qt/55/2898622_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T20:58:52.544Z"
+  },
+  {
     "id": "auto-b0g44tylqx",
     "asin": "B0G44TYLQX",
     "title": "NICI Kuscheltier Otter Oda mit Fisch 25cm - grau",
@@ -1303,42 +1325,5 @@
     "image": "https://m.media-amazon.com/images/P/B096MZ8J7Q.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-18T21:41:28.260Z"
-  },
-  {
-    "id": "auto-b0dz5y5bpq",
-    "asin": "B0DZ5Y5BPQ",
-    "title": "DOOM: The Dark Ages Wearable Helmet Replica",
-    "category": "Tech",
-    "price": 88.87,
-    "checkedAt": "2026-12-18T20:49:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DZ5Y5BPQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T20:56:28.037Z"
-  },
-  {
-    "id": "auto-b01jbrnzli",
-    "asin": "B01JBRNZLI",
-    "title": "Drake - Views [Vinyl LP / 2 LPs] 2016 - mit \"One Dance\", \"Controlla\" & …",
-    "subtitle": "🔥 176° bei mydealz",
-    "category": "Tech",
-    "price": 29.99,
-    "checkedAt": "2026-12-18T20:48:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01JBRNZLI.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 176,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T20:56:21.126Z"
-  },
-  {
-    "id": "auto-b0cwp7m17b",
-    "asin": "B0CWP7M17B",
-    "title": "Philips Airfryer 2000 Series NA230/00",
-    "category": "Küche",
-    "price": 79.99,
-    "oldPrice": 107.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-18T20:49:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CWP7M17B.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T20:56:10.830Z"
   }
 ]
