@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b0d1by6bzb",
+    "asin": "B0D1BY6BZB",
+    "title": "JACK & JONES Male Chino Hose Relaxed Fit",
+    "category": "Tech",
+    "price": 20.3,
+    "checkedAt": "2026-12-19T15:28:16.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D1BY6BZB.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T15:31:57.554Z"
+  },
+  {
+    "id": "auto-b0fpxg2q6d",
+    "asin": "B0FPXG2Q6D",
+    "title": "LEGO City 60494 Kipplaster und Schaufellader",
+    "category": "Spielzeug & LEGO",
+    "price": 72.35,
+    "oldPrice": 119.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-19T14:10:54.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXG2Q6D.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T15:31:52.074Z"
+  },
+  {
+    "id": "auto-b0fpxfmp3m",
+    "asin": "B0FPXFMP3M",
+    "title": "LEGO Star Wars 75446 Grogu",
+    "category": "Spielzeug & LEGO",
+    "price": 67.99,
+    "oldPrice": 129.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-19T14:18:59.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXFMP3M.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T15:31:42.697Z"
+  },
+  {
     "id": "auto-b0fdrb2j2t",
     "asin": "B0FDRB2J2T",
     "title": "Borderlands 4 Echobot Collector's Edition (ohne Spiel) mit …",
@@ -1333,17 +1370,6 @@
     "telegramPostedAt": "2026-12-18T15:57:43.523Z"
   },
   {
-    "id": "auto-b0cbnh3j1f",
-    "asin": "B0CBNH3J1F",
-    "title": "Jack & Jones - Chinohosen",
-    "category": "Tech",
-    "price": 16.02,
-    "checkedAt": "2026-12-18T15:28:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CBNH3J1F.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T15:42:54.867Z"
-  },
-  {
     "id": "auto-b0gn24k9yj",
     "asin": "B0GN24K9YJ",
     "title": "Karamalz Classic Malztrunk, EINWEG – Alkoholfreies Malzgetränk PRIME + …",
@@ -1364,18 +1390,5 @@
     "image": "https://static.mydealz.de/threads/raw/dnLrL/2897900_1/re/768x768/qt/55/2897900_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-18T15:42:39.525Z"
-  },
-  {
-    "id": "auto-b0hdcv8fky",
-    "asin": "B0HDCV8FKY",
-    "title": "Osram SMART+ WiFi Heizkörperthermostat Gen2 – WLAN",
-    "category": "Smart Home",
-    "price": 23.41,
-    "oldPrice": 30.77,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-18T15:18:59.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HDCV8FKY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T15:27:34.786Z"
   }
 ]
