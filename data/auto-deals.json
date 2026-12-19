@@ -39,7 +39,8 @@
     "checkedAt": "2026-12-19T01:53:45.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DM6CD8NG.03._SCLZZZZZZZ_SX500_.jpg",
     "temperature": 104,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T06:03:13.845Z"
   },
   {
     "id": "auto-b0g6kw5nm1",
@@ -51,7 +52,8 @@
     "checkedAt": "2026-12-19T01:56:02.000Z",
     "image": "https://static.mydealz.de/threads/raw/2QV5g/2890707_1/re/768x768/qt/55/2890707_1.jpg",
     "temperature": 105,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T06:03:09.001Z"
   },
   {
     "id": "auto-b079zs6dr2",
@@ -75,7 +77,8 @@
     "checkedAt": "2026-12-19T01:56:18.000Z",
     "image": "https://m.media-amazon.com/images/P/B0C36QMFMC.03._SCLZZZZZZZ_SX500_.jpg",
     "temperature": 108,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T06:03:00.221Z"
   },
   {
     "id": "auto-b0cnnw1nh6",
