@@ -1,5 +1,64 @@
 [
   {
+    "id": "auto-b0hbr9sz58",
+    "asin": "B0HBR9SZ58",
+    "title": "Sony WH-CH530 Bluetooth-Kopfhörer (schwarz)",
+    "category": "Audio",
+    "price": 39,
+    "checkedAt": "2026-12-19T07:47:45.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HBR9SZ58.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T08:02:55.204Z"
+  },
+  {
+    "id": "auto-b0dj2dhgcr",
+    "asin": "B0DJ2DHGCR",
+    "title": "Jim Beam Black 7 Jahre Bourbon Whiskey (Whisky)",
+    "category": "Lebensmittel & Drinks",
+    "price": 11.68,
+    "checkedAt": "2026-12-19T07:52:27.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DJ2DHGCR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T08:02:45.599Z"
+  },
+  {
+    "id": "auto-b0c61h6ryc",
+    "asin": "B0C61H6RYC",
+    "title": "Denon PerL True Wireless In-Ear Kopfhörer schwarz",
+    "category": "Audio",
+    "price": 49.97,
+    "checkedAt": "2026-12-19T07:55:58.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C61H6RYC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T08:02:39.738Z"
+  },
+  {
+    "id": "auto-b0b9yb764h",
+    "asin": "B0B9YB764H",
+    "title": "Emsa Motiva Isolierkanne",
+    "subtitle": "🔥 201° bei mydealz",
+    "category": "Tech",
+    "price": 12.99,
+    "checkedAt": "2026-12-19T07:59:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0B9YB764H.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 201,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T08:02:33.849Z"
+  },
+  {
+    "id": "auto-b0dxl4x2fd",
+    "asin": "B0DXL4X2FD",
+    "title": "Oclean X Elite 10 Schallzahnbürste",
+    "subtitle": "🔥 238° bei mydealz",
+    "category": "Beauty & Pflege",
+    "price": 57.84,
+    "checkedAt": "2026-12-19T07:52:47.000Z",
+    "image": "https://static.mydealz.de/threads/raw/rcF4l/2872327_1/re/768x768/qt/55/2872327_1.jpg",
+    "temperature": 238,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T08:02:27.708Z"
+  },
+  {
     "id": "auto-b0h8f669rs",
     "asin": "B0H8F669RS",
     "title": "Fahrrad Lampenset, LED, 30/15 Lux, StVZO, Atlas K51 von M-WAVE",
@@ -1075,38 +1134,5 @@
     "image": "https://m.media-amazon.com/images/P/B0G5ZXL392.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-18T08:16:33.567Z"
-  },
-  {
-    "id": "auto-b0dcwbt22y",
-    "asin": "B0DCWBT22Y",
-    "title": "SANDISK 256GB Extreme Go Micro SDXC Karte",
-    "category": "Tech",
-    "price": 56.1,
-    "checkedAt": "2026-12-18T07:48:42.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DCWBT22Y.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T08:01:51.896Z"
-  },
-  {
-    "id": "auto-b09wdqw98h",
-    "asin": "B09WDQW98H",
-    "title": "Thermalright AXP90-X53 Low Profile CPU-Luftkühler, 53mm Höhe, TL-9015 …",
-    "category": "Tech",
-    "price": 18.94,
-    "checkedAt": "2026-12-18T07:52:39.000Z",
-    "image": "https://static.mydealz.de/threads/raw/bPMFx/2897604_1/re/768x768/qt/55/2897604_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T08:01:46.340Z"
-  },
-  {
-    "id": "auto-b077pd6ctr",
-    "asin": "B077PD6CTR",
-    "title": "Victorinox Swiss Classic, Profi Schinkenmesser, Extra Scharfe Klinge, …",
-    "category": "Küche",
-    "price": 21.76,
-    "checkedAt": "2026-12-18T07:54:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B077PD6CTR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T08:01:35.680Z"
   }
 ]
