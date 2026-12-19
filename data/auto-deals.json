@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b08pkmt2dv",
+    "asin": "B08PKMT2DV",
+    "title": "Philips Hue Dimmer Switch v2 – Smarter Lichtschalter",
+    "category": "Smart Home",
+    "price": 12.99,
+    "oldPrice": 16.83,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-19T19:23:54.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08PKMT2DV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T19:29:21.871Z"
+  },
+  {
     "id": "auto-b0g3tvjs2k",
     "asin": "B0G3TVJS2K",
     "title": "kleiner Akkuschrauber Fanttik S2 Pro Max",
@@ -1233,17 +1246,6 @@
     "telegramPostedAt": "2026-12-18T21:41:28.260Z"
   },
   {
-    "id": "auto-b0cd2ycr9d",
-    "asin": "B0CD2YCR9D",
-    "title": "ZURU Snackles Super Sized Plüschtier – Hugh das Nilpferd mit Cinnabon",
-    "category": "Lebensmittel & Drinks",
-    "price": 6.49,
-    "checkedAt": "2026-12-18T19:28:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CD2YCR9D.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T20:56:34.688Z"
-  },
-  {
     "id": "auto-b0dz5y5bpq",
     "asin": "B0DZ5Y5BPQ",
     "title": "DOOM: The Dark Ages Wearable Helmet Replica",
@@ -1329,16 +1331,5 @@
     "temperature": 107,
     "source": "auto",
     "telegramPostedAt": "2026-12-18T20:11:17.648Z"
-  },
-  {
-    "id": "auto-b0170a47di",
-    "asin": "B0170A47DI",
-    "title": "BRESSER Wetterstation 5-in-1, Funk-Außensensor, Temperatur, …",
-    "category": "Tech",
-    "price": 59,
-    "checkedAt": "2026-12-18T19:18:05.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0170A47DI.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T19:26:34.999Z"
   }
 ]
