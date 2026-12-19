@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0d9xfr2tn",
+    "asin": "B0D9XFR2TN",
+    "title": "FAIRY TAIL 2 (PS5)",
+    "category": "Gaming",
+    "price": 19.44,
+    "checkedAt": "2026-12-19T12:09:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D9XFR2TN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T12:16:33.986Z"
+  },
+  {
     "id": "auto-b0bqr2mrqp",
     "asin": "B0BQR2MRQP",
     "title": "JOREST Feinmechaniker Schraubendreher Set, Mini Werkzeug Kit mit Torx",
@@ -1232,18 +1243,5 @@
     "image": "https://m.media-amazon.com/images/P/B09RZLWJQ8.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-18T12:44:02.375Z"
-  },
-  {
-    "id": "auto-b0b8282r4j",
-    "asin": "B0B8282R4J",
-    "title": "SodaStream Terra Promopack mit 3 Flaschen + CO₂-Zylinder",
-    "category": "Tech",
-    "price": 65.99,
-    "oldPrice": 80.59,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-18T12:11:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0B8282R4J.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T12:14:12.598Z"
   }
 ]
