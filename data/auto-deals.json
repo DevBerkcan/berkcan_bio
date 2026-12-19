@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0c3mr9n75",
+    "asin": "B0C3MR9N75",
+    "title": "Pokémon: Glurak 30cm Kuscheltier",
+    "category": "Spielzeug & LEGO",
+    "price": 18.99,
+    "checkedAt": "2026-12-19T07:47:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C3MR9N75.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T09:47:01.968Z"
+  },
+  {
+    "id": "auto-b0gxzpf752",
+    "asin": "B0GXZPF752",
+    "title": "Assassin’s Creed Black Flag Resynced - Launch Edition - [PlayStation …",
+    "category": "Gaming",
+    "price": 40.49,
+    "checkedAt": "2026-12-19T09:40:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GXZPF752.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T09:46:56.385Z"
+  },
+  {
+    "id": "auto-b0f7hkth4h",
+    "asin": "B0F7HKTH4H",
+    "title": "Star Wars Outlaws - Gold Edition (inkl. Season Pass)",
+    "category": "Tech",
+    "price": 26.99,
+    "oldPrice": 32.98,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-19T09:40:18.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F7HKTH4H.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T09:46:46.926Z"
+  },
+  {
     "id": "auto-b0d47vw64n",
     "asin": "B0D47VW64N",
     "title": "Assassin's Creed Shadows",
@@ -1129,27 +1164,5 @@
     "image": "https://m.media-amazon.com/images/P/B0F1C2P82S.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-18T10:00:44.122Z"
-  },
-  {
-    "id": "auto-3711586848",
-    "asin": "3711586848",
-    "title": "Mind and Soul: Der Weg zur Wahrheit. Life is a Story Wunderschönes …",
-    "category": "Tech",
-    "price": 16.2,
-    "checkedAt": "2026-12-18T09:33:58.000Z",
-    "image": "https://m.media-amazon.com/images/P/3711586848.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T09:45:58.685Z"
-  },
-  {
-    "id": "auto-b09rlx5lx7",
-    "asin": "B09RLX5LX7",
-    "title": "Paladone Super Mario Mushroom Digital-Wecker mit Power-Up-Sounds und …",
-    "category": "Tech",
-    "price": 16.81,
-    "checkedAt": "2026-12-18T09:44:11.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09RLX5LX7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T09:45:53.612Z"
   }
 ]
