@@ -1,5 +1,49 @@
 [
   {
+    "id": "auto-b08gcnh9jc",
+    "asin": "B08GCNH9JC",
+    "title": "Garmin Varia RTL516 StVZO, Fahrrad-Radar mit Rücklicht, Rennrad / …",
+    "category": "Sport & Outdoor",
+    "price": 116.1,
+    "checkedAt": "2026-12-19T09:46:45.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08GCNH9JC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T10:02:00.925Z"
+  },
+  {
+    "id": "auto-b0fw4fl7zm",
+    "asin": "B0FW4FL7ZM",
+    "title": "Philips Hue OmniGlow Mikro LED-Lightstrip, Ambientebeleuchtung, 3m",
+    "category": "Smart Home",
+    "price": 104.95,
+    "checkedAt": "2026-12-19T09:55:30.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FW4FL7ZM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T10:01:55.400Z"
+  },
+  {
+    "id": "auto-b0dj9lhlj4",
+    "asin": "B0DJ9LHLJ4",
+    "title": "Horizon Zero Dawn Remastered PlayStation 5",
+    "category": "Gaming",
+    "price": 17.99,
+    "checkedAt": "2026-12-19T09:56:37.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DJ9LHLJ4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T10:01:49.663Z"
+  },
+  {
+    "id": "auto-b0bxlm22dv",
+    "asin": "B0BXLM22DV",
+    "title": "Sonos Era 300 in schwarz und weiß für 314,99",
+    "category": "Audio",
+    "price": 314.99,
+    "checkedAt": "2026-12-19T09:59:24.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BXLM22DV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T10:01:44.453Z"
+  },
+  {
     "id": "auto-b0c3mr9n75",
     "asin": "B0C3MR9N75",
     "title": "Pokémon: Glurak 30cm Kuscheltier",
@@ -1153,16 +1197,5 @@
     "image": "https://m.media-amazon.com/images/P/B0BBRZZSMD.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-18T10:15:28.644Z"
-  },
-  {
-    "id": "auto-b0f1c2p82s",
-    "asin": "B0F1C2P82S",
-    "title": "Hugo Boss Bottled Beyond 100 ml Eau de Parfum 44.87€ nachfüllbar !",
-    "category": "Beauty & Pflege",
-    "price": 44.87,
-    "checkedAt": "2026-12-18T09:53:42.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F1C2P82S.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T10:00:44.122Z"
   }
 ]
