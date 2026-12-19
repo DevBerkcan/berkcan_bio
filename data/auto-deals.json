@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0hbjhpr2g",
+    "asin": "B0HBJHPR2G",
+    "title": "Crimson Desert (PS5) PlayStation 5",
+    "category": "Gaming",
+    "price": 43.19,
+    "checkedAt": "2026-12-19T23:02:09.000Z",
+    "image": "https://static.mydealz.de/threads/raw/vtRI6/2898675_1/re/768x768/qt/55/2898675_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T23:12:41.143Z"
+  },
+  {
     "id": "auto-b09hxkzl15",
     "asin": "B09HXKZL15",
     "title": "Winmau Polaris Dartboard Licht",
@@ -1314,16 +1325,5 @@
     "temperature": 100,
     "source": "auto",
     "telegramPostedAt": "2026-12-19T06:18:03.985Z"
-  },
-  {
-    "id": "auto-b07f5gjtl9",
-    "asin": "B07F5GJTL9",
-    "title": "LEIBNIZ Choco Edelherb 12er-Pack (12 x 125 g = 1,5 kg)",
-    "category": "Tech",
-    "price": 22.68,
-    "checkedAt": "2026-12-18T23:03:24.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07F5GJTL9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T23:10:33.453Z"
   }
 ]
