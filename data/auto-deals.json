@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0bwjwchgl",
+    "asin": "B0BWJWCHGL",
+    "title": "BGS 74256 Zangen-Satz 5-tlg. vernickelt 2-Komponenten-Griff …",
+    "category": "Werkzeug",
+    "price": 34.69,
+    "checkedAt": "2026-12-19T08:23:48.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BWJWCHGL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T08:32:45.204Z"
+  },
+  {
+    "id": "auto-b0gqv7zfh8",
+    "asin": "B0GQV7ZFH8",
+    "title": "13\" Apple iPad Air M4 2026 256 GB Wi‑Fi + Cellular 5G Mobilfunk – …",
+    "category": "Smartphone & Tablet",
+    "price": 1079,
+    "checkedAt": "2026-12-19T08:25:49.000Z",
+    "image": "https://static.mydealz.de/threads/raw/gA4cW/2898250_1/re/768x768/qt/55/2898250_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T08:32:39.828Z"
+  },
+  {
+    "id": "auto-b0hc7jv5dx",
+    "asin": "B0HC7JV5DX",
+    "title": "Bose TV-Lautsprecher (2. Gen.) – Kompakte Soundbar mit HDMI-ARC, …",
+    "category": "TV & Heimkino",
+    "price": 197.1,
+    "checkedAt": "2026-12-19T08:29:27.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HC7JV5DX.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T08:32:33.175Z"
+  },
+  {
     "id": "auto-b0dgpqp5c1",
     "asin": "B0DGPQP5C1",
     "title": "Dead Island 2 Ultimate Edition (PlayStation 5)",
@@ -1074,17 +1107,6 @@
     "telegramPostedAt": "2026-12-18T09:45:53.612Z"
   },
   {
-    "id": "auto-b0hmbq7rqs",
-    "asin": "B0HMBQ7RQS",
-    "title": "Kinder Mikroskop 1200X, Digitales Taschenmikroskop 2,4 Zoll IPS, …",
-    "category": "Spielzeug & LEGO",
-    "price": 27.19,
-    "checkedAt": "2026-12-18T08:23:54.000Z",
-    "image": "https://static.mydealz.de/threads/raw/fVhBr/2897621_1/re/768x768/qt/55/2897621_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T09:31:07.957Z"
-  },
-  {
     "id": "auto-b0h5cvtg2r",
     "asin": "B0H5CVTG2R",
     "title": "Allos Bio Erdnussbutter Creamy oder Crunchy",
@@ -1105,27 +1127,5 @@
     "image": "https://m.media-amazon.com/images/P/B089Z8K2BC.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-18T09:30:51.434Z"
-  },
-  {
-    "id": "auto-b086w4z13f",
-    "asin": "B086W4Z13F",
-    "title": "SONGMICS Regalsystem - Set aus 12 Würfeln",
-    "category": "Tech",
-    "price": 27.19,
-    "checkedAt": "2026-12-18T08:30:36.000Z",
-    "image": "https://static.mydealz.de/threads/raw/YgcDu/2897628_1/re/768x768/qt/55/2897628_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T08:46:01.864Z"
-  },
-  {
-    "id": "auto-b0ftsxx7qr",
-    "asin": "B0FTSXX7QR",
-    "title": "Samsung microSD P9 Express 512 GB für Nintendo Switch 2",
-    "category": "Computer",
-    "price": 99.99,
-    "checkedAt": "2026-12-18T08:26:36.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FTSXX7QR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T08:31:27.184Z"
   }
 ]
