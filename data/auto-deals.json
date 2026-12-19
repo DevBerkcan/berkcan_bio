@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b07pcly6lt",
+    "asin": "B07PCLY6LT",
+    "title": "RAVIAD USB C Kabel 2M 2Stück 3.1A",
+    "category": "Tech",
+    "price": 5.35,
+    "checkedAt": "2026-12-19T22:04:53.000Z",
+    "image": "https://static.mydealz.de/threads/raw/KdYne/2898654_1/re/768x768/qt/55/2898654_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T22:13:52.846Z"
+  },
+  {
     "id": "auto-b01mt54rfu",
     "asin": "B01MT54RFU",
     "title": "OMRON EVOLV Kabelloses Oberarm-Blutdruckmessgerät mit App, 22-42 cm …",
@@ -1336,29 +1347,5 @@
     "image": "https://m.media-amazon.com/images/P/B0BWMZ1RF5.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-18T22:40:59.973Z"
-  },
-  {
-    "id": "auto-b0dbm3chns",
-    "asin": "B0DBM3CHNS",
-    "title": "Calypso Uhr Edelstahl, Miyota-Quarzwerk, Mineralglas, 5ATM",
-    "category": "Tech",
-    "price": 11.87,
-    "checkedAt": "2026-12-18T22:13:32.000Z",
-    "image": "https://static.mydealz.de/threads/raw/82j9M/2898075_1/re/768x768/qt/55/2898075_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T22:25:53.071Z"
-  },
-  {
-    "id": "auto-b0dkh6q1w7",
-    "asin": "B0DKH6Q1W7",
-    "title": "Birra Moretti Flaschenbier (24 x 0.33 l) Kasten +3,42€ Pfand, …",
-    "category": "Tech",
-    "price": 20.99,
-    "oldPrice": 30,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-18T22:05:19.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DKH6Q1W7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T22:11:07.452Z"
   }
 ]
