@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0fr9b3q5r",
+    "asin": "B0FR9B3Q5R",
+    "title": "Schlüpfender Yoshi - Super Mario Galaxy Film, Hatchin Yoshi, Schlüpft …",
+    "category": "Spielzeug & LEGO",
+    "price": 19.99,
+    "checkedAt": "2026-12-19T14:28:49.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FR9B3Q5R.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T15:47:00.972Z"
+  },
+  {
+    "id": "auto-b06wrvfrjv",
+    "asin": "B06WRVFRJV",
+    "title": "Gameboy Thermoeffekt-Tasse 290 ml (2 Varianten)",
+    "category": "Tech",
+    "price": 9.96,
+    "checkedAt": "2026-12-19T15:35:14.000Z",
+    "image": "https://m.media-amazon.com/images/P/B06WRVFRJV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T15:46:55.087Z"
+  },
+  {
+    "id": "auto-b08c2h1f94",
+    "asin": "B08C2H1F94",
+    "title": "Einhell Akku-Multischleifer TE-OS 18/150 Li Solo Power X-Change",
+    "subtitle": "🔥 362° bei mydealz",
+    "category": "Werkzeug",
+    "price": 26.09,
+    "checkedAt": "2026-12-19T15:36:46.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08C2H1F94.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 362,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T15:46:45.562Z"
+  },
+  {
     "id": "auto-b0d1by6bzb",
     "asin": "B0D1BY6BZB",
     "title": "JACK & JONES Male Chino Hose Relaxed Fit",
@@ -1357,38 +1392,5 @@
     "temperature": 392,
     "source": "auto",
     "telegramPostedAt": "2026-12-18T16:12:39.334Z"
-  },
-  {
-    "id": "auto-b08ck9x9z8",
-    "asin": "B08CK9X9Z8",
-    "title": "Anker PowerExpand USB C auf Gigabit Ethernet Adapter",
-    "category": "Tech",
-    "price": 15.99,
-    "checkedAt": "2026-12-18T15:43:48.000Z",
-    "image": "https://static.mydealz.de/threads/raw/2vxjB/2897903_1/re/768x768/qt/55/2897903_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T15:57:43.523Z"
-  },
-  {
-    "id": "auto-b0gn24k9yj",
-    "asin": "B0GN24K9YJ",
-    "title": "Karamalz Classic Malztrunk, EINWEG – Alkoholfreies Malzgetränk PRIME + …",
-    "category": "Tech",
-    "price": 8.88,
-    "checkedAt": "2026-12-18T15:32:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GN24K9YJ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T15:42:49.456Z"
-  },
-  {
-    "id": "auto-b06xzl2pqd",
-    "asin": "B06XZL2PQD",
-    "title": "Fosi Audio V1.0B Stereo Verstärker",
-    "category": "Tech",
-    "price": 37.39,
-    "checkedAt": "2026-12-18T15:38:20.000Z",
-    "image": "https://static.mydealz.de/threads/raw/dnLrL/2897900_1/re/768x768/qt/55/2897900_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T15:42:39.525Z"
   }
 ]
