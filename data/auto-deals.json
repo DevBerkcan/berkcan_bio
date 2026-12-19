@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0gms2g4gq",
+    "asin": "B0GMS2G4GQ",
+    "title": "Turtle Beach Rematch Mario & Luigi Edition – kabelloser Controller",
+    "category": "Gaming",
+    "price": 39.99,
+    "oldPrice": 52.77,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-19T12:57:56.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GMS2G4GQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T13:01:00.788Z"
+  },
+  {
     "id": "auto-b0d1ct54vv",
     "asin": "B0D1CT54VV",
     "title": "Wahl Home Pro 3-in-1 Haar-, Bart- & Nasentrimmer Set",
@@ -1243,16 +1256,5 @@
     "image": "https://m.media-amazon.com/images/P/B0F2N4BNYY.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-18T13:13:52.999Z"
-  },
-  {
-    "id": "auto-b0gsgz5489",
-    "asin": "B0GSGZ5489",
-    "title": "LG 65QNED83B6A TV 65 Zoll (165 cm) 4K QNED evo Mini LED AI TV",
-    "category": "TV & Heimkino",
-    "price": 666,
-    "checkedAt": "2026-12-18T12:57:30.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GSGZ5489.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T12:59:04.165Z"
   }
 ]
