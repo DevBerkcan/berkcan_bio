@@ -1368,29 +1368,5 @@
     "image": "https://m.media-amazon.com/images/P/B07JQD7MHM.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-18T17:57:06.083Z"
-  },
-  {
-    "id": "auto-b0fjmrttkh",
-    "asin": "B0FJMRTTKH",
-    "title": "Frostpunk 2 - Icebreaker Edition - Playstation 5",
-    "category": "Gaming",
-    "price": 15.74,
-    "checkedAt": "2026-12-18T17:15:16.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FJMRTTKH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T17:27:14.336Z"
-  },
-  {
-    "id": "auto-b0d6nlk4rz",
-    "asin": "B0D6NLK4RZ",
-    "title": "Philips Hue GU10-Spot, 3er-Pack - Smarte LED, 400 lm, 4,2 W, Dimmbar, …",
-    "subtitle": "🔥 656° bei mydealz",
-    "category": "Smart Home",
-    "price": 22,
-    "checkedAt": "2026-12-18T17:14:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D6NLK4RZ.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 656,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T17:27:08.734Z"
   }
 ]
