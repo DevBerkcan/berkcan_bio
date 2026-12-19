@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0dvlyqwxx",
+    "asin": "B0DVLYQWXX",
+    "title": "Nuki Smart Lock Go – smartes Türschloss mit Matter, Bluetooth, WLAN, …",
+    "category": "Tech",
+    "price": 112,
+    "checkedAt": "2026-12-19T06:36:02.000Z",
+    "image": "https://static.mydealz.de/threads/raw/cBiuL/2898127_1/re/768x768/qt/55/2898127_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T06:47:43.885Z"
+  },
+  {
     "id": "auto-b0h8sfkc2y",
     "asin": "B0H8SFKC2Y",
     "title": "Panasonic Fernseher S45C (TB-40S45C) 40 Zoll, Full HD LED, Smart TV, …",
@@ -40,7 +51,8 @@
     "price": 36.99,
     "checkedAt": "2026-12-19T03:55:59.000Z",
     "image": "https://m.media-amazon.com/images/P/B0C65PJPFQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T06:47:48.350Z"
   },
   {
     "id": "auto-b0d3qtllw1",
@@ -50,7 +62,8 @@
     "price": 75.89,
     "checkedAt": "2026-12-19T03:07:11.000Z",
     "image": "https://m.media-amazon.com/images/P/B0D3QTLLW1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T06:47:52.801Z"
   },
   {
     "id": "auto-b0dm6cd8ng",
@@ -1106,27 +1119,5 @@
     "image": "https://m.media-amazon.com/images/P/B000J27E6M.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-18T07:02:16.359Z"
-  },
-  {
-    "id": "auto-b07d5r2j3w",
-    "asin": "B07D5R2J3W",
-    "title": "Meister Werkzeugkoffer 131-teilig / Stabiler Alu-Koffer / Gefüllt / …",
-    "category": "Werkzeug",
-    "price": 111.99,
-    "checkedAt": "2026-12-18T06:34:55.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07D5R2J3W.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T06:47:40.360Z"
-  },
-  {
-    "id": "auto-b0cz4gn44p",
-    "asin": "B0CZ4GN44P",
-    "title": "Beurer MG 139 Akku-Shiatsu-Massagekissen mit Wärmefunktion",
-    "category": "Tech",
-    "price": 66.49,
-    "checkedAt": "2026-12-18T06:43:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CZ4GN44P.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T06:47:35.073Z"
   }
 ]
