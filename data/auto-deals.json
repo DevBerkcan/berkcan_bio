@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0gzhlkpgl",
+    "asin": "B0GZHLKPGL",
+    "title": "Grand Theft Auto VI - PlayStation 5 - GTA6",
+    "category": "Gaming",
+    "price": 71.99,
+    "checkedAt": "2026-12-19T07:04:42.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GZHLKPGL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T07:17:46.410Z"
+  },
+  {
+    "id": "auto-b075zvnqk2",
+    "asin": "B075ZVNQK2",
+    "title": "Deanston Virgin Oak Whisky 0,7l 46,3% (Spar-Abo)",
+    "category": "Lebensmittel & Drinks",
+    "price": 20.56,
+    "checkedAt": "2026-12-19T07:13:52.000Z",
+    "image": "https://m.media-amazon.com/images/P/B075ZVNQK2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-19T07:17:37.106Z"
+  },
+  {
     "id": "auto-b0dvlyqwxx",
     "asin": "B0DVLYQWXX",
     "title": "Nuki Smart Lock Go – smartes Türschloss mit Matter, Bluetooth, WLAN, …",
@@ -1086,16 +1108,5 @@
     "image": "https://m.media-amazon.com/images/P/B0BW14XMLV.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-18T07:31:52.231Z"
-  },
-  {
-    "id": "auto-b0bzs2xt13",
-    "asin": "B0BZS2XT13",
-    "title": "Spigen wasserdichte Tasche [Aqua Shield] [2 Stuck] Waterproof IPX8 …",
-    "category": "Tech",
-    "price": 6.9,
-    "checkedAt": "2026-12-18T07:05:27.000Z",
-    "image": "https://static.mydealz.de/threads/raw/qw8tO/2897570_1/re/768x768/qt/55/2897570_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-18T07:16:54.127Z"
   }
 ]
