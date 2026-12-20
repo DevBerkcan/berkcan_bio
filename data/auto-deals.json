@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0dbvdwb6g",
+    "asin": "B0DBVDWB6G",
+    "title": "SwitchBot Meter Pro CO2 Luftqualitätsmonitor Temperaturstation, …",
+    "category": "Computer",
+    "price": 46.99,
+    "checkedAt": "2026-12-20T12:46:49.000Z",
+    "image": "https://static.mydealz.de/threads/raw/U69TD/2898940_1/re/768x768/qt/55/2898940_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T13:02:20.755Z"
+  },
+  {
+    "id": "auto-b08th19fw3",
+    "asin": "B08TH19FW3",
+    "title": "POC Kortal Race MIPS Enduro-Helm",
+    "category": "Tech",
+    "price": 134.99,
+    "checkedAt": "2026-12-20T12:49:48.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08TH19FW3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T13:02:13.930Z"
+  },
+  {
+    "id": "auto-b0czs32x9r",
+    "asin": "B0CZS32X9R",
+    "title": "Samsung Neo QLED 8K QN900D 65 Zoll",
+    "category": "TV & Heimkino",
+    "price": 1243.66,
+    "checkedAt": "2026-12-20T12:57:45.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CZS32X9R.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T13:02:04.276Z"
+  },
+  {
     "id": "auto-b09ny2pdnp",
     "asin": "B09NY2PDNP",
     "title": "Greenworks Baumarkt-Deals - verschiedene Geräte im Angebot! z.B. …",
@@ -933,18 +966,5 @@
     "image": "https://static.mydealz.de/threads/raw/ATvMW/2898423_1/re/768x768/qt/55/2898423_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-19T13:16:00.516Z"
-  },
-  {
-    "id": "auto-b0gms2g4gq",
-    "asin": "B0GMS2G4GQ",
-    "title": "Turtle Beach Rematch Mario & Luigi Edition – kabelloser Controller",
-    "category": "Gaming",
-    "price": 39.99,
-    "oldPrice": 52.77,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-19T12:57:56.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GMS2G4GQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T13:01:00.788Z"
   }
 ]
