@@ -1,5 +1,51 @@
 [
   {
+    "id": "auto-b0fc2tn7ld",
+    "asin": "B0FC2TN7LD",
+    "title": "Digimon Story: Time Stranger ~ 27,85€",
+    "category": "Tech",
+    "price": 27.85,
+    "checkedAt": "2026-12-20T16:17:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FC2TN7LD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T16:30:11.918Z"
+  },
+  {
+    "id": "auto-b0ddrddsfp",
+    "asin": "B0DDRDDSFP",
+    "title": "Until Dawn ~ 26,99€",
+    "category": "Tech",
+    "price": 26.99,
+    "checkedAt": "2026-12-20T16:23:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DDRDDSFP.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T16:30:06.536Z"
+  },
+  {
+    "id": "auto-b0f93tllrh",
+    "asin": "B0F93TLLRH",
+    "title": "JVC Gumy Premium HA-A23T-T True Wireless Ohrhörer mit ANC, Bluetooth …",
+    "category": "Tech",
+    "price": 24.99,
+    "checkedAt": "2026-12-20T16:25:52.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F93TLLRH.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T16:30:01.093Z"
+  },
+  {
+    "id": "auto-b0c3mxdmpp",
+    "asin": "B0C3MXDMPP",
+    "title": "STANLEY 1913 Quencher H2.0 FlowState Trinkbecher 0,89 L",
+    "category": "Tech",
+    "price": 25,
+    "oldPrice": 50,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-20T16:21:50.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C3MXDMPP.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T16:29:51.303Z"
+  },
+  {
     "id": "auto-b004qgxkug",
     "asin": "B004QGXKUG",
     "title": "EMSA Clip & Close Frischhaltedosen-Set, rechteckig, 0,55 L u. 1,00 L …",
@@ -798,18 +844,5 @@
     "image": "https://static.mydealz.de/threads/raw/qWySe/2898514_1/re/768x768/qt/55/2898514_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-19T16:31:52.560Z"
-  },
-  {
-    "id": "auto-b0bpyvj7yd",
-    "asin": "B0BPYVJ7YD",
-    "title": "Cecotec Bolero DressCode 8500 Inverter 8 kg Waschmaschine",
-    "subtitle": "🔥 104° bei mydealz",
-    "category": "Haushalt",
-    "price": 264.9,
-    "checkedAt": "2026-12-19T16:26:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BPYVJ7YD.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 104,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T16:31:42.769Z"
   }
 ]
