@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0dz746bx1",
+    "asin": "B0DZ746BX1",
+    "title": "Siku VW T1 Samba mit Transport-Anhänger + VW Käfer, 1:50",
+    "category": "Spielzeug & LEGO",
+    "price": 12.99,
+    "checkedAt": "2026-12-20T20:35:16.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DZ746BX1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T23:13:37.710Z"
+  },
+  {
+    "id": "auto-b0gnbwnqfr",
+    "asin": "B0GNBWNQFR",
+    "title": "Metal Gear Solid: Master Collection Volume 2 – Day One Edition ~ …",
+    "category": "Tech",
+    "price": 36.5,
+    "checkedAt": "2026-12-20T23:06:48.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GNBWNQFR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T23:13:27.247Z"
+  },
+  {
+    "id": "auto-b0fjy2lkzv",
+    "asin": "B0FJY2LKZV",
+    "title": "Battlefield 6",
+    "category": "Tech",
+    "price": 15.99,
+    "checkedAt": "2026-12-20T23:10:49.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FJY2LKZV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T23:13:21.925Z"
+  },
+  {
     "id": "auto-b0fyqlkml6",
     "asin": "B0FYQLKML6",
     "title": "Fjällräven Hoja Bike Frame Rahmentasche (2,7 l / 190 g)",
@@ -828,17 +861,6 @@
     "telegramPostedAt": "2026-12-20T07:04:43.178Z"
   },
   {
-    "id": "auto-b0c53xqmpt",
-    "asin": "B0C53XQMPT",
-    "title": "Adidas Herren VL Court 3.0 Sneaker – z. B. Gr. 44 2/3",
-    "category": "Mode & Reise",
-    "price": 25.99,
-    "checkedAt": "2026-12-19T23:12:53.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C53XQMPT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T23:27:39.659Z"
-  },
-  {
     "id": "auto-b0h5rlv25v",
     "asin": "B0H5RLV25V",
     "title": "Maestro Nintendo Switch",
@@ -848,16 +870,5 @@
     "image": "https://m.media-amazon.com/images/P/B0H5RLV25V.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-19T23:27:29.926Z"
-  },
-  {
-    "id": "auto-b0hbjhpr2g",
-    "asin": "B0HBJHPR2G",
-    "title": "Crimson Desert (PS5) PlayStation 5",
-    "category": "Gaming",
-    "price": 43.19,
-    "checkedAt": "2026-12-19T23:02:09.000Z",
-    "image": "https://static.mydealz.de/threads/raw/vtRI6/2898675_1/re/768x768/qt/55/2898675_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T23:12:41.143Z"
   }
 ]
