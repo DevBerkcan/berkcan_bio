@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0fpxdxxyr",
+    "asin": "B0FPXDXXYR",
+    "title": "LEGO Speed Champions - Zeitmaschine aus Zurück in die Zukunft (77256) …",
+    "category": "Spielzeug & LEGO",
+    "price": 13.86,
+    "oldPrice": 27.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-20T17:01:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXDXXYR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T19:14:16.416Z"
+  },
+  {
     "id": "auto-b001u4y4q6",
     "asin": "B001U4Y4Q6",
     "title": "Victorinox Schweizer Taschenmesser Spartan mit 12 Funktionen Schwarz …",
@@ -820,19 +833,6 @@
     "telegramPostedAt": "2026-12-19T20:29:00.590Z"
   },
   {
-    "id": "auto-b0dwdw4fwj",
-    "asin": "B0DWDW4FWJ",
-    "title": "LEGO Speed Champions Lamborghini Revuelto und Huracán STO",
-    "category": "Spielzeug & LEGO",
-    "price": 29.74,
-    "oldPrice": 49.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-19T19:05:57.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DWDW4FWJ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T20:28:55.156Z"
-  },
-  {
     "id": "auto-b08pkmt2dv",
     "asin": "B08PKMT2DV",
     "title": "Philips Hue Dimmer Switch v2 – Smarter Lichtschalter",
@@ -844,16 +844,5 @@
     "image": "https://m.media-amazon.com/images/P/B08PKMT2DV.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-19T19:29:21.871Z"
-  },
-  {
-    "id": "auto-b0g3tvjs2k",
-    "asin": "B0G3TVJS2K",
-    "title": "kleiner Akkuschrauber Fanttik S2 Pro Max",
-    "category": "Werkzeug",
-    "price": 59.84,
-    "checkedAt": "2026-12-19T19:04:59.000Z",
-    "image": "https://static.mydealz.de/threads/raw/Ei7fI/2898572_1/re/768x768/qt/55/2898572_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T19:14:23.087Z"
   }
 ]
