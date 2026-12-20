@@ -878,17 +878,6 @@
     "telegramPostedAt": "2026-12-19T14:31:47.166Z"
   },
   {
-    "id": "auto-b0h2wfy6wm",
-    "asin": "B0H2WFY6WM",
-    "title": "TOSY Picture Cube 6-in-1 magnetisches Bilderpuzzle, 80 Blöcke, …",
-    "category": "Spielzeug & LEGO",
-    "price": 5,
-    "checkedAt": "2026-12-19T13:07:23.000Z",
-    "image": "https://static.mydealz.de/threads/raw/kUXth/2898427_1/re/768x768/qt/55/2898427_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T14:16:44.722Z"
-  },
-  {
     "id": "auto-b0hbrn7dtg",
     "asin": "B0HBRN7DTG",
     "title": "Sony WH-CH530 Kabellose Bluetooth-Kopfhörer",
@@ -931,40 +920,5 @@
     "image": "https://m.media-amazon.com/images/P/B078K44BP9.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-19T13:31:28.854Z"
-  },
-  {
-    "id": "auto-b0dczjdnll",
-    "asin": "B0DCZJDNLL",
-    "title": "Waschmaschiene Siemens iQ500",
-    "category": "Tech",
-    "price": 539.1,
-    "checkedAt": "2026-12-19T13:04:56.000Z",
-    "image": "https://static.mydealz.de/threads/raw/f4XwP/2898424_1/re/768x768/qt/55/2898424_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T13:16:16.776Z"
-  },
-  {
-    "id": "auto-b0gpqg81wf",
-    "asin": "B0GPQG81WF",
-    "title": "Perwoll Renew Color-Waschmittel für Helles",
-    "category": "Tech",
-    "price": 10.39,
-    "checkedAt": "2026-12-19T13:06:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GPQG81WF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T13:16:06.118Z"
-  },
-  {
-    "id": "auto-b0hpp65h9y",
-    "asin": "B0HPP65H9Y",
-    "title": "GameSir G7 Pro „Sunset BLVD“ Controller",
-    "category": "Gaming",
-    "price": 99.99,
-    "oldPrice": 123.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-19T13:04:02.000Z",
-    "image": "https://static.mydealz.de/threads/raw/ATvMW/2898423_1/re/768x768/qt/55/2898423_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T13:16:00.516Z"
   }
 ]
