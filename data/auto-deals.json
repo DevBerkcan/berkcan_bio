@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b0f4rlpxpy",
+    "asin": "B0F4RLPXPY",
+    "title": "Rayher Silikon Gießform Teelichtbaum und Sterne, Form 3 Einzelmotive",
+    "category": "Tech",
+    "price": 9.37,
+    "checkedAt": "2026-12-20T09:14:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F4RLPXPY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T09:17:49.704Z"
+  },
+  {
+    "id": "auto-b07xymrbmm",
+    "asin": "B07XYMRBMM",
+    "title": "Panasonic ER-GC53K503 Haarschneider für Männer, tragbarer, kabelloser, …",
+    "subtitle": "🔥 112° bei mydealz",
+    "category": "Beauty & Pflege",
+    "price": 24,
+    "checkedAt": "2026-12-20T09:12:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07XYMRBMM.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 112,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T09:17:40.106Z"
+  },
+  {
+    "id": "auto-b0crvsgln2",
+    "asin": "B0CRVSGLN2",
+    "title": "Hänge-WC Lavita Sofi Slim Gold; Gold/Weiß; Gold/Schwarz Spülrandlos …",
+    "category": "Tech",
+    "price": 225.23,
+    "oldPrice": 399.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-20T09:08:09.000Z",
+    "image": "https://static.mydealz.de/threads/raw/sSsOS/2898813_1/re/768x768/qt/55/2898813_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T09:17:34.547Z"
+  },
+  {
     "id": "auto-b0cs6xyt7b",
     "asin": "B0CS6XYT7B",
     "title": "Markenjeans & Chinos",
@@ -1102,16 +1139,5 @@
     "image": "https://m.media-amazon.com/images/P/B0C65NRM12.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-19T09:31:53.853Z"
-  },
-  {
-    "id": "auto-b0dczgwbmd",
-    "asin": "B0DCZGWBMD",
-    "title": "Homematic IP Home Control Unit in weiß - Coupon 28,80€ aktivierbar",
-    "category": "Tech",
-    "price": 259.2,
-    "checkedAt": "2026-12-19T09:11:27.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DCZGWBMD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T09:17:13.084Z"
   }
 ]
