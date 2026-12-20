@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0fjb5n8xf",
+    "asin": "B0FJB5N8XF",
+    "title": "Pokémon PKW4566 - Battle Figure Set - 6er Pack 5 cm offizielles …",
+    "category": "Spielzeug & LEGO",
+    "price": 19.89,
+    "checkedAt": "2026-12-20T14:34:28.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FJB5N8XF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T15:30:38.911Z"
+  },
+  {
+    "id": "auto-b07kdmx6yb",
+    "asin": "B07KDMX6YB",
+    "title": "Mammut Nutrition Whey Protein Pulver, Whey Protein Konzentrat, 1 kg",
+    "category": "Lebensmittel & Drinks",
+    "price": 21.36,
+    "checkedAt": "2026-12-20T15:17:59.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07KDMX6YB.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T15:30:29.643Z"
+  },
+  {
+    "id": "auto-b0fs7fxxpk",
+    "asin": "B0FS7FXXPK",
+    "title": "Einhell 18-tlg. Smartphone-Reparaturset CrV-Präzisionsbits",
+    "category": "Smartphone & Tablet",
+    "price": 7.97,
+    "oldPrice": 9.31,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-20T15:25:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FS7FXXPK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T15:30:23.927Z"
+  },
+  {
     "id": "auto-b0cx9fq1k7",
     "asin": "B0CX9FQ1K7",
     "title": "VTech Mein Erster Musik-Player Pink - 40 Lieder & Aufnahmefunktion - …",
@@ -791,16 +826,5 @@
     "temperature": 362,
     "source": "auto",
     "telegramPostedAt": "2026-12-19T15:46:45.562Z"
-  },
-  {
-    "id": "auto-b0d1by6bzb",
-    "asin": "B0D1BY6BZB",
-    "title": "JACK & JONES Male Chino Hose Relaxed Fit",
-    "category": "Tech",
-    "price": 20.3,
-    "checkedAt": "2026-12-19T15:28:16.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D1BY6BZB.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T15:31:57.554Z"
   }
 ]
