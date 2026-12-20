@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b09wcmrft8",
+    "asin": "B09WCMRFT8",
+    "title": "Under Armour Cap / Kappe - 3 Farben - atmungsaktiv",
+    "category": "Tech",
+    "price": 12.97,
+    "checkedAt": "2026-12-20T10:10:47.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09WCMRFT8.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T10:18:08.265Z"
+  },
+  {
     "id": "auto-b06y5vbfnb",
     "asin": "B06Y5VBFNB",
     "title": "Nintendo Minecraft - [Nintendo Switch]",
@@ -1009,17 +1020,6 @@
     "telegramPostedAt": "2026-12-19T11:02:05.546Z"
   },
   {
-    "id": "auto-b0d4mmv6j2",
-    "asin": "B0D4MMV6J2",
-    "title": "Edcua 3D Würfel Puzzle",
-    "category": "Spielzeug & LEGO",
-    "price": 21.15,
-    "checkedAt": "2026-12-19T10:06:15.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D4MMV6J2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T10:47:15.035Z"
-  },
-  {
     "id": "auto-b0chncv8jk",
     "asin": "B0CHNCV8JK",
     "title": "Tatort Duisburg - 40 Jahre Schimanski - Gesamtedition: Alle 29 Folgen …",
@@ -1053,17 +1053,6 @@
     "telegramPostedAt": "2026-12-19T10:46:56.177Z"
   },
   {
-    "id": "auto-b0fftk6gpl",
-    "asin": "B0FFTK6GPL",
-    "title": "Turok Trilogy - Nintendo Switch ~18,95€ / PS5 ~19,41",
-    "category": "Gaming",
-    "price": 18.95,
-    "checkedAt": "2026-12-19T10:17:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FFTK6GPL.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T10:32:09.329Z"
-  },
-  {
     "id": "auto-b0crvrxmqy",
     "asin": "B0CRVRXMQY",
     "title": "Hänge-WC Lavita Sofi Slim Golden Never die Gold Spülrandlos Keramik …",
@@ -1084,38 +1073,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DJ9H1K74.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-19T10:31:53.216Z"
-  },
-  {
-    "id": "auto-b07t3kfdwf",
-    "asin": "B07T3KFDWF",
-    "title": "Die Bud Spencer Jumbo Box XXL",
-    "category": "Tech",
-    "price": 43.07,
-    "checkedAt": "2026-12-19T10:06:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07T3KFDWF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T10:17:03.002Z"
-  },
-  {
-    "id": "auto-b0gzvknp1j",
-    "asin": "B0GZVKNP1J",
-    "title": "Star Fox - Nintendo Switch 2",
-    "category": "Gaming",
-    "price": 40.89,
-    "checkedAt": "2026-12-19T10:08:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GZVKNP1J.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T10:16:53.455Z"
-  },
-  {
-    "id": "auto-b0cl7dzxb2",
-    "asin": "B0CL7DZXB2",
-    "title": "Apple Pencil (USB-C)",
-    "category": "Tech",
-    "price": 61.19,
-    "checkedAt": "2026-12-19T10:08:45.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CL7DZXB2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T10:16:44.547Z"
   }
 ]
