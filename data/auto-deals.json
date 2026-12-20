@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0dhh6yjcd",
+    "asin": "B0DHH6YJCD",
+    "title": "Melitta BellaCrema Crema Dolce, Kaffeebohnen, 1 kg",
+    "category": "Lebensmittel & Drinks",
+    "price": 11.69,
+    "checkedAt": "2026-12-20T14:47:43.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DHH6YJCD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T15:00:21.166Z"
+  },
+  {
     "id": "auto-b0bnvmyxcj",
     "asin": "B0BNVMYXCJ",
     "title": "NICI Plüschfigur Kaktus Henriette 18 cm – lustige Pflanze aus weichem …",
@@ -769,29 +780,5 @@
     "image": "https://m.media-amazon.com/images/P/B0D1BY6BZB.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-19T15:31:57.554Z"
-  },
-  {
-    "id": "auto-b0fdrb2j2t",
-    "asin": "B0FDRB2J2T",
-    "title": "Borderlands 4 Echobot Collector's Edition (ohne Spiel) mit …",
-    "category": "Tech",
-    "price": 90.94,
-    "checkedAt": "2026-12-19T14:56:30.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FDRB2J2T.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T15:01:52.087Z"
-  },
-  {
-    "id": "auto-b0dqwhnrh6",
-    "asin": "B0DQWHNRH6",
-    "title": "Braun Multigroom All-in-One Series 3 AIO3545 8-in-1 Bart- & …",
-    "category": "Tech",
-    "price": 24.99,
-    "oldPrice": 34.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-19T14:59:52.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DQWHNRH6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T15:01:42.909Z"
   }
 ]
