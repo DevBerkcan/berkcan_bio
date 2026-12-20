@@ -749,19 +749,6 @@
     "telegramPostedAt": "2026-12-19T15:31:57.554Z"
   },
   {
-    "id": "auto-b0fpxg2q6d",
-    "asin": "B0FPXG2Q6D",
-    "title": "LEGO City 60494 Kipplaster und Schaufellader",
-    "category": "Spielzeug & LEGO",
-    "price": 72.35,
-    "oldPrice": 119.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-19T14:10:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPXG2Q6D.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T15:31:52.074Z"
-  },
-  {
     "id": "auto-b0fpxfmp3m",
     "asin": "B0FPXFMP3M",
     "title": "LEGO Star Wars 75446 Grogu",
@@ -863,16 +850,5 @@
     "image": "https://static.mydealz.de/threads/raw/s6GXK/2898464_1/re/768x768/qt/55/2898464_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-19T14:31:47.166Z"
-  },
-  {
-    "id": "auto-b0hbrn7dtg",
-    "asin": "B0HBRN7DTG",
-    "title": "Sony WH-CH530 Kabellose Bluetooth-Kopfhörer",
-    "category": "Audio",
-    "price": 34.99,
-    "checkedAt": "2026-12-19T14:07:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HBRN7DTG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T14:16:37.619Z"
   }
 ]
