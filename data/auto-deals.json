@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0bnvmyxcj",
+    "asin": "B0BNVMYXCJ",
+    "title": "NICI Plüschfigur Kaktus Henriette 18 cm – lustige Pflanze aus weichem …",
+    "category": "Spielzeug & LEGO",
+    "price": 5.97,
+    "checkedAt": "2026-12-20T13:05:48.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BNVMYXCJ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T14:45:36.531Z"
+  },
+  {
+    "id": "auto-b09f6vm1x2",
+    "asin": "B09F6VM1X2",
+    "title": "Spetebo Cluster Micro Lichterkette warmweiß für Außen - 240 LED",
+    "category": "Licht & Garten",
+    "price": 13.95,
+    "checkedAt": "2026-12-20T14:36:53.000Z",
+    "image": "https://static.mydealz.de/threads/raw/mKTLZ/2898987_1/re/768x768/qt/55/2898987_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T14:45:26.478Z"
+  },
+  {
     "id": "auto-b0cth5826c",
     "asin": "B0CTH5826C",
     "title": "LEGO Botanicals Sonnenblumen 40524",
@@ -771,27 +793,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DQWHNRH6.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-19T15:01:42.909Z"
-  },
-  {
-    "id": "auto-b00hef4xr0",
-    "asin": "B00HEF4XR0",
-    "title": "Einhell Power X-Change GE-CT 18 Li Solo Akku-Rasentrimmer, 18 V, 24 cm …",
-    "category": "Werkzeug",
-    "price": 35.99,
-    "checkedAt": "2026-12-19T14:37:13.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00HEF4XR0.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T14:46:56.311Z"
-  },
-  {
-    "id": "auto-b0cbnfprd8",
-    "asin": "B0CBNFPRD8",
-    "title": "Jack & Jones - Chinohosen",
-    "category": "Tech",
-    "price": 14.2,
-    "checkedAt": "2026-12-19T14:44:31.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CBNFPRD8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T14:46:46.628Z"
   }
 ]
