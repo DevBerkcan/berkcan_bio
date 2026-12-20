@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b00067aeqm",
+    "asin": "B00067AEQM",
+    "title": "roba Kasperletheater mit 6 Handpuppen, freistehend, Massivholzgestell, …",
+    "category": "Spielzeug & LEGO",
+    "price": 53.93,
+    "checkedAt": "2026-12-20T18:04:32.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00067AEQM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T19:29:21.073Z"
+  },
+  {
     "id": "auto-b0fpxdxxyr",
     "asin": "B0FPXDXXYR",
     "title": "LEGO Speed Champions - Zeitmaschine aus Zurück in die Zukunft (77256) …",
@@ -741,17 +752,6 @@
     "telegramPostedAt": "2026-12-19T21:58:43.683Z"
   },
   {
-    "id": "auto-b0h8svzj12",
-    "asin": "B0H8SVZJ12",
-    "title": "Pokémon-Sammelkartenspiel: Ultra-Premium-Kollektion 30 Jahre: Tag",
-    "category": "Spielzeug & LEGO",
-    "price": 209.99,
-    "checkedAt": "2026-12-19T19:26:40.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H8SVZJ12.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T21:14:26.386Z"
-  },
-  {
     "id": "auto-b0h2k6lnfz",
     "asin": "B0H2K6LNFZ",
     "title": "Prime: Farin Urlaub - Ein Lächeln im Gesicht Vinyl LP",
@@ -809,19 +809,6 @@
     "telegramPostedAt": "2026-12-19T20:43:54.477Z"
   },
   {
-    "id": "auto-b09bw4241f",
-    "asin": "B09BW4241F",
-    "title": "Hot Wheels Track Builder Unlimited Benzinkanister Stunt-Box Spielset …",
-    "category": "Spielzeug & LEGO",
-    "price": 19.99,
-    "oldPrice": 34.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-19T19:17:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09BW4241F.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T20:43:49.290Z"
-  },
-  {
     "id": "auto-b09r7zh58m",
     "asin": "B09R7ZH58M",
     "title": "BGS 2829 Drehmomentschlüssel, Drehmoment 60 - 330 Nm, Abtrieb …",
@@ -831,18 +818,5 @@
     "image": "https://m.media-amazon.com/images/P/B09R7ZH58M.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-19T20:29:00.590Z"
-  },
-  {
-    "id": "auto-b08pkmt2dv",
-    "asin": "B08PKMT2DV",
-    "title": "Philips Hue Dimmer Switch v2 – Smarter Lichtschalter",
-    "category": "Smart Home",
-    "price": 12.99,
-    "oldPrice": 16.83,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-19T19:23:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08PKMT2DV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T19:29:21.871Z"
   }
 ]
