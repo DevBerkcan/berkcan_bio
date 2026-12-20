@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0gprs1bks",
+    "asin": "B0GPRS1BKS",
+    "title": "Inspektor Fowler Die komplette 14-teilige Kult Comedy-Serie mit Rowan …",
+    "category": "Tech",
+    "price": 19,
+    "checkedAt": "2026-12-20T09:41:11.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GPRS1BKS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T09:48:18.112Z"
+  },
+  {
+    "id": "auto-b0d6bzzlf7",
+    "asin": "B0D6BZZLF7",
+    "title": "VAUDE Herren Regenhose Men's Drop Pants II, wasserdicht Wasserdichte …",
+    "category": "Tech",
+    "price": 45.49,
+    "checkedAt": "2026-12-20T09:42:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D6BZZLF7.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T09:48:12.782Z"
+  },
+  {
     "id": "auto-b0fh6pmjvh",
     "asin": "B0FH6PMJVH",
     "title": "Game Factory 646045 - Eine Stadt für Amytis",
@@ -1086,17 +1108,6 @@
     "telegramPostedAt": "2026-12-19T10:16:44.547Z"
   },
   {
-    "id": "auto-b08gcnh9jc",
-    "asin": "B08GCNH9JC",
-    "title": "Garmin Varia RTL516 StVZO, Fahrrad-Radar mit Rücklicht, Rennrad / …",
-    "category": "Sport & Outdoor",
-    "price": 116.1,
-    "checkedAt": "2026-12-19T09:46:45.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08GCNH9JC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T10:02:00.925Z"
-  },
-  {
     "id": "auto-b0fw4fl7zm",
     "asin": "B0FW4FL7ZM",
     "title": "Philips Hue OmniGlow Mikro LED-Lightstrip, Ambientebeleuchtung, 3m",
@@ -1128,29 +1139,5 @@
     "image": "https://m.media-amazon.com/images/P/B0BXLM22DV.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-19T10:01:44.453Z"
-  },
-  {
-    "id": "auto-b0gxzpf752",
-    "asin": "B0GXZPF752",
-    "title": "Assassin’s Creed Black Flag Resynced - Launch Edition - [PlayStation …",
-    "category": "Gaming",
-    "price": 40.49,
-    "checkedAt": "2026-12-19T09:40:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GXZPF752.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T09:46:56.385Z"
-  },
-  {
-    "id": "auto-b0f7hkth4h",
-    "asin": "B0F7HKTH4H",
-    "title": "Star Wars Outlaws - Gold Edition (inkl. Season Pass)",
-    "category": "Tech",
-    "price": 26.99,
-    "oldPrice": 32.98,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-19T09:40:18.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F7HKTH4H.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T09:46:46.926Z"
   }
 ]
