@@ -1,5 +1,44 @@
 [
   {
+    "id": "auto-b0fv8zjn21",
+    "asin": "B0FV8ZJN21",
+    "title": "Puma Sneaker Unisex Dasher Lite Sliptech Laufschuhe / Sneaker -",
+    "subtitle": "🔥 106° bei mydealz",
+    "category": "Mode & Reise",
+    "price": 27.95,
+    "checkedAt": "2026-12-20T20:55:28.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FV8ZJN21.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 106,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T20:59:09.901Z"
+  },
+  {
+    "id": "auto-b07pk6j6wj",
+    "asin": "B07PK6J6WJ",
+    "title": "Kap der Angst (1991)",
+    "category": "Bücher & Filme",
+    "price": 7,
+    "oldPrice": 12.98,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-20T20:58:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07PK6J6WJ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T20:59:04.531Z"
+  },
+  {
+    "id": "auto-b0fpxgrflv",
+    "asin": "B0FPXGRFLV",
+    "title": "LEGO Speed Champions - Audi Revolut F1 Team R26 Rennwagen (77259) …",
+    "category": "Spielzeug & LEGO",
+    "price": 14.69,
+    "oldPrice": 27.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-20T18:25:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXGRFLV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T20:58:54.255Z"
+  },
+  {
     "id": "auto-b08l73ql1v",
     "asin": "B08L73QL1V",
     "title": "Levoit Core 300S Luftreiniger Allergiker mit APP, Auto-Modus, bis 54㎡, …",
@@ -842,27 +881,5 @@
     "image": "https://m.media-amazon.com/images/P/B0H2K6LNFZ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-19T21:14:21.746Z"
-  },
-  {
-    "id": "auto-b07v3tf841",
-    "asin": "B07V3TF841",
-    "title": "Amazon Basics Schraubendreher-Set, 58 Stück, Präzisions-Schlitze, …",
-    "category": "Tech",
-    "price": 18.59,
-    "checkedAt": "2026-12-19T20:44:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07V3TF841.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T20:59:02.726Z"
-  },
-  {
-    "id": "auto-b0ddhgly48",
-    "asin": "B0DDHGLY48",
-    "title": "Prime/ Spar-Abo Magnesium Bisglycinat Kapseln - 240 Stück",
-    "category": "Tech",
-    "price": 16.1,
-    "checkedAt": "2026-12-19T20:50:34.000Z",
-    "image": "https://static.mydealz.de/threads/raw/o5t7n/2898622_1/re/768x768/qt/55/2898622_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T20:58:52.544Z"
   }
 ]
