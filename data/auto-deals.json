@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0h34mjmld",
+    "asin": "B0H34MJMLD",
+    "title": "BenQ ErgoArm BSL01 VESA Tischhalterung",
+    "category": "Tech",
+    "price": 24.47,
+    "checkedAt": "2026-12-20T12:06:13.000Z",
+    "image": "https://static.mydealz.de/threads/raw/2wwXm/2898925_1/re/768x768/qt/55/2898925_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T12:17:32.739Z"
+  },
+  {
+    "id": "auto-b082ddm32y",
+    "asin": "B082DDM32Y",
+    "title": "Amazon – Cecotec Akku-Haarschneider Precisioncare Wet&Dry",
+    "category": "Beauty & Pflege",
+    "price": 15.99,
+    "oldPrice": 28.17,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-20T12:11:19.000Z",
+    "image": "https://m.media-amazon.com/images/P/B082DDM32Y.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T12:17:26.215Z"
+  },
+  {
     "id": "auto-b0f4htpnn4",
     "asin": "B0F4HTPNN4",
     "title": "Free Orbit 1 LP 1 45er Maxi",
@@ -852,17 +876,6 @@
     "telegramPostedAt": "2026-12-19T14:01:19.916Z"
   },
   {
-    "id": "auto-b09wdyy2fz",
-    "asin": "B09WDYY2FZ",
-    "title": "PLAYMOBIL Asterix / Obelix 71160 Wildschweinjagd, Mit kippbarem Baum, …",
-    "category": "Spielzeug & LEGO",
-    "price": 15.24,
-    "checkedAt": "2026-12-19T12:14:06.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09WDYY2FZ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T13:31:47.810Z"
-  },
-  {
     "id": "auto-b09jrcfksj",
     "asin": "B09JRCFKSJ",
     "title": "Kosmos Einfach Genial – Das clevere Legespiel",
@@ -883,17 +896,6 @@
     "image": "https://m.media-amazon.com/images/P/B078K44BP9.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-19T13:31:28.854Z"
-  },
-  {
-    "id": "auto-b0ctktgjyx",
-    "asin": "B0CTKTGJYX",
-    "title": "PLAYMOBIL Cars 71621 1969 Vespa 150 Sprint Veloce - verschiedene …",
-    "category": "Spielzeug & LEGO",
-    "price": 8.68,
-    "checkedAt": "2026-12-19T12:10:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CTKTGJYX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T13:16:22.542Z"
   },
   {
     "id": "auto-b0dczjdnll",
@@ -931,32 +933,6 @@
     "telegramPostedAt": "2026-12-19T13:16:00.516Z"
   },
   {
-    "id": "auto-b0g5z4bz53",
-    "asin": "B0G5Z4BZ53",
-    "title": "Mattel Unterwasser Juwelenjagd – Familien-Brettspiel",
-    "category": "Spielzeug & LEGO",
-    "price": 12.89,
-    "oldPrice": 17.94,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-19T12:12:06.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G5Z4BZ53.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T13:15:54.042Z"
-  },
-  {
-    "id": "auto-b0dhsd643w",
-    "asin": "B0DHSD643W",
-    "title": "LEGO City 60454 Abenteuer-Wohnmobil (385 Teile)",
-    "category": "Spielzeug & LEGO",
-    "price": 17.59,
-    "oldPrice": 29.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-19T12:03:25.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DHSD643W.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T13:15:48.326Z"
-  },
-  {
     "id": "auto-b0gms2g4gq",
     "asin": "B0GMS2G4GQ",
     "title": "Turtle Beach Rematch Mario & Luigi Edition – kabelloser Controller",
@@ -990,16 +966,5 @@
     "image": "https://static.mydealz.de/threads/raw/99ag8/2898410_1/re/768x768/qt/55/2898410_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-19T12:46:00.331Z"
-  },
-  {
-    "id": "auto-b0d9xfr2tn",
-    "asin": "B0D9XFR2TN",
-    "title": "FAIRY TAIL 2 (PS5)",
-    "category": "Gaming",
-    "price": 19.44,
-    "checkedAt": "2026-12-19T12:09:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D9XFR2TN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T12:16:33.986Z"
   }
 ]
