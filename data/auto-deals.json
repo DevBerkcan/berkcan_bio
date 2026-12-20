@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0fh6pmjvh",
+    "asin": "B0FH6PMJVH",
+    "title": "Game Factory 646045 - Eine Stadt für Amytis",
+    "category": "Spielzeug & LEGO",
+    "price": 15.94,
+    "checkedAt": "2026-12-20T08:39:14.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FH6PMJVH.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T09:33:09.293Z"
+  },
+  {
+    "id": "auto-b0bkrx8kfz",
+    "asin": "B0BKRX8KFZ",
+    "title": "Die Biene Maja (Klassik) - TV-Serien Komplettbox [16 DVDs]",
+    "category": "TV & Heimkino",
+    "price": 50.07,
+    "checkedAt": "2026-12-20T09:19:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BKRX8KFZ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T09:32:58.699Z"
+  },
+  {
+    "id": "auto-1405278455",
+    "asin": "1405278455",
+    "title": "Hergé - The Adventures of Tintin",
+    "subtitle": "🔥 106° bei mydealz",
+    "category": "Tech",
+    "price": 90.94,
+    "checkedAt": "2026-12-20T09:21:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/1405278455.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 106,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T09:32:53.432Z"
+  },
+  {
     "id": "auto-b0f4rlpxpy",
     "asin": "B0F4RLPXPY",
     "title": "Rayher Silikon Gießform Teelichtbaum und Sterne, Form 3 Einzelmotive",
@@ -1117,27 +1152,5 @@
     "image": "https://m.media-amazon.com/images/P/B0F7HKTH4H.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-19T09:46:46.926Z"
-  },
-  {
-    "id": "auto-b0d47vw64n",
-    "asin": "B0D47VW64N",
-    "title": "Assassin's Creed Shadows",
-    "category": "Tech",
-    "price": 26.17,
-    "checkedAt": "2026-12-19T09:24:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D47VW64N.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T09:31:59.243Z"
-  },
-  {
-    "id": "auto-b0c65nrm12",
-    "asin": "B0C65NRM12",
-    "title": "Einhell Akku-Kompressor PRESSITO 18/25",
-    "category": "Werkzeug",
-    "price": 67.49,
-    "checkedAt": "2026-12-19T09:28:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C65NRM12.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T09:31:53.853Z"
   }
 ]
