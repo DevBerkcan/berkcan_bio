@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b06y5vbfnb",
+    "asin": "B06Y5VBFNB",
+    "title": "Nintendo Minecraft - [Nintendo Switch]",
+    "category": "Gaming",
+    "price": 22.47,
+    "checkedAt": "2026-12-20T10:00:18.000Z",
+    "image": "https://m.media-amazon.com/images/P/B06Y5VBFNB.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T10:03:20.904Z"
+  },
+  {
     "id": "auto-b0gprs1bks",
     "asin": "B0GPRS1BKS",
     "title": "Inspektor Fowler Die komplette 14-teilige Kult Comedy-Serie mit Rowan …",
@@ -1106,38 +1117,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CL7DZXB2.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-19T10:16:44.547Z"
-  },
-  {
-    "id": "auto-b0fw4fl7zm",
-    "asin": "B0FW4FL7ZM",
-    "title": "Philips Hue OmniGlow Mikro LED-Lightstrip, Ambientebeleuchtung, 3m",
-    "category": "Smart Home",
-    "price": 104.95,
-    "checkedAt": "2026-12-19T09:55:30.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FW4FL7ZM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T10:01:55.400Z"
-  },
-  {
-    "id": "auto-b0dj9lhlj4",
-    "asin": "B0DJ9LHLJ4",
-    "title": "Horizon Zero Dawn Remastered PlayStation 5",
-    "category": "Gaming",
-    "price": 17.99,
-    "checkedAt": "2026-12-19T09:56:37.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DJ9LHLJ4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T10:01:49.663Z"
-  },
-  {
-    "id": "auto-b0bxlm22dv",
-    "asin": "B0BXLM22DV",
-    "title": "Sonos Era 300 in schwarz und weiß für 314,99",
-    "category": "Audio",
-    "price": 314.99,
-    "checkedAt": "2026-12-19T09:59:24.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BXLM22DV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T10:01:44.453Z"
   }
 ]
