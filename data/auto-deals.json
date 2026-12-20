@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0df33wqrq",
+    "asin": "B0DF33WQRQ",
+    "title": "Hitster Bingo / Kartenspiel / 2 - 4 Spieler / Spieldauer 30 - 60 min. …",
+    "category": "Spielzeug & LEGO",
+    "price": 14.97,
+    "checkedAt": "2026-12-20T17:50:50.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DF33WQRQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T20:29:02.038Z"
+  },
+  {
+    "id": "auto-b0fslvt1tr",
+    "asin": "B0FSLVT1TR",
+    "title": "MSI FORGE GK320 Mechanische Gaming-Tastatur",
+    "category": "Computer",
+    "price": 32.23,
+    "checkedAt": "2026-12-20T20:22:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FSLVT1TR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T20:28:51.950Z"
+  },
+  {
     "id": "auto-b0cdmbfxj3",
     "asin": "B0CDMBFXJ3",
     "title": "Philips Hue Kontaktsensor, Weiß",
@@ -855,16 +877,5 @@
     "temperature": 263,
     "source": "auto",
     "telegramPostedAt": "2026-12-19T20:43:54.477Z"
-  },
-  {
-    "id": "auto-b09r7zh58m",
-    "asin": "B09R7ZH58M",
-    "title": "BGS 2829 Drehmomentschlüssel, Drehmoment 60 - 330 Nm, Abtrieb …",
-    "category": "Tech",
-    "price": 56.89,
-    "checkedAt": "2026-12-19T20:13:56.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09R7ZH58M.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T20:29:00.590Z"
   }
 ]
