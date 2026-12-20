@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0cptcwgqh",
+    "asin": "B0CPTCWGQH",
+    "title": "Rise of the Ronin PlayStation 5",
+    "category": "Gaming",
+    "price": 26.6,
+    "checkedAt": "2026-12-20T23:13:46.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CPTCWGQH.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T23:28:21.633Z"
+  },
+  {
     "id": "auto-b0dz746bx1",
     "asin": "B0DZ746BX1",
     "title": "Siku VW T1 Samba mit Transport-Anhänger + VW Käfer, 1:50",
@@ -859,16 +870,5 @@
     "image": "https://m.media-amazon.com/images/P/B0HCZBK963.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-20T07:04:43.178Z"
-  },
-  {
-    "id": "auto-b0h5rlv25v",
-    "asin": "B0H5RLV25V",
-    "title": "Maestro Nintendo Switch",
-    "category": "Gaming",
-    "price": 22.49,
-    "checkedAt": "2026-12-19T23:18:08.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H5RLV25V.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T23:27:29.926Z"
   }
 ]
