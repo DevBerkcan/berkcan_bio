@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b09ny2pdnp",
+    "asin": "B09NY2PDNP",
+    "title": "Greenworks Baumarkt-Deals - verschiedene Geräte im Angebot! z.B. …",
+    "category": "Tech",
+    "price": 37.49,
+    "oldPrice": 79.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-20T12:30:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09NY2PDNP.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T12:32:15.527Z"
+  },
+  {
     "id": "auto-b0h34mjmld",
     "asin": "B0H34MJMLD",
     "title": "BenQ ErgoArm BSL01 VESA Tischhalterung",
@@ -874,17 +887,6 @@
     "image": "https://m.media-amazon.com/images/P/B0DSPTWZ6B.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-19T14:01:19.916Z"
-  },
-  {
-    "id": "auto-b09jrcfksj",
-    "asin": "B09JRCFKSJ",
-    "title": "Kosmos Einfach Genial – Das clevere Legespiel",
-    "category": "Spielzeug & LEGO",
-    "price": 20,
-    "checkedAt": "2026-12-19T12:18:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09JRCFKSJ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T13:31:39.367Z"
   },
   {
     "id": "auto-b078k44bp9",
