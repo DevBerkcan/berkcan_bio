@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0gjswsmfn",
+    "asin": "B0GJSWSMFN",
+    "title": "GameSir Pocket Taco Verticaler Mobiler Gaming-Controller - Retro …",
+    "category": "Gaming",
+    "price": 30.03,
+    "checkedAt": "2026-12-20T11:04:18.000Z",
+    "image": "https://static.mydealz.de/threads/raw/O9gDl/2898893_1/re/768x768/qt/55/2898893_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T11:17:17.402Z"
+  },
+  {
+    "id": "auto-b0glz7jx94",
+    "asin": "B0GLZ7JX94",
+    "title": "The Adventures of Elliot The Millennium Tales PS5",
+    "category": "Gaming",
+    "price": 29.51,
+    "oldPrice": 44.45,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-20T11:15:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GLZ7JX94.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T11:17:11.044Z"
+  },
+  {
     "id": "auto-b09wcmrft8",
     "asin": "B09WCMRFT8",
     "title": "Under Armour Cap / Kappe - 3 Farben - atmungsaktiv",
@@ -957,16 +981,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GTWR4D1W.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-19T11:32:07.890Z"
-  },
-  {
-    "id": "auto-b0gsvdt1wp",
-    "asin": "B0GSVDT1WP",
-    "title": "Resonance: A Plague Tale Legacy (Xbox Series X)",
-    "category": "Gaming",
-    "price": 31.49,
-    "checkedAt": "2026-12-19T11:12:42.000Z",
-    "image": "https://static.mydealz.de/threads/raw/k2b26/2898365_1/re/768x768/qt/55/2898365_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T11:17:17.113Z"
   }
 ]
