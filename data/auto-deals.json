@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0f4htpnn4",
+    "asin": "B0F4HTPNN4",
+    "title": "Free Orbit 1 LP 1 45er Maxi",
+    "category": "Tech",
+    "price": 13.98,
+    "checkedAt": "2026-12-20T11:41:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F4HTPNN4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T11:47:47.033Z"
+  },
+  {
+    "id": "auto-b0cdm9pxyq",
+    "asin": "B0CDM9PXYQ",
+    "title": "Philips Hue Secure kabelgebundene Kamera mit Standfuß",
+    "category": "Smart Home",
+    "price": 95.98,
+    "checkedAt": "2026-12-20T11:46:24.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CDM9PXYQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T11:47:36.894Z"
+  },
+  {
     "id": "auto-b0hhbl2v5c",
     "asin": "B0HHBL2V5C",
     "title": "Fitbit Edge von Google - Gehäuse in Matte Black/Sportarmband in …",
@@ -979,18 +1001,5 @@
     "image": "https://m.media-amazon.com/images/P/B0D9XFR2TN.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-19T12:16:33.986Z"
-  },
-  {
-    "id": "auto-b0bqr2mrqp",
-    "asin": "B0BQR2MRQP",
-    "title": "JOREST Feinmechaniker Schraubendreher Set, Mini Werkzeug Kit mit Torx",
-    "category": "Werkzeug",
-    "price": 6.79,
-    "oldPrice": 59.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-19T11:45:22.000Z",
-    "image": "https://static.mydealz.de/threads/raw/mjVxT/2898377_1/re/768x768/qt/55/2898377_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T11:47:13.455Z"
   }
 ]
