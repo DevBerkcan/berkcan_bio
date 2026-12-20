@@ -1,5 +1,17 @@
 [
   {
+    "id": "auto-b0fpxj4llj",
+    "asin": "B0FPXJ4LLJ",
+    "title": "LEGO City 60497 Waschstraße (583 Teile)",
+    "category": "Spielzeug & LEGO",
+    "price": 34.84,
+    "oldPrice": 54.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-19T22:46:45.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXJ4LLJ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0fpxf7q9h",
     "asin": "B0FPXF7Q9H",
     "title": "LEGO City 60496 Pizza-Liefererlebnis mit Fahrzeugen",
@@ -1297,19 +1309,6 @@
     "telegramPostedAt": "2026-12-19T06:47:52.801Z"
   },
   {
-    "id": "auto-b0dm6cd8ng",
-    "asin": "B0DM6CD8NG",
-    "title": "Acer Nitro XV272U W2 Gaming Monitor – 27 Zoll (68,6 cm), WQHD …",
-    "subtitle": "🔥 104° bei mydealz",
-    "category": "Computer",
-    "price": 168.2,
-    "checkedAt": "2026-12-19T01:53:45.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DM6CD8NG.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 104,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T06:03:13.845Z"
-  },
-  {
     "id": "auto-b0g6kw5nm1",
     "asin": "B0G6KW5NM1",
     "title": "Motorola Moto Tag 2 Smart Tracker, orange und braun [Prime]",
@@ -1323,19 +1322,6 @@
     "telegramPostedAt": "2026-12-19T06:03:09.001Z"
   },
   {
-    "id": "auto-b079zs6dr2",
-    "asin": "B079ZS6DR2",
-    "title": "Yaheetech 15/20/25/30kg Hanteln Set 2er verstellbare Kurzhanteln …",
-    "subtitle": "🔥 107° bei mydealz",
-    "category": "Sport & Outdoor",
-    "price": 29.91,
-    "checkedAt": "2026-12-19T01:52:52.000Z",
-    "image": "https://static.mydealz.de/threads/raw/8q6wJ/2890753_1/re/768x768/qt/55/2890753_1.jpg",
-    "temperature": 107,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T06:17:59.322Z"
-  },
-  {
     "id": "auto-b0c36qmfmc",
     "asin": "B0C36QMFMC",
     "title": "JACK & JONES Male Sweat-Shorts Regular Fit in Farbe Moonbeam",
@@ -1347,18 +1333,5 @@
     "temperature": 108,
     "source": "auto",
     "telegramPostedAt": "2026-12-19T06:03:00.221Z"
-  },
-  {
-    "id": "auto-b0cnnw1nh6",
-    "asin": "B0CNNW1NH6",
-    "title": "Schöffel Herren Parka Style Froda MNS Schwarz",
-    "subtitle": "🔥 100° bei mydealz",
-    "category": "Tech",
-    "price": 119.9,
-    "checkedAt": "2026-12-19T01:50:42.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CNNW1NH6.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 100,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T06:18:03.985Z"
   }
 ]
