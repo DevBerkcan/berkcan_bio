@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0fdb6tcf2",
+    "asin": "B0FDB6TCF2",
+    "title": "3M WorkTunes Connect Kabelloser Kapselgehörschutz mit Bluetooth",
+    "category": "Tech",
+    "price": 59.99,
+    "checkedAt": "2026-12-20T22:05:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FDB6TCF2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T22:13:18.458Z"
+  },
+  {
+    "id": "auto-b072vk3xqk",
+    "asin": "B072VK3XQK",
+    "title": "Bialetti 4972 Rainbow Espressokocher",
+    "category": "Küche",
+    "price": 11.23,
+    "oldPrice": 21.09,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-20T22:03:20.000Z",
+    "image": "https://m.media-amazon.com/images/P/B072VK3XQK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T22:13:09.553Z"
+  },
+  {
     "id": "auto-b0b8rwg514",
     "asin": "B0B8RWG514",
     "title": "NIKE Unisex Elemente 2.0 Ruksack Unisex Rucksack",
@@ -859,16 +883,5 @@
     "image": "https://static.mydealz.de/threads/raw/dgIv9/2898662_1/re/768x768/qt/55/2898662_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-19T22:43:23.515Z"
-  },
-  {
-    "id": "auto-b07pcly6lt",
-    "asin": "B07PCLY6LT",
-    "title": "RAVIAD USB C Kabel 2M 2Stück 3.1A",
-    "category": "Tech",
-    "price": 5.35,
-    "checkedAt": "2026-12-19T22:04:53.000Z",
-    "image": "https://static.mydealz.de/threads/raw/KdYne/2898654_1/re/768x768/qt/55/2898654_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T22:13:52.846Z"
   }
 ]
