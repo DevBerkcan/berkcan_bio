@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b004qgxkug",
+    "asin": "B004QGXKUG",
+    "title": "EMSA Clip & Close Frischhaltedosen-Set, rechteckig, 0,55 L u. 1,00 L …",
+    "category": "Tech",
+    "price": 10.92,
+    "checkedAt": "2026-12-20T15:32:06.000Z",
+    "image": "https://m.media-amazon.com/images/P/B004QGXKUG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T15:45:46.534Z"
+  },
+  {
+    "id": "auto-b07z8df4dg",
+    "asin": "B07Z8DF4DG",
+    "title": "Intenso Powerbank XS10000 - 10000 mAh Externer Akku für iPhone & …",
+    "category": "Smartphone & Tablet",
+    "price": 11.76,
+    "checkedAt": "2026-12-20T15:32:49.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07Z8DF4DG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-20T15:45:36.842Z"
+  },
+  {
     "id": "auto-b0fjb5n8xf",
     "asin": "B0FJB5N8XF",
     "title": "Pokémon PKW4566 - Battle Figure Set - 6er Pack 5 cm offizielles …",
@@ -802,29 +824,5 @@
     "temperature": 439,
     "source": "auto",
     "telegramPostedAt": "2026-12-19T16:16:56.928Z"
-  },
-  {
-    "id": "auto-b06wrvfrjv",
-    "asin": "B06WRVFRJV",
-    "title": "Gameboy Thermoeffekt-Tasse 290 ml (2 Varianten)",
-    "category": "Tech",
-    "price": 9.96,
-    "checkedAt": "2026-12-19T15:35:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B06WRVFRJV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T15:46:55.087Z"
-  },
-  {
-    "id": "auto-b08c2h1f94",
-    "asin": "B08C2H1F94",
-    "title": "Einhell Akku-Multischleifer TE-OS 18/150 Li Solo Power X-Change",
-    "subtitle": "🔥 362° bei mydealz",
-    "category": "Werkzeug",
-    "price": 26.09,
-    "checkedAt": "2026-12-19T15:36:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08C2H1F94.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 362,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-19T15:46:45.562Z"
   }
 ]
