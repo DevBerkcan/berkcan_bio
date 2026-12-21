@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b000khrbmi",
+    "asin": "B000KHRBMI",
+    "title": "Canon Fotopapier Plus Semi-gloss 10x15 cm - 50 Blatt",
+    "category": "Tech",
+    "price": 11.99,
+    "checkedAt": "2026-12-21T07:42:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000KHRBMI.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T07:53:35.477Z"
+  },
+  {
+    "id": "auto-b0f2s8nmpn",
+    "asin": "B0F2S8NMPN",
+    "title": "RAIDOU Remastered: The Mystery of the Soulless Army",
+    "category": "Tech",
+    "price": 21.99,
+    "checkedAt": "2026-12-21T07:43:18.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F2S8NMPN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T07:53:25.352Z"
+  },
+  {
     "id": "auto-b08ghd3jwq",
     "asin": "B08GHD3JWQ",
     "title": "Tefal Jamie Oliver Pfannenset 24 und 28 cm",
@@ -152,7 +174,8 @@
     "price": 9.1,
     "checkedAt": "2026-12-21T05:53:36.000Z",
     "image": "https://m.media-amazon.com/images/P/B0GTWHH7FH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T07:53:40.061Z"
   },
   {
     "id": "auto-b0gzw9b97v",
@@ -1070,16 +1093,5 @@
     "temperature": 375,
     "source": "auto",
     "telegramPostedAt": "2026-12-20T09:02:40.637Z"
-  },
-  {
-    "id": "auto-b0hpshsk7w",
-    "asin": "B0HPSHSK7W",
-    "title": "Anker Nano 70W Ladegerät in Rosa",
-    "category": "Zubehör & Laden",
-    "price": 29.98,
-    "checkedAt": "2026-12-20T07:40:57.000Z",
-    "image": "https://static.mydealz.de/threads/raw/rd6iK/2898770_1/re/768x768/qt/55/2898770_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-20T07:49:16.449Z"
   }
 ]
