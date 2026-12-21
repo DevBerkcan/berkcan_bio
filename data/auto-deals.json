@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b01n6cj1qw",
+    "asin": "B01N6CJ1QW",
+    "title": "LEGO Botanicals Mini-Orchidee 10343",
+    "category": "Spielzeug & LEGO",
+    "price": 19.99,
+    "checkedAt": "2026-12-21T19:43:26.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01N6CJ1QW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T21:06:44.855Z"
+  },
+  {
     "id": "auto-b0h2fpg8ny",
     "asin": "B0H2FPG8NY",
     "title": "dreame L10s Ultra Gen 3 Saugroboter",
@@ -1369,42 +1380,5 @@
     "image": "https://static.mydealz.de/threads/raw/G14DF/2899173_1/re/768x768/qt/55/2899173_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-20T21:28:47.874Z"
-  },
-  {
-    "id": "auto-b0d4f59vrd",
-    "asin": "B0D4F59VRD",
-    "title": "Karat Akustikpaneele 118x60cm - Wandpaneele mit Echtholzfurnier - …",
-    "category": "Tech",
-    "price": 17.9,
-    "checkedAt": "2026-12-20T21:01:35.000Z",
-    "image": "https://static.mydealz.de/threads/raw/KPUiP/2899168_1/re/768x768/qt/55/2899168_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-20T21:13:57.006Z"
-  },
-  {
-    "id": "auto-b0fv8zjn21",
-    "asin": "B0FV8ZJN21",
-    "title": "Puma Sneaker Unisex Dasher Lite Sliptech Laufschuhe / Sneaker -",
-    "subtitle": "🔥 106° bei mydealz",
-    "category": "Mode & Reise",
-    "price": 27.95,
-    "checkedAt": "2026-12-20T20:55:28.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FV8ZJN21.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 106,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-20T20:59:09.901Z"
-  },
-  {
-    "id": "auto-b07pk6j6wj",
-    "asin": "B07PK6J6WJ",
-    "title": "Kap der Angst (1991)",
-    "category": "Bücher & Filme",
-    "price": 7,
-    "oldPrice": 12.98,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-20T20:58:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07PK6J6WJ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-20T20:59:04.531Z"
   }
 ]
