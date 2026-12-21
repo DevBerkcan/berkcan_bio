@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b0gl3bl8gt",
+    "asin": "B0GL3BL8GT",
+    "title": "ASUS ROG Swift OLED PG34WCDN 34 Zoll Gaming-Monitor",
+    "category": "Computer",
+    "price": 1029,
+    "checkedAt": "2026-12-21T09:50:10.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GL3BL8GT.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T09:53:55.382Z"
+  },
+  {
+    "id": "auto-b0bws51n3d",
+    "asin": "B0BWS51N3D",
+    "title": "Wera Bit-Check 12 Wood TX HF 1",
+    "category": "Werkzeug",
+    "price": 18.99,
+    "oldPrice": 24.94,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-21T09:45:08.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BWS51N3D.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T09:53:46.102Z"
+  },
+  {
+    "id": "auto-b0hc6dzmhn",
+    "asin": "B0HC6DZMHN",
+    "title": "Braun Barttrimmer Series 9 BT9525",
+    "category": "Tech",
+    "price": 99,
+    "oldPrice": 129.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-21T09:49:06.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HC6DZMHN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T09:53:37.118Z"
+  },
+  {
     "id": "auto-b077tw9cwf",
     "asin": "B077TW9CWF",
     "title": "WINMAU Diamond Plus Dartscheibe, Surround Sets und Schrank-Sets mit …",
@@ -1088,27 +1125,5 @@
     "image": "https://m.media-amazon.com/images/P/B06Y5VBFNB.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-20T10:03:20.904Z"
-  },
-  {
-    "id": "auto-b0gprs1bks",
-    "asin": "B0GPRS1BKS",
-    "title": "Inspektor Fowler Die komplette 14-teilige Kult Comedy-Serie mit Rowan …",
-    "category": "Tech",
-    "price": 19,
-    "checkedAt": "2026-12-20T09:41:11.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GPRS1BKS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-20T09:48:18.112Z"
-  },
-  {
-    "id": "auto-b0d6bzzlf7",
-    "asin": "B0D6BZZLF7",
-    "title": "VAUDE Herren Regenhose Men's Drop Pants II, wasserdicht Wasserdichte …",
-    "category": "Tech",
-    "price": 45.49,
-    "checkedAt": "2026-12-20T09:42:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D6BZZLF7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-20T09:48:12.782Z"
   }
 ]
