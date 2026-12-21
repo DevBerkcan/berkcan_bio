@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0gxzk1rxh",
+    "asin": "B0GXZK1RXH",
+    "title": "Samsung OLED S85H 4K TV (48 Zoll, 2026) – 120 Hz, 4x HDMI 2.1, G-SYNC …",
+    "category": "TV & Heimkino",
+    "price": 764.11,
+    "oldPrice": 849,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-21T22:08:05.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GXZK1RXH.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T22:21:03.268Z"
+  },
+  {
     "id": "auto-b0bswpwlt8",
     "asin": "B0BSWPWLT8",
     "title": "BERING Arctic Sailing Herrenuhren",
@@ -1343,16 +1356,5 @@
     "image": "https://static.mydealz.de/threads/raw/Dg8b9/2899191_1/re/768x768/qt/55/2899191_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-20T22:28:23.740Z"
-  },
-  {
-    "id": "auto-b0fdb6tcf2",
-    "asin": "B0FDB6TCF2",
-    "title": "3M WorkTunes Connect Kabelloser Kapselgehörschutz mit Bluetooth",
-    "category": "Tech",
-    "price": 59.99,
-    "checkedAt": "2026-12-20T22:05:57.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FDB6TCF2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-20T22:13:18.458Z"
   }
 ]
