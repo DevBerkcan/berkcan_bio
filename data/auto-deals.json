@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b08411czyl",
+    "asin": "B08411CZYL",
+    "title": "Polar H9 Herzfrequenzsensor - ANT Plus/Bluetooth - Wasserdichter …",
+    "category": "Tech",
+    "price": 39.6,
+    "checkedAt": "2026-12-21T11:17:19.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08411CZYL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T11:23:11.987Z"
+  },
+  {
     "id": "auto-b0cwvdjfdb",
     "asin": "B0CWVDJFDB",
     "title": "UGREEN MagFlow Qi2 15W 3-in-1 Faltbare Ladestation Magsafe + 30W …",
@@ -1182,17 +1193,6 @@
     "telegramPostedAt": "2026-12-20T11:47:36.894Z"
   },
   {
-    "id": "auto-b0hhbl2v5c",
-    "asin": "B0HHBL2V5C",
-    "title": "Fitbit Edge von Google - Gehäuse in Matte Black/Sportarmband in …",
-    "category": "Tech",
-    "price": 137.36,
-    "checkedAt": "2026-12-20T11:19:49.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HHBL2V5C.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-20T11:32:26.242Z"
-  },
-  {
     "id": "auto-b09x18kby7",
     "asin": "B09X18KBY7",
     "title": "VAUDE Mineo Transformer Backpack 20 – 2-in-1 Rucksack & Fahrradtasche, …",
@@ -1202,18 +1202,5 @@
     "image": "https://m.media-amazon.com/images/P/B09X18KBY7.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-20T11:32:16.400Z"
-  },
-  {
-    "id": "auto-b0glz7jx94",
-    "asin": "B0GLZ7JX94",
-    "title": "The Adventures of Elliot The Millennium Tales PS5",
-    "category": "Gaming",
-    "price": 29.51,
-    "oldPrice": 44.45,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-20T11:15:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GLZ7JX94.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-20T11:17:11.044Z"
   }
 ]
