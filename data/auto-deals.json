@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b08ghd3jwq",
+    "asin": "B08GHD3JWQ",
+    "title": "Tefal Jamie Oliver Pfannenset 24 und 28 cm",
+    "subtitle": "🔥 108° bei mydealz",
+    "category": "Küche",
+    "price": 59.99,
+    "checkedAt": "2026-12-21T07:32:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08GHD3JWQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 108,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T07:38:13.101Z"
+  },
+  {
     "id": "auto-b0fl23cpsj",
     "asin": "B0FL23CPSJ",
     "title": "Cecotec Handtacker FastTacker. Leicht & ergonomisch, für verschiedene …",
@@ -149,7 +162,8 @@
     "price": 79,
     "checkedAt": "2026-12-21T05:21:59.000Z",
     "image": "https://m.media-amazon.com/images/P/B0GZW9B97V.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T07:38:17.529Z"
   },
   {
     "id": "auto-b09p4c2kzp",
