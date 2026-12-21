@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b00bq6rsde",
+    "asin": "B00BQ6RSDE",
+    "title": "32 x 50g Snickers Schokoriegel",
+    "category": "Lebensmittel & Drinks",
+    "price": 13.57,
+    "checkedAt": "2026-12-21T14:37:08.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00BQ6RSDE.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T16:07:43.703Z"
+  },
+  {
+    "id": "auto-b0862rfpty",
+    "asin": "B0862RFPTY",
+    "title": "Mattel UNO Giant Kartenspiel",
+    "category": "Spielzeug & LEGO",
+    "price": 17.99,
+    "oldPrice": 23.35,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-21T14:48:19.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0862RFPTY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T16:07:35.547Z"
+  },
+  {
+    "id": "auto-b00id7ecm4",
+    "asin": "B00ID7ECM4",
+    "title": "KNIPEX Elektrikerscheren mit Mehrkomponenten-Hüllen, 95 05 155 SB",
+    "subtitle": "🔥 454° bei mydealz",
+    "category": "Werkzeug",
+    "price": 16.44,
+    "checkedAt": "2026-12-21T15:55:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00ID7ECM4.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 454,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T16:07:29.621Z"
+  },
+  {
     "id": "auto-b077mz6ynx",
     "asin": "B077MZ6YNX",
     "title": "ecooe doppelwandige Kaffeegläser im 2er Set je 350 ml",
