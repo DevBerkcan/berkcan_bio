@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b01lynb1w4",
+    "asin": "B01LYNB1W4",
+    "title": "Vaude Aqua Back Fahrrad-Gepäckträgertasche (Paarpreis), schwarz, 2*24l",
+    "category": "Sport & Outdoor",
+    "price": 85.67,
+    "checkedAt": "2026-12-21T09:04:52.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01LYNB1W4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T09:08:19.451Z"
+  },
+  {
     "id": "auto-b0gzlwbd7v",
     "asin": "B0GZLWBD7V",
     "title": "Maison Alhambra Jean Lowe Verde Aura Eau de Parfum 100ml",
@@ -1105,29 +1116,5 @@
     "image": "https://static.mydealz.de/threads/raw/sSsOS/2898813_1/re/768x768/qt/55/2898813_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-20T09:17:34.547Z"
-  },
-  {
-    "id": "auto-b0cs6xyt7b",
-    "asin": "B0CS6XYT7B",
-    "title": "Markenjeans & Chinos",
-    "category": "Mode & Reise",
-    "price": 15.08,
-    "checkedAt": "2026-12-20T08:58:19.000Z",
-    "image": "https://static.mydealz.de/threads/raw/qcMyi/2898812_1/re/768x768/qt/55/2898812_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-20T09:02:46.238Z"
-  },
-  {
-    "id": "auto-b0dwxzsyxn",
-    "asin": "B0DWXZSYXN",
-    "title": "Elden Ring: Nightreign - Playstation 5",
-    "subtitle": "🔥 375° bei mydealz",
-    "category": "Gaming",
-    "price": 15.29,
-    "checkedAt": "2026-12-20T08:58:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DWXZSYXN.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 375,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-20T09:02:40.637Z"
   }
 ]
