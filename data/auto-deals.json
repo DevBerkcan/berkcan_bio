@@ -1270,17 +1270,6 @@
     "telegramPostedAt": "2026-12-21T06:08:30.873Z"
   },
   {
-    "id": "auto-b0fpxfw6pm",
-    "asin": "B0FPXFW6PM",
-    "title": "LEGO Star Wars BB-8 Astromech-Droide (75452)",
-    "category": "Spielzeug & LEGO",
-    "price": 44.7,
-    "checkedAt": "2026-12-20T23:13:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPXFW6PM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T08:23:31.287Z"
-  },
-  {
     "id": "auto-b0cskqkvny",
     "asin": "B0CSKQKVNY",
     "title": "8 Stück Oral-B Pro Cross Action Bürstenköpfe für elektrische Bürsten, …",
@@ -1323,38 +1312,5 @@
     "image": "https://m.media-amazon.com/images/P/B0C13215GS.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-20T23:43:30.619Z"
-  },
-  {
-    "id": "auto-b0cptcwgqh",
-    "asin": "B0CPTCWGQH",
-    "title": "Rise of the Ronin PlayStation 5",
-    "category": "Gaming",
-    "price": 26.6,
-    "checkedAt": "2026-12-20T23:13:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CPTCWGQH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-20T23:28:21.633Z"
-  },
-  {
-    "id": "auto-b0gnbwnqfr",
-    "asin": "B0GNBWNQFR",
-    "title": "Metal Gear Solid: Master Collection Volume 2 – Day One Edition ~ …",
-    "category": "Tech",
-    "price": 36.5,
-    "checkedAt": "2026-12-20T23:06:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GNBWNQFR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-20T23:13:27.247Z"
-  },
-  {
-    "id": "auto-b0fjy2lkzv",
-    "asin": "B0FJY2LKZV",
-    "title": "Battlefield 6",
-    "category": "Tech",
-    "price": 15.99,
-    "checkedAt": "2026-12-20T23:10:49.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FJY2LKZV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-20T23:13:21.925Z"
   }
 ]
