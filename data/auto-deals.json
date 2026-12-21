@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0crvv3sst",
+    "asin": "B0CRVV3SST",
+    "title": "KÄRCHER WD 4 V-20/5/22 Nass-& Trockensauger, 20 l Kunststoffbehälter, …",
+    "category": "Haushalt",
+    "price": 92.46,
+    "checkedAt": "2026-12-21T06:54:09.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CRVV3SST.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T07:08:11.776Z"
+  },
+  {
+    "id": "auto-b0h7r1fdyb",
+    "asin": "B0H7R1FDYB",
+    "title": "42x Silber, Weiß & Gold Weihnachtskugeln Mini - klein 3 cm - …",
+    "category": "Tech",
+    "price": 5.1,
+    "checkedAt": "2026-12-21T06:56:32.000Z",
+    "image": "https://static.mydealz.de/threads/raw/p4aUI/2899327_1/re/768x768/qt/55/2899327_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T07:08:05.845Z"
+  },
+  {
     "id": "auto-b0ggsl87hr",
     "asin": "B0GGSL87HR",
     "title": "LEGO Marvel The Fantastic Four H.E.R.B.I.E. 76339 Spielzeug, 747 Teile",
@@ -28,7 +50,8 @@
     "price": 159,
     "checkedAt": "2026-12-21T06:09:39.000Z",
     "image": "https://m.media-amazon.com/images/P/B0FHKZ9ZTS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T07:08:19.831Z"
   },
   {
     "id": "auto-b00hf05ngo",
@@ -1009,27 +1032,5 @@
     "image": "https://static.mydealz.de/threads/raw/rd6iK/2898770_1/re/768x768/qt/55/2898770_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-20T07:49:16.449Z"
-  },
-  {
-    "id": "auto-b01bvidw9k",
-    "asin": "B01BVIDW9K",
-    "title": "Three Sixty Vodka Black 42 (1 Liter, 42 % vol.)",
-    "category": "Tech",
-    "price": 16.99,
-    "checkedAt": "2026-12-20T06:56:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01BVIDW9K.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-20T07:04:48.370Z"
-  },
-  {
-    "id": "auto-b0hczbk963",
-    "asin": "B0HCZBK963",
-    "title": "Philips Evnia 34M2C8600P 34\" QD-OLED Monitor",
-    "category": "Computer",
-    "price": 799,
-    "checkedAt": "2026-12-20T06:57:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HCZBK963.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-20T07:04:43.178Z"
   }
 ]
