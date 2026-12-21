@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b00r1fj7wo",
+    "asin": "B00R1FJ7WO",
+    "title": "Coleman Octagon 8 Zelt",
+    "category": "Sport & Outdoor",
+    "price": 233.3,
+    "checkedAt": "2026-12-21T16:10:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00R1FJ7WO.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T16:23:06.597Z"
+  },
+  {
+    "id": "auto-b001553nks",
+    "asin": "B001553NKS",
+    "title": "Wera 950/9 SM N Winkelschlüsselsatz, metrisch, gestellverchromt, …",
+    "category": "Werkzeug",
+    "price": 9.09,
+    "checkedAt": "2026-12-21T16:16:39.000Z",
+    "image": "https://m.media-amazon.com/images/P/B001553NKS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T16:23:01.219Z"
+  },
+  {
+    "id": "auto-b0crdzlqj2",
+    "asin": "B0CRDZLQJ2",
+    "title": "Emsa Travel Mug Classic Isolierbecher 0,5 Liter",
+    "subtitle": "🔥 288° bei mydealz",
+    "category": "Tech",
+    "price": 15.89,
+    "checkedAt": "2026-12-21T16:11:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CRDZLQJ2.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 288,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T16:22:51.335Z"
+  },
+  {
     "id": "auto-b00bq6rsde",
     "asin": "B00BQ6RSDE",
     "title": "32 x 50g Snickers Schokoriegel",
@@ -1395,17 +1430,6 @@
     "telegramPostedAt": "2026-12-20T17:00:06.813Z"
   },
   {
-    "id": "auto-b0fc2tn7ld",
-    "asin": "B0FC2TN7LD",
-    "title": "Digimon Story: Time Stranger ~ 27,85€",
-    "category": "Tech",
-    "price": 27.85,
-    "checkedAt": "2026-12-20T16:17:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FC2TN7LD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-20T16:30:11.918Z"
-  },
-  {
     "id": "auto-b0ddrddsfp",
     "asin": "B0DDRDDSFP",
     "title": "Until Dawn ~ 26,99€",
@@ -1426,18 +1450,5 @@
     "image": "https://m.media-amazon.com/images/P/B0F93TLLRH.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-20T16:30:01.093Z"
-  },
-  {
-    "id": "auto-b0c3mxdmpp",
-    "asin": "B0C3MXDMPP",
-    "title": "STANLEY 1913 Quencher H2.0 FlowState Trinkbecher 0,89 L",
-    "category": "Tech",
-    "price": 25,
-    "oldPrice": 50,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-20T16:21:50.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C3MXDMPP.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-20T16:29:51.303Z"
   }
 ]
