@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0f9x7p898",
+    "asin": "B0F9X7P898",
+    "title": "HITSTER Celebrations",
+    "category": "Spielzeug & LEGO",
+    "price": 18,
+    "checkedAt": "2026-12-21T09:39:27.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F9X7P898.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T10:23:38.599Z"
+  },
+  {
+    "id": "auto-b082nyrtzw",
+    "asin": "B082NYRTZW",
+    "title": "Winmau MVG Diamond Plus Dartboard Dartscheibe",
+    "category": "Tech",
+    "price": 27.99,
+    "checkedAt": "2026-12-21T10:09:01.000Z",
+    "image": "https://static.mydealz.de/threads/raw/XsMm5/2899469_1/re/768x768/qt/55/2899469_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T10:23:33.040Z"
+  },
+  {
+    "id": "auto-b07zk1p8s9",
+    "asin": "B07ZK1P8S9",
+    "title": "Tommy Hilfiger Signature Knitted Trainers [Blau, Weiß, Schwarz]",
+    "category": "Tech",
+    "price": 57.99,
+    "oldPrice": 109.9,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-21T10:20:06.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07ZK1P8S9.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T10:23:23.104Z"
+  },
+  {
     "id": "auto-b0hggc81kh",
     "asin": "B0HGGC81KH",
     "title": "Apple 40W Dynamic Power Adapter mit 60 W Max USB-C Ladegerät für …",
@@ -1114,16 +1149,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GLZ7JX94.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-20T11:17:11.044Z"
-  },
-  {
-    "id": "auto-b09wcmrft8",
-    "asin": "B09WCMRFT8",
-    "title": "Under Armour Cap / Kappe - 3 Farben - atmungsaktiv",
-    "category": "Tech",
-    "price": 12.97,
-    "checkedAt": "2026-12-20T10:10:47.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09WCMRFT8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-20T10:18:08.265Z"
   }
 ]
