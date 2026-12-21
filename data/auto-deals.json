@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0gzw9b97v",
+    "asin": "B0GZW9B97V",
+    "title": "Nothing Ear (3a) In-Ear-Kopfhörer mit ANC, schwarz",
+    "category": "Audio",
+    "price": 79,
+    "checkedAt": "2026-12-21T05:21:59.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GZW9B97V.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b09p4c2kzp",
+    "asin": "B09P4C2KZP",
+    "title": "PLAYMOBIL 71082 Dragons: The Nine Realms – Plowhorn & D'Angelo",
+    "category": "Spielzeug & LEGO",
+    "price": 9.99,
+    "oldPrice": 49.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-21T00:04:55.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09P4C2KZP.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0fpxfw6pm",
     "asin": "B0FPXFW6PM",
     "title": "LEGO Star Wars BB-8 Astromech-Droide (75452)",
