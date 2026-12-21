@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0dpht4kb1",
+    "asin": "B0DPHT4KB1",
+    "title": "Roborock F25 GT Gen 2 Nass-Trockensauger – 20.000 Pa, 180° …",
+    "category": "Haushalt",
+    "price": 149,
+    "checkedAt": "2026-12-21T12:41:02.000Z",
+    "image": "https://static.mydealz.de/threads/raw/grYXa/2899567_1/re/768x768/qt/55/2899567_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T12:54:02.690Z"
+  },
+  {
+    "id": "auto-b08kdrj2qt",
+    "asin": "B08KDRJ2QT",
+    "title": "Midea Edelstahl Wasserkocher 1,5L – 2200W, 7 Temperaturstufen …",
+    "category": "Küche",
+    "price": 27.99,
+    "checkedAt": "2026-12-21T12:50:55.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08KDRJ2QT.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T12:53:56.281Z"
+  },
+  {
+    "id": "auto-b0f94gkjky",
+    "asin": "B0F94GKJKY",
+    "title": "OSRAM LEDinspect TORCH 350 ESSENTIAL Taschenlampe",
+    "category": "Tech",
+    "price": 10.89,
+    "oldPrice": 15.15,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-21T12:50:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F94GKJKY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T12:53:50.756Z"
+  },
+  {
     "id": "auto-b004v4y566",
     "asin": "B004V4Y566",
     "title": "Chivas Regal 12 Years Old Blended Scotch Whisky 40 % Vol. 1 LITER",
@@ -1269,28 +1304,6 @@
     "image": "https://m.media-amazon.com/images/P/B0CTH5826C.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-20T14:30:39.144Z"
-  },
-  {
-    "id": "auto-b0dbvdwb6g",
-    "asin": "B0DBVDWB6G",
-    "title": "SwitchBot Meter Pro CO2 Luftqualitätsmonitor Temperaturstation, …",
-    "category": "Computer",
-    "price": 46.99,
-    "checkedAt": "2026-12-20T12:46:49.000Z",
-    "image": "https://static.mydealz.de/threads/raw/U69TD/2898940_1/re/768x768/qt/55/2898940_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-20T13:02:20.755Z"
-  },
-  {
-    "id": "auto-b08th19fw3",
-    "asin": "B08TH19FW3",
-    "title": "POC Kortal Race MIPS Enduro-Helm",
-    "category": "Tech",
-    "price": 134.99,
-    "checkedAt": "2026-12-20T12:49:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08TH19FW3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-20T13:02:13.930Z"
   },
   {
     "id": "auto-b0czs32x9r",
