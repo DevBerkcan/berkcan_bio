@@ -1,5 +1,53 @@
 [
   {
+    "id": "auto-b0fyfh277d",
+    "asin": "B0FYFH277D",
+    "title": "Retevis EZTalk 680 DIY Walkie Talkie Kinder, Experimente für Kinder …",
+    "category": "Spielzeug & LEGO",
+    "price": 5.99,
+    "checkedAt": "2026-12-21T11:02:50.000Z",
+    "image": "https://static.mydealz.de/threads/raw/YgOxk/2899511_1/re/768x768/qt/55/2899511_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T12:24:02.250Z"
+  },
+  {
+    "id": "auto-b0ft3c6g7c",
+    "asin": "B0FT3C6G7C",
+    "title": "Boxershorts Herren 6er Pack",
+    "category": "Tech",
+    "price": 19.99,
+    "checkedAt": "2026-12-21T12:22:14.000Z",
+    "image": "https://static.mydealz.de/threads/raw/dlPo5/2899555_1/re/768x768/qt/55/2899555_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T12:23:55.233Z"
+  },
+  {
+    "id": "auto-b0h1wmhnl1",
+    "asin": "B0H1WMHNL1",
+    "title": "Flip 7 Voll Fies!",
+    "category": "Spielzeug & LEGO",
+    "price": 8.99,
+    "oldPrice": 15.65,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-21T11:18:08.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H1WMHNL1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T12:23:47.757Z"
+  },
+  {
+    "id": "auto-b0dmwgfdtx",
+    "asin": "B0DMWGFDTX",
+    "title": "Mattel Games UNO Spin Kartenspiel",
+    "category": "Spielzeug & LEGO",
+    "price": 7,
+    "oldPrice": 12.72,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-21T11:16:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DMWGFDTX.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T12:23:37.401Z"
+  },
+  {
     "id": "auto-b089zkd5rl",
     "asin": "B089ZKD5RL",
     "title": "Gran Turismo 7 | Standard Edition [PlayStation 5]",
@@ -1243,18 +1291,5 @@
     "image": "https://m.media-amazon.com/images/P/B09NY2PDNP.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-20T12:32:15.527Z"
-  },
-  {
-    "id": "auto-b082ddm32y",
-    "asin": "B082DDM32Y",
-    "title": "Amazon – Cecotec Akku-Haarschneider Precisioncare Wet&Dry",
-    "category": "Beauty & Pflege",
-    "price": 15.99,
-    "oldPrice": 28.17,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-20T12:11:19.000Z",
-    "image": "https://m.media-amazon.com/images/P/B082DDM32Y.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-20T12:17:26.215Z"
   }
 ]
