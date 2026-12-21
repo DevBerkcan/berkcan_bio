@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0bv29ksnb",
+    "asin": "B0BV29KSNB",
+    "title": "Jumbo Spiel des Wissens Kartenspiel - 8+ Jahren, 2-4 Spieler …",
+    "category": "Spielzeug & LEGO",
+    "price": 5.5,
+    "checkedAt": "2026-12-21T13:34:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BV29KSNB.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T14:38:38.308Z"
+  },
+  {
+    "id": "auto-3756415686",
+    "asin": "3756415686",
+    "title": "Loriot Tagesabreißkalender 2027",
+    "category": "Tech",
+    "price": 13.79,
+    "checkedAt": "2026-12-21T14:32:32.000Z",
+    "image": "https://m.media-amazon.com/images/P/3756415686.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T14:38:32.416Z"
+  },
+  {
     "id": "auto-b0cw3mr87p",
     "asin": "B0CW3MR87P",
     "title": "Disney Epic Mickey: Rebrushed",
@@ -1336,17 +1358,6 @@
     "telegramPostedAt": "2026-12-20T15:45:36.842Z"
   },
   {
-    "id": "auto-b0fjb5n8xf",
-    "asin": "B0FJB5N8XF",
-    "title": "Pokémon PKW4566 - Battle Figure Set - 6er Pack 5 cm offizielles …",
-    "category": "Spielzeug & LEGO",
-    "price": 19.89,
-    "checkedAt": "2026-12-20T14:34:28.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FJB5N8XF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-20T15:30:38.911Z"
-  },
-  {
     "id": "auto-b07kdmx6yb",
     "asin": "B07KDMX6YB",
     "title": "Mammut Nutrition Whey Protein Pulver, Whey Protein Konzentrat, 1 kg",
@@ -1371,17 +1382,6 @@
     "telegramPostedAt": "2026-12-20T15:30:23.927Z"
   },
   {
-    "id": "auto-b0cx9fq1k7",
-    "asin": "B0CX9FQ1K7",
-    "title": "VTech Mein Erster Musik-Player Pink - 40 Lieder & Aufnahmefunktion - …",
-    "category": "Spielzeug & LEGO",
-    "price": 18.99,
-    "checkedAt": "2026-12-20T14:24:23.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CX9FQ1K7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-20T15:15:34.909Z"
-  },
-  {
     "id": "auto-b0gqhhzd3h",
     "asin": "B0GQHHZD3H",
     "title": "TCL 75V6D 75 Zoll Fernseher, 4K Smart TV, Fire TV, Dolby Atmos, HDR10+",
@@ -1402,16 +1402,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DHH6YJCD.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-20T15:00:21.166Z"
-  },
-  {
-    "id": "auto-b09f6vm1x2",
-    "asin": "B09F6VM1X2",
-    "title": "Spetebo Cluster Micro Lichterkette warmweiß für Außen - 240 LED",
-    "category": "Licht & Garten",
-    "price": 13.95,
-    "checkedAt": "2026-12-20T14:36:53.000Z",
-    "image": "https://static.mydealz.de/threads/raw/mKTLZ/2898987_1/re/768x768/qt/55/2898987_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-20T14:45:26.478Z"
   }
 ]
