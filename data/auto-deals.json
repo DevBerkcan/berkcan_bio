@@ -1,5 +1,57 @@
 [
   {
+    "id": "auto-b097pznrj7",
+    "asin": "B097PZNRJ7",
+    "title": "Deuter Phone Bag 0.7 Fahrrad-Rahmentasche – 0,7L, Smartphone-Fenster, …",
+    "subtitle": "🔥 104° bei mydealz",
+    "category": "Smartphone & Tablet",
+    "price": 19.99,
+    "checkedAt": "2026-12-21T11:38:54.000Z",
+    "image": "https://m.media-amazon.com/images/P/B097PZNRJ7.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 104,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T11:53:09.262Z"
+  },
+  {
+    "id": "auto-b08kg1sxcz",
+    "asin": "B08KG1SXCZ",
+    "title": "Reolink 4K PoE Überwachungskamera Aussen Set, 24/7 Aufnahme, 8CH 2TB …",
+    "subtitle": "🔥 105° bei mydealz",
+    "category": "Smart Home",
+    "price": 559.99,
+    "checkedAt": "2026-12-21T11:37:59.000Z",
+    "image": "https://static.mydealz.de/threads/raw/5520b/2891514_1/re/768x768/qt/55/2891514_1.jpg",
+    "temperature": 105,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T11:53:03.809Z"
+  },
+  {
+    "id": "auto-b0d1csn1qr",
+    "asin": "B0D1CSN1QR",
+    "title": "Bose SoundLink Max Lautsprecher, große tragbare Bluetooth Boombox mit …",
+    "subtitle": "🔥 111° bei mydealz",
+    "category": "Audio",
+    "price": 222,
+    "checkedAt": "2026-12-21T11:37:48.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D1CSN1QR.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 111,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T11:52:58.743Z"
+  },
+  {
+    "id": "auto-b0c2s68xs2",
+    "asin": "B0C2S68XS2",
+    "title": "Amazon Echo Spot (2024), smarter Wecker mit sattem Klang und Alexa …",
+    "subtitle": "🔥 114° bei mydealz",
+    "category": "Amazon-Geräte",
+    "price": 40.99,
+    "checkedAt": "2026-12-21T11:37:56.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C2S68XS2.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 114,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-21T11:52:48.962Z"
+  },
+  {
     "id": "auto-b0bwdt7c4y",
     "asin": "B0BWDT7C4Y",
     "title": "Govee LED Strip 20m, RGBIC LED Streifen mit Segmentcontrol, Musik Sync",
@@ -1180,27 +1232,5 @@
     "image": "https://m.media-amazon.com/images/P/B082DDM32Y.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-20T12:17:26.215Z"
-  },
-  {
-    "id": "auto-b0f4htpnn4",
-    "asin": "B0F4HTPNN4",
-    "title": "Free Orbit 1 LP 1 45er Maxi",
-    "category": "Tech",
-    "price": 13.98,
-    "checkedAt": "2026-12-20T11:41:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F4HTPNN4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-20T11:47:47.033Z"
-  },
-  {
-    "id": "auto-b0cdm9pxyq",
-    "asin": "B0CDM9PXYQ",
-    "title": "Philips Hue Secure kabelgebundene Kamera mit Standfuß",
-    "category": "Smart Home",
-    "price": 95.98,
-    "checkedAt": "2026-12-20T11:46:24.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CDM9PXYQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-20T11:47:36.894Z"
   }
 ]
