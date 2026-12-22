@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b0b7gwwn5d",
+    "asin": "B0B7GWWN5D",
+    "title": "STONE REEF Stufenbohrer HSS 4–32 mm – 15 Stufen, Industrieschliff, für …",
+    "category": "Werkzeug",
+    "price": 13.29,
+    "checkedAt": "2026-12-22T11:17:26.000Z",
+    "image": "https://static.mydealz.de/threads/raw/NoRU3/2900097_1/re/768x768/qt/55/2900097_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T11:27:22.022Z"
+  },
+  {
+    "id": "auto-b09dgfc44c",
+    "asin": "B09DGFC44C",
+    "title": "ASUS ROG Spatha X RGB Gaming-Maus",
+    "category": "Computer",
+    "price": 93.9,
+    "oldPrice": 103.18,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-22T11:18:48.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09DGFC44C.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T11:27:10.975Z"
+  },
+  {
+    "id": "auto-b09w19pzff",
+    "asin": "B09W19PZFF",
+    "title": "SteelSeries Aerox 5 – leichte Gaming-Maus",
+    "category": "Computer",
+    "price": 39.99,
+    "oldPrice": 45.9,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-22T11:14:40.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09W19PZFF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T11:27:05.590Z"
+  },
+  {
     "id": "auto-b0fy6f4v3n",
     "asin": "B0FY6F4V3N",
     "title": "BOSS Herren Hoodie 10280170 01 in Dunkelblau (Größe M)",
@@ -1156,32 +1193,6 @@
     "telegramPostedAt": "2026-12-21T12:23:55.233Z"
   },
   {
-    "id": "auto-b0h1wmhnl1",
-    "asin": "B0H1WMHNL1",
-    "title": "Flip 7 Voll Fies!",
-    "category": "Spielzeug & LEGO",
-    "price": 8.99,
-    "oldPrice": 15.65,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-21T11:18:08.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H1WMHNL1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T12:23:47.757Z"
-  },
-  {
-    "id": "auto-b0dmwgfdtx",
-    "asin": "B0DMWGFDTX",
-    "title": "Mattel Games UNO Spin Kartenspiel",
-    "category": "Spielzeug & LEGO",
-    "price": 7,
-    "oldPrice": 12.72,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-21T11:16:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DMWGFDTX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T12:23:37.401Z"
-  },
-  {
     "id": "auto-b089zkd5rl",
     "asin": "B089ZKD5RL",
     "title": "Gran Turismo 7 | Standard Edition [PlayStation 5]",
@@ -1278,16 +1289,5 @@
     "image": "https://static.mydealz.de/threads/raw/BPMGD/2899532_1/re/768x768/qt/55/2899532_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-21T11:38:02.027Z"
-  },
-  {
-    "id": "auto-b08411czyl",
-    "asin": "B08411CZYL",
-    "title": "Polar H9 Herzfrequenzsensor - ANT Plus/Bluetooth - Wasserdichter …",
-    "category": "Tech",
-    "price": 39.6,
-    "checkedAt": "2026-12-21T11:17:19.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08411CZYL.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T11:23:11.987Z"
   }
 ]
