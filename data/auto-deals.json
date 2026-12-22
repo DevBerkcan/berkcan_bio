@@ -1,5 +1,53 @@
 [
   {
+    "id": "auto-b0dwmjsgcm",
+    "asin": "B0DWMJSGCM",
+    "title": "ASUS TUF Gaming GeForce RTX 5070 Ti 16GB GDDR7 White OC Edition …",
+    "category": "Computer",
+    "price": 1399,
+    "checkedAt": "2026-12-22T11:33:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DWMJSGCM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T11:42:32.193Z"
+  },
+  {
+    "id": "auto-b08fdwpmp6",
+    "asin": "B08FDWPMP6",
+    "title": "Philips Ersatzscherkopf für elektrische Rasierer der Series 7000 & …",
+    "category": "Beauty & Pflege",
+    "price": 22.28,
+    "checkedAt": "2026-12-22T11:37:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08FDWPMP6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T11:42:22.857Z"
+  },
+  {
+    "id": "auto-b0d9mc8jyd",
+    "asin": "B0D9MC8JYD",
+    "title": "Turtle Beach Kone II Gaming-Maus",
+    "category": "Computer",
+    "price": 34.99,
+    "oldPrice": 46.8,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-22T11:31:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D9MC8JYD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T11:42:16.608Z"
+  },
+  {
+    "id": "auto-b0bzr2jbv3",
+    "asin": "B0BZR2JBV3",
+    "title": "BenQ ZOWIE EC3-CW kabellose Gaming-Maus",
+    "category": "Computer",
+    "price": 89.9,
+    "oldPrice": 127.89,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-22T11:27:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BZR2JBV3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T11:42:10.111Z"
+  },
+  {
     "id": "auto-b0b7gwwn5d",
     "asin": "B0B7GWWN5D",
     "title": "STONE REEF Stufenbohrer HSS 4–32 mm – 15 Stufen, Industrieschliff, für …",
@@ -1226,68 +1274,5 @@
     "temperature": 102,
     "source": "auto",
     "telegramPostedAt": "2026-12-21T12:08:27.436Z"
-  },
-  {
-    "id": "auto-b097pznrj7",
-    "asin": "B097PZNRJ7",
-    "title": "Deuter Phone Bag 0.7 Fahrrad-Rahmentasche – 0,7L, Smartphone-Fenster, …",
-    "subtitle": "🔥 104° bei mydealz",
-    "category": "Smartphone & Tablet",
-    "price": 19.99,
-    "checkedAt": "2026-12-21T11:38:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B097PZNRJ7.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 104,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T11:53:09.262Z"
-  },
-  {
-    "id": "auto-b08kg1sxcz",
-    "asin": "B08KG1SXCZ",
-    "title": "Reolink 4K PoE Überwachungskamera Aussen Set, 24/7 Aufnahme, 8CH 2TB …",
-    "subtitle": "🔥 105° bei mydealz",
-    "category": "Smart Home",
-    "price": 559.99,
-    "checkedAt": "2026-12-21T11:37:59.000Z",
-    "image": "https://static.mydealz.de/threads/raw/5520b/2891514_1/re/768x768/qt/55/2891514_1.jpg",
-    "temperature": 105,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T11:53:03.809Z"
-  },
-  {
-    "id": "auto-b0d1csn1qr",
-    "asin": "B0D1CSN1QR",
-    "title": "Bose SoundLink Max Lautsprecher, große tragbare Bluetooth Boombox mit …",
-    "subtitle": "🔥 111° bei mydealz",
-    "category": "Audio",
-    "price": 222,
-    "checkedAt": "2026-12-21T11:37:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D1CSN1QR.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 111,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T11:52:58.743Z"
-  },
-  {
-    "id": "auto-b0c2s68xs2",
-    "asin": "B0C2S68XS2",
-    "title": "Amazon Echo Spot (2024), smarter Wecker mit sattem Klang und Alexa …",
-    "subtitle": "🔥 114° bei mydealz",
-    "category": "Amazon-Geräte",
-    "price": 40.99,
-    "checkedAt": "2026-12-21T11:37:56.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C2S68XS2.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 114,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T11:52:48.962Z"
-  },
-  {
-    "id": "auto-b0bwdt7c4y",
-    "asin": "B0BWDT7C4Y",
-    "title": "Govee LED Strip 20m, RGBIC LED Streifen mit Segmentcontrol, Musik Sync",
-    "category": "Smart Home",
-    "price": 19.99,
-    "checkedAt": "2026-12-21T11:36:50.000Z",
-    "image": "https://static.mydealz.de/threads/raw/BPMGD/2899532_1/re/768x768/qt/55/2899532_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T11:38:02.027Z"
   }
 ]
