@@ -1337,28 +1337,6 @@
     "telegramPostedAt": "2026-12-21T18:52:05.843Z"
   },
   {
-    "id": "auto-b0cqm1cb5w",
-    "asin": "B0CQM1CB5W",
-    "title": ">Prime< Schmidt Spiele 42555 Sorgenfresser, Die Maus, 35 cm …",
-    "category": "Computer",
-    "price": 22.99,
-    "checkedAt": "2026-12-21T16:57:18.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CQM1CB5W.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T18:37:02.520Z"
-  },
-  {
-    "id": "auto-b0gsbl3vjz",
-    "asin": "B0GSBL3VJZ",
-    "title": "Simba Super Mario Luma Plüschfigur – Kuscheltier (30 cm) aus dem …",
-    "category": "Gaming",
-    "price": 9.99,
-    "checkedAt": "2026-12-21T16:55:28.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GSBL3VJZ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T18:22:11.723Z"
-  },
-  {
     "id": "auto-b0bzsrjwxz",
     "asin": "B0BZSRJWXZ",
     "title": "BRITA Wasserfilter-Kartuschen MAXTRA PRO Pure Performance - 4er-Pack",
@@ -1379,27 +1357,5 @@
     "image": "https://static.mydealz.de/threads/raw/973YE/2899731_1/re/768x768/qt/55/2899731_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-21T18:21:55.922Z"
-  },
-  {
-    "id": "auto-b0cfxy26h1",
-    "asin": "B0CFXY26H1",
-    "title": "SONOFF Smart Heizkörperthermostat TRVZB",
-    "category": "Smart Home",
-    "price": 19.95,
-    "checkedAt": "2026-12-21T16:57:49.000Z",
-    "image": "https://static.mydealz.de/threads/raw/BEsN6/2899698_1/re/768x768/qt/55/2899698_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T17:07:23.837Z"
-  },
-  {
-    "id": "auto-b0ct8ryz8v",
-    "asin": "B0CT8RYZ8V",
-    "title": "Odol-med3 Juniorzahn Zahnpasta",
-    "category": "Tech",
-    "price": 7.01,
-    "checkedAt": "2026-12-21T16:50:36.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CT8RYZ8V.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T16:52:38.616Z"
   }
 ]
