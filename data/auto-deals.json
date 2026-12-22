@@ -1,5 +1,31 @@
 [
   {
+    "id": "auto-b0057lns6a",
+    "asin": "B0057LNS6A",
+    "title": "Nightmare on Elm Street Collection (Blu-ray)",
+    "subtitle": "🔥 112° bei mydealz",
+    "category": "Bücher & Filme",
+    "price": 19.99,
+    "checkedAt": "2026-12-22T09:40:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0057LNS6A.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 112,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T09:56:59.997Z"
+  },
+  {
+    "id": "auto-b0gl7q8flx",
+    "asin": "B0GL7Q8FLX",
+    "title": "UGREEN 95521 HDMI 2.1 Switch 3-in-1-out mit Fernbedienung",
+    "subtitle": "🔥 616° bei mydealz",
+    "category": "Tech",
+    "price": 32.99,
+    "checkedAt": "2026-12-22T09:41:58.000Z",
+    "image": "https://static.mydealz.de/threads/raw/5iIwz/2867202_1/re/768x768/qt/55/2867202_1.jpg",
+    "temperature": 616,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T09:56:50.482Z"
+  },
+  {
     "id": "auto-b0cpf1kkf2",
     "asin": "B0CPF1KKF2",
     "title": "Thermaltake GR300 SIM Racing Cockpit",
@@ -1285,53 +1311,5 @@
     "image": "https://m.media-amazon.com/images/P/B07ZK1P8S9.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-21T10:23:23.104Z"
-  },
-  {
-    "id": "auto-b0hggc81kh",
-    "asin": "B0HGGC81KH",
-    "title": "Apple 40W Dynamic Power Adapter mit 60 W Max USB-C Ladegerät für …",
-    "category": "Zubehör & Laden",
-    "price": 29.7,
-    "checkedAt": "2026-12-21T09:55:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HGGC81KH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T10:08:37.600Z"
-  },
-  {
-    "id": "auto-b0gl3bl8gt",
-    "asin": "B0GL3BL8GT",
-    "title": "ASUS ROG Swift OLED PG34WCDN 34 Zoll Gaming-Monitor",
-    "category": "Computer",
-    "price": 1029,
-    "checkedAt": "2026-12-21T09:50:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GL3BL8GT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T09:53:55.382Z"
-  },
-  {
-    "id": "auto-b0bws51n3d",
-    "asin": "B0BWS51N3D",
-    "title": "Wera Bit-Check 12 Wood TX HF 1",
-    "category": "Werkzeug",
-    "price": 18.99,
-    "oldPrice": 24.94,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-21T09:45:08.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BWS51N3D.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T09:53:46.102Z"
-  },
-  {
-    "id": "auto-b0hc6dzmhn",
-    "asin": "B0HC6DZMHN",
-    "title": "Braun Barttrimmer Series 9 BT9525",
-    "category": "Tech",
-    "price": 99,
-    "oldPrice": 129.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-21T09:49:06.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HC6DZMHN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T09:53:37.118Z"
   }
 ]
