@@ -1,5 +1,17 @@
 [
   {
+    "id": "auto-b0h8ppndzj",
+    "asin": "B0H8PPNDZJ",
+    "title": "Einhell Akku-Bohrschrauber TE-CD 18/50 Li - Solo",
+    "subtitle": "🔥 105° bei mydealz",
+    "category": "Werkzeug",
+    "price": 60.47,
+    "checkedAt": "2026-12-22T05:45:32.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H8PPNDZJ.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 105,
+    "source": "auto"
+  },
+  {
     "id": "auto-b0csrk17x7",
     "asin": "B0CSRK17X7",
     "title": "Walt Disney - Wish",
@@ -1181,17 +1193,6 @@
     "telegramPostedAt": "2026-12-21T07:08:05.845Z"
   },
   {
-    "id": "auto-b0ggsl87hr",
-    "asin": "B0GGSL87HR",
-    "title": "LEGO Marvel The Fantastic Four H.E.R.B.I.E. 76339 Spielzeug, 747 Teile",
-    "category": "Spielzeug & LEGO",
-    "price": 33.7,
-    "checkedAt": "2026-12-21T05:44:59.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GGSL87HR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T08:08:41.793Z"
-  },
-  {
     "id": "auto-b0084k4nx8",
     "asin": "B0084K4NX8",
     "title": "Tescoma Presto Eisportionierer, 6 cm",
@@ -1245,27 +1246,5 @@
     "image": "https://m.media-amazon.com/images/P/B0BFBSF63N.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-21T06:38:17.082Z"
-  },
-  {
-    "id": "auto-b0h4gv28r3",
-    "asin": "B0H4GV28R3",
-    "title": "Gears of War: E-Day – XBOX Series X",
-    "category": "Gaming",
-    "price": 40.6,
-    "checkedAt": "2026-12-21T05:52:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H4GV28R3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T08:08:37.259Z"
-  },
-  {
-    "id": "auto-b0gtwhh7fh",
-    "asin": "B0GTWHH7FH",
-    "title": "adidas Unisex Baseballkappe Fc Bayern Munich Essentials Offizieller FC …",
-    "category": "Sport & Outdoor",
-    "price": 9.1,
-    "checkedAt": "2026-12-21T05:53:36.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GTWHH7FH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T07:53:40.061Z"
   }
 ]
