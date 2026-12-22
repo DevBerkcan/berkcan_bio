@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b0cl8f13g7",
+    "asin": "B0CL8F13G7",
+    "title": "Celtae (Brettspiel, 1–4 Personen, BGG 7,1)",
+    "category": "Spielzeug & LEGO",
+    "price": 9.95,
+    "checkedAt": "2026-12-22T08:01:50.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CL8F13G7.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T09:12:03.160Z"
+  },
+  {
+    "id": "auto-b0bt4vrzgv",
+    "asin": "B0BT4VRZGV",
+    "title": "Razer Basilisk V3 X HyperSpeed – Kabellose Gaming-Maus",
+    "category": "Computer",
+    "price": 36.9,
+    "oldPrice": 47.91,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-22T08:57:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BT4VRZGV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T09:11:53.538Z"
+  },
+  {
+    "id": "auto-b0ggsk4j2n",
+    "asin": "B0GGSK4J2N",
+    "title": "LEGO Star Wars Adventskalender 2026",
+    "subtitle": "🔥 565° bei mydealz",
+    "category": "Spielzeug & LEGO",
+    "price": 19.95,
+    "checkedAt": "2026-12-22T09:07:40.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GGSK4J2N.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 565,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T09:11:47.778Z"
+  },
+  {
     "id": "auto-b0h88gnywy",
     "asin": "B0H88GNYWY",
     "title": "Ninja BlendBoss Mixer mit tragbarem Becher [Küchengerät]",
@@ -1298,17 +1335,6 @@
     "telegramPostedAt": "2026-12-21T09:38:51.705Z"
   },
   {
-    "id": "auto-b0dqwpzvy3",
-    "asin": "B0DQWPZVY3",
-    "title": "Braun Barttrimmer Series 5, BT5525. grau, 5 Zubehörteile",
-    "category": "Tech",
-    "price": 49.99,
-    "checkedAt": "2026-12-21T09:09:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DQWPZVY3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T09:24:01.010Z"
-  },
-  {
     "id": "auto-b0bz8v8fb5",
     "asin": "B0BZ8V8FB5",
     "title": "The North Face Damen Sierra Mid Lace Trekking- & Wanderschuhe - *1x …",
@@ -1329,16 +1355,5 @@
     "image": "https://static.mydealz.de/threads/raw/lakmu/2899434_1/re/768x768/qt/55/2899434_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-21T09:23:45.364Z"
-  },
-  {
-    "id": "auto-b01lynb1w4",
-    "asin": "B01LYNB1W4",
-    "title": "Vaude Aqua Back Fahrrad-Gepäckträgertasche (Paarpreis), schwarz, 2*24l",
-    "category": "Sport & Outdoor",
-    "price": 85.67,
-    "checkedAt": "2026-12-21T09:04:52.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01LYNB1W4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T09:08:19.451Z"
   }
 ]
