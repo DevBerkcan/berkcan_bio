@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0fxg8yycc",
+    "asin": "B0FXG8YYCC",
+    "title": "BRAST Whirlpool MSpa Rova mit Fester Außenwand",
+    "category": "Tech",
+    "price": 1329.05,
+    "checkedAt": "2026-12-22T08:03:29.000Z",
+    "image": "https://static.mydealz.de/threads/raw/t1Zbt/2899987_1/re/768x768/qt/55/2899987_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T08:12:16.796Z"
+  },
+  {
+    "id": "auto-b0bxwzmqj3",
+    "asin": "B0BXWZMQJ3",
+    "title": "Aqara Präsenzsensor FP2 mit KI& 60GHz mmWave Radar Präsenzmelder, …",
+    "category": "Tech",
+    "price": 57.99,
+    "checkedAt": "2026-12-22T08:06:11.000Z",
+    "image": "https://static.mydealz.de/threads/raw/iertz/2899990_1/re/768x768/qt/55/2899990_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T08:12:09.518Z"
+  },
+  {
     "id": "auto-b0cch7s1sv",
     "asin": "B0CCH7S1SV",
     "title": "Schmidt Spiele Sorgenfresser Sesamstraße Oskar aus der Tonne, 29 cm",
@@ -1296,27 +1318,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FC2KM6XW.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-21T08:38:21.420Z"
-  },
-  {
-    "id": "auto-b000ll0r8i",
-    "asin": "B000LL0R8I",
-    "title": "Vita Coco Original Kokoswasser Multipack",
-    "category": "Tech",
-    "price": 13.02,
-    "checkedAt": "2026-12-21T08:08:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000LL0R8I.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T08:23:22.583Z"
-  },
-  {
-    "id": "auto-b012wofo4s",
-    "asin": "B012WOFO4S",
-    "title": "KITKAT ChunKy White Schokoriegel, 24er Pack",
-    "category": "Tech",
-    "price": 10.27,
-    "checkedAt": "2026-12-21T08:05:31.000Z",
-    "image": "https://m.media-amazon.com/images/P/B012WOFO4S.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T08:08:28.379Z"
   }
 ]
