@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0cktg4w46",
+    "asin": "B0CKTG4W46",
+    "title": "Puma teamGOAL S Sporttasche - Rot",
+    "category": "Tech",
+    "price": 16.5,
+    "checkedAt": "2026-12-22T10:46:39.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CKTG4W46.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T10:57:01.905Z"
+  },
+  {
+    "id": "auto-b0chrn9758",
+    "asin": "B0CHRN9758",
+    "title": "STONE REEF Innensechskantschlüssel Set 13-tlg. – 1,27–10 mm, …",
+    "category": "Tech",
+    "price": 9.49,
+    "checkedAt": "2026-12-22T10:53:17.000Z",
+    "image": "https://static.mydealz.de/threads/raw/uhmoa/2900081_1/re/768x768/qt/55/2900081_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T10:56:52.210Z"
+  },
+  {
     "id": "auto-b0bvftg8nk",
     "asin": "B0BVFTG8NK",
     "title": "AIDEA Mikrofasertücher 100 Stück (30 × 30 cm) – Fusselfrei & …",
@@ -1256,17 +1278,6 @@
     "telegramPostedAt": "2026-12-21T11:23:11.987Z"
   },
   {
-    "id": "auto-b0cwvdjfdb",
-    "asin": "B0CWVDJFDB",
-    "title": "UGREEN MagFlow Qi2 15W 3-in-1 Faltbare Ladestation Magsafe + 30W …",
-    "category": "Zubehör & Laden",
-    "price": 54.99,
-    "checkedAt": "2026-12-21T10:56:16.000Z",
-    "image": "https://static.mydealz.de/threads/raw/WHnv2/2899504_1/re/768x768/qt/55/2899504_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T11:08:29.518Z"
-  },
-  {
     "id": "auto-b0bqjbfzt2",
     "asin": "B0BQJBFZT2",
     "title": "Old Spice Captain 3-in-1 Duschgel & Shampoo für Männer, 1L, für …",
@@ -1276,27 +1287,5 @@
     "image": "https://m.media-amazon.com/images/P/B0BQJBFZT2.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-21T11:08:24.704Z"
-  },
-  {
-    "id": "auto-b0dplg4xf4",
-    "asin": "B0DPLG4XF4",
-    "title": "Glendronach Ode to the Dark Whisky, WB 85,37 für 51.99",
-    "category": "Lebensmittel & Drinks",
-    "price": 51.99,
-    "checkedAt": "2026-12-21T10:42:52.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DPLG4XF4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T10:53:36.112Z"
-  },
-  {
-    "id": "auto-b07d39mszs",
-    "asin": "B07D39MSZS",
-    "title": "Aqara Zigbee Wassermelder (Flutdetektor) oder Temperatur- und …",
-    "category": "Tech",
-    "price": 14.99,
-    "checkedAt": "2026-12-21T10:45:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07D39MSZS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T10:53:30.847Z"
   }
 ]
