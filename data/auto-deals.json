@@ -7,7 +7,8 @@
     "price": 269.99,
     "checkedAt": "2026-12-22T06:07:35.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DT6PZD5L.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T06:27:04.430Z"
   },
   {
     "id": "auto-b0000a8vun",
@@ -1227,38 +1228,5 @@
     "image": "https://m.media-amazon.com/images/P/B0084K4NX8.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-21T06:53:05.009Z"
-  },
-  {
-    "id": "auto-b00hf05ngo",
-    "asin": "B00HF05NGO",
-    "title": "VAUDE Race Light XL Ultraleichte Satteltasche mit Klettverschluss für …",
-    "category": "Tech",
-    "price": 10.7,
-    "checkedAt": "2026-12-21T06:15:52.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00HF05NGO.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T06:53:18.344Z"
-  },
-  {
-    "id": "auto-b07xktrk62",
-    "asin": "B07XKTRK62",
-    "title": "PUMA teamGOAL 23 Sporttasche / Trainingstasche S – 24L, Schwarz, …",
-    "category": "Tech",
-    "price": 20.39,
-    "checkedAt": "2026-12-21T06:18:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07XKTRK62.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T06:53:09.357Z"
-  },
-  {
-    "id": "auto-b0bfbsf63n",
-    "asin": "B0BFBSF63N",
-    "title": "It Takes Two - Nintendo Switch 1 Modul ~27,99€ / Switch 2 GKC ~28,49€",
-    "category": "Gaming",
-    "price": 27.99,
-    "checkedAt": "2026-12-21T06:22:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BFBSF63N.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T06:38:17.082Z"
   }
 ]
