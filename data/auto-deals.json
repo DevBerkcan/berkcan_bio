@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0g7ln2lvy",
+    "asin": "B0G7LN2LVY",
+    "title": "PLAYMOBIL City Action 72191 – Große Feuerwehrstation",
+    "category": "Spielzeug & LEGO",
+    "price": 47.5,
+    "checkedAt": "2026-12-22T14:27:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G7LN2LVY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T15:28:49.240Z"
+  },
+  {
+    "id": "auto-b0dcgm3p9m",
+    "asin": "B0DCGM3P9M",
+    "title": "Philips Sonicare 7100 Schallzahnbürste, 2er-Set HX7429/01",
+    "category": "Beauty & Pflege",
+    "price": 169,
+    "checkedAt": "2026-12-22T15:25:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DCGM3P9M.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T15:28:43.441Z"
+  },
+  {
+    "id": "auto-b0dcgjgb31",
+    "asin": "B0DCGJGB31",
+    "title": "Philips Sonicare 5500 HX7113/01 Schallzahnbürste mit neuer Techologie",
+    "category": "Beauty & Pflege",
+    "price": 69.99,
+    "oldPrice": 82.88,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-22T15:21:18.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DCGJGB31.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T15:28:34.069Z"
+  },
+  {
     "id": "auto-b0dyjklf9m",
     "asin": "B0DYJKLF9M",
     "title": "Meross Smart Meter 3-Phasen Stromzähler – 6 Messkanäle, WLAN, Home …",
@@ -1344,17 +1379,6 @@
     "telegramPostedAt": "2026-12-21T15:52:46.088Z"
   },
   {
-    "id": "auto-b0gkvkb7dm",
-    "asin": "B0GKVKB7DM",
-    "title": "Ariel Pulverwaschmittel Universal+, 72 Wäschen",
-    "category": "Tech",
-    "price": 15.03,
-    "checkedAt": "2026-12-21T15:27:08.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GKVKB7DM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T15:38:00.996Z"
-  },
-  {
     "id": "auto-b00y0kopei",
     "asin": "B00Y0KOPEI",
     "title": "Fa Men Perfect Wave Shampoo, Dusche, 250 ml, 6 Stück",
@@ -1364,40 +1388,5 @@
     "image": "https://m.media-amazon.com/images/P/B00Y0KOPEI.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-21T15:37:55.299Z"
-  },
-  {
-    "id": "auto-b08vmrr821",
-    "asin": "B08VMRR821",
-    "title": "Bosch Akku-Reinigungsbürste UniversalBrush",
-    "category": "Tech",
-    "price": 32.48,
-    "oldPrice": 37.89,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-21T15:26:20.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08VMRR821.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T15:37:49.651Z"
-  },
-  {
-    "id": "auto-b007ed4zz2",
-    "asin": "B007ED4ZZ2",
-    "title": "ültje Bar-Mix, geröstet & gesalzen 1.000g",
-    "category": "Tech",
-    "price": 9.99,
-    "checkedAt": "2026-12-21T15:14:08.000Z",
-    "image": "https://m.media-amazon.com/images/P/B007ED4ZZ2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T15:22:56.865Z"
-  },
-  {
-    "id": "auto-b0gx25ndqm",
-    "asin": "B0GX25NDQM",
-    "title": "Aymax Spongebob Duschtuch Badetuch Strandtuch 70 x 140 cm 100% …",
-    "category": "Tech",
-    "price": 11.95,
-    "checkedAt": "2026-12-21T15:16:11.000Z",
-    "image": "https://static.mydealz.de/threads/raw/RW4gC/2899662_1/re/768x768/qt/55/2899662_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T15:22:51.389Z"
   }
 ]
