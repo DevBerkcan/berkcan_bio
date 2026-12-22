@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0bvftg8nk",
+    "asin": "B0BVFTG8NK",
+    "title": "AIDEA Mikrofasertücher 100 Stück (30 × 30 cm) – Fusselfrei & …",
+    "category": "Tech",
+    "price": 21.99,
+    "checkedAt": "2026-12-22T10:33:50.000Z",
+    "image": "https://static.mydealz.de/threads/raw/6OJ2t/2900067_1/re/768x768/qt/55/2900067_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T10:42:00.022Z"
+  },
+  {
+    "id": "auto-b0f3d4qp4c",
+    "asin": "B0F3D4QP4C",
+    "title": "Panasonic RP-TCM225DEW, USB-C-Ohrhörer, In-Ear-Ohrhörer, kabelgebunden …",
+    "category": "Audio",
+    "price": 6.97,
+    "checkedAt": "2026-12-22T10:35:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F3D4QP4C.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T10:41:40.657Z"
+  },
+  {
     "id": "auto-b08764yrqw",
     "asin": "B08764YRQW",
     "title": "SanDisk Ultra Dual Drive Go USB Type-C - 1 TB",
@@ -1256,17 +1278,6 @@
     "telegramPostedAt": "2026-12-21T11:08:24.704Z"
   },
   {
-    "id": "auto-b0cn9sbc4p",
-    "asin": "B0CN9SBC4P",
-    "title": "Sling-/Crossbag North Face Borealis Sling, 6l,",
-    "category": "Tech",
-    "price": 30.99,
-    "checkedAt": "2026-12-21T10:38:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CN9SBC4P.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T10:53:41.324Z"
-  },
-  {
     "id": "auto-b0dplg4xf4",
     "asin": "B0DPLG4XF4",
     "title": "Glendronach Ode to the Dark Whisky, WB 85,37 für 51.99",
@@ -1287,27 +1298,5 @@
     "image": "https://m.media-amazon.com/images/P/B07D39MSZS.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-21T10:53:30.847Z"
-  },
-  {
-    "id": "auto-b07jqbxw89",
-    "asin": "B07JQBXW89",
-    "title": "Jack & Jones Herren Chino 98% Baumwolle",
-    "category": "Tech",
-    "price": 15.61,
-    "checkedAt": "2026-12-21T10:30:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07JQBXW89.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T10:38:31.564Z"
-  },
-  {
-    "id": "auto-b003g610yk",
-    "asin": "B003G610YK",
-    "title": "WAGO Verbindungsklemmen 2273-203",
-    "category": "Tech",
-    "price": 10.91,
-    "checkedAt": "2026-12-21T10:33:55.000Z",
-    "image": "https://m.media-amazon.com/images/P/B003G610YK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T10:38:25.368Z"
   }
 ]
