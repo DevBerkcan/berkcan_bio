@@ -1,5 +1,28 @@
 [
   {
+    "id": "auto-b0dt6pzd5l",
+    "asin": "B0DT6PZD5L",
+    "title": "Philips i9000 Prestige Ultra Rasierer mit Trimmaufsatz, Ladestation, …",
+    "category": "Beauty & Pflege",
+    "price": 269.99,
+    "checkedAt": "2026-12-22T06:07:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DT6PZD5L.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0000a8vun",
+    "asin": "B0000A8VUN",
+    "title": "Bodum Kenya Kaffeebereiter - 350ml",
+    "category": "Tech",
+    "price": 9.95,
+    "oldPrice": 19.71,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-22T06:06:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0000A8VUN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T06:12:09.115Z"
+  },
+  {
     "id": "auto-b0h8ppndzj",
     "asin": "B0H8PPNDZJ",
     "title": "Einhell Akku-Bohrschrauber TE-CD 18/50 Li - Solo",
@@ -9,7 +32,8 @@
     "checkedAt": "2026-12-22T05:45:32.000Z",
     "image": "https://m.media-amazon.com/images/P/B0H8PPNDZJ.03._SCLZZZZZZZ_SX500_.jpg",
     "temperature": 105,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T06:12:17.427Z"
   },
   {
     "id": "auto-b0csrk17x7",
@@ -21,7 +45,8 @@
     "oldPriceLabel": "Vergleichspreis",
     "checkedAt": "2026-12-22T02:38:09.000Z",
     "image": "https://m.media-amazon.com/images/P/B0CSRK17X7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T06:12:03.008Z"
   },
   {
     "id": "auto-b0h511spfl",
@@ -1202,17 +1227,6 @@
     "image": "https://m.media-amazon.com/images/P/B0084K4NX8.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-21T06:53:05.009Z"
-  },
-  {
-    "id": "auto-b0fhkz9zts",
-    "asin": "B0FHKZ9ZTS",
-    "title": "Gaming / PC-Monitor Lenovo Legion 27QD-10 – 27 Zoll QHD-IPS, 240 Hz, …",
-    "category": "Computer",
-    "price": 159,
-    "checkedAt": "2026-12-21T06:09:39.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FHKZ9ZTS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T07:08:19.831Z"
   },
   {
     "id": "auto-b00hf05ngo",
