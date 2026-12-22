@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0djx23whw",
+    "asin": "B0DJX23WHW",
+    "title": "Turtle Beach Vulcan II Tactile mechanische RGB-Gaming-Tastatur [DE …",
+    "category": "Computer",
+    "price": 69.99,
+    "checkedAt": "2026-12-22T06:46:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DJX23WHW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T06:57:11.750Z"
+  },
+  {
+    "id": "auto-b0fn7cnwpq",
+    "asin": "B0FN7CNWPQ",
+    "title": "Ninja 3-in-1 Detect Power Blender Processor Pro [Stone Gold]",
+    "category": "Küche",
+    "price": 169.99,
+    "checkedAt": "2026-12-22T06:53:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FN7CNWPQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T06:57:01.633Z"
+  },
+  {
     "id": "auto-b09bgfb7w4",
     "asin": "B09BGFB7W4",
     "title": "Winning Moves Monopoly Bundesliga Edition",
@@ -1217,38 +1239,5 @@
     "temperature": 1616,
     "source": "auto",
     "telegramPostedAt": "2026-12-21T07:23:11.830Z"
-  },
-  {
-    "id": "auto-b0crvv3sst",
-    "asin": "B0CRVV3SST",
-    "title": "KÄRCHER WD 4 V-20/5/22 Nass-& Trockensauger, 20 l Kunststoffbehälter, …",
-    "category": "Haushalt",
-    "price": 92.46,
-    "checkedAt": "2026-12-21T06:54:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CRVV3SST.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T07:08:11.776Z"
-  },
-  {
-    "id": "auto-b0h7r1fdyb",
-    "asin": "B0H7R1FDYB",
-    "title": "42x Silber, Weiß & Gold Weihnachtskugeln Mini - klein 3 cm - …",
-    "category": "Tech",
-    "price": 5.1,
-    "checkedAt": "2026-12-21T06:56:32.000Z",
-    "image": "https://static.mydealz.de/threads/raw/p4aUI/2899327_1/re/768x768/qt/55/2899327_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T07:08:05.845Z"
-  },
-  {
-    "id": "auto-b0084k4nx8",
-    "asin": "B0084K4NX8",
-    "title": "Tescoma Presto Eisportionierer, 6 cm",
-    "category": "Tech",
-    "price": 6,
-    "checkedAt": "2026-12-21T06:50:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0084K4NX8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T06:53:05.009Z"
   }
 ]
