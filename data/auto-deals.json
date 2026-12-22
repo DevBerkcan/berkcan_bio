@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0djgcx6q2",
+    "asin": "B0DJGCX6Q2",
+    "title": "Amazon Fire TV Stick HD",
+    "category": "Amazon-Geräte",
+    "price": 21.99,
+    "checkedAt": "2026-12-22T08:27:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DJGCX6Q2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T08:41:55.676Z"
+  },
+  {
+    "id": "auto-b0hfn1xz2g",
+    "asin": "B0HFN1XZ2G",
+    "title": "UGREEN 16K DisplayPort-Kabel 2.1 mit Verriegelungshaken, 2 m",
+    "category": "Tech",
+    "price": 9.87,
+    "checkedAt": "2026-12-22T08:30:31.000Z",
+    "image": "https://static.mydealz.de/threads/raw/MT6pe/2899998_1/re/768x768/qt/55/2899998_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T08:41:50.012Z"
+  },
+  {
     "id": "auto-b0fxg8yycc",
     "asin": "B0FXG8YYCC",
     "title": "BRAST Whirlpool MSpa Rova mit Fester Außenwand",
@@ -1285,16 +1307,5 @@
     "image": "https://m.media-amazon.com/images/P/B01LYNB1W4.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-21T09:08:19.451Z"
-  },
-  {
-    "id": "auto-b0fc2km6xw",
-    "asin": "B0FC2KM6XW",
-    "title": "Ninja Sizzle Pro XL Indoor-Grill & Plancha GX101EU",
-    "category": "Licht & Garten",
-    "price": 167.19,
-    "checkedAt": "2026-12-21T08:28:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FC2KM6XW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T08:38:21.420Z"
   }
 ]
