@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0fcmpn2g5",
+    "asin": "B0FCMPN2G5",
+    "title": "Towa and the Guardians of the Sacred Tree [PS5]",
+    "category": "Gaming",
+    "price": 9.99,
+    "checkedAt": "2026-12-22T16:03:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FCMPN2G5.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T16:13:46.608Z"
+  },
+  {
+    "id": "auto-b0gxkrp7fm",
+    "asin": "B0GXKRP7FM",
+    "title": "TCL 75Q7D Pro SQD-Mini LED 75 Zoll Fernseher, 4K Smart TV, Google TV …",
+    "category": "TV & Heimkino",
+    "price": 953.1,
+    "checkedAt": "2026-12-22T16:10:05.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GXKRP7FM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T16:13:41.147Z"
+  },
+  {
     "id": "auto-b0d6x9t62x",
     "asin": "B0D6X9T62X",
     "title": "Amazon Prime Mattel Games UNO Teams Kartenspiel, ab 7 Jahren, 2-10 …",
@@ -1241,17 +1263,6 @@
     "telegramPostedAt": "2026-12-21T19:51:52.600Z"
   },
   {
-    "id": "auto-b08hr78lqk",
-    "asin": "B08HR78LQK",
-    "title": "Mattel Minecraft Basic Plüschfigur/Kuscheltier Edgar (Schwein) und …",
-    "category": "Spielzeug & LEGO",
-    "price": 9.99,
-    "checkedAt": "2026-12-21T16:05:52.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08HR78LQK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T19:22:07.156Z"
-  },
-  {
     "id": "auto-b0b7gln7zs",
     "asin": "B0B7GLN7ZS",
     "title": "Die Super Mario Bros. Super Show! – Serien-Komplettbox",
@@ -1344,17 +1355,6 @@
     "telegramPostedAt": "2026-12-21T16:52:38.616Z"
   },
   {
-    "id": "auto-b00r1fj7wo",
-    "asin": "B00R1FJ7WO",
-    "title": "Coleman Octagon 8 Zelt",
-    "category": "Sport & Outdoor",
-    "price": 233.3,
-    "checkedAt": "2026-12-21T16:10:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00R1FJ7WO.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T16:23:06.597Z"
-  },
-  {
     "id": "auto-b001553nks",
     "asin": "B001553NKS",
     "title": "Wera 950/9 SM N Winkelschlüsselsatz, metrisch, gestellverchromt, …",
@@ -1364,18 +1364,5 @@
     "image": "https://m.media-amazon.com/images/P/B001553NKS.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-21T16:23:01.219Z"
-  },
-  {
-    "id": "auto-b0crdzlqj2",
-    "asin": "B0CRDZLQJ2",
-    "title": "Emsa Travel Mug Classic Isolierbecher 0,5 Liter",
-    "subtitle": "🔥 288° bei mydealz",
-    "category": "Tech",
-    "price": 15.89,
-    "checkedAt": "2026-12-21T16:11:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CRDZLQJ2.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 288,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T16:22:51.335Z"
   }
 ]
