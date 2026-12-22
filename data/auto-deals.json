@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0fy6f4v3n",
+    "asin": "B0FY6F4V3N",
+    "title": "BOSS Herren Hoodie 10280170 01 in Dunkelblau (Größe M)",
+    "category": "Mode & Reise",
+    "price": 38.23,
+    "checkedAt": "2026-12-22T11:03:10.000Z",
+    "image": "https://static.mydealz.de/threads/raw/wIh2p/2900084_1/re/768x768/qt/55/2900084_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T11:12:18.506Z"
+  },
+  {
+    "id": "auto-b0gq1q77gn",
+    "asin": "B0GQ1Q77GN",
+    "title": "Oral-B iO Series 9 Elektrische Zahnbürste in Blau",
+    "category": "Beauty & Pflege",
+    "price": 169.99,
+    "oldPrice": 246.89,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-22T11:07:27.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GQ1Q77GN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T11:12:11.638Z"
+  },
+  {
     "id": "auto-b0cktg4w46",
     "asin": "B0CKTG4W46",
     "title": "Puma teamGOAL S Sporttasche - Rot",
@@ -1121,17 +1145,6 @@
     "telegramPostedAt": "2026-12-21T12:38:51.045Z"
   },
   {
-    "id": "auto-b0fyfh277d",
-    "asin": "B0FYFH277D",
-    "title": "Retevis EZTalk 680 DIY Walkie Talkie Kinder, Experimente für Kinder …",
-    "category": "Spielzeug & LEGO",
-    "price": 5.99,
-    "checkedAt": "2026-12-21T11:02:50.000Z",
-    "image": "https://static.mydealz.de/threads/raw/YgOxk/2899511_1/re/768x768/qt/55/2899511_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T12:24:02.250Z"
-  },
-  {
     "id": "auto-b0ft3c6g7c",
     "asin": "B0FT3C6G7C",
     "title": "Boxershorts Herren 6er Pack",
@@ -1276,16 +1289,5 @@
     "image": "https://m.media-amazon.com/images/P/B08411CZYL.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-21T11:23:11.987Z"
-  },
-  {
-    "id": "auto-b0bqjbfzt2",
-    "asin": "B0BQJBFZT2",
-    "title": "Old Spice Captain 3-in-1 Duschgel & Shampoo für Männer, 1L, für …",
-    "category": "Beauty & Pflege",
-    "price": 5.97,
-    "checkedAt": "2026-12-21T10:57:37.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BQJBFZT2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T11:08:24.704Z"
   }
 ]
