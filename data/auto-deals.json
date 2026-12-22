@@ -1,5 +1,33 @@
 [
   {
+    "id": "auto-b0bjh3n64c",
+    "asin": "B0BJH3N64C",
+    "title": "Onyx - Versus Everybody - Vinyl |",
+    "subtitle": "🔥 160° bei mydealz",
+    "category": "Tech",
+    "price": 19.99,
+    "oldPrice": 22.94,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-22T19:08:50.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BJH3N64C.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 160,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T19:11:58.900Z"
+  },
+  {
+    "id": "auto-b0fdf6j7gz",
+    "asin": "B0FDF6J7GZ",
+    "title": "Hasbro Simon Harry Potter Hogwarts Edition – elektronisches Merkspiel …",
+    "category": "Spielzeug & LEGO",
+    "price": 19.3,
+    "oldPrice": 29.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-22T17:50:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FDF6J7GZ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T19:11:52.833Z"
+  },
+  {
     "id": "auto-b01lzewv8t",
     "asin": "B01LZEWV8T",
     "title": "Einhell Sägekettenschärfgerät GC-CS 85 E",
@@ -1383,18 +1411,5 @@
     "image": "https://static.mydealz.de/threads/raw/skGzL/2899774_1/re/768x768/qt/55/2899774_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-21T19:51:52.600Z"
-  },
-  {
-    "id": "auto-b0b7gln7zs",
-    "asin": "B0B7GLN7ZS",
-    "title": "Die Super Mario Bros. Super Show! – Serien-Komplettbox",
-    "category": "Tech",
-    "price": 31.32,
-    "oldPrice": 41.91,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-21T18:58:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0B7GLN7ZS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T19:07:10.144Z"
   }
 ]
