@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b0923bz6cr",
+    "asin": "B0923BZ6CR",
+    "title": "TWEEZERMAN Gesichtshaarrasierer mit 3 Ersatzklingen, Schutzkappe, …",
+    "category": "Beauty & Pflege",
+    "price": 15.15,
+    "checkedAt": "2026-12-22T20:30:50.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0923BZ6CR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T20:40:35.828Z"
+  },
+  {
+    "id": "auto-b01nceilhk",
+    "asin": "B01NCEILHK",
+    "title": "Kopp – 2-poliger Spannungsprüfer, 6–400 V, 8 LED-Anzeige, CAT III, …",
+    "subtitle": "🔥 100° bei mydealz",
+    "category": "Tech",
+    "price": 10.16,
+    "checkedAt": "2026-12-22T20:36:37.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01NCEILHK.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 100,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T20:40:29.611Z"
+  },
+  {
+    "id": "auto-b07v4tfwfz",
+    "asin": "B07V4TFWFZ",
+    "title": "Amazon Basics Ratschenschraubendreher-Bit-Set, 73-teilig, mit …",
+    "subtitle": "🔥 102° bei mydealz",
+    "category": "Werkzeug",
+    "price": 11.19,
+    "checkedAt": "2026-12-22T20:36:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07V4TFWFZ.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 102,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T20:40:24.059Z"
+  },
+  {
     "id": "auto-b0c822d4k6",
     "asin": "B0C822D4K6",
     "title": "Deuter Fahrradrucksack Trans Alpine 24, blau",
@@ -1319,27 +1356,5 @@
     "image": "https://m.media-amazon.com/images/P/B0BSWPWLT8.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-21T22:06:10.884Z"
-  },
-  {
-    "id": "auto-b0h2fpg8ny",
-    "asin": "B0H2FPG8NY",
-    "title": "dreame L10s Ultra Gen 3 Saugroboter",
-    "category": "Haushalt",
-    "price": 319,
-    "checkedAt": "2026-12-21T20:30:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H2FPG8NY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T20:37:08.952Z"
-  },
-  {
-    "id": "auto-b09vn62hf3",
-    "asin": "B09VN62HF3",
-    "title": "Azzaro The Most Wanted Le Parfum 100ml",
-    "category": "Beauty & Pflege",
-    "price": 52.62,
-    "checkedAt": "2026-12-21T20:35:06.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09VN62HF3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T20:37:03.735Z"
   }
 ]
