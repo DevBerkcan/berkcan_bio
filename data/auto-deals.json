@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0g6lpjdq7",
+    "asin": "B0G6LPJDQ7",
+    "title": "KOBER’S Babalou Cream I Sahnelikör in 25 Mini-Flaschen à 20 ml I …",
+    "category": "Tech",
+    "price": 9.18,
+    "checkedAt": "2026-12-22T07:28:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G6LPJDQ7.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T07:42:00.291Z"
+  },
+  {
+    "id": "auto-b0f4k5mjxf",
+    "asin": "B0F4K5MJXF",
+    "title": "Adidas Fussball",
+    "category": "Tech",
+    "price": 5.5,
+    "checkedAt": "2026-12-22T07:34:20.000Z",
+    "image": "https://static.mydealz.de/threads/raw/cjgc1/2899966_1/re/768x768/qt/55/2899966_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T07:41:54.195Z"
+  },
+  {
+    "id": "auto-b0f43s2tr3",
+    "asin": "B0F43S2TR3",
+    "title": "Pukka Bio Tee Geschenkset „Lieblingstee“ Geschenkdose – 30 Beutel",
+    "category": "Lebensmittel & Drinks",
+    "price": 8.99,
+    "oldPrice": 12.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-22T07:29:13.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F43S2TR3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-22T07:41:47.704Z"
+  },
+  {
     "id": "auto-b0d6x8366c",
     "asin": "B0D6X8366C",
     "title": "Hot Wheels 15er-Fahrzeug-Bundle (Modelle variieren)",
@@ -1261,18 +1296,5 @@
     "image": "https://m.media-amazon.com/images/P/B0F2S8NMPN.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-21T07:53:25.352Z"
-  },
-  {
-    "id": "auto-b08ghd3jwq",
-    "asin": "B08GHD3JWQ",
-    "title": "Tefal Jamie Oliver Pfannenset 24 und 28 cm",
-    "subtitle": "🔥 108° bei mydealz",
-    "category": "Küche",
-    "price": 59.99,
-    "checkedAt": "2026-12-21T07:32:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08GHD3JWQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 108,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-21T07:38:13.101Z"
   }
 ]
