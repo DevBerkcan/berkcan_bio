@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0f8nxlcg7",
+    "asin": "B0F8NXLCG7",
+    "title": "Belkin BoostCharge 3-in-1 Verstellbare Induktive Ladestation + …",
+    "category": "Zubehör & Laden",
+    "price": 47,
+    "checkedAt": "2026-12-23T10:07:26.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F8NXLCG7.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T10:16:47.119Z"
+  },
+  {
+    "id": "auto-b0gs6trywj",
+    "asin": "B0GS6TRYWJ",
+    "title": "LG UltraGear evo 39GX950B-B",
+    "category": "Tech",
+    "price": 1268.3,
+    "checkedAt": "2026-12-23T10:10:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GS6TRYWJ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T10:16:36.212Z"
+  },
+  {
+    "id": "auto-b0f4dq4v6v",
+    "asin": "B0F4DQ4V6V",
+    "title": "ABUS Feuerstopp AFS625 Feuerlöschspray gegen Entstehungsbrände [20% …",
+    "category": "Tech",
+    "price": 28.44,
+    "checkedAt": "2026-12-23T10:13:21.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F4DQ4V6V.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T10:16:30.476Z"
+  },
+  {
     "id": "auto-b0dwnfdwws",
     "asin": "B0DWNFDWWS",
     "title": "Russell Hobbs Heißluftfritteuse",
@@ -1350,27 +1383,5 @@
     "image": "https://m.media-amazon.com/images/P/B0F3D4QP4C.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-22T10:41:40.657Z"
-  },
-  {
-    "id": "auto-b08764yrqw",
-    "asin": "B08764YRQW",
-    "title": "SanDisk Ultra Dual Drive Go USB Type-C - 1 TB",
-    "category": "Tech",
-    "price": 169.9,
-    "checkedAt": "2026-12-22T10:03:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08764YRQW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T10:11:51.977Z"
-  },
-  {
-    "id": "auto-b07gxs35pg",
-    "asin": "B07GXS35PG",
-    "title": "BISSELL SpotClean ProHeat Teppichreiniger",
-    "category": "Haushalt",
-    "price": 111.99,
-    "checkedAt": "2026-12-22T10:09:53.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07GXS35PG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T10:11:46.552Z"
   }
 ]
