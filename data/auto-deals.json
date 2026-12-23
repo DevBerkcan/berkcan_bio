@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b07pkpsnjz",
+    "asin": "B07PKPSNJZ",
+    "title": "Hitachi-LG GH24 Internal DVD Drive, DVD-RW CD-RW ROM Rewriter for …",
+    "category": "Bücher & Filme",
+    "price": 46.47,
+    "checkedAt": "2026-12-23T19:27:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07PKPSNJZ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T19:30:04.096Z"
+  },
+  {
+    "id": "auto-b0fc2vkwyk",
+    "asin": "B0FC2VKWYK",
+    "title": "GNCC Innenkamera / Überwachungskamera mit Nachtsicht, Dualband-WLAN & …",
+    "category": "Smart Home",
+    "price": 30.59,
+    "checkedAt": "2026-12-23T19:29:03.000Z",
+    "image": "https://static.mydealz.de/threads/raw/6SDxG/2900896_1/re/768x768/qt/55/2900896_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T19:29:55.681Z"
+  },
+  {
+    "id": "auto-b07cvmr486",
+    "asin": "B07CVMR486",
+    "title": "Only & Sons Herren Jeans ab 15,96 Male Slim Fit Onsloom verschied. …",
+    "subtitle": "🔥 204° bei mydealz",
+    "category": "Mode & Reise",
+    "price": 15.96,
+    "checkedAt": "2026-12-23T19:15:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07CVMR486.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 204,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T19:29:42.169Z"
+  },
+  {
     "id": "auto-b0g7lnsdjm",
     "asin": "B0G7LNSDJM",
     "title": "PLAYMOBIL 72124, Barbie Strandmode",
@@ -1290,16 +1325,5 @@
     "temperature": 102,
     "source": "auto",
     "telegramPostedAt": "2026-12-22T20:40:24.059Z"
-  },
-  {
-    "id": "auto-b0c822d4k6",
-    "asin": "B0C822D4K6",
-    "title": "Deuter Fahrradrucksack Trans Alpine 24, blau",
-    "category": "Sport & Outdoor",
-    "price": 88.65,
-    "checkedAt": "2026-12-22T19:26:56.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C822D4K6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T19:41:29.666Z"
   }
 ]
