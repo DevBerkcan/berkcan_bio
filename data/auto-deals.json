@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0d9cfbfn9",
+    "asin": "B0D9CFBFN9",
+    "title": "bester Weihnachtsfilm: Zwei Weihnachtsmänner mit Bastian Pastewka und …",
+    "category": "Tech",
+    "price": 8.3,
+    "checkedAt": "2026-12-23T16:16:19.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D9CFBFN9.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T16:31:40.595Z"
+  },
+  {
+    "id": "auto-b0dkfg8kzp",
+    "asin": "B0DKFG8KZP",
+    "title": "Amazon Prime: Doppelpack - INIU 30W USB C Ladegerät, Dual-Port GaN …",
+    "category": "Zubehör & Laden",
+    "price": 15.15,
+    "checkedAt": "2026-12-23T16:17:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DKFG8KZP.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T16:31:35.014Z"
+  },
+  {
     "id": "auto-b0dcyr5vnr",
     "asin": "B0DCYR5VNR",
     "title": "49% Gutschein INIU 45W Power Bank 20000 mAh Flugzeug Geeignet",
@@ -1282,17 +1304,6 @@
     "telegramPostedAt": "2026-12-22T17:28:01.917Z"
   },
   {
-    "id": "auto-b0d3ds2hl2",
-    "asin": "B0D3DS2HL2",
-    "title": "Mepal Brotdose im Star Wars Design",
-    "category": "Tech",
-    "price": 9.49,
-    "checkedAt": "2026-12-22T16:30:52.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D3DS2HL2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T16:43:49.942Z"
-  },
-  {
     "id": "auto-b0cs2zp2b9",
     "asin": "B0CS2ZP2B9",
     "title": "NORTIV 8 Herren Wanderschuhe Armadillo (Gr. 40 - 48)",
@@ -1315,18 +1326,5 @@
     "temperature": 169,
     "source": "auto",
     "telegramPostedAt": "2026-12-22T16:43:34.708Z"
-  },
-  {
-    "id": "auto-b01lgqlbtu",
-    "asin": "B01LGQLBTU",
-    "title": "Snowden | Blu-ray | IMDb 7,2/10",
-    "category": "Bücher & Filme",
-    "price": 7.07,
-    "oldPrice": 11.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-22T16:30:52.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01LGQLBTU.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T16:43:27.773Z"
   }
 ]
