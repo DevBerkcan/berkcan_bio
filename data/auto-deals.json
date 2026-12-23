@@ -1,5 +1,49 @@
 [
   {
+    "id": "auto-b0fnn1jyyv",
+    "asin": "B0FNN1JYYV",
+    "title": "Lumibricks 14013 - Western Bank Heist",
+    "category": "Spielzeug & LEGO",
+    "price": 112.72,
+    "checkedAt": "2026-12-23T10:17:39.000Z",
+    "image": "https://static.mydealz.de/threads/raw/lRq6s/2900600_1/re/768x768/qt/55/2900600_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T11:16:13.320Z"
+  },
+  {
+    "id": "auto-b0db895cwt",
+    "asin": "B0DB895CWT",
+    "title": "INIU 65W Schnellladung Laptop Powerbank 20000mAh",
+    "category": "Computer",
+    "price": 42.49,
+    "checkedAt": "2026-12-23T11:02:20.000Z",
+    "image": "https://static.mydealz.de/threads/raw/dz14N/2900636_1/re/768x768/qt/55/2900636_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T11:16:06.822Z"
+  },
+  {
+    "id": "auto-b09rzqn4qq",
+    "asin": "B09RZQN4QQ",
+    "title": "Lavazza Crema e Gusto Classico 120 (4x30) Kapseln Nespresso kompatibel",
+    "category": "Küche",
+    "price": 18.82,
+    "checkedAt": "2026-12-23T11:05:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09RZQN4QQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T11:15:59.860Z"
+  },
+  {
+    "id": "auto-b0dklysh8l",
+    "asin": "B0DKLYSH8L",
+    "title": "Amazon Echo Dot Max zertifiziert und generalüberholt",
+    "category": "Amazon-Geräte",
+    "price": 49.99,
+    "checkedAt": "2026-12-23T11:09:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DKLYSH8L.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T11:15:53.504Z"
+  },
+  {
     "id": "auto-b0dqvgzqfd",
     "asin": "B0DQVGZQFD",
     "title": "KOSMOS EXIT – Das Spiel: Abenteuer auf Catan",
@@ -1324,42 +1368,5 @@
     "image": "https://m.media-amazon.com/images/P/B09DGFC44C.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-22T11:27:10.975Z"
-  },
-  {
-    "id": "auto-b09w19pzff",
-    "asin": "B09W19PZFF",
-    "title": "SteelSeries Aerox 5 – leichte Gaming-Maus",
-    "category": "Computer",
-    "price": 39.99,
-    "oldPrice": 45.9,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-22T11:14:40.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09W19PZFF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T11:27:05.590Z"
-  },
-  {
-    "id": "auto-b0fy6f4v3n",
-    "asin": "B0FY6F4V3N",
-    "title": "BOSS Herren Hoodie 10280170 01 in Dunkelblau (Größe M)",
-    "category": "Mode & Reise",
-    "price": 38.23,
-    "checkedAt": "2026-12-22T11:03:10.000Z",
-    "image": "https://static.mydealz.de/threads/raw/wIh2p/2900084_1/re/768x768/qt/55/2900084_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T11:12:18.506Z"
-  },
-  {
-    "id": "auto-b0gq1q77gn",
-    "asin": "B0GQ1Q77GN",
-    "title": "Oral-B iO Series 9 Elektrische Zahnbürste in Blau",
-    "category": "Beauty & Pflege",
-    "price": 169.99,
-    "oldPrice": 246.89,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-22T11:07:27.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GQ1Q77GN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T11:12:11.638Z"
   }
 ]
