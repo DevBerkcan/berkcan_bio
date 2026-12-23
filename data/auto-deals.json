@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0hm95z2j1",
+    "asin": "B0HM95Z2J1",
+    "title": "WISO Steuer 2027 Windows, Mac, etc. 2027",
+    "category": "Tech",
+    "price": 29.99,
+    "checkedAt": "2026-12-23T13:31:07.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HM95Z2J1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T13:33:15.889Z"
+  },
+  {
+    "id": "auto-b0csz49s9m",
+    "asin": "B0CSZ49S9M",
+    "title": "Ravensburger CreArt Malen nach Zahlen „Neues Abenteuer\"",
+    "category": "Spielzeug & LEGO",
+    "price": 6.9,
+    "oldPrice": 12.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-23T12:42:16.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CSZ49S9M.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T13:33:10.505Z"
+  },
+  {
     "id": "auto-b0h4131hyz",
     "asin": "B0H4131HYZ",
     "title": "NIVEA MEN Sensitive Care Hautpflege-Geschenkset, 3-tlg.",
@@ -1271,19 +1295,6 @@
     "telegramPostedAt": "2026-12-22T15:13:30.004Z"
   },
   {
-    "id": "auto-b0cjr92x55",
-    "asin": "B0CJR92X55",
-    "title": "Clementoni One Piece Puzzle",
-    "category": "Spielzeug & LEGO",
-    "price": 8.53,
-    "oldPrice": 16.73,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-22T13:26:20.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CJR92X55.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T15:13:18.669Z"
-  },
-  {
     "id": "auto-b0dvd34961",
     "asin": "B0DVD34961",
     "title": "Fat Brain Magshuto Stunt Park",
@@ -1417,19 +1428,6 @@
     "telegramPostedAt": "2026-12-22T14:12:15.043Z"
   },
   {
-    "id": "auto-b0d1g9jkkj",
-    "asin": "B0D1G9JKKJ",
-    "title": "NICI Kuscheltier GLUBSCHIS Einhorn Glowy Kaddi 15cm weiß",
-    "category": "Spielzeug & LEGO",
-    "price": 5.2,
-    "oldPrice": 8.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-22T13:21:50.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D1G9JKKJ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T14:11:57.109Z"
-  },
-  {
     "id": "auto-b0gyfn6t8w",
     "asin": "B0GYFN6T8W",
     "title": "Timberland Auburn Falls 6 Inch Lace Up Boots Herren – Herbst/Winter, …",
@@ -1450,38 +1448,5 @@
     "image": "https://static.mydealz.de/threads/raw/6aJeg/2900188_1/re/768x768/qt/55/2900188_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-22T13:57:02.040Z"
-  },
-  {
-    "id": "auto-b07jnfymlx",
-    "asin": "B07JNFYMLX",
-    "title": "Knipex Zangenschlüssel 8601250, 250 x 52mm Spannweite, schwarz …",
-    "category": "Werkzeug",
-    "price": 40.74,
-    "checkedAt": "2026-12-22T13:28:49.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07JNFYMLX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T13:42:04.583Z"
-  },
-  {
-    "id": "auto-b0dk12lhlk",
-    "asin": "B0DK12LHLK",
-    "title": "KOORUI E2712K 27 Zoll Monitor FHD 144Hz",
-    "category": "Computer",
-    "price": 52.57,
-    "checkedAt": "2026-12-22T13:31:12.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DK12LHLK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T13:41:55.060Z"
-  },
-  {
-    "id": "auto-b005drnx9k",
-    "asin": "B005DRNX9K",
-    "title": "Knipex VDE-Kabelmesser 98 52 mit isoliertem Griff, 50 mm Klinge,",
-    "category": "Küche",
-    "price": 8.32,
-    "checkedAt": "2026-12-22T13:24:32.000Z",
-    "image": "https://static.mydealz.de/threads/raw/GIFLc/2900169_1/re/768x768/qt/55/2900169_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T13:26:34.405Z"
   }
 ]
