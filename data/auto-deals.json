@@ -1398,18 +1398,5 @@
     "temperature": 105,
     "source": "auto",
     "telegramPostedAt": "2026-12-22T06:12:17.427Z"
-  },
-  {
-    "id": "auto-b0csrk17x7",
-    "asin": "B0CSRK17X7",
-    "title": "Walt Disney - Wish",
-    "category": "Tech",
-    "price": 5.07,
-    "oldPrice": 10.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-22T02:38:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CSRK17X7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T06:12:03.008Z"
   }
 ]
