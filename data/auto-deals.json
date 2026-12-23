@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0dgxfnvld",
+    "asin": "B0DGXFNVLD",
+    "title": "UGREEN FineCam Lite 2K Webcam mit 95° FOV [25% OFF Coupon]",
+    "category": "Computer",
+    "price": 26.99,
+    "checkedAt": "2026-12-23T07:45:50.000Z",
+    "image": "https://static.mydealz.de/threads/raw/uq494/2900501_1/re/768x768/qt/55/2900501_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T08:00:20.586Z"
+  },
+  {
+    "id": "auto-b09h2nk44w",
+    "asin": "B09H2NK44W",
+    "title": "SONGMICS Höhenverstellbaren Schreibtisch 120 x 60 cm",
+    "category": "Computer",
+    "price": 79.04,
+    "checkedAt": "2026-12-23T07:55:50.000Z",
+    "image": "https://static.mydealz.de/threads/raw/WjaRN/2900506_1/re/768x768/qt/55/2900506_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T08:00:13.409Z"
+  },
+  {
     "id": "auto-b093g438fk",
     "asin": "B093G438FK",
     "title": "JOOP! HOMME Eau de Parfum",
@@ -1258,27 +1280,5 @@
     "image": "https://static.mydealz.de/threads/raw/iertz/2899990_1/re/768x768/qt/55/2899990_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-22T08:12:09.518Z"
-  },
-  {
-    "id": "auto-b0f3x9t6h6",
-    "asin": "B0F3X9T6H6",
-    "title": "Gorenje WD2PA1X64ADW/DE Waschtrockner",
-    "category": "Haushalt",
-    "price": 401,
-    "checkedAt": "2026-12-22T07:50:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F3X9T6H6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T07:56:48.807Z"
-  },
-  {
-    "id": "auto-b07w6gm6q2",
-    "asin": "B07W6GM6Q2",
-    "title": "Logitech MX Keys S PLUS - nochmal reduziert",
-    "category": "Tech",
-    "price": 69.99,
-    "checkedAt": "2026-12-22T07:52:28.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07W6GM6Q2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T07:56:43.484Z"
   }
 ]
