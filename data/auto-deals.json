@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b07m6fhbm6",
+    "asin": "B07M6FHBM6",
+    "title": "LE CREUSET Becher 200 ml in der Farbe Marseille",
+    "category": "Tech",
+    "price": 13.8,
+    "checkedAt": "2026-12-23T15:28:47.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07M6FHBM6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T15:32:19.662Z"
+  },
+  {
+    "id": "auto-b0cvtj4964",
+    "asin": "B0CVTJ4964",
+    "title": "ASUS TUF Gaming 1000W Gold Gaming Netzteil [Weiß]",
+    "category": "Gaming",
+    "price": 114.9,
+    "checkedAt": "2026-12-23T15:31:10.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CVTJ4964.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T15:32:09.511Z"
+  },
+  {
+    "id": "auto-b0cj5535nd",
+    "asin": "B0CJ5535ND",
+    "title": "Final Fantasy VII Rebirth – bei MediaMarkt, Saturn & Amazon",
+    "category": "Tech",
+    "price": 16.99,
+    "oldPrice": 26.95,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-23T15:17:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CJ5535ND.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T15:32:04.016Z"
+  },
+  {
     "id": "auto-b084dsl8gn",
     "asin": "B084DSL8GN",
     "title": "FALKE Damen Keep Warm Füßlinge aus Merinowolle – Schwarz, Gr. 35–41 …",
@@ -1269,17 +1304,6 @@
     "telegramPostedAt": "2026-12-22T16:13:41.147Z"
   },
   {
-    "id": "auto-b00dgl2gz2",
-    "asin": "B00DGL2GZ2",
-    "title": "M&M'S Schokolade Schokolinsen Vorratspack",
-    "category": "Lebensmittel & Drinks",
-    "price": 8.12,
-    "checkedAt": "2026-12-22T15:29:33.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00DGL2GZ2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T15:44:01.804Z"
-  },
-  {
     "id": "auto-b08gm82nwq",
     "asin": "B08GM82NWQ",
     "title": "Bauknecht BBO 3O41 PLT Geschirrspüler",
@@ -1291,29 +1315,5 @@
     "image": "https://m.media-amazon.com/images/P/B08GM82NWQ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-22T15:43:52.481Z"
-  },
-  {
-    "id": "auto-b0dcgm3p9m",
-    "asin": "B0DCGM3P9M",
-    "title": "Philips Sonicare 7100 Schallzahnbürste, 2er-Set HX7429/01",
-    "category": "Beauty & Pflege",
-    "price": 169,
-    "checkedAt": "2026-12-22T15:25:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DCGM3P9M.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T15:28:43.441Z"
-  },
-  {
-    "id": "auto-b0dcgjgb31",
-    "asin": "B0DCGJGB31",
-    "title": "Philips Sonicare 5500 HX7113/01 Schallzahnbürste mit neuer Techologie",
-    "category": "Beauty & Pflege",
-    "price": 69.99,
-    "oldPrice": 82.88,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-22T15:21:18.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DCGJGB31.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T15:28:34.069Z"
   }
 ]
