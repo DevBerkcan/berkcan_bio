@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0g34nl8pt",
+    "asin": "B0G34NL8PT",
+    "title": "Levi's Herren Jeanshose 505 mit Reißverschluss, Regular Fit",
+    "subtitle": "🔥 505° bei mydealz",
+    "category": "Mode & Reise",
+    "price": 33.28,
+    "checkedAt": "2026-12-23T22:47:03.000Z",
+    "image": "https://static.mydealz.de/threads/raw/YZD0r/2882618_1/re/768x768/qt/55/2882618_1.jpg",
+    "temperature": 505,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T22:57:54.900Z"
+  },
+  {
     "id": "auto-b07pzsjdbk",
     "asin": "B07PZSJDBK",
     "title": "Stanley 1913 Adventure Stacking Beer Pint 0.47L- stabelbar, in …",
@@ -1284,16 +1297,5 @@
     "image": "https://m.media-amazon.com/images/P/B0H847VMVK.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-22T23:08:23.253Z"
-  },
-  {
-    "id": "auto-b079rkks5m",
-    "asin": "B079RKKS5M",
-    "title": "BIRKENSTOCK Damen Arizona Big Buckle in Gr. 40.5 EU",
-    "category": "Tech",
-    "price": 59.78,
-    "checkedAt": "2026-12-22T22:48:40.000Z",
-    "image": "https://static.mydealz.de/threads/raw/fCQmt/2900400_1/re/768x768/qt/55/2900400_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T22:53:37.117Z"
   }
 ]
