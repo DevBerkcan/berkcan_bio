@@ -1,5 +1,51 @@
 [
   {
+    "id": "auto-b0bdlz1fdm",
+    "asin": "B0BDLZ1FDM",
+    "title": "WORKPRO 2-in-1 Seitenschneider 200 mm, Abisolierzange, Drahtschneider",
+    "category": "Werkzeug",
+    "price": 12.79,
+    "checkedAt": "2026-12-23T08:49:51.000Z",
+    "image": "https://static.mydealz.de/threads/raw/faIGv/2900536_1/re/768x768/qt/55/2900536_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T09:01:02.349Z"
+  },
+  {
+    "id": "auto-b0fzvlxf3m",
+    "asin": "B0FZVLXF3M",
+    "title": "Stanley 1913 Quencher H2.0 FlowState Trinkbecher 1.18L -",
+    "category": "Tech",
+    "price": 27.5,
+    "checkedAt": "2026-12-23T08:51:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FZVLXF3M.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T09:00:55.611Z"
+  },
+  {
+    "id": "auto-b0bf4l2fdy",
+    "asin": "B0BF4L2FDY",
+    "title": "Assassin's Creed Mirage",
+    "category": "Tech",
+    "price": 14.77,
+    "checkedAt": "2026-12-23T08:53:05.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BF4L2FDY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T09:00:49.520Z"
+  },
+  {
+    "id": "auto-b0d7vnp61v",
+    "asin": "B0D7VNP61V",
+    "title": "Razer Kraken V4 Kabelloses Gaming-Headset, 3 Verbindungsmodi, Triforce …",
+    "subtitle": "🔥 150° bei mydealz",
+    "category": "Gaming",
+    "price": 71.89,
+    "checkedAt": "2026-12-23T08:49:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D7VNP61V.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 150,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T09:00:39.496Z"
+  },
+  {
     "id": "auto-b0fkt4q1cm",
     "asin": "B0FKT4Q1CM",
     "title": "Cecotec Cremmaet Lungo Steam Kaffeevollautomat",
@@ -1247,19 +1293,6 @@
     "telegramPostedAt": "2026-12-22T09:41:39.978Z"
   },
   {
-    "id": "auto-b0bt4vrzgv",
-    "asin": "B0BT4VRZGV",
-    "title": "Razer Basilisk V3 X HyperSpeed – Kabellose Gaming-Maus",
-    "category": "Computer",
-    "price": 36.9,
-    "oldPrice": 47.91,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-22T08:57:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BT4VRZGV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T09:11:53.538Z"
-  },
-  {
     "id": "auto-b0ggsk4j2n",
     "asin": "B0GGSK4J2N",
     "title": "LEGO Star Wars Adventskalender 2026",
@@ -1271,16 +1304,5 @@
     "temperature": 565,
     "source": "auto",
     "telegramPostedAt": "2026-12-22T09:11:47.778Z"
-  },
-  {
-    "id": "auto-b08cxtzf5h",
-    "asin": "B08CXTZF5H",
-    "title": "Philips Wasserkocher, Schwarz, 1,7 L Mit Kontrollanzeige, …",
-    "category": "Küche",
-    "price": 9.68,
-    "checkedAt": "2026-12-22T08:52:59.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08CXTZF5H.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T08:56:44.369Z"
   }
 ]
