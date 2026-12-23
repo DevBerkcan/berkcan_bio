@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0h4131hyz",
+    "asin": "B0H4131HYZ",
+    "title": "NIVEA MEN Sensitive Care Hautpflege-Geschenkset, 3-tlg.",
+    "category": "Tech",
+    "price": 10.11,
+    "checkedAt": "2026-12-23T13:03:42.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H4131HYZ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T13:18:24.281Z"
+  },
+  {
+    "id": "auto-b0czs6f91q",
+    "asin": "B0CZS6F91Q",
+    "title": "Adidas Sporttasche Größe XS / S / M (Blau)",
+    "category": "Tech",
+    "price": 16.14,
+    "checkedAt": "2026-12-23T13:16:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CZS6F91Q.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T13:18:19.117Z"
+  },
+  {
     "id": "auto-b07fydgd7r",
     "asin": "B07FYDGD7R",
     "title": "Philips Hue Play LED-Lightbar (2er-Pack), Schwarz – White & Colour …",
@@ -1395,19 +1417,6 @@
     "telegramPostedAt": "2026-12-22T14:12:15.043Z"
   },
   {
-    "id": "auto-b0d6r817d9",
-    "asin": "B0D6R817D9",
-    "title": "Klever Kits Dinosaurier Lampe Bastelset Kinder ab 6 Jahre",
-    "category": "Spielzeug & LEGO",
-    "price": 11.16,
-    "oldPrice": 17.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-22T13:16:16.000Z",
-    "image": "https://static.mydealz.de/threads/raw/Jnkv1/2900162_1/re/768x768/qt/55/2900162_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T14:12:08.236Z"
-  },
-  {
     "id": "auto-b0d1g9jkkj",
     "asin": "B0D1G9JKKJ",
     "title": "NICI Kuscheltier GLUBSCHIS Einhorn Glowy Kaddi 15cm weiß",
@@ -1465,17 +1474,6 @@
     "telegramPostedAt": "2026-12-22T13:41:55.060Z"
   },
   {
-    "id": "auto-b0bv25zgp6",
-    "asin": "B0BV25ZGP6",
-    "title": "Einhell Exzenterschleifer - Schleifer TC-RS 425 E – 425 W, Ø 125 mm, …",
-    "category": "Werkzeug",
-    "price": 40.99,
-    "checkedAt": "2026-12-22T13:09:53.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BV25ZGP6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T13:26:44.394Z"
-  },
-  {
     "id": "auto-b005drnx9k",
     "asin": "B005DRNX9K",
     "title": "Knipex VDE-Kabelmesser 98 52 mit isoliertem Griff, 50 mm Klinge,",
@@ -1485,18 +1483,5 @@
     "image": "https://static.mydealz.de/threads/raw/GIFLc/2900169_1/re/768x768/qt/55/2900169_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-22T13:26:34.405Z"
-  },
-  {
-    "id": "auto-b08bwkk919",
-    "asin": "B08BWKK919",
-    "title": "TechniSat CABLESTAR 400 Stereo-Kabelradio",
-    "category": "Tech",
-    "price": 59,
-    "oldPrice": 93.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-22T13:06:49.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08BWKK919.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T13:11:45.138Z"
   }
 ]
