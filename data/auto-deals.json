@@ -1,5 +1,53 @@
 [
   {
+    "id": "auto-b0fzvqj856",
+    "asin": "B0FZVQJ856",
+    "title": "STANLEY Stacking Tumbler (Beer Pint) 0.47L",
+    "category": "Tech",
+    "price": 16.8,
+    "checkedAt": "2026-12-23T12:06:10.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FZVQJ856.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T12:17:17.422Z"
+  },
+  {
+    "id": "auto-b0hkff1ybv",
+    "asin": "B0HKFF1YBV",
+    "title": "SONGMICS Handgepäck Koffer, ABS Hartschalenkoffer, 55 x 36 x 20 cm",
+    "category": "Mode & Reise",
+    "price": 25.99,
+    "checkedAt": "2026-12-23T12:12:27.000Z",
+    "image": "https://static.mydealz.de/threads/raw/q4pc9/2900685_1/re/768x768/qt/55/2900685_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T12:17:11.670Z"
+  },
+  {
+    "id": "auto-b0hc6b3zrx",
+    "asin": "B0HC6B3ZRX",
+    "title": "Braun Series 9 PRO+ 9667cce Elektrorasierer für Herren inkl. …",
+    "category": "Beauty & Pflege",
+    "price": 278.99,
+    "oldPrice": 349.02,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-23T12:12:13.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HC6B3ZRX.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T12:17:02.783Z"
+  },
+  {
+    "id": "auto-b0gwqff3dx",
+    "asin": "B0GWQFF3DX",
+    "title": "Bluey’s Happy Snaps: Deluxe Edition - [Nintendo Switch 2 - GKC]",
+    "category": "Gaming",
+    "price": 19.99,
+    "oldPrice": 27.59,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-23T12:07:28.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GWQFF3DX.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T12:16:52.989Z"
+  },
+  {
     "id": "auto-b0fbgz1ljg",
     "asin": "B0FBGZ1LJG",
     "title": "JACK & JONES Herren Jjesoho Sweat Crew Neck NUR XS",
@@ -1273,17 +1321,6 @@
     "telegramPostedAt": "2026-12-22T13:41:55.060Z"
   },
   {
-    "id": "auto-b0fgfm22k3",
-    "asin": "B0FGFM22K3",
-    "title": "Barbie Fashionistas Puppe 246 mit schwarzen Haaren, Leoparden-Outfit, …",
-    "category": "Spielzeug & LEGO",
-    "price": 7.99,
-    "checkedAt": "2026-12-22T12:12:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FGFM22K3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T13:26:53.413Z"
-  },
-  {
     "id": "auto-b0bv25zgp6",
     "asin": "B0BV25ZGP6",
     "title": "Einhell Exzenterschleifer - Schleifer TC-RS 425 E – 425 W, Ø 125 mm, …",
@@ -1341,17 +1378,6 @@
     "telegramPostedAt": "2026-12-22T12:56:53.918Z"
   },
   {
-    "id": "auto-b0h4qd8gmk",
-    "asin": "B0H4QD8GMK",
-    "title": "UGREEN Smart E-Ink-Hülle für iPhone 17 Pro Max / 18 Pro Max",
-    "category": "Smartphone & Tablet",
-    "price": 55.49,
-    "checkedAt": "2026-12-22T12:11:09.000Z",
-    "image": "https://static.mydealz.de/threads/raw/cFsf8/2900118_1/re/768x768/qt/55/2900118_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T12:27:10.450Z"
-  },
-  {
     "id": "auto-b001mf05q6",
     "asin": "B001MF05Q6",
     "title": "Wiha Wasserpumpenzange Industrial 250 mm (32342)",
@@ -1361,16 +1387,5 @@
     "image": "https://m.media-amazon.com/images/P/B001MF05Q6.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-22T12:27:04.717Z"
-  },
-  {
-    "id": "auto-b077gqdpym",
-    "asin": "B077GQDPYM",
-    "title": "Rotring 800 Kugelschreiber [Prime] - Spar-Abo",
-    "category": "Tech",
-    "price": 38.79,
-    "checkedAt": "2026-12-22T12:04:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B077GQDPYM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T12:12:14.127Z"
   }
 ]
