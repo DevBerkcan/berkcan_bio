@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0h7k1cy77",
+    "asin": "B0H7K1CY77",
+    "title": "EA FC27 / FC 27 - Nintendo Switch 2 - GKC",
+    "category": "Gaming",
+    "price": 32.99,
+    "checkedAt": "2026-12-23T17:52:11.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H7K1CY77.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T18:01:13.273Z"
+  },
+  {
+    "id": "auto-b096h9qp49",
+    "asin": "B096H9QP49",
+    "title": "Super Mario Kart Roter Koopa Panzer Licht mit Sound - Offiziell …",
+    "category": "Tech",
+    "price": 13.49,
+    "checkedAt": "2026-12-23T17:55:58.000Z",
+    "image": "https://m.media-amazon.com/images/P/B096H9QP49.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T18:01:05.515Z"
+  },
+  {
+    "id": "auto-b0fh37tklk",
+    "asin": "B0FH37TKLK",
+    "title": "12x Jack & Jones Jaccooper Solid Boxershort •",
+    "category": "Tech",
+    "price": 34.84,
+    "checkedAt": "2026-12-23T17:58:11.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FH37TKLK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T18:00:53.811Z"
+  },
+  {
     "id": "auto-b0fknnt8j6",
     "asin": "B0FKNNT8J6",
     "title": "DENKRIESEN Stadt Land VOLLPFOSTEN Levels Christmas mit Würfel",
@@ -1250,19 +1283,6 @@
     "telegramPostedAt": "2026-12-22T19:11:58.900Z"
   },
   {
-    "id": "auto-b0fdf6j7gz",
-    "asin": "B0FDF6J7GZ",
-    "title": "Hasbro Simon Harry Potter Hogwarts Edition – elektronisches Merkspiel …",
-    "category": "Spielzeug & LEGO",
-    "price": 19.3,
-    "oldPrice": 29.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-22T17:50:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FDF6J7GZ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T19:11:52.833Z"
-  },
-  {
     "id": "auto-b01lzewv8t",
     "asin": "B01LZEWV8T",
     "title": "Einhell Sägekettenschärfgerät GC-CS 85 E",
@@ -1274,16 +1294,5 @@
     "temperature": 106,
     "source": "auto",
     "telegramPostedAt": "2026-12-22T18:27:29.927Z"
-  },
-  {
-    "id": "auto-b0fhbdcjct",
-    "asin": "B0FHBDCJCT",
-    "title": "6 Stück (3x 2er-Pack) OSRAM LED Star Miniball P40 Filament E14, 3,4W …",
-    "category": "Tech",
-    "price": 14.98,
-    "checkedAt": "2026-12-22T17:59:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FHBDCJCT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T18:12:41.206Z"
   }
 ]
