@@ -1,5 +1,60 @@
 [
   {
+    "id": "auto-b00ubuzs8s",
+    "asin": "B00UBUZS8S",
+    "title": "Retevis RT388 Walkie-Talkie 2er-Set für Kinder",
+    "category": "Tech",
+    "price": 10.99,
+    "checkedAt": "2026-12-23T12:17:19.000Z",
+    "image": "https://static.mydealz.de/threads/raw/muVrW/2900686_1/re/768x768/qt/55/2900686_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T12:32:26.317Z"
+  },
+  {
+    "id": "auto-b0gmk7ddmn",
+    "asin": "B0GMK7DDMN",
+    "title": "Amazon Kids Echo Dot, Krake + 1 Jahr Kids+",
+    "category": "Amazon-Geräte",
+    "price": 43.99,
+    "checkedAt": "2026-12-23T12:18:08.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GMK7DDMN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T12:32:20.394Z"
+  },
+  {
+    "id": "auto-b0dsjng2qd",
+    "asin": "B0DSJNG2QD",
+    "title": "Clair Obscur: Expedition 33 (PlayStation 5)",
+    "category": "Gaming",
+    "price": 26.67,
+    "checkedAt": "2026-12-23T12:19:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DSJNG2QD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T12:32:15.158Z"
+  },
+  {
+    "id": "auto-b0f7rj39pj",
+    "asin": "B0F7RJ39PJ",
+    "title": "Inateck Keyboard-Case für Galaxy Tab A9+ 11\"",
+    "category": "Computer",
+    "price": 16.99,
+    "checkedAt": "2026-12-23T12:21:06.000Z",
+    "image": "https://static.mydealz.de/threads/raw/jgSHv/2900689_1/re/768x768/qt/55/2900689_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T12:32:09.162Z"
+  },
+  {
+    "id": "auto-b00l33wfaq",
+    "asin": "B00L33WFAQ",
+    "title": "Smartwares Deckenleuchten: Grau (Metall) 30cm",
+    "category": "Licht & Garten",
+    "price": 7.99,
+    "checkedAt": "2026-12-23T12:27:06.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00L33WFAQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T12:31:58.982Z"
+  },
+  {
     "id": "auto-b0fzvqj856",
     "asin": "B0FZVQJ856",
     "title": "STANLEY Stacking Tumbler (Beer Pint) 0.47L",
@@ -1376,16 +1431,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DHZNY7BS.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-22T12:56:53.918Z"
-  },
-  {
-    "id": "auto-b001mf05q6",
-    "asin": "B001MF05Q6",
-    "title": "Wiha Wasserpumpenzange Industrial 250 mm (32342)",
-    "category": "Werkzeug",
-    "price": 14.06,
-    "checkedAt": "2026-12-22T12:18:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B001MF05Q6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T12:27:04.717Z"
   }
 ]
