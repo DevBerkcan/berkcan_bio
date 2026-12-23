@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0gxzj32fc",
+    "asin": "B0GXZJ32FC",
+    "title": "Samsung Neo QLED QN80H 4K 50 Zoll (125 cm), UHD Fernseher, Smart TV, …",
+    "category": "TV & Heimkino",
+    "price": 686.28,
+    "checkedAt": "2026-12-23T08:01:39.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GXZJ32FC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T08:15:11.579Z"
+  },
+  {
     "id": "auto-b0dgxfnvld",
     "asin": "B0DGXFNVLD",
     "title": "UGREEN FineCam Lite 2K Webcam mit 95° FOV [25% OFF Coupon]",
@@ -1168,17 +1179,6 @@
     "telegramPostedAt": "2026-12-22T09:41:39.978Z"
   },
   {
-    "id": "auto-b0cl8f13g7",
-    "asin": "B0CL8F13G7",
-    "title": "Celtae (Brettspiel, 1–4 Personen, BGG 7,1)",
-    "category": "Spielzeug & LEGO",
-    "price": 9.95,
-    "checkedAt": "2026-12-22T08:01:50.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CL8F13G7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T09:12:03.160Z"
-  },
-  {
     "id": "auto-b0bt4vrzgv",
     "asin": "B0BT4VRZGV",
     "title": "Razer Basilisk V3 X HyperSpeed – Kabellose Gaming-Maus",
@@ -1258,27 +1258,5 @@
     "image": "https://static.mydealz.de/threads/raw/MT6pe/2899998_1/re/768x768/qt/55/2899998_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-22T08:41:50.012Z"
-  },
-  {
-    "id": "auto-b0fxg8yycc",
-    "asin": "B0FXG8YYCC",
-    "title": "BRAST Whirlpool MSpa Rova mit Fester Außenwand",
-    "category": "Tech",
-    "price": 1329.05,
-    "checkedAt": "2026-12-22T08:03:29.000Z",
-    "image": "https://static.mydealz.de/threads/raw/t1Zbt/2899987_1/re/768x768/qt/55/2899987_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T08:12:16.796Z"
-  },
-  {
-    "id": "auto-b0bxwzmqj3",
-    "asin": "B0BXWZMQJ3",
-    "title": "Aqara Präsenzsensor FP2 mit KI& 60GHz mmWave Radar Präsenzmelder, …",
-    "category": "Tech",
-    "price": 57.99,
-    "checkedAt": "2026-12-22T08:06:11.000Z",
-    "image": "https://static.mydealz.de/threads/raw/iertz/2899990_1/re/768x768/qt/55/2899990_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T08:12:09.518Z"
   }
 ]
