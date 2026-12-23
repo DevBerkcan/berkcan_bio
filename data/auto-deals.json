@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b07fydgd7r",
+    "asin": "B07FYDGD7R",
+    "title": "Philips Hue Play LED-Lightbar (2er-Pack), Schwarz – White & Colour …",
+    "category": "Smart Home",
+    "price": 75.86,
+    "checkedAt": "2026-12-23T13:00:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07FYDGD7R.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T13:03:35.055Z"
+  },
+  {
+    "id": "auto-b0fp2g58ym",
+    "asin": "B0FP2G58YM",
+    "title": "Hot Wheels Stunt Tracks Corkscrew Jump Champion Spielset",
+    "category": "Spielzeug & LEGO",
+    "price": 12.58,
+    "oldPrice": 19.15,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-23T12:02:20.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FP2G58YM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T13:03:29.654Z"
+  },
+  {
+    "id": "auto-b0fp2cys24",
+    "asin": "B0FP2CYS24",
+    "title": "Hot Wheels Premium McLaren Formula 1 Team",
+    "category": "Spielzeug & LEGO",
+    "price": 13.49,
+    "oldPrice": 20.94,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-23T11:58:55.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FP2CYS24.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T13:03:24.227Z"
+  },
+  {
     "id": "auto-b0b2psdnv1",
     "asin": "B0B2PSDNV1",
     "title": "Philips Hue Tap Dial Schalter Schwarz – Kabelloser Dimmer, …",
@@ -1406,17 +1443,6 @@
     "telegramPostedAt": "2026-12-22T13:57:02.040Z"
   },
   {
-    "id": "auto-b087rymrt9",
-    "asin": "B087RYMRT9",
-    "title": "Nici Glubschis Pinguin 15cm",
-    "category": "Spielzeug & LEGO",
-    "price": 5.5,
-    "checkedAt": "2026-12-22T12:58:39.000Z",
-    "image": "https://m.media-amazon.com/images/P/B087RYMRT9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T13:42:10.734Z"
-  },
-  {
     "id": "auto-b07jnfymlx",
     "asin": "B07JNFYMLX",
     "title": "Knipex Zangenschlüssel 8601250, 250 x 52mm Spannweite, schwarz …",
@@ -1472,16 +1498,5 @@
     "image": "https://m.media-amazon.com/images/P/B08BWKK919.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-22T13:11:45.138Z"
-  },
-  {
-    "id": "auto-b0dhzny7bs",
-    "asin": "B0DHZNY7BS",
-    "title": "Philips Sonicare C3 Aufsteckbürsten 6er Pack in weiß",
-    "category": "Beauty & Pflege",
-    "price": 34.99,
-    "checkedAt": "2026-12-22T12:51:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DHZNY7BS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T12:56:53.918Z"
   }
 ]
