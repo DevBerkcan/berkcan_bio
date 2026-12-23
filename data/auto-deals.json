@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0h5jl5qnp",
+    "asin": "B0H5JL5QNP",
+    "title": "CORSAIR SKIFF 100 (Leise) Gaming-Tastatur",
+    "category": "Computer",
+    "price": 39.99,
+    "checkedAt": "2026-12-23T13:40:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H5JL5QNP.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T13:48:10.301Z"
+  },
+  {
     "id": "auto-b0hm95z2j1",
     "asin": "B0HM95Z2J1",
     "title": "WISO Steuer 2027 Windows, Mac, etc. 2027",
@@ -1426,27 +1437,5 @@
     "temperature": 107,
     "source": "auto",
     "telegramPostedAt": "2026-12-22T14:12:15.043Z"
-  },
-  {
-    "id": "auto-b0gyfn6t8w",
-    "asin": "B0GYFN6T8W",
-    "title": "Timberland Auburn Falls 6 Inch Lace Up Boots Herren – Herbst/Winter, …",
-    "category": "Tech",
-    "price": 105.99,
-    "checkedAt": "2026-12-22T13:44:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GYFN6T8W.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T13:57:12.017Z"
-  },
-  {
-    "id": "auto-b0crvh5wzw",
-    "asin": "B0CRVH5WZW",
-    "title": "Hänge-WC Lavita Sofi Slim Golden Eye Gold Spülrandlos Keramik inkl. …",
-    "category": "Tech",
-    "price": 284.9,
-    "checkedAt": "2026-12-22T13:47:22.000Z",
-    "image": "https://static.mydealz.de/threads/raw/6aJeg/2900188_1/re/768x768/qt/55/2900188_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T13:57:02.040Z"
   }
 ]
