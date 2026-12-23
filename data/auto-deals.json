@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0hpm447qy",
+    "asin": "B0HPM447QY",
+    "title": "Original Apple 140W USB-C Netzteil MKFQ4ZM/A. Aktuelles Modell von …",
+    "category": "Zubehör & Laden",
+    "price": 85.08,
+    "checkedAt": "2026-12-23T23:04:43.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HPM447QY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T23:12:39.305Z"
+  },
+  {
     "id": "auto-b0g34nl8pt",
     "asin": "B0G34NL8PT",
     "title": "Levi's Herren Jeanshose 505 mit Reißverschluss, Regular Fit",
@@ -1286,16 +1297,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DWPJLKBQ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-23T06:16:12.008Z"
-  },
-  {
-    "id": "auto-b0h847vmvk",
-    "asin": "B0H847VMVK",
-    "title": "16er-Pack Milka Mini Stars weiße Schokolade 3,52 kg",
-    "category": "Lebensmittel & Drinks",
-    "price": 23.03,
-    "checkedAt": "2026-12-22T23:03:45.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H847VMVK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T23:08:23.253Z"
   }
 ]
