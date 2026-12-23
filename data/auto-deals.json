@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0g7lnsdjm",
+    "asin": "B0G7LNSDJM",
+    "title": "PLAYMOBIL 72124, Barbie Strandmode",
+    "category": "Spielzeug & LEGO",
+    "price": 16.8,
+    "checkedAt": "2026-12-23T16:32:46.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G7LNSDJM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T18:30:57.860Z"
+  },
+  {
+    "id": "auto-b07w73sthq",
+    "asin": "B07W73STHQ",
+    "title": "Fjällräven Unisex Rucksack Kånken",
+    "category": "Sport & Outdoor",
+    "price": 48.47,
+    "checkedAt": "2026-12-23T18:24:45.000Z",
+    "image": "https://static.mydealz.de/threads/raw/r1qOz/2900874_1/re/768x768/qt/55/2900874_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T18:30:51.685Z"
+  },
+  {
     "id": "auto-b0fpxgc6yg",
     "asin": "B0FPXGC6YG",
     "title": "LEGO Pokémon Pikachu und Poké Ball (72152)",
@@ -1294,18 +1316,5 @@
     "temperature": 160,
     "source": "auto",
     "telegramPostedAt": "2026-12-22T19:11:58.900Z"
-  },
-  {
-    "id": "auto-b01lzewv8t",
-    "asin": "B01LZEWV8T",
-    "title": "Einhell Sägekettenschärfgerät GC-CS 85 E",
-    "subtitle": "🔥 106° bei mydealz",
-    "category": "Werkzeug",
-    "price": 31.99,
-    "checkedAt": "2026-12-22T18:15:49.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01LZEWV8T.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 106,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T18:27:29.927Z"
   }
 ]
