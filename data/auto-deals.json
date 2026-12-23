@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0dxlf81by",
+    "asin": "B0DXLF81BY",
+    "title": "Kuscheltier Einhorn Creamy Pink 10cm in Cupcake mit Loop - bunt - …",
+    "category": "Spielzeug & LEGO",
+    "price": 7.32,
+    "checkedAt": "2026-12-23T20:08:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DXLF81BY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T21:58:22.403Z"
+  },
+  {
+    "id": "auto-b0bnklnzmt",
+    "asin": "B0BNKLNZMT",
+    "title": "moses. Sebastian Fitzek Killercruise - Das Würfelspiel, innovatives …",
+    "category": "Spielzeug & LEGO",
+    "price": 12.99,
+    "checkedAt": "2026-12-23T20:09:56.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BNKLNZMT.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T21:58:16.779Z"
+  },
+  {
     "id": "auto-b0g4cjj2q2",
     "asin": "B0G4CJJ2Q2",
     "title": "Amazon Prime - Sharkoon Skiller SGB15 Gaming Bundle, USB, DE - …",
@@ -1295,18 +1317,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GWJP9V8N.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-22T22:38:20.833Z"
-  },
-  {
-    "id": "auto-b0d952b5n8",
-    "asin": "B0D952B5N8",
-    "title": "Sony E PZ 16-50mm 3.5-5.6 OSS II Objektiv",
-    "subtitle": "🔥 151° bei mydealz",
-    "category": "Foto & Video",
-    "price": 167.22,
-    "checkedAt": "2026-12-22T21:47:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D952B5N8.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 151,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T21:54:14.737Z"
   }
 ]
