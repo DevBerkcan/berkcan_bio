@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0dphff6cp",
+    "asin": "B0DPHFF6CP",
+    "title": "KOORUI G2741L 4K Gaming Monitor 27 Zoll",
+    "category": "Computer",
+    "price": 212.8,
+    "checkedAt": "2026-12-23T08:17:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DPHFF6CP.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T08:30:40.671Z"
+  },
+  {
+    "id": "auto-b0bgsqzw3q",
+    "asin": "B0BGSQZW3Q",
+    "title": "Cecotec Küchenmaschine Mambo Touch",
+    "category": "Küche",
+    "price": 195.33,
+    "checkedAt": "2026-12-23T08:23:41.000Z",
+    "image": "https://static.mydealz.de/threads/raw/jvlIG/2900519_1/re/768x768/qt/55/2900519_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T08:30:34.798Z"
+  },
+  {
+    "id": "auto-b0d9p9k3dv",
+    "asin": "B0D9P9K3DV",
+    "title": "Vera Mont Damenkleid (nur Gr. 36!!)",
+    "subtitle": "🔥 104° bei mydealz",
+    "category": "Tech",
+    "price": 41.82,
+    "checkedAt": "2026-12-23T08:26:24.000Z",
+    "image": "https://static.mydealz.de/threads/raw/rlJjD/2892944_1/re/768x768/qt/55/2892944_1.jpg",
+    "temperature": 104,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T08:30:22.660Z"
+  },
+  {
     "id": "auto-b0gxzj32fc",
     "asin": "B0GXZJ32FC",
     "title": "Samsung Neo QLED QN80H 4K 50 Zoll (125 cm), UHD Fernseher, Smart TV, …",
@@ -1236,17 +1271,6 @@
     "image": "https://m.media-amazon.com/images/P/B08CXTZF5H.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-22T08:56:44.369Z"
-  },
-  {
-    "id": "auto-b0djgcx6q2",
-    "asin": "B0DJGCX6Q2",
-    "title": "Amazon Fire TV Stick HD",
-    "category": "Amazon-Geräte",
-    "price": 21.99,
-    "checkedAt": "2026-12-22T08:27:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DJGCX6Q2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T08:41:55.676Z"
   },
   {
     "id": "auto-b0hfn1xz2g",
