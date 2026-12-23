@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0bsl5mlgv",
+    "asin": "B0BSL5MLGV",
+    "title": "ASUS ROG Sheath II XXL Gaming-Mauspad Schwarz",
+    "category": "Gaming",
+    "price": 26.9,
+    "checkedAt": "2026-12-23T14:16:54.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BSL5MLGV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T14:32:53.548Z"
+  },
+  {
+    "id": "auto-b0d2p6cbmm",
+    "asin": "B0D2P6CBMM",
+    "title": "Crocs Crocband Zehentrenner Unisex [Black]",
+    "category": "Tech",
+    "price": 15.54,
+    "checkedAt": "2026-12-23T14:25:08.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D2P6CBMM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T14:32:48.008Z"
+  },
+  {
     "id": "auto-b0fpxdrzyv",
     "asin": "B0FPXDRZYV",
     "title": "Lego Technic 42228 - McLaren MCL39 F1 Rennwagen",
@@ -1282,17 +1304,6 @@
     "telegramPostedAt": "2026-12-22T15:43:52.481Z"
   },
   {
-    "id": "auto-b0g7ln2lvy",
-    "asin": "B0G7LN2LVY",
-    "title": "PLAYMOBIL City Action 72191 – Große Feuerwehrstation",
-    "category": "Spielzeug & LEGO",
-    "price": 47.5,
-    "checkedAt": "2026-12-22T14:27:57.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G7LN2LVY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T15:28:49.240Z"
-  },
-  {
     "id": "auto-b0dcgm3p9m",
     "asin": "B0DCGM3P9M",
     "title": "Philips Sonicare 7100 Schallzahnbürste, 2er-Set HX7429/01",
@@ -1374,40 +1385,5 @@
     "temperature": 209,
     "source": "auto",
     "telegramPostedAt": "2026-12-22T14:57:59.868Z"
-  },
-  {
-    "id": "auto-b0h7gc9y9g",
-    "asin": "B0H7GC9Y9G",
-    "title": "Anker USB C Ladegerät 45W–65W, Nano Ladegerät Neo mit adaptivem …",
-    "category": "Zubehör & Laden",
-    "price": 19.99,
-    "checkedAt": "2026-12-22T14:30:23.000Z",
-    "image": "https://static.mydealz.de/threads/raw/KA6p3/2900214_1/re/768x768/qt/55/2900214_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T14:43:11.489Z"
-  },
-  {
-    "id": "auto-b0hh8l73js",
-    "asin": "B0HH8L73JS",
-    "title": "EasySMX S10 Wireless Controller Weihnachtsedition mit TMR-Sticks, …",
-    "category": "Gaming",
-    "price": 34.99,
-    "checkedAt": "2026-12-22T14:23:43.000Z",
-    "image": "https://static.mydealz.de/threads/raw/JSixG/2900211_1/re/768x768/qt/55/2900211_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T14:27:44.306Z"
-  },
-  {
-    "id": "auto-b0dqcgqk65",
-    "asin": "B0DQCGQK65",
-    "title": "Screamer Day One Edition ~ 15,99€ für PlayStation 5 (PS5) / 21,99€ für …",
-    "subtitle": "🔥 267° bei mydealz",
-    "category": "Gaming",
-    "price": 15.99,
-    "checkedAt": "2026-12-22T14:24:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DQCGQK65.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 267,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T14:27:36.737Z"
   }
 ]
