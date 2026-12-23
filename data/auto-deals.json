@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b084dsl8gn",
+    "asin": "B084DSL8GN",
+    "title": "FALKE Damen Keep Warm Füßlinge aus Merinowolle – Schwarz, Gr. 35–41 …",
+    "category": "Tech",
+    "price": 6.5,
+    "checkedAt": "2026-12-23T14:56:34.000Z",
+    "image": "https://m.media-amazon.com/images/P/B084DSL8GN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-23T15:02:35.083Z"
+  },
+  {
     "id": "auto-b0bsl5mlgv",
     "asin": "B0BSL5MLGV",
     "title": "ASUS ROG Sheath II XXL Gaming-Mauspad Schwarz",
@@ -924,17 +935,6 @@
     "telegramPostedAt": "2026-12-23T06:16:12.008Z"
   },
   {
-    "id": "auto-b0df7wq3k3",
-    "asin": "B0DF7WQ3K3",
-    "title": "Sid Meier's Civilization VII - Playstation 5",
-    "category": "Gaming",
-    "price": 11.02,
-    "checkedAt": "2026-12-22T14:54:20.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DF7WQ3K3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T23:53:08.881Z"
-  },
-  {
     "id": "auto-b08hr7d72r",
     "asin": "B08HR7D72R",
     "title": "Mattel Minecraft Basic Plüschfigur Biene",
@@ -1317,17 +1317,6 @@
     "telegramPostedAt": "2026-12-22T15:28:34.069Z"
   },
   {
-    "id": "auto-b0dyjklf9m",
-    "asin": "B0DYJKLF9M",
-    "title": "Meross Smart Meter 3-Phasen Stromzähler – 6 Messkanäle, WLAN, Home …",
-    "category": "Tech",
-    "price": 66.99,
-    "checkedAt": "2026-12-22T14:58:39.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DYJKLF9M.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T15:13:47.449Z"
-  },
-  {
     "id": "auto-b0bt542lgb",
     "asin": "B0BT542LGB",
     "title": "Braun Barttrimmer Series 5",
@@ -1337,42 +1326,5 @@
     "image": "https://m.media-amazon.com/images/P/B0BT542LGB.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-22T15:13:38.033Z"
-  },
-  {
-    "id": "auto-b0dcjt1tpg",
-    "asin": "B0DCJT1TPG",
-    "title": "Amazon Prime INIU 45W Power Bank, Ultra Klein 10000mAh mit …",
-    "category": "Tech",
-    "price": 18.99,
-    "checkedAt": "2026-12-22T14:54:36.000Z",
-    "image": "https://static.mydealz.de/threads/raw/pv8uV/2900226_1/re/768x768/qt/55/2900226_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T14:58:17.862Z"
-  },
-  {
-    "id": "auto-b0hk3p129y",
-    "asin": "B0HK3P129Y",
-    "title": "Amazon Prime Beurer Heizdecke Arctic Brown, extra flauschige …",
-    "category": "Tech",
-    "price": 69.99,
-    "oldPrice": 82.34,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-22T14:51:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HK3P129Y.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T14:58:10.423Z"
-  },
-  {
-    "id": "auto-b0bzlltx3q",
-    "asin": "B0BZLLTX3Q",
-    "title": "Exciter - Heavy Metal Maniac Vinyl Gatefold",
-    "subtitle": "🔥 209° bei mydealz",
-    "category": "Tech",
-    "price": 21.99,
-    "checkedAt": "2026-12-22T14:53:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BZLLTX3Q.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 209,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-22T14:57:59.868Z"
   }
 ]
