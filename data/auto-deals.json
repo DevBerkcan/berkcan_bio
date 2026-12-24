@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0h5ccx3cm",
+    "asin": "B0H5CCX3CM",
+    "title": "Pokémon-Sammelkartenspiel: Illustrations-Kollektion Erste Partner: …",
+    "category": "Spielzeug & LEGO",
+    "price": 17.99,
+    "checkedAt": "2026-12-24T17:26:56.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H5CCX3CM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-24T20:57:28.262Z"
+  },
+  {
     "id": "auto-b0dj71kzxf",
     "asin": "B0DJ71KZXF",
     "title": "Cosori Airfryer / Stiftung Warentest Testsieger/ Heißluftfritteuse / 2 …",
@@ -671,16 +682,5 @@
     "image": "https://m.media-amazon.com/images/P/B0G4CJJ2Q2.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-23T21:43:24.761Z"
-  },
-  {
-    "id": "auto-b0h4hrm4td",
-    "asin": "B0H4HRM4TD",
-    "title": "Lenovo Legion 34W-2c",
-    "category": "Tech",
-    "price": 229,
-    "checkedAt": "2026-12-23T20:49:16.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H4HRM4TD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T20:58:57.852Z"
   }
 ]
