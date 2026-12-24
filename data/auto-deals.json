@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0d22qtr4q",
+    "asin": "B0D22QTR4Q",
+    "title": "Old Spice Super Mario Galaxy Movie Special Edition 3-in-1 Duschgel für …",
+    "category": "Beauty & Pflege",
+    "price": 6.99,
+    "checkedAt": "2026-12-24T09:49:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D22QTR4Q.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-24T09:50:42.333Z"
+  },
+  {
     "id": "auto-b0hf5dq5hg",
     "asin": "B0HF5DQ5HG",
     "title": "Câline Homme Divine Hero Eau de Parfum 60ml",
@@ -1126,17 +1137,6 @@
     "telegramPostedAt": "2026-12-23T10:16:30.476Z"
   },
   {
-    "id": "auto-b0dwnfdwws",
-    "asin": "B0DWNFDWWS",
-    "title": "Russell Hobbs Heißluftfritteuse",
-    "category": "Küche",
-    "price": 89.7,
-    "checkedAt": "2026-12-23T09:44:26.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DWNFDWWS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T10:01:43.912Z"
-  },
-  {
     "id": "auto-b0d6bcsfnc",
     "asin": "B0D6BCSFNC",
     "title": "Corsair iCUE LINK TITAN 360 RX RGB weiß Komplettset",
@@ -1157,51 +1157,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CG6LLQX3.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-23T10:01:25.032Z"
-  },
-  {
-    "id": "auto-b073wx4rc8",
-    "asin": "B073WX4RC8",
-    "title": "SONGMICS Bilderrahmen 10er-Set – Multi-Rahmen in 3 Größen für 10 Fotos",
-    "category": "Tech",
-    "price": 15.98,
-    "checkedAt": "2026-12-23T09:42:26.000Z",
-    "image": "https://m.media-amazon.com/images/P/B073WX4RC8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T09:46:12.795Z"
-  },
-  {
-    "id": "auto-b099x714ct",
-    "asin": "B099X714CT",
-    "title": "ABUS Rahmenschloss-Einsteckkette IvyTex Adaptor Chain 6KS",
-    "category": "Sport & Outdoor",
-    "price": 19.99,
-    "checkedAt": "2026-12-23T09:44:27.000Z",
-    "image": "https://m.media-amazon.com/images/P/B099X714CT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T09:46:07.481Z"
-  },
-  {
-    "id": "auto-b08hlrsns3",
-    "asin": "B08HLRSNS3",
-    "title": "ASUS ROG Strix OLED XG27ACDNG 27 Zoll Gaming-Monitor",
-    "category": "Computer",
-    "price": 492.74,
-    "checkedAt": "2026-12-23T09:44:59.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08HLRSNS3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T09:46:01.980Z"
-  },
-  {
-    "id": "auto-b0hgftf6ym",
-    "asin": "B0HGFTF6YM",
-    "title": "UGREEN Revodok Pro 14-in-1 Docking Station, 3 Monitore, 2x HDMI 4K60, …",
-    "subtitle": "🔥 269° bei mydealz",
-    "category": "Computer",
-    "price": 89.99,
-    "checkedAt": "2026-12-23T09:43:06.000Z",
-    "image": "https://static.mydealz.de/threads/raw/qiGEZ/2876090_1/re/768x768/qt/55/2876090_1.jpg",
-    "temperature": 269,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T09:45:52.338Z"
   }
 ]
