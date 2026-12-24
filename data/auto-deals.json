@@ -1,5 +1,17 @@
 [
   {
+    "id": "queue-b0dlgjtnpl",
+    "asin": "B0DLGJTNPL",
+    "title": "INIU 2-in-1 MagSafe-Ladegerät, abnehmbar",
+    "subtitle": "Abnehmbares 2-in-1-Design und 3 Jahre INIU-Garantie.",
+    "category": "Zubehör & Laden",
+    "price": 25.49,
+    "checkedAt": "2026-12-24T02:05:22.000Z",
+    "image": "https://static.mydealz.de/threads/raw/GaLsf/2901008_1/re/768x768/qt/55/2901008_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-24T07:20:15.045Z"
+  },
+  {
     "id": "auto-b07rw6z692",
     "asin": "B07RW6Z692",
     "title": "Corsair Vengeance LPX DDR4 RAM 32GB (2x16GB)",
@@ -1331,18 +1343,5 @@
     "image": "https://static.mydealz.de/threads/raw/cViub/2869433_1/re/768x768/qt/55/2869433_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-23T07:45:00.098Z"
-  },
-  {
-    "id": "auto-b077bsgd2v",
-    "asin": "B077BSGD2V",
-    "title": "Bernard und Bianca",
-    "category": "Tech",
-    "price": 8.07,
-    "oldPrice": 13.47,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-23T07:19:26.000Z",
-    "image": "https://m.media-amazon.com/images/P/B077BSGD2V.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T07:29:59.480Z"
   }
 ]
