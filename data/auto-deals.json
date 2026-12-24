@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b0gxvh9z99",
+    "asin": "B0GXVH9Z99",
+    "title": "Logitech G316 X 98 Gaming-Tastatur (Weiß)",
+    "category": "Computer",
+    "price": 86.65,
+    "checkedAt": "2026-12-24T11:30:14.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GXVH9Z99.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-24T11:34:38.648Z"
+  },
+  {
+    "id": "auto-b0djt98h53",
+    "asin": "B0DJT98H53",
+    "title": "ASUS ZenScreen Smart MS27UC Amazon/Galaxus",
+    "category": "Tech",
+    "price": 299,
+    "oldPrice": 334.71,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-24T11:32:46.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DJT98H53.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-24T11:34:33.772Z"
+  },
+  {
+    "id": "auto-b09tzzxsk2",
+    "asin": "B09TZZXSK2",
+    "title": "Govee RGBICW LED-Stehlampe Basic (H6076312DE, Schwarz)",
+    "category": "Licht & Garten",
+    "price": 53.98,
+    "oldPrice": 66.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-24T11:30:45.000Z",
+    "image": "https://static.mydealz.de/threads/raw/g37c6/2901180_1/re/768x768/qt/55/2901180_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-24T11:34:24.024Z"
+  },
+  {
     "id": "auto-b0gqzklvv7",
     "asin": "B0GQZKLVV7",
     "title": "Twix Hazelnut Schokoriegel, Karamell, knuspriger Keks, Haselnuss, 30 x …",
@@ -1056,53 +1093,5 @@
     "image": "https://m.media-amazon.com/images/P/B0F4XHNSG2.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-23T11:46:29.905Z"
-  },
-  {
-    "id": "auto-b0glzcgk8d",
-    "asin": "B0GLZCGK8D",
-    "title": "Samsung Card Slot Case EF-OA376 für Galaxy A37 5G",
-    "category": "Smartphone & Tablet",
-    "price": 7,
-    "oldPrice": 12.73,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-23T11:32:36.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GLZCGK8D.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T11:46:17.907Z"
-  },
-  {
-    "id": "auto-b0d51hd6g6",
-    "asin": "B0D51HD6G6",
-    "title": "Mammut Stoney HS Thermo Herren-Winterjacke – wasserdichte Outdoorjacke …",
-    "category": "Mode & Reise",
-    "price": 163.49,
-    "checkedAt": "2026-12-23T11:20:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D51HD6G6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T11:31:15.620Z"
-  },
-  {
-    "id": "auto-b0d6b9bf6q",
-    "asin": "B0D6B9BF6Q",
-    "title": "X-Sense Smarter Rauchmelder XS0B-MR",
-    "category": "Tech",
-    "price": 23.98,
-    "checkedAt": "2026-12-23T11:27:53.000Z",
-    "image": "https://static.mydealz.de/threads/raw/eBrDA/2900652_1/re/768x768/qt/55/2900652_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T11:31:06.004Z"
-  },
-  {
-    "id": "auto-b0fwbr6ghl",
-    "asin": "B0FWBR6GHL",
-    "title": "Logitech Signature Slim Solar+ K980 for Business Tastatur",
-    "subtitle": "🔥 748° bei mydealz",
-    "category": "Computer",
-    "price": 37.58,
-    "checkedAt": "2026-12-23T11:22:55.000Z",
-    "image": "https://static.mydealz.de/threads/raw/5VSOI/2895133_1/re/768x768/qt/55/2895133_1.jpg",
-    "temperature": 748,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T11:30:58.584Z"
   }
 ]
