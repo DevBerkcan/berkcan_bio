@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0f7y5jzst",
+    "asin": "B0F7Y5JZST",
+    "title": "LEGO 40808 Osterhase und Ostereiersuche",
+    "category": "Spielzeug & LEGO",
+    "price": 6.49,
+    "checkedAt": "2026-12-24T13:19:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F7Y5JZST.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-24T15:17:34.137Z"
+  },
+  {
     "id": "auto-b00onw13zc",
     "asin": "B00ONW13ZC",
     "title": "VAUDE Helmüberzug Helmet Raincover, wasserdicht, Regenschutz für den …",
@@ -921,18 +932,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CVTJ4964.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-23T15:32:09.511Z"
-  },
-  {
-    "id": "auto-b0cj5535nd",
-    "asin": "B0CJ5535ND",
-    "title": "Final Fantasy VII Rebirth – bei MediaMarkt, Saturn & Amazon",
-    "category": "Tech",
-    "price": 16.99,
-    "oldPrice": 26.95,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-23T15:17:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CJ5535ND.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T15:32:04.016Z"
   }
 ]
