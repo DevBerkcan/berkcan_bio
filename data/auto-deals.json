@@ -1104,27 +1104,5 @@
     "temperature": 748,
     "source": "auto",
     "telegramPostedAt": "2026-12-23T11:30:58.584Z"
-  },
-  {
-    "id": "auto-b09rzqn4qq",
-    "asin": "B09RZQN4QQ",
-    "title": "Lavazza Crema e Gusto Classico 120 (4x30) Kapseln Nespresso kompatibel",
-    "category": "Küche",
-    "price": 18.82,
-    "checkedAt": "2026-12-23T11:05:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09RZQN4QQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T11:15:59.860Z"
-  },
-  {
-    "id": "auto-b0dklysh8l",
-    "asin": "B0DKLYSH8L",
-    "title": "Amazon Echo Dot Max zertifiziert und generalüberholt",
-    "category": "Amazon-Geräte",
-    "price": 49.99,
-    "checkedAt": "2026-12-23T11:09:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DKLYSH8L.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T11:15:53.504Z"
   }
 ]
