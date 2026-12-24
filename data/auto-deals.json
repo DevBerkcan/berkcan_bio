@@ -1159,17 +1159,6 @@
     "telegramPostedAt": "2026-12-23T10:01:25.032Z"
   },
   {
-    "id": "auto-b0hmhqbnvq",
-    "asin": "B0HMHQBNVQ",
-    "title": "UGREEN Nexode 65W Reiseadapter mit EU/UK/US/AU-Stecker + 100W …",
-    "category": "Zubehör & Laden",
-    "price": 37.99,
-    "checkedAt": "2026-12-23T09:34:28.000Z",
-    "image": "https://static.mydealz.de/threads/raw/PssdV/2900563_1/re/768x768/qt/55/2900563_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T09:46:18.834Z"
-  },
-  {
     "id": "auto-b073wx4rc8",
     "asin": "B073WX4RC8",
     "title": "SONGMICS Bilderrahmen 10er-Set – Multi-Rahmen in 3 Größen für 10 Fotos",
@@ -1214,42 +1203,5 @@
     "temperature": 269,
     "source": "auto",
     "telegramPostedAt": "2026-12-23T09:45:52.338Z"
-  },
-  {
-    "id": "auto-b07hbm9h5h",
-    "asin": "B07HBM9H5H",
-    "title": "Melitta Barista Espresso, Kaffeebohnen, Stärke 5/5, 1KG (11,04€ mögl) …",
-    "category": "Küche",
-    "price": 12.34,
-    "checkedAt": "2026-12-23T09:25:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07HBM9H5H.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T09:30:48.540Z"
-  },
-  {
-    "id": "auto-b000fiu38q",
-    "asin": "B000FIU38Q",
-    "title": "Melitta BellaCrema La Crema, Kaffeebohnen, Stärke 3/5, 1KG",
-    "subtitle": "🔥 202° bei mydealz",
-    "category": "Lebensmittel & Drinks",
-    "price": 12.34,
-    "checkedAt": "2026-12-23T09:23:16.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000FIU38Q.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 202,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T09:30:38.628Z"
-  },
-  {
-    "id": "auto-b0hjb781ty",
-    "asin": "B0HJB781TY",
-    "title": "Apple AirPods 5 - Kabellose In Ear Kopfhörer - ANC - USB C",
-    "subtitle": "🔥 3333° bei mydealz",
-    "category": "Audio",
-    "price": 129.99,
-    "checkedAt": "2026-12-23T09:28:16.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HJB781TY.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 3333,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T09:30:33.348Z"
   }
 ]
