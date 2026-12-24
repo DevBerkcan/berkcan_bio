@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0gqzklvv7",
+    "asin": "B0GQZKLVV7",
+    "title": "Twix Hazelnut Schokoriegel, Karamell, knuspriger Keks, Haselnuss, 30 x …",
+    "category": "Tech",
+    "price": 15.27,
+    "checkedAt": "2026-12-24T10:42:09.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GQZKLVV7.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-24T10:50:20.114Z"
+  },
+  {
+    "id": "auto-b0fgd6jn7y",
+    "asin": "B0FGD6JN7Y",
+    "title": "OSRAM SMART+ WiFi Matter Außensteckdose Plug",
+    "category": "Smart Home",
+    "price": 8.54,
+    "checkedAt": "2026-12-24T10:44:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FGD6JN7Y.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-24T10:50:14.492Z"
+  },
+  {
+    "id": "auto-b0784r44v4",
+    "asin": "B0784R44V4",
+    "title": "Skechers Damen Summits Turnschuhe 12980",
+    "subtitle": "🔥 268° bei mydealz",
+    "category": "Mode & Reise",
+    "price": 33.53,
+    "checkedAt": "2026-12-24T10:48:45.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0784R44V4.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 268,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-24T10:50:04.894Z"
+  },
+  {
     "id": "auto-b09rsqj2py",
     "asin": "B09RSQJ2PY",
     "title": "Odol-med3 Zahnpasta Extreme Fresh 4x 75 ml",
