@@ -910,27 +910,5 @@
     "temperature": 264,
     "source": "auto",
     "telegramPostedAt": "2026-12-23T15:47:02.896Z"
-  },
-  {
-    "id": "auto-b07m6fhbm6",
-    "asin": "B07M6FHBM6",
-    "title": "LE CREUSET Becher 200 ml in der Farbe Marseille",
-    "category": "Tech",
-    "price": 13.8,
-    "checkedAt": "2026-12-23T15:28:47.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07M6FHBM6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T15:32:19.662Z"
-  },
-  {
-    "id": "auto-b0cvtj4964",
-    "asin": "B0CVTJ4964",
-    "title": "ASUS TUF Gaming 1000W Gold Gaming Netzteil [Weiß]",
-    "category": "Gaming",
-    "price": 114.9,
-    "checkedAt": "2026-12-23T15:31:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CVTJ4964.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T15:32:09.511Z"
   }
 ]
