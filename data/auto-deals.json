@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0dsbg4t65",
+    "asin": "B0DSBG4T65",
+    "title": "LEGO Liebesbote Tweety 40824",
+    "category": "Spielzeug & LEGO",
+    "price": 17.49,
+    "checkedAt": "2026-12-24T10:58:49.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DSBG4T65.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-24T12:19:18.177Z"
+  },
+  {
+    "id": "auto-b08286wv99",
+    "asin": "B08286WV99",
+    "title": "Terminator: Dark Fate (2019) - 4K Blu-ray",
+    "category": "Bücher & Filme",
+    "price": 15.07,
+    "checkedAt": "2026-12-24T12:10:10.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08286WV99.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-24T12:19:12.795Z"
+  },
+  {
     "id": "auto-b0gxxf4927",
     "asin": "B0GXXF4927",
     "title": "GoPro Enduro 2 Akku",
@@ -927,28 +949,6 @@
     "telegramPostedAt": "2026-12-23T12:47:21.497Z"
   },
   {
-    "id": "auto-b00ubuzs8s",
-    "asin": "B00UBUZS8S",
-    "title": "Retevis RT388 Walkie-Talkie 2er-Set für Kinder",
-    "category": "Tech",
-    "price": 10.99,
-    "checkedAt": "2026-12-23T12:17:19.000Z",
-    "image": "https://static.mydealz.de/threads/raw/muVrW/2900686_1/re/768x768/qt/55/2900686_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T12:32:26.317Z"
-  },
-  {
-    "id": "auto-b0gmk7ddmn",
-    "asin": "B0GMK7DDMN",
-    "title": "Amazon Kids Echo Dot, Krake + 1 Jahr Kids+",
-    "category": "Amazon-Geräte",
-    "price": 43.99,
-    "checkedAt": "2026-12-23T12:18:08.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GMK7DDMN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T12:32:20.394Z"
-  },
-  {
     "id": "auto-b0dsjng2qd",
     "asin": "B0DSJNG2QD",
     "title": "Clair Obscur: Expedition 33 (PlayStation 5)",
@@ -980,53 +980,5 @@
     "image": "https://m.media-amazon.com/images/P/B00L33WFAQ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-23T12:31:58.982Z"
-  },
-  {
-    "id": "auto-b0fzvqj856",
-    "asin": "B0FZVQJ856",
-    "title": "STANLEY Stacking Tumbler (Beer Pint) 0.47L",
-    "category": "Tech",
-    "price": 16.8,
-    "checkedAt": "2026-12-23T12:06:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FZVQJ856.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T12:17:17.422Z"
-  },
-  {
-    "id": "auto-b0hkff1ybv",
-    "asin": "B0HKFF1YBV",
-    "title": "SONGMICS Handgepäck Koffer, ABS Hartschalenkoffer, 55 x 36 x 20 cm",
-    "category": "Mode & Reise",
-    "price": 25.99,
-    "checkedAt": "2026-12-23T12:12:27.000Z",
-    "image": "https://static.mydealz.de/threads/raw/q4pc9/2900685_1/re/768x768/qt/55/2900685_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T12:17:11.670Z"
-  },
-  {
-    "id": "auto-b0hc6b3zrx",
-    "asin": "B0HC6B3ZRX",
-    "title": "Braun Series 9 PRO+ 9667cce Elektrorasierer für Herren inkl. …",
-    "category": "Beauty & Pflege",
-    "price": 278.99,
-    "oldPrice": 349.02,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-23T12:12:13.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HC6B3ZRX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T12:17:02.783Z"
-  },
-  {
-    "id": "auto-b0gwqff3dx",
-    "asin": "B0GWQFF3DX",
-    "title": "Bluey’s Happy Snaps: Deluxe Edition - [Nintendo Switch 2 - GKC]",
-    "category": "Gaming",
-    "price": 19.99,
-    "oldPrice": 27.59,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-23T12:07:28.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GWQFF3DX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T12:16:52.989Z"
   }
 ]
