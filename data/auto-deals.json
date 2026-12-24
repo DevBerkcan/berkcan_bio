@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0g3x75ywj",
+    "asin": "B0G3X75YWJ",
+    "title": "Barbie Puppe Pop & Reveal Popstar",
+    "category": "Spielzeug & LEGO",
+    "price": 15.99,
+    "checkedAt": "2026-12-24T06:15:21.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G3X75YWJ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-24T07:50:16.745Z"
+  },
+  {
+    "id": "auto-b0gqcnjcpr",
+    "asin": "B0GQCNJCPR",
+    "title": "Turtle Beach Stealth Pro II Wireless Multiplatform Gaming Headset PC, …",
+    "category": "Gaming",
+    "price": 229,
+    "checkedAt": "2026-12-24T07:40:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GQCNJCPR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-24T07:50:10.959Z"
+  },
+  {
     "id": "queue-b0dlgjtnpl",
     "asin": "B0DLGJTNPL",
     "title": "INIU 2-in-1 MagSafe-Ladegerät, abnehmbar",
@@ -1301,17 +1323,6 @@
     "telegramPostedAt": "2026-12-23T08:15:11.579Z"
   },
   {
-    "id": "auto-b0dgxfnvld",
-    "asin": "B0DGXFNVLD",
-    "title": "UGREEN FineCam Lite 2K Webcam mit 95° FOV [25% OFF Coupon]",
-    "category": "Computer",
-    "price": 26.99,
-    "checkedAt": "2026-12-23T07:45:50.000Z",
-    "image": "https://static.mydealz.de/threads/raw/uq494/2900501_1/re/768x768/qt/55/2900501_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T08:00:20.586Z"
-  },
-  {
     "id": "auto-b09h2nk44w",
     "asin": "B09H2NK44W",
     "title": "SONGMICS Höhenverstellbaren Schreibtisch 120 x 60 cm",
@@ -1321,27 +1332,5 @@
     "image": "https://static.mydealz.de/threads/raw/WjaRN/2900506_1/re/768x768/qt/55/2900506_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-23T08:00:13.409Z"
-  },
-  {
-    "id": "auto-b093g438fk",
-    "asin": "B093G438FK",
-    "title": "JOOP! HOMME Eau de Parfum",
-    "category": "Beauty & Pflege",
-    "price": 21.5,
-    "checkedAt": "2026-12-23T07:39:28.000Z",
-    "image": "https://m.media-amazon.com/images/P/B093G438FK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T07:45:10.365Z"
-  },
-  {
-    "id": "auto-b0c3b4h4z5",
-    "asin": "B0C3B4H4Z5",
-    "title": "Blukar LED Taschenlampen (2er-Set), 2000 Lumen, USB-C aufladbar, 5 …",
-    "category": "Tech",
-    "price": 14.97,
-    "checkedAt": "2026-12-23T07:44:17.000Z",
-    "image": "https://static.mydealz.de/threads/raw/cViub/2869433_1/re/768x768/qt/55/2869433_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T07:45:00.098Z"
   }
 ]
