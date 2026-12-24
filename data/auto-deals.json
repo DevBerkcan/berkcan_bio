@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0gbzxx4wk",
+    "asin": "B0GBZXX4WK",
+    "title": "Hot Wheels The Super Mario Galaxy Wüstenritt 3er Pack",
+    "category": "Spielzeug & LEGO",
+    "price": 24.99,
+    "checkedAt": "2026-12-24T07:23:06.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GBZXX4WK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-24T08:50:45.480Z"
+  },
+  {
     "id": "auto-b01mz12t44",
     "asin": "B01MZ12T44",
     "title": "Bosch Professional Akku-Bohrhammer mit SDS plus GBH 18V-26",
@@ -1207,17 +1218,6 @@
     "telegramPostedAt": "2026-12-23T09:30:33.348Z"
   },
   {
-    "id": "auto-b0bdlz1fdm",
-    "asin": "B0BDLZ1FDM",
-    "title": "WORKPRO 2-in-1 Seitenschneider 200 mm, Abisolierzange, Drahtschneider",
-    "category": "Werkzeug",
-    "price": 12.79,
-    "checkedAt": "2026-12-23T08:49:51.000Z",
-    "image": "https://static.mydealz.de/threads/raw/faIGv/2900536_1/re/768x768/qt/55/2900536_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T09:01:02.349Z"
-  },
-  {
     "id": "auto-b0fzvlxf3m",
     "asin": "B0FZVLXF3M",
     "title": "Stanley 1913 Quencher H2.0 FlowState Trinkbecher 1.18L -",
@@ -1238,29 +1238,5 @@
     "image": "https://m.media-amazon.com/images/P/B0BF4L2FDY.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-23T09:00:49.520Z"
-  },
-  {
-    "id": "auto-b0d7vnp61v",
-    "asin": "B0D7VNP61V",
-    "title": "Razer Kraken V4 Kabelloses Gaming-Headset, 3 Verbindungsmodi, Triforce …",
-    "subtitle": "🔥 150° bei mydealz",
-    "category": "Gaming",
-    "price": 71.89,
-    "checkedAt": "2026-12-23T08:49:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D7VNP61V.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 150,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T09:00:39.496Z"
-  },
-  {
-    "id": "auto-b0hlkhbfcz",
-    "asin": "B0HLKHBFCZ",
-    "title": "Vacsora 15 Fold - Akku Staubsauger kabellos 70KPa/600W/70Min für …",
-    "category": "Haushalt",
-    "price": 129.99,
-    "checkedAt": "2026-12-23T08:42:11.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HLKHBFCZ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T08:45:29.808Z"
   }
 ]
