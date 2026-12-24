@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0fqdhjtgm",
+    "asin": "B0FQDHJTGM",
+    "title": "Glorious Model D3 Wireless schwarz oder weiß",
+    "category": "Tech",
+    "price": 96.04,
+    "checkedAt": "2026-12-24T12:38:37.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FQDHJTGM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-24T12:49:10.414Z"
+  },
+  {
     "id": "auto-b0dwxk17nn",
     "asin": "B0DWXK17NN",
     "title": "Razer Basilisk V3 Pro 35K Phantom Green Edition Kabellose Gaming-Maus …",
@@ -888,19 +899,6 @@
     "telegramPostedAt": "2026-12-23T13:33:15.889Z"
   },
   {
-    "id": "auto-b0csz49s9m",
-    "asin": "B0CSZ49S9M",
-    "title": "Ravensburger CreArt Malen nach Zahlen „Neues Abenteuer\"",
-    "category": "Spielzeug & LEGO",
-    "price": 6.9,
-    "oldPrice": 12.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-23T12:42:16.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CSZ49S9M.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T13:33:10.505Z"
-  },
-  {
     "id": "auto-b0h4131hyz",
     "asin": "B0H4131HYZ",
     "title": "NIVEA MEN Sensitive Care Hautpflege-Geschenkset, 3-tlg.",
@@ -932,42 +930,5 @@
     "image": "https://m.media-amazon.com/images/P/B07FYDGD7R.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-23T13:03:35.055Z"
-  },
-  {
-    "id": "auto-b0b2psdnv1",
-    "asin": "B0B2PSDNV1",
-    "title": "Philips Hue Tap Dial Schalter Schwarz – Kabelloser Dimmer, …",
-    "category": "Smart Home",
-    "price": 32.45,
-    "checkedAt": "2026-12-23T12:43:19.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0B2PSDNV1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T12:47:52.764Z"
-  },
-  {
-    "id": "auto-b0clv2fnpl",
-    "asin": "B0CLV2FNPL",
-    "title": "X-Sense Smart Rauchmelder 12er-Set + SBS50-Basisstation",
-    "category": "Smart Home",
-    "price": 189.99,
-    "oldPrice": 231.95,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-23T12:45:54.000Z",
-    "image": "https://static.mydealz.de/threads/raw/YKjcw/2900700_1/re/768x768/qt/55/2900700_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T12:47:46.833Z"
-  },
-  {
-    "id": "auto-b0g244t7gt",
-    "asin": "B0G244T7GT",
-    "title": "Sony LCR-EL Regenhülle",
-    "category": "Tech",
-    "price": 93.2,
-    "oldPrice": 179.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-23T12:37:30.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G244T7GT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T12:47:26.753Z"
   }
 ]
