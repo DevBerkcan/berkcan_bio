@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b01mz12t44",
+    "asin": "B01MZ12T44",
+    "title": "Bosch Professional Akku-Bohrhammer mit SDS plus GBH 18V-26",
+    "category": "Werkzeug",
+    "price": 195.38,
+    "checkedAt": "2026-12-24T08:27:13.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01MZ12T44.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-24T08:36:00.273Z"
+  },
+  {
     "id": "auto-b00o1xhjyw",
     "asin": "B00O1XHJYW",
     "title": "EASTPAK Out of Office Rucksack 27L Wasserabweisend Laptopfach …",
@@ -1102,19 +1113,6 @@
     "telegramPostedAt": "2026-12-23T10:01:25.032Z"
   },
   {
-    "id": "auto-b0fpxflnr7",
-    "asin": "B0FPXFLNR7",
-    "title": "LEGO Botanicals Schaukelnde Pflanzen (11506), 253 Teile",
-    "category": "Spielzeug & LEGO",
-    "price": 11.99,
-    "oldPrice": 19.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-23T08:32:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPXFLNR7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T10:01:19.171Z"
-  },
-  {
     "id": "auto-b0hmhqbnvq",
     "asin": "B0HMHQBNVQ",
     "title": "UGREEN Nexode 65W Reiseadapter mit EU/UK/US/AU-Stecker + 100W …",
@@ -1255,28 +1253,6 @@
     "telegramPostedAt": "2026-12-23T09:00:39.496Z"
   },
   {
-    "id": "auto-b0fkt4q1cm",
-    "asin": "B0FKT4Q1CM",
-    "title": "Cecotec Cremmaet Lungo Steam Kaffeevollautomat",
-    "category": "Küche",
-    "price": 227.99,
-    "checkedAt": "2026-12-23T08:29:18.000Z",
-    "image": "https://static.mydealz.de/threads/raw/uPIMA/2900523_1/re/768x768/qt/55/2900523_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T08:45:43.768Z"
-  },
-  {
-    "id": "auto-b001ilce7w",
-    "asin": "B001ILCE7W",
-    "title": "BGS Splintentreiber-Satz, 1658, inkl. Meißel & Körner",
-    "category": "Tech",
-    "price": 12.39,
-    "checkedAt": "2026-12-23T08:31:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B001ILCE7W.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T08:45:39.107Z"
-  },
-  {
     "id": "auto-b0hlkhbfcz",
     "asin": "B0HLKHBFCZ",
     "title": "Vacsora 15 Fold - Akku Staubsauger kabellos 70KPa/600W/70Min für …",
@@ -1286,29 +1262,5 @@
     "image": "https://m.media-amazon.com/images/P/B0HLKHBFCZ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-23T08:45:29.808Z"
-  },
-  {
-    "id": "auto-b0bgsqzw3q",
-    "asin": "B0BGSQZW3Q",
-    "title": "Cecotec Küchenmaschine Mambo Touch",
-    "category": "Küche",
-    "price": 195.33,
-    "checkedAt": "2026-12-23T08:23:41.000Z",
-    "image": "https://static.mydealz.de/threads/raw/jvlIG/2900519_1/re/768x768/qt/55/2900519_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T08:30:34.798Z"
-  },
-  {
-    "id": "auto-b0d9p9k3dv",
-    "asin": "B0D9P9K3DV",
-    "title": "Vera Mont Damenkleid (nur Gr. 36!!)",
-    "subtitle": "🔥 104° bei mydealz",
-    "category": "Tech",
-    "price": 41.82,
-    "checkedAt": "2026-12-23T08:26:24.000Z",
-    "image": "https://static.mydealz.de/threads/raw/rlJjD/2892944_1/re/768x768/qt/55/2892944_1.jpg",
-    "temperature": 104,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T08:30:22.660Z"
   }
 ]
