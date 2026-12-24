@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0dwxk17nn",
+    "asin": "B0DWXK17NN",
+    "title": "Razer Basilisk V3 Pro 35K Phantom Green Edition Kabellose Gaming-Maus …",
+    "category": "Computer",
+    "price": 102.56,
+    "checkedAt": "2026-12-24T12:19:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DWXK17NN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-24T12:34:21.669Z"
+  },
+  {
+    "id": "auto-b01ap94wvs",
+    "asin": "B01AP94WVS",
+    "title": "Zippo Sturmfeuerzeug",
+    "category": "Tech",
+    "price": 35.71,
+    "checkedAt": "2026-12-24T12:26:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01AP94WVS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-24T12:34:16.240Z"
+  },
+  {
+    "id": "auto-b0hbct86d1",
+    "asin": "B0HBCT86D1",
+    "title": "Turtle Beach Rematch Controller Fortnite Kevin the Cube",
+    "category": "Gaming",
+    "price": 44.99,
+    "oldPrice": 60.98,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-24T12:26:09.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HBCT86D1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-24T12:34:06.201Z"
+  },
+  {
     "id": "auto-b0dsbg4t65",
     "asin": "B0DSBG4T65",
     "title": "LEGO Liebesbote Tweety 40824",
@@ -934,51 +969,5 @@
     "image": "https://m.media-amazon.com/images/P/B0G244T7GT.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-23T12:47:26.753Z"
-  },
-  {
-    "id": "auto-b0dzkv77b9",
-    "asin": "B0DZKV77B9",
-    "title": "Thunderstone – Die Rückkehr der Tiere: Gesamtedition",
-    "category": "Tech",
-    "price": 25,
-    "oldPrice": 49,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-23T12:31:58.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DZKV77B9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T12:47:21.497Z"
-  },
-  {
-    "id": "auto-b0dsjng2qd",
-    "asin": "B0DSJNG2QD",
-    "title": "Clair Obscur: Expedition 33 (PlayStation 5)",
-    "category": "Gaming",
-    "price": 26.67,
-    "checkedAt": "2026-12-23T12:19:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DSJNG2QD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T12:32:15.158Z"
-  },
-  {
-    "id": "auto-b0f7rj39pj",
-    "asin": "B0F7RJ39PJ",
-    "title": "Inateck Keyboard-Case für Galaxy Tab A9+ 11\"",
-    "category": "Computer",
-    "price": 16.99,
-    "checkedAt": "2026-12-23T12:21:06.000Z",
-    "image": "https://static.mydealz.de/threads/raw/jgSHv/2900689_1/re/768x768/qt/55/2900689_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T12:32:09.162Z"
-  },
-  {
-    "id": "auto-b00l33wfaq",
-    "asin": "B00L33WFAQ",
-    "title": "Smartwares Deckenleuchten: Grau (Metall) 30cm",
-    "category": "Licht & Garten",
-    "price": 7.99,
-    "checkedAt": "2026-12-23T12:27:06.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00L33WFAQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T12:31:58.982Z"
   }
 ]
