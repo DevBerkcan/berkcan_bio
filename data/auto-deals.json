@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b01g4z6e6s",
+    "asin": "B01G4Z6E6S",
+    "title": "LEGO (40807) Geburtstagszahlen",
+    "category": "Spielzeug & LEGO",
+    "price": 9.99,
+    "checkedAt": "2026-12-24T12:02:42.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01G4Z6E6S.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-24T13:03:58.589Z"
+  },
+  {
     "id": "auto-b0fqdhjtgm",
     "asin": "B0FQDHJTGM",
     "title": "Glorious Model D3 Wireless schwarz oder weiß",
@@ -831,17 +842,6 @@
     "telegramPostedAt": "2026-12-23T14:32:48.008Z"
   },
   {
-    "id": "auto-b0fpxdrzyv",
-    "asin": "B0FPXDRZYV",
-    "title": "Lego Technic 42228 - McLaren MCL39 F1 Rennwagen",
-    "category": "Spielzeug & LEGO",
-    "price": 139.9,
-    "checkedAt": "2026-12-23T13:00:49.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPXDRZYV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T14:03:20.409Z"
-  },
-  {
     "id": "auto-b0grjzx1d8",
     "asin": "B0GRJZX1D8",
     "title": "OURA Ring 5 Smart Ring - Silver - Gr. 7 - Schlaf & Fitness-Tracker …",
@@ -919,16 +919,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CZS6F91Q.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-23T13:18:19.117Z"
-  },
-  {
-    "id": "auto-b07fydgd7r",
-    "asin": "B07FYDGD7R",
-    "title": "Philips Hue Play LED-Lightbar (2er-Pack), Schwarz – White & Colour …",
-    "category": "Smart Home",
-    "price": 75.86,
-    "checkedAt": "2026-12-23T13:00:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07FYDGD7R.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-23T13:03:35.055Z"
   }
 ]
