@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b081z7p99l",
+    "asin": "B081Z7P99L",
+    "title": "Victorinox Nagelknipser, Edelstahl Nagelschneider & Nagelzwicker, Rot",
+    "category": "Tech",
+    "price": 10.14,
+    "checkedAt": "2026-12-25T10:55:52.000Z",
+    "image": "https://m.media-amazon.com/images/P/B081Z7P99L.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T10:58:39.483Z"
+  },
+  {
     "id": "auto-b0dfhm73pt",
     "asin": "B0DFHM73PT",
     "title": "Suikoden I & II HD Remaster: Day One Edition",
@@ -662,29 +673,5 @@
     "image": "https://static.mydealz.de/threads/raw/g37c6/2901180_1/re/768x768/qt/55/2901180_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-24T11:34:24.024Z"
-  },
-  {
-    "id": "auto-b0fgd6jn7y",
-    "asin": "B0FGD6JN7Y",
-    "title": "OSRAM SMART+ WiFi Matter Außensteckdose Plug",
-    "category": "Smart Home",
-    "price": 8.54,
-    "checkedAt": "2026-12-24T10:44:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FGD6JN7Y.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-24T10:50:14.492Z"
-  },
-  {
-    "id": "auto-b0784r44v4",
-    "asin": "B0784R44V4",
-    "title": "Skechers Damen Summits Turnschuhe 12980",
-    "subtitle": "🔥 268° bei mydealz",
-    "category": "Mode & Reise",
-    "price": 33.53,
-    "checkedAt": "2026-12-24T10:48:45.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0784R44V4.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 268,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-24T10:50:04.894Z"
   }
 ]
