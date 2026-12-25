@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b0gsvyr5n8",
+    "asin": "B0GSVYR5N8",
+    "title": "Ninja SLUSHi XL Slush-Eismaschine, SlushAssist, 3,7 l, Mokka Maximale …",
+    "category": "Tech",
+    "price": 228.9,
+    "checkedAt": "2026-12-25T09:47:54.000Z",
+    "image": "https://static.mydealz.de/threads/raw/7ykWO/2901512_1/re/768x768/qt/55/2901512_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T09:59:28.231Z"
+  },
+  {
+    "id": "auto-b0fzpwyp5q",
+    "asin": "B0FZPWYP5Q",
+    "title": "Ring Außenkamera 2K, Akku",
+    "subtitle": "🔥 103° bei mydealz",
+    "category": "Foto & Video",
+    "price": 49.99,
+    "checkedAt": "2026-12-25T09:51:14.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FZPWYP5Q.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 103,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T09:59:21.308Z"
+  },
+  {
+    "id": "auto-b07r6ntjgc",
+    "asin": "B07R6NTJGC",
+    "title": "Eastpak The One Umhängetasche in Grau",
+    "category": "Tech",
+    "price": 11.22,
+    "oldPrice": 25.48,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-25T09:55:55.000Z",
+    "image": "https://static.mydealz.de/threads/raw/SZDAV/2901518_1/re/768x768/qt/55/2901518_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T09:59:15.831Z"
+  },
+  {
     "id": "auto-b0cmqjf4v5",
     "asin": "B0CMQJF4V5",
     "title": "ONLY & SONS Regular-fit-Jeans, 99% Baumwolle, Onsweft Reg. One MBD …",
@@ -669,16 +706,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CZPPFJXN.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-24T10:05:20.698Z"
-  },
-  {
-    "id": "auto-b0d22qtr4q",
-    "asin": "B0D22QTR4Q",
-    "title": "Old Spice Super Mario Galaxy Movie Special Edition 3-in-1 Duschgel für …",
-    "category": "Beauty & Pflege",
-    "price": 6.99,
-    "checkedAt": "2026-12-24T09:49:25.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D22QTR4Q.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-24T09:50:42.333Z"
   }
 ]
