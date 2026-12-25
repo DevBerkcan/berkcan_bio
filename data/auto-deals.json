@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0fjrxdpp6",
+    "asin": "B0FJRXDPP6",
+    "title": "REANIMAL - PlayStation 5",
+    "category": "Gaming",
+    "price": 20.9,
+    "checkedAt": "2026-12-25T14:10:16.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FJRXDPP6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T14:11:19.393Z"
+  },
+  {
+    "id": "auto-b079zmr9qp",
+    "asin": "B079ZMR9QP",
+    "title": "Victorinox Super Tinker",
+    "category": "Tech",
+    "price": 28.19,
+    "oldPrice": 31.19,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-25T14:05:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B079ZMR9QP.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T14:11:13.651Z"
+  },
+  {
     "id": "auto-b07y9bgzlh",
     "asin": "B07Y9BGZLH",
     "title": "DENKRIESEN Stadt Land VOLLPFOSTEN Junior Edition Kartenspiel |",
@@ -542,27 +566,5 @@
     "temperature": 310,
     "source": "auto",
     "telegramPostedAt": "2026-12-24T14:47:58.745Z"
-  },
-  {
-    "id": "auto-b0dydxgzpn",
-    "asin": "B0DYDXGZPN",
-    "title": "Microsoft Surface 13-Zoll",
-    "category": "Tech",
-    "price": 849,
-    "checkedAt": "2026-12-24T13:58:47.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DYDXGZPN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-24T14:03:44.543Z"
-  },
-  {
-    "id": "auto-b0dh57lkfj",
-    "asin": "B0DH57LKFJ",
-    "title": "PHILIPS Evnia 27 Zoll WQHD Gaming Monitor",
-    "category": "Computer",
-    "price": 415.19,
-    "checkedAt": "2026-12-24T14:02:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DH57LKFJ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-24T14:03:35.261Z"
   }
 ]
