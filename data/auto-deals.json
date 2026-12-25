@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0fy3byb7x",
+    "asin": "B0FY3BYB7X",
+    "title": "3x BOSS Herren TShirtRN 3P Classic Dreierpack T-Shirts aus Baumwolle …",
+    "category": "Mode & Reise",
+    "price": 25.45,
+    "checkedAt": "2026-12-25T10:08:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FY3BYB7X.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T10:14:18.880Z"
+  },
+  {
     "id": "auto-b0gsvyr5n8",
     "asin": "B0GSVYR5N8",
     "title": "Ninja SLUSHi XL Slush-Eismaschine, SlushAssist, 3,7 l, Mokka Maximale …",
@@ -664,17 +675,6 @@
     "telegramPostedAt": "2026-12-24T10:35:18.362Z"
   },
   {
-    "id": "auto-b001bkwwfe",
-    "asin": "B001BKWWFE",
-    "title": "Fiskars Astschere PowerGear Lopper Bypass Scissor S L72",
-    "category": "Tech",
-    "price": 28.98,
-    "checkedAt": "2026-12-24T10:11:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B001BKWWFE.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-24T10:20:30.077Z"
-  },
-  {
     "id": "auto-b09lq9m7kh",
     "asin": "B09LQ9M7KH",
     "title": "Yaheetech Couchtisch 104,5x49,5 cm mit Hebeplatte, Weiß [Prime]",
@@ -684,27 +684,5 @@
     "image": "https://static.mydealz.de/threads/raw/xr8Kj/2901142_1/re/768x768/qt/55/2901142_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-24T10:20:21.250Z"
-  },
-  {
-    "id": "auto-b0h1j4sd6f",
-    "asin": "B0H1J4SD6F",
-    "title": "Braun Multigroom All-in-One Series 9 AIO9565",
-    "category": "Tech",
-    "price": 109.99,
-    "checkedAt": "2026-12-24T10:00:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H1J4SD6F.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-24T10:05:30.743Z"
-  },
-  {
-    "id": "auto-b0czppfjxn",
-    "asin": "B0CZPPFJXN",
-    "title": "adidas Herren Sportswear Basic 3 Stripes Tricot Tracksuit / DAYREADY …",
-    "category": "Sport & Outdoor",
-    "price": 37.5,
-    "checkedAt": "2026-12-24T10:05:11.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CZPPFJXN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-24T10:05:20.698Z"
   }
 ]
