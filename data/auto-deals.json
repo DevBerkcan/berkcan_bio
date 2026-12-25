@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b00it1d2mu",
+    "asin": "B00IT1D2MU",
+    "title": "Versace Bright Crystal Deodorant Stick (50 ml)",
+    "category": "Tech",
+    "price": 12.87,
+    "checkedAt": "2026-12-25T06:19:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00IT1D2MU.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T06:32:50.775Z"
+  },
+  {
     "id": "auto-b0f6zwj5fn",
     "asin": "B0F6ZWJ5FN",
     "title": "Fjällräven High Coast Backpack 24 – 24L Tagesrucksack, Fossil, …",
@@ -625,18 +636,5 @@
     "image": "https://m.media-amazon.com/images/P/B06XR5FVW3.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-24T07:05:36.792Z"
-  },
-  {
-    "id": "auto-b0h7k5t17c",
-    "asin": "B0H7K5T17C",
-    "title": "EA Sports FC 27 / FC27 - Nintendo Switch ~25,89€ / Switch 2 ~32,99€",
-    "subtitle": "🔥 411° bei mydealz",
-    "category": "Gaming",
-    "price": 25.89,
-    "checkedAt": "2026-12-24T06:19:40.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H7K5T17C.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 411,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-24T06:21:05.001Z"
   }
 ]
