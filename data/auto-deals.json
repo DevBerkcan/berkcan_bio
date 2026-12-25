@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0cpmb2k4t",
+    "asin": "B0CPMB2K4T",
+    "title": "Igloo Wine Tumbler 10 Isolierter Weinbecher",
+    "category": "Tech",
+    "price": 5.73,
+    "checkedAt": "2026-12-25T08:08:14.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CPMB2K4T.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T08:16:02.730Z"
+  },
+  {
+    "id": "auto-b0fy6vz15t",
+    "asin": "B0FY6VZ15T",
+    "title": "BOSS Herren Chino_Slim 10242156 01",
+    "category": "Tech",
+    "price": 30.15,
+    "oldPrice": 119.95,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-25T08:10:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FY6VZ15T.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T08:15:57.581Z"
+  },
+  {
     "id": "auto-b010qc54rk",
     "asin": "B010QC54RK",
     "title": "ONLY Onlroyal High Waist Skinny Fit Hose M 30",
