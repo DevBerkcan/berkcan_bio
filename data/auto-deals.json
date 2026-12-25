@@ -1,5 +1,71 @@
 [
   {
+    "id": "auto-b0hc4lqxjd",
+    "asin": "B0HC4LQXJD",
+    "title": "Beats 360 - Ohrhörer mit austauschbaren Kissen und …",
+    "category": "Audio",
+    "price": 220.53,
+    "checkedAt": "2026-12-25T18:53:49.000Z",
+    "image": "https://static.mydealz.de/threads/raw/7wbys/2901718_1/re/768x768/qt/55/2901718_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T21:06:31.614Z"
+  },
+  {
+    "id": "auto-b0f6ypjwxk",
+    "asin": "B0F6YPJWXK",
+    "title": "Only & Sons Herren Onsthibaut Solid Braided Belt Noos Onsthibaut Solid …",
+    "category": "Tech",
+    "price": 6.68,
+    "checkedAt": "2026-12-25T20:51:08.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F6YPJWXK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T21:06:22.248Z"
+  },
+  {
+    "id": "auto-b0cn7bmg2h",
+    "asin": "B0CN7BMG2H",
+    "title": "Canon RF-S 10-18mm F4.5-6.3 is STM Ultraweitwinkel-Objektiv, APS-C …",
+    "category": "Foto & Video",
+    "price": 259.99,
+    "checkedAt": "2026-12-25T20:57:45.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CN7BMG2H.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T21:06:13.588Z"
+  },
+  {
+    "id": "auto-b00uc151fg",
+    "asin": "B00UC151FG",
+    "title": "Fruit of the Loom Herren Regular Fit T-Shirt Heavy Cotton Tee Shirt 5 …",
+    "category": "Lebensmittel & Drinks",
+    "price": 14.91,
+    "checkedAt": "2026-12-25T20:59:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00UC151FG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T21:06:06.207Z"
+  },
+  {
+    "id": "auto-b0dwf1s7nt",
+    "asin": "B0DWF1S7NT",
+    "title": "LEGO Speed Champions Porsche 911 GT3 RS Supersportwagen 77239 |",
+    "category": "Spielzeug & LEGO",
+    "price": 16.99,
+    "checkedAt": "2026-12-25T21:03:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DWF1S7NT.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T21:05:54.735Z"
+  },
+  {
+    "id": "auto-b0d3jhb24q",
+    "asin": "B0D3JHB24Q",
+    "title": "Beats Solo Buds Kabellose In-Ear Kopfhörer, 18 Std. Akku - Mattschwarz …",
+    "category": "Audio",
+    "price": 49,
+    "checkedAt": "2026-12-25T21:04:55.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D3JHB24Q.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T21:05:43.822Z"
+  },
+  {
     "id": "auto-b000t7hecg",
     "asin": "B000T7HECG",
     "title": "Eichhorn - Color Holz-Soundbausteine, 12 bunte Bausteine die Geräusche …",
@@ -788,18 +854,5 @@
     "temperature": 199,
     "source": "auto",
     "telegramPostedAt": "2026-12-24T23:40:25.859Z"
-  },
-  {
-    "id": "auto-b0gxwf2l1m",
-    "asin": "B0GXWF2L1M",
-    "title": "QS (by s.Oliver) Damen Outdoor-Jacke – Wattierte Jacke mit geprägtem …",
-    "category": "Mode & Reise",
-    "price": 38.43,
-    "oldPrice": 79.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-24T20:58:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GXWF2L1M.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-24T21:12:15.179Z"
   }
 ]
