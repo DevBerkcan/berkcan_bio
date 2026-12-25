@@ -40,7 +40,8 @@
     "price": 28.49,
     "checkedAt": "2026-12-25T01:02:30.000Z",
     "image": "https://m.media-amazon.com/images/P/B0BGXN63ZS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T06:18:03.007Z"
   },
   {
     "id": "auto-b0c815wy3z",
@@ -50,7 +51,8 @@
     "price": 29.99,
     "checkedAt": "2026-12-25T00:13:45.000Z",
     "image": "https://m.media-amazon.com/images/P/B0C815WY3Z.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T06:18:07.416Z"
   },
   {
     "id": "auto-b0hk8sdm21",
@@ -590,17 +592,6 @@
     "image": "https://m.media-amazon.com/images/P/B00O1XHJYW.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-24T08:21:09.113Z"
-  },
-  {
-    "id": "auto-b0g3x75ywj",
-    "asin": "B0G3X75YWJ",
-    "title": "Barbie Puppe Pop & Reveal Popstar",
-    "category": "Spielzeug & LEGO",
-    "price": 15.99,
-    "checkedAt": "2026-12-24T06:15:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G3X75YWJ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-24T07:50:16.745Z"
   },
   {
     "id": "auto-b0gqcnjcpr",
