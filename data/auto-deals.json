@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0f6zwj5fn",
+    "asin": "B0F6ZWJ5FN",
+    "title": "Fjällräven High Coast Backpack 24 – 24L Tagesrucksack, Fossil, …",
+    "category": "Sport & Outdoor",
+    "price": 41.74,
+    "checkedAt": "2026-12-25T05:58:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F6ZWJ5FN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T06:03:05.443Z"
+  },
+  {
     "id": "auto-b0dcfyvr1z",
     "asin": "B0DCFYVR1Z",
     "title": "PHILIPS OneBlade 360 Face & Body 3x 360 Klingen, versch. Aufsätze, …",
@@ -7,7 +18,8 @@
     "price": 34.99,
     "checkedAt": "2026-12-25T05:16:41.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DCFYVR1Z.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T06:03:00.360Z"
   },
   {
     "id": "auto-b07x443pff",
@@ -17,7 +29,8 @@
     "price": 21.99,
     "checkedAt": "2026-12-25T05:17:51.000Z",
     "image": "https://m.media-amazon.com/images/P/B07X443PFF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T06:02:52.183Z"
   },
   {
     "id": "auto-b0bgxn63zs",
