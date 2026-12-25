@@ -533,19 +533,6 @@
     "telegramPostedAt": "2026-12-24T14:47:58.745Z"
   },
   {
-    "id": "auto-b0brqs5n3p",
-    "asin": "B0BRQS5N3P",
-    "title": "Tamiya Modellbausatz US-Haubitzenpanzer M8 Scott im Maßstab 1:48 …",
-    "category": "Spielzeug & LEGO",
-    "price": 13.84,
-    "oldPrice": 20.8,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-24T12:34:33.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BRQS5N3P.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-24T14:18:34.549Z"
-  },
-  {
     "id": "auto-b0dydxgzpn",
     "asin": "B0DYDXGZPN",
     "title": "Microsoft Surface 13-Zoll",
@@ -612,16 +599,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GXWPF12Z.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-24T13:18:44.824Z"
-  },
-  {
-    "id": "auto-b0fqdhjtgm",
-    "asin": "B0FQDHJTGM",
-    "title": "Glorious Model D3 Wireless schwarz oder weiß",
-    "category": "Tech",
-    "price": 96.04,
-    "checkedAt": "2026-12-24T12:38:37.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FQDHJTGM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-24T12:49:10.414Z"
   }
 ]
