@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b001oc6ck0",
+    "asin": "B001OC6CK0",
+    "title": "Continental Gatorskin Rennradreifen 25-622 (28 Zoll)",
+    "category": "Tech",
+    "price": 26.4,
+    "checkedAt": "2026-12-25T07:37:46.000Z",
+    "image": "https://m.media-amazon.com/images/P/B001OC6CK0.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T07:46:34.832Z"
+  },
+  {
+    "id": "auto-b0cflgttzc",
+    "asin": "B0CFLGTTZC",
+    "title": "6x Duschdas Care Duschgel Kokos & Sheabutter",
+    "category": "Beauty & Pflege",
+    "price": 5.7,
+    "checkedAt": "2026-12-25T07:40:43.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CFLGTTZC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T07:46:29.655Z"
+  },
+  {
+    "id": "auto-b07w1jf5tf",
+    "asin": "B07W1JF5TF",
+    "title": "Rowenta DW4320D1 Dampfbügeleisen 2500 W, 250 ml Tank – 27,99 € inkl. …",
+    "category": "Haushalt",
+    "price": 27.99,
+    "checkedAt": "2026-12-25T07:45:34.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07W1JF5TF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T07:46:24.297Z"
+  },
+  {
     "id": "auto-b0gxbcsgyq",
     "asin": "B0GXBCSGYQ",
     "title": "Neo Geo AES+ Konsole schwarz inkl. Arcade Stick [PLAION]",
@@ -625,16 +658,5 @@
     "image": "https://m.media-amazon.com/images/P/B00O1XHJYW.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-24T08:21:09.113Z"
-  },
-  {
-    "id": "auto-b0gqcnjcpr",
-    "asin": "B0GQCNJCPR",
-    "title": "Turtle Beach Stealth Pro II Wireless Multiplatform Gaming Headset PC, …",
-    "category": "Gaming",
-    "price": 229,
-    "checkedAt": "2026-12-24T07:40:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GQCNJCPR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-24T07:50:10.959Z"
   }
 ]
