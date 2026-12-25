@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0dfhm73pt",
+    "asin": "B0DFHM73PT",
+    "title": "Suikoden I & II HD Remaster: Day One Edition",
+    "category": "Tech",
+    "price": 33.29,
+    "oldPrice": 42.9,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-25T10:40:06.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DFHM73PT.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T10:43:54.701Z"
+  },
+  {
     "id": "auto-b092dv68h9",
     "asin": "B092DV68H9",
     "title": "Victorinox Schweizer Taschenmesser, Klein, Classic SD, 7 Funktionen in …",
@@ -651,17 +664,6 @@
     "telegramPostedAt": "2026-12-24T11:34:24.024Z"
   },
   {
-    "id": "auto-b0gqzklvv7",
-    "asin": "B0GQZKLVV7",
-    "title": "Twix Hazelnut Schokoriegel, Karamell, knuspriger Keks, Haselnuss, 30 x …",
-    "category": "Tech",
-    "price": 15.27,
-    "checkedAt": "2026-12-24T10:42:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GQZKLVV7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-24T10:50:20.114Z"
-  },
-  {
     "id": "auto-b0fgd6jn7y",
     "asin": "B0FGD6JN7Y",
     "title": "OSRAM SMART+ WiFi Matter Außensteckdose Plug",
@@ -684,16 +686,5 @@
     "temperature": 268,
     "source": "auto",
     "telegramPostedAt": "2026-12-24T10:50:04.894Z"
-  },
-  {
-    "id": "auto-b09rsqj2py",
-    "asin": "B09RSQJ2PY",
-    "title": "Odol-med3 Zahnpasta Extreme Fresh 4x 75 ml",
-    "category": "Tech",
-    "price": 5,
-    "checkedAt": "2026-12-24T10:33:27.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09RSQJ2PY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-24T10:35:18.362Z"
   }
 ]
