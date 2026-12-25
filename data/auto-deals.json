@@ -1,5 +1,51 @@
 [
   {
+    "id": "auto-b0ffnttdlk",
+    "asin": "B0FFNTTDLK",
+    "title": "LEGO 40814 | Schwebender Baby-Elefant | 402 Teile",
+    "category": "Spielzeug & LEGO",
+    "price": 14.99,
+    "checkedAt": "2026-12-25T15:20:19.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FFNTTDLK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T16:54:19.482Z"
+  },
+  {
+    "id": "auto-b0cpsjxlz2",
+    "asin": "B0CPSJXLZ2",
+    "title": "Timberland Flume wasserdichter Herren-Stiefel –",
+    "category": "Tech",
+    "price": 66.18,
+    "checkedAt": "2026-12-25T16:45:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CPSJXLZ2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T16:54:14.262Z"
+  },
+  {
+    "id": "auto-b091grymx2",
+    "asin": "B091GRYMX2",
+    "title": "JACK & JONES Herren Jjemulti Bodywarmer Collar Noos Weste",
+    "category": "Tech",
+    "price": 22.55,
+    "checkedAt": "2026-12-25T16:50:59.000Z",
+    "image": "https://m.media-amazon.com/images/P/B091GRYMX2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T16:54:08.889Z"
+  },
+  {
+    "id": "auto-b07rwv14kp",
+    "asin": "B07RWV14KP",
+    "title": "Amazon Basics Blechschere Gerader Schnitt, Cr-V Stahlklingen, Schwarz …",
+    "subtitle": "🔥 101° bei mydealz",
+    "category": "Tech",
+    "price": 7.53,
+    "checkedAt": "2026-12-25T16:43:50.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07RWV14KP.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 101,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-25T16:54:02.480Z"
+  },
+  {
     "id": "auto-b07kz3zmb6",
     "asin": "B07KZ3ZMB6",
     "title": "Paw Patrol Hörspielbox 2: Zehn Episoden auf drei CDs",
@@ -621,16 +667,5 @@
     "image": "https://m.media-amazon.com/images/P/B0BPZFLM8K.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-24T19:28:58.760Z"
-  },
-  {
-    "id": "auto-b0cnryg8t1",
-    "asin": "B0CNRYG8T1",
-    "title": "PS5 CYBERPUNK 2077 (Ultimate Edition) - Playstation 5",
-    "category": "Gaming",
-    "price": 24.99,
-    "checkedAt": "2026-12-24T16:50:50.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CNRYG8T1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-24T17:01:08.585Z"
   }
 ]
