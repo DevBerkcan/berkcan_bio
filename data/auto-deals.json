@@ -1,5 +1,51 @@
 [
   {
+    "id": "auto-b00c9hswwu",
+    "asin": "B00C9HSWWU",
+    "title": "Preisfehler! Terra Canis Getreidefrei Hundenassfutter Wild mit …",
+    "category": "Tech",
+    "price": 10.84,
+    "checkedAt": "2026-12-26T22:05:53.000Z",
+    "image": "https://static.mydealz.de/threads/raw/6a1uA/2902264_1/re/768x768/qt/55/2902264_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T22:18:11.691Z"
+  },
+  {
+    "id": "auto-b0bnq7p8sn",
+    "asin": "B0BNQ7P8SN",
+    "title": "Das Leben Stinkt - Mel Brooks Komödie-",
+    "category": "Tech",
+    "price": 12.5,
+    "checkedAt": "2026-12-26T22:14:11.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BNQ7P8SN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T22:18:05.000Z"
+  },
+  {
+    "id": "auto-b09jn1srkz",
+    "asin": "B09JN1SRKZ",
+    "title": "Elfcam - 300m Geschirmtes Stahl-Glasfaserkabel für Außen- und …",
+    "category": "Tech",
+    "price": 198.99,
+    "checkedAt": "2026-12-26T22:14:34.000Z",
+    "image": "https://static.mydealz.de/threads/raw/id4Rt/2902268_1/re/768x768/qt/55/2902268_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T22:17:59.266Z"
+  },
+  {
+    "id": "auto-b0c3j6fshx",
+    "asin": "B0C3J6FSHX",
+    "title": "LISTERINE Cool Mint Mild Mundspülung, 6 x 500 ml Prime + 10% über …",
+    "subtitle": "🔥 103° bei mydealz",
+    "category": "Tech",
+    "price": 12.03,
+    "checkedAt": "2026-12-26T22:09:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C3J6FSHX.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 103,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T22:17:52.293Z"
+  },
+  {
     "id": "auto-b0fpxgs8z3",
     "asin": "B0FPXGS8Z3",
     "title": "LEGO City 60498 Traktor",
@@ -1088,16 +1134,5 @@
     "image": "https://m.media-amazon.com/images/P/B099S5QQ54.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-25T23:04:39.508Z"
-  },
-  {
-    "id": "auto-b0b4v3v8nc",
-    "asin": "B0B4V3V8NC",
-    "title": "Jack & Jones Herren Jjethan Tee Ss Crew Neck 3pk Mp Noos T-Shirt (3er …",
-    "category": "Lebensmittel & Drinks",
-    "price": 13.86,
-    "checkedAt": "2026-12-25T22:13:45.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0B4V3V8NC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T22:20:21.479Z"
   }
 ]
