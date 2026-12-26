@@ -1,5 +1,42 @@
 [
   {
+    "id": "auto-b0gzsqdd9v",
+    "asin": "B0GZSQDD9V",
+    "title": "GoPro MISSION 1 Actioncam",
+    "category": "Foto & Video",
+    "price": 469.77,
+    "checkedAt": "2026-12-26T12:39:21.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GZSQDD9V.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T12:41:26.660Z"
+  },
+  {
+    "id": "auto-b071shl2qf",
+    "asin": "B071SHL2QF",
+    "title": "Samsung NZ64M3NM1BB Induktionskochfeld",
+    "category": "Tech",
+    "price": 222.23,
+    "oldPrice": 264.01,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-26T12:39:16.000Z",
+    "image": "https://m.media-amazon.com/images/P/B071SHL2QF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T12:41:17.556Z"
+  },
+  {
+    "id": "auto-b0dbw6r17n",
+    "asin": "B0DBW6R17N",
+    "title": "Midea Universalhalterung PortaSplit",
+    "category": "Tech",
+    "price": 44.18,
+    "oldPrice": 59,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-26T12:34:17.000Z",
+    "image": "https://static.mydealz.de/threads/raw/T4g4D/2902055_1/re/768x768/qt/55/2902055_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T12:41:12.147Z"
+  },
+  {
     "id": "auto-b0czxxvks7",
     "asin": "B0CZXXVKS7",
     "title": "Ninja MAX PRO Heißluftfritteuse AF180EUCP",
