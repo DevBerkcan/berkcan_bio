@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0dkp75trq",
+    "asin": "B0DKP75TRQ",
+    "title": "Homematic IP Heizkörperthermostat Pure, Smart Home, digital, mit App",
+    "category": "Smart Home",
+    "price": 47.22,
+    "checkedAt": "2026-12-26T10:03:11.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DKP75TRQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T10:12:58.686Z"
+  },
+  {
+    "id": "auto-b0gf2x951x",
+    "asin": "B0GF2X951X",
+    "title": "Calvin Klein Herren Runner Sneaker Eva Mesh mit Logo Größe 40",
+    "category": "Mode & Reise",
+    "price": 23.85,
+    "checkedAt": "2026-12-26T10:08:54.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GF2X951X.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T10:12:53.445Z"
+  },
+  {
     "id": "auto-b0czpmcl12",
     "asin": "B0CZPMCL12",
     "title": "adidas Unisex Kids Essentials Kids Leggings diverse Kinder Größen",
@@ -420,7 +442,8 @@
     "price": 11.99,
     "checkedAt": "2026-12-26T00:03:35.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DK4VR9WC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T10:12:44.382Z"
   },
   {
     "id": "auto-b09md8dby6",
@@ -1163,16 +1186,5 @@
     "image": "https://m.media-amazon.com/images/P/B0987W5VK6.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-25T10:29:07.635Z"
-  },
-  {
-    "id": "auto-b0fy3byb7x",
-    "asin": "B0FY3BYB7X",
-    "title": "3x BOSS Herren TShirtRN 3P Classic Dreierpack T-Shirts aus Baumwolle …",
-    "category": "Mode & Reise",
-    "price": 25.45,
-    "checkedAt": "2026-12-25T10:08:33.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FY3BYB7X.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T10:14:18.880Z"
   }
 ]
