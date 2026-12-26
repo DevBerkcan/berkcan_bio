@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0173f8qau",
+    "asin": "B0173F8QAU",
+    "title": "5kg Battle Rasensamen Antizyklisch Garten",
+    "category": "Tech",
+    "price": 12.54,
+    "checkedAt": "2026-12-26T06:30:46.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0173F8QAU.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T06:42:57.215Z"
+  },
+  {
     "id": "auto-b0fpmhn2th",
     "asin": "B0FPMHN2TH",
     "title": "Garmin Fenix 8 pro 47mm",
@@ -1085,16 +1096,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GN24VQ18.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-25T07:17:02.338Z"
-  },
-  {
-    "id": "auto-b09nc3r488",
-    "asin": "B09NC3R488",
-    "title": "9 MILE Vodka 37,5% Vol. mit LED-Beleuchtung - Premium-Vodka, 0,7l",
-    "category": "Tech",
-    "price": 9.99,
-    "checkedAt": "2026-12-25T06:35:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09NC3R488.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T06:47:34.736Z"
   }
 ]
