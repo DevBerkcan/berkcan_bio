@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0dl7rc3cs",
+    "asin": "B0DL7RC3CS",
+    "title": "adidas Herren Adizero SL2 Laufschuhe",
+    "category": "Mode & Reise",
+    "price": 62.93,
+    "checkedAt": "2026-12-26T18:58:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DL7RC3CS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T19:05:20.661Z"
+  },
+  {
+    "id": "auto-b0bgpk4482",
+    "asin": "B0BGPK4482",
+    "title": "Dead Space | PS5 | MM/Saturn/Prime",
+    "category": "Gaming",
+    "price": 19.99,
+    "checkedAt": "2026-12-26T19:00:12.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BGPK4482.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T19:05:13.336Z"
+  },
+  {
     "id": "auto-b0cbptxjjm",
     "asin": "B0CBPTXJJM",
     "title": "Doppelherz Omega-3 1000 vegan - 120 Kapseln Hochdosierte Omega-3",
@@ -954,19 +976,6 @@
     "telegramPostedAt": "2026-12-25T23:04:39.508Z"
   },
   {
-    "id": "auto-b0g2xljr3r",
-    "asin": "B0G2XLJR3R",
-    "title": "LEGO Shrek - Shrek, Donkey & Puss in Boots (72423)",
-    "category": "Spielzeug & LEGO",
-    "price": 72.24,
-    "oldPrice": 119.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-25T18:53:55.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G2XLJR3R.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T22:49:47.677Z"
-  },
-  {
     "id": "auto-b0b4v3v8nc",
     "asin": "B0B4V3V8NC",
     "title": "Jack & Jones Herren Jjethan Tee Ss Crew Neck 3pk Mp Noos T-Shirt (3er …",
@@ -1009,17 +1018,6 @@
     "image": "https://m.media-amazon.com/images/P/B0B8TQ7YRW.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-25T21:50:30.198Z"
-  },
-  {
-    "id": "auto-b0hc4lqxjd",
-    "asin": "B0HC4LQXJD",
-    "title": "Beats 360 - Ohrhörer mit austauschbaren Kissen und …",
-    "category": "Audio",
-    "price": 220.53,
-    "checkedAt": "2026-12-25T18:53:49.000Z",
-    "image": "https://static.mydealz.de/threads/raw/7wbys/2901718_1/re/768x768/qt/55/2901718_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T21:06:31.614Z"
   },
   {
     "id": "auto-b0f6ypjwxk",
@@ -1152,18 +1150,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DXKQRN6C.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-25T19:36:32.466Z"
-  },
-  {
-    "id": "auto-b0fwjgy4zn",
-    "asin": "B0FWJGY4ZN",
-    "title": "adidas Herren Audi Revolut F1 Team Engineers & Marketing Poloshirt",
-    "category": "Tech",
-    "price": 42.45,
-    "oldPrice": 100,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-25T18:59:20.000Z",
-    "image": "https://static.mydealz.de/threads/raw/lbAAZ/2901721_1/re/768x768/qt/55/2901721_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T19:07:04.368Z"
   }
 ]
