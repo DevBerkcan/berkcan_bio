@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0823bgw5q",
+    "asin": "B0823BGW5Q",
+    "title": "Jack & Jones Herren Boxershorts (7er Pack)",
+    "category": "Tech",
+    "price": 22.99,
+    "checkedAt": "2026-12-26T18:00:14.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0823BGW5Q.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T18:06:15.215Z"
+  },
+  {
     "id": "auto-b0c9d4kl9d",
     "asin": "B0C9D4KL9D",
     "title": "Dreo Energiesparender Heizlüfter, 34 dB Leiser 1500W Elektrischer PTC …",
@@ -1165,16 +1176,5 @@
     "image": "https://m.media-amazon.com/images/P/B0D4WSKT76.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-25T18:22:33.038Z"
-  },
-  {
-    "id": "auto-b06wvh1vq3",
-    "asin": "B06WVH1VQ3",
-    "title": "Knipex 03 06 180 T VDE Kombizange 180mm",
-    "category": "Werkzeug",
-    "price": 21.72,
-    "checkedAt": "2026-12-25T18:00:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B06WVH1VQ3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T18:07:46.630Z"
   }
 ]
