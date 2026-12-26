@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b07xh591bh",
+    "asin": "B07XH591BH",
+    "title": "KORG Nu:Tekt NTS-1 Digital Synth Kit",
+    "category": "Tech",
+    "price": 99.5,
+    "oldPrice": 139,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-26T14:22:56.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07XH591BH.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T14:24:49.946Z"
+  },
+  {
     "id": "auto-b0fk1zr2c5",
     "asin": "B0FK1ZR2C5",
     "title": "Mattel Brick Shop Masters of the Universe Clash at Snake Mountain - …",
@@ -1275,16 +1288,5 @@
     "temperature": 261,
     "source": "auto",
     "telegramPostedAt": "2026-12-25T15:10:17.430Z"
-  },
-  {
-    "id": "auto-b0fjrxdpp6",
-    "asin": "B0FJRXDPP6",
-    "title": "REANIMAL - PlayStation 5",
-    "category": "Gaming",
-    "price": 20.9,
-    "checkedAt": "2026-12-25T14:10:16.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FJRXDPP6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T14:11:19.393Z"
   }
 ]
