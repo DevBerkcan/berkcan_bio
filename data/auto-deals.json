@@ -1,5 +1,49 @@
 [
   {
+    "id": "auto-b01elg5yeu",
+    "asin": "B01ELG5YEU",
+    "title": "Risiko - Das Strategiespiel, Brettspiel für die ganze Familie, …",
+    "category": "Spielzeug & LEGO",
+    "price": 29.99,
+    "checkedAt": "2026-12-26T10:28:56.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01ELG5YEU.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T11:41:58.725Z"
+  },
+  {
+    "id": "auto-b015yp7788",
+    "asin": "B015YP7788",
+    "title": "Beurer PO 60 Pulsoximeter mit Bluetooth & App – Sauerstoffsättigung …",
+    "category": "Tech",
+    "price": 35.99,
+    "checkedAt": "2026-12-26T11:30:28.000Z",
+    "image": "https://m.media-amazon.com/images/P/B015YP7788.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T11:41:53.558Z"
+  },
+  {
+    "id": "auto-b0dl9v5wh2",
+    "asin": "B0DL9V5WH2",
+    "title": "THERMOcafé Thermobecher 0,5 l – 9 Std. heiß, 18 Std. kalt, …",
+    "category": "Tech",
+    "price": 13.77,
+    "checkedAt": "2026-12-26T11:31:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DL9V5WH2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T11:41:48.136Z"
+  },
+  {
+    "id": "auto-b08cbdyplz",
+    "asin": "B08CBDYPLZ",
+    "title": "Tommy Hilfiger Herren Cap TH Established Basecamp Schwarz black",
+    "category": "Tech",
+    "price": 26.5,
+    "checkedAt": "2026-12-26T11:39:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08CBDYPLZ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T11:41:43.031Z"
+  },
+  {
     "id": "auto-b0fpnv7h69",
     "asin": "B0FPNV7H69",
     "title": "Beats Powerbeats Fit – Kabellose Workout In-Ear Kopfhörer mit …",
@@ -1120,16 +1164,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CN1J4RV4.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-25T12:57:43.288Z"
-  },
-  {
-    "id": "auto-b0cw1n61jg",
-    "asin": "B0CW1N61JG",
-    "title": "Rieker Herren F4521 Schnürstiefel, Grau, Größe 42",
-    "category": "Tech",
-    "price": 26.44,
-    "checkedAt": "2026-12-25T11:35:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CW1N61JG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T11:43:33.469Z"
   }
 ]
