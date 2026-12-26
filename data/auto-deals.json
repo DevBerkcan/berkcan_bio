@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0f6vy9ckp",
+    "asin": "B0F6VY9CKP",
+    "title": "BOSS Herren Pio 1 10256488 01 Poloshirt",
+    "category": "Tech",
+    "price": 25.34,
+    "oldPrice": 89.95,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-26T07:50:06.000Z",
+    "image": "https://static.mydealz.de/threads/raw/B32g6/2901896_1/re/768x768/qt/55/2901896_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T07:57:57.813Z"
+  },
+  {
     "id": "auto-b0fvy8hfcx",
     "asin": "B0FVY8HFCX",
     "title": "Calvin Klein Herren Retro Runner weiß Größe 43",
@@ -7,7 +20,8 @@
     "price": 28.2,
     "checkedAt": "2026-12-26T07:28:57.000Z",
     "image": "https://m.media-amazon.com/images/P/B0FVY8HFCX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T07:58:06.630Z"
   },
   {
     "id": "auto-b07nw1zh9c",
@@ -17,7 +31,8 @@
     "price": 15.96,
     "checkedAt": "2026-12-26T07:31:21.000Z",
     "image": "https://m.media-amazon.com/images/P/B07NW1ZH9C.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T07:58:02.271Z"
   },
   {
     "id": "auto-b07k769cy2",
@@ -1136,16 +1151,5 @@
     "image": "https://m.media-amazon.com/images/P/B010QC54RK.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-25T08:01:16.119Z"
-  },
-  {
-    "id": "auto-b07w1jf5tf",
-    "asin": "B07W1JF5TF",
-    "title": "Rowenta DW4320D1 Dampfbügeleisen 2500 W, 250 ml Tank – 27,99 € inkl. …",
-    "category": "Haushalt",
-    "price": 27.99,
-    "checkedAt": "2026-12-25T07:45:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07W1JF5TF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T07:46:24.297Z"
   }
 ]
