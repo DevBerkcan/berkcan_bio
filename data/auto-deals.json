@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0173f8tr0",
+    "asin": "B0173F8TR0",
+    "title": "Antizyklisch 5kg Rasensamen mit Dünger Semillas Batlle Rasenreparatur …",
+    "category": "Tech",
+    "price": 12.37,
+    "checkedAt": "2026-12-26T09:29:13.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0173F8TR0.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T09:42:59.273Z"
+  },
+  {
+    "id": "auto-b0hd1kymwn",
+    "asin": "B0HD1KYMWN",
+    "title": "Homematic IP",
+    "category": "Tech",
+    "price": 39.97,
+    "checkedAt": "2026-12-26T09:40:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HD1KYMWN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T09:42:52.627Z"
+  },
+  {
     "id": "auto-b0031yltsy",
     "asin": "B0031YLTSY",
     "title": "Duracell AAA-Akkus (4 Stück, 900 mAh)",
@@ -310,7 +332,8 @@
     "price": 21.26,
     "checkedAt": "2026-12-26T01:32:08.000Z",
     "image": "https://m.media-amazon.com/images/P/B0GF73VMVK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T09:42:47.348Z"
   },
   {
     "id": "auto-b00bxvhhq0",
@@ -1155,16 +1178,5 @@
     "image": "https://static.mydealz.de/threads/raw/SZDAV/2901518_1/re/768x768/qt/55/2901518_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-25T09:59:15.831Z"
-  },
-  {
-    "id": "auto-b07g978bxq",
-    "asin": "B07G978BXQ",
-    "title": "Knipex Zangenschlüssel 250mm (86 02 250 SB),",
-    "category": "Werkzeug",
-    "price": 40.29,
-    "checkedAt": "2026-12-25T09:29:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07G978BXQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T09:29:41.847Z"
   }
 ]
