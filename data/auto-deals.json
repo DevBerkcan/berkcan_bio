@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0fpmhn2th",
+    "asin": "B0FPMHN2TH",
+    "title": "Garmin Fenix 8 pro 47mm",
+    "category": "Tech",
+    "price": 607.2,
+    "checkedAt": "2026-12-26T06:24:40.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPMHN2TH.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T06:27:53.918Z"
+  },
+  {
     "id": "auto-b0f2fsxbjk",
     "asin": "B0F2FSXBJK",
     "title": "Thrustmaster T98 Ferrari 296 GTS - Rennlenkrad und Pedalset - PC Xbox …",
@@ -1085,16 +1096,5 @@
     "image": "https://m.media-amazon.com/images/P/B09NC3R488.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-25T06:47:34.736Z"
-  },
-  {
-    "id": "auto-b00it1d2mu",
-    "asin": "B00IT1D2MU",
-    "title": "Versace Bright Crystal Deodorant Stick (50 ml)",
-    "category": "Tech",
-    "price": 12.87,
-    "checkedAt": "2026-12-25T06:19:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00IT1D2MU.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T06:32:50.775Z"
   }
 ]
