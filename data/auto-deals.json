@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0bsls6yrg",
+    "asin": "B0BSLS6YRG",
+    "title": "MSI MAG CORELIQUID A13 360 WHITE - AIO CPU-Wasserkühlung",
+    "category": "Tech",
+    "price": 54.25,
+    "checkedAt": "2026-12-26T22:54:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BSLS6YRG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T23:02:39.933Z"
+  },
+  {
     "id": "auto-b0cp42lzpl",
     "asin": "B0CP42LZPL",
     "title": "Play-Doh Fantastischer Party Pack",
@@ -1123,27 +1134,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DC71V3ZD.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-25T23:19:30.897Z"
-  },
-  {
-    "id": "auto-b0b4ss2dns",
-    "asin": "B0B4SS2DNS",
-    "title": "Thrustmaster TCA Captain Pack X Airbus Edition - XBOX & PC",
-    "category": "Gaming",
-    "price": 206.76,
-    "checkedAt": "2026-12-25T22:56:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0B4SS2DNS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T23:04:44.937Z"
-  },
-  {
-    "id": "auto-b099s5qq54",
-    "asin": "B099S5QQ54",
-    "title": "Lee Herren Jeans Straight Fit Extreme Motion Regular Passform",
-    "category": "Mode & Reise",
-    "price": 41.52,
-    "checkedAt": "2026-12-25T22:59:59.000Z",
-    "image": "https://m.media-amazon.com/images/P/B099S5QQ54.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T23:04:39.508Z"
   }
 ]
