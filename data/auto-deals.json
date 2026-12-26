@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0cp429hch",
+    "asin": "B0CP429HCH",
+    "title": "Play-Doh Werkbank Spielset, 5 x 56 g Dosen Modelliermasse in bunten …",
+    "category": "Spielzeug & LEGO",
+    "price": 10.99,
+    "checkedAt": "2026-12-26T14:38:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CP429HCH.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T16:22:57.426Z"
+  },
+  {
     "id": "auto-b0cd2fv43p",
     "asin": "B0CD2FV43P",
     "title": "Tesori d'Oriente EDT Byzantium",
@@ -1077,17 +1088,6 @@
     "telegramPostedAt": "2026-12-25T20:35:28.384Z"
   },
   {
-    "id": "auto-b0dk374qgf",
-    "asin": "B0DK374QGF",
-    "title": "LEGO 40743 | Weihnachtsgesteck | 433 Teile",
-    "category": "Spielzeug & LEGO",
-    "price": 19.99,
-    "checkedAt": "2026-12-25T16:17:57.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DK374QGF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T20:06:06.735Z"
-  },
-  {
     "id": "auto-b0crrwy334",
     "asin": "B0CRRWY334",
     "title": "Kärcher Hochdruckreiniger K 4 Classic, Druck: max. 130 bar",
@@ -1244,16 +1244,5 @@
     "image": "https://m.media-amazon.com/images/P/B09PZ7T8LF.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-25T16:39:04.691Z"
-  },
-  {
-    "id": "auto-b00932vks2",
-    "asin": "B00932VKS2",
-    "title": "Doppio Passo Primitivo Puglia, Rotwein Italien, 6 x 750ml",
-    "category": "Tech",
-    "price": 29.41,
-    "checkedAt": "2026-12-25T16:15:26.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00932VKS2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T16:24:14.358Z"
   }
 ]
