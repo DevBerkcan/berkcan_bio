@@ -1,5 +1,60 @@
 [
   {
+    "id": "auto-b0fvy8hfcx",
+    "asin": "B0FVY8HFCX",
+    "title": "Calvin Klein Herren Retro Runner weiß Größe 43",
+    "category": "Tech",
+    "price": 28.2,
+    "checkedAt": "2026-12-26T07:28:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FVY8HFCX.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b07nw1zh9c",
+    "asin": "B07NW1ZH9C",
+    "title": "ONLY Onlroyal High Waist Skinny Fit Größe L",
+    "category": "Tech",
+    "price": 15.96,
+    "checkedAt": "2026-12-26T07:31:21.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07NW1ZH9C.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b07k769cy2",
+    "asin": "B07K769CY2",
+    "title": "Brennenstuhl Steckdosenleiste Ecolor 4-Fach mit USB",
+    "category": "Smart Home",
+    "price": 10.23,
+    "checkedAt": "2026-12-26T07:33:08.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07K769CY2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T07:43:07.587Z"
+  },
+  {
+    "id": "auto-b00k3lhvv2",
+    "asin": "B00K3LHVV2",
+    "title": "VICTORINOX Evolution 18",
+    "category": "Tech",
+    "price": 36.28,
+    "checkedAt": "2026-12-26T07:41:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00K3LHVV2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T07:43:01.142Z"
+  },
+  {
+    "id": "auto-b0cvxsk4d3",
+    "asin": "B0CVXSK4D3",
+    "title": "Philips OneBlade Original 360-Klingen, passend für alle OneBlade und …",
+    "subtitle": "🔥 270° bei mydealz",
+    "category": "Tech",
+    "price": 27.42,
+    "checkedAt": "2026-12-26T07:34:49.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CVXSK4D3.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 270,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T07:42:55.633Z"
+  },
+  {
     "id": "auto-b096mz8j7q",
     "asin": "B096MZ8J7Q",
     "title": "Swarovski Hyperbola Armreif, Roségold-Legierungsschicht mit …",
@@ -1081,28 +1136,6 @@
     "image": "https://m.media-amazon.com/images/P/B010QC54RK.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-25T08:01:16.119Z"
-  },
-  {
-    "id": "auto-b001oc6ck0",
-    "asin": "B001OC6CK0",
-    "title": "Continental Gatorskin Rennradreifen 25-622 (28 Zoll)",
-    "category": "Tech",
-    "price": 26.4,
-    "checkedAt": "2026-12-25T07:37:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B001OC6CK0.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T07:46:34.832Z"
-  },
-  {
-    "id": "auto-b0cflgttzc",
-    "asin": "B0CFLGTTZC",
-    "title": "6x Duschdas Care Duschgel Kokos & Sheabutter",
-    "category": "Beauty & Pflege",
-    "price": 5.7,
-    "checkedAt": "2026-12-25T07:40:43.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CFLGTTZC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T07:46:29.655Z"
   },
   {
     "id": "auto-b07w1jf5tf",
