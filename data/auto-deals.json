@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b016b5z70u",
+    "asin": "B016B5Z70U",
+    "title": "Milka Feine Kugeln Alpenmilch, Ideal für die Festtage, 900 g",
+    "category": "Tech",
+    "price": 14.99,
+    "checkedAt": "2026-12-26T21:04:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B016B5Z70U.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T21:18:50.121Z"
+  },
+  {
+    "id": "auto-b0fk5v73dh",
+    "asin": "B0FK5V73DH",
+    "title": "Target Darts Hydro 90% Tungsten Steeldarts",
+    "category": "Tech",
+    "price": 31.95,
+    "checkedAt": "2026-12-26T21:14:44.000Z",
+    "image": "https://static.mydealz.de/threads/raw/FM1Xd/2902251_1/re/768x768/qt/55/2902251_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T21:18:44.787Z"
+  },
+  {
     "id": "auto-b0g43ydlg7",
     "asin": "B0G43YDLG7",
     "title": "Barbie Malibu Limitless Adventure – Traumhafte Barbie Puppe mit vielen …",
@@ -1097,27 +1119,5 @@
     "image": "https://m.media-amazon.com/images/P/B0B8TQ7YRW.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-25T21:50:30.198Z"
-  },
-  {
-    "id": "auto-b0dwf1s7nt",
-    "asin": "B0DWF1S7NT",
-    "title": "LEGO Speed Champions Porsche 911 GT3 RS Supersportwagen 77239 |",
-    "category": "Spielzeug & LEGO",
-    "price": 16.99,
-    "checkedAt": "2026-12-25T21:03:57.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DWF1S7NT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T21:05:54.735Z"
-  },
-  {
-    "id": "auto-b0d3jhb24q",
-    "asin": "B0D3JHB24Q",
-    "title": "Beats Solo Buds Kabellose In-Ear Kopfhörer, 18 Std. Akku - Mattschwarz …",
-    "category": "Audio",
-    "price": 49,
-    "checkedAt": "2026-12-25T21:04:55.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D3JHB24Q.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T21:05:43.822Z"
   }
 ]
