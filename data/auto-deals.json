@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0g3pk6k98",
+    "asin": "B0G3PK6K98",
+    "title": "Only & Sons Herren Weste Jacke Größe M",
+    "category": "Mode & Reise",
+    "price": 16.13,
+    "checkedAt": "2026-12-26T14:23:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G3PK6K98.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T14:39:40.592Z"
+  },
+  {
+    "id": "auto-b0cnrnfmmt",
+    "asin": "B0CNRNFMMT",
+    "title": "Aulos Elite 302B Sopran-Blockflöte",
+    "category": "Tech",
+    "price": 7.91,
+    "oldPrice": 14.89,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-26T14:37:28.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CNRNFMMT.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T14:39:35.106Z"
+  },
+  {
     "id": "auto-b07xh591bh",
     "asin": "B07XH591BH",
     "title": "KORG Nu:Tekt NTS-1 Digital Synth Kit",
