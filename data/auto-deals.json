@@ -145,7 +145,8 @@
     "price": 25.47,
     "checkedAt": "2026-12-26T00:10:21.000Z",
     "image": "https://m.media-amazon.com/images/P/B000LFSHY0.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T08:13:15.542Z"
   },
   {
     "id": "auto-b0czs3std8",
@@ -241,7 +242,8 @@
     "price": 13.49,
     "checkedAt": "2026-12-26T00:50:20.000Z",
     "image": "https://m.media-amazon.com/images/P/B00BXVHHQ0.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T08:13:06.586Z"
   },
   {
     "id": "auto-b0ccry2nvy",
@@ -251,7 +253,8 @@
     "price": 37.99,
     "checkedAt": "2026-12-26T00:35:47.000Z",
     "image": "https://m.media-amazon.com/images/P/B0CCRY2NVY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T08:13:10.914Z"
   },
   {
     "id": "auto-b0d37h1t6h",
@@ -1116,40 +1119,5 @@
     "image": "https://m.media-amazon.com/images/P/B07RL8H55Z.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-25T08:45:26.628Z"
-  },
-  {
-    "id": "auto-b0cpmb2k4t",
-    "asin": "B0CPMB2K4T",
-    "title": "Igloo Wine Tumbler 10 Isolierter Weinbecher",
-    "category": "Tech",
-    "price": 5.73,
-    "checkedAt": "2026-12-25T08:08:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CPMB2K4T.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T08:16:02.730Z"
-  },
-  {
-    "id": "auto-b0fy6vz15t",
-    "asin": "B0FY6VZ15T",
-    "title": "BOSS Herren Chino_Slim 10242156 01",
-    "category": "Tech",
-    "price": 30.15,
-    "oldPrice": 119.95,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-25T08:10:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FY6VZ15T.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T08:15:57.581Z"
-  },
-  {
-    "id": "auto-b010qc54rk",
-    "asin": "B010QC54RK",
-    "title": "ONLY Onlroyal High Waist Skinny Fit Hose M 30",
-    "category": "Tech",
-    "price": 9.56,
-    "checkedAt": "2026-12-25T07:58:06.000Z",
-    "image": "https://m.media-amazon.com/images/P/B010QC54RK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T08:01:16.119Z"
   }
 ]
