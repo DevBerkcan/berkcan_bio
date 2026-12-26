@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b096mz8j7q",
+    "asin": "B096MZ8J7Q",
+    "title": "Swarovski Hyperbola Armreif, Roségold-Legierungsschicht mit …",
+    "subtitle": "🔥 233° bei mydealz",
+    "category": "Tech",
+    "price": 76.11,
+    "checkedAt": "2026-12-26T07:21:48.000Z",
+    "image": "https://m.media-amazon.com/images/P/B096MZ8J7Q.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 233,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T07:28:02.857Z"
+  },
+  {
     "id": "auto-b0b71vwhjn",
     "asin": "B0B71VWHJN",
     "title": "Philips Sonicare DiamondClean 9000 elektrische Zahnbürsten 2x Schwarz",
@@ -137,7 +150,8 @@
     "price": 22.6,
     "checkedAt": "2026-12-26T01:30:20.000Z",
     "image": "https://static.mydealz.de/threads/raw/DzlQb/2901841_1/re/768x768/qt/55/2901841_1.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T07:28:07.842Z"
   },
   {
     "id": "auto-b0gf73vmvk",
@@ -1100,16 +1114,5 @@
     "image": "https://m.media-amazon.com/images/P/B07W1JF5TF.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-25T07:46:24.297Z"
-  },
-  {
-    "id": "auto-b0gxbcsgyq",
-    "asin": "B0GXBCSGYQ",
-    "title": "Neo Geo AES+ Konsole schwarz inkl. Arcade Stick [PLAION]",
-    "category": "Tech",
-    "price": 199.99,
-    "checkedAt": "2026-12-25T07:22:42.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GXBCSGYQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T07:31:42.154Z"
   }
 ]
