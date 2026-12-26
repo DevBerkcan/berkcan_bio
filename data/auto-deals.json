@@ -1,5 +1,53 @@
 [
   {
+    "id": "auto-b0fpnv7h69",
+    "asin": "B0FPNV7H69",
+    "title": "Beats Powerbeats Fit – Kabellose Workout In-Ear Kopfhörer mit …",
+    "category": "Audio",
+    "price": 109,
+    "checkedAt": "2026-12-26T10:59:23.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPNV7H69.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T11:12:24.074Z"
+  },
+  {
+    "id": "auto-b0frspwp2l",
+    "asin": "B0FRSPWP2L",
+    "title": "KS Tools Mini-Wasserpumpenzange",
+    "category": "Werkzeug",
+    "price": 7.5,
+    "checkedAt": "2026-12-26T11:08:21.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FRSPWP2L.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T11:12:18.808Z"
+  },
+  {
+    "id": "auto-b01h6kxgdy",
+    "asin": "B01H6KXGDY",
+    "title": "Thrustmaster T16000M FCS HOTAS Flugsimulator-Set",
+    "category": "Tech",
+    "price": 102.14,
+    "oldPrice": 120.71,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-26T11:01:07.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01H6KXGDY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T11:12:12.909Z"
+  },
+  {
+    "id": "auto-b0cpq7rf6z",
+    "asin": "B0CPQ7RF6Z",
+    "title": "Turtle Beach VelocityOne Flightdeck",
+    "category": "Tech",
+    "price": 249,
+    "oldPrice": 372.89,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-26T11:05:50.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CPQ7RF6Z.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T11:12:07.605Z"
+  },
+  {
     "id": "auto-b08gz7h388",
     "asin": "B08GZ7H388",
     "title": "Fisher-Price, GRP99 Traumhaftes WolkenMobile und Spieluhr mit …",
@@ -1105,27 +1153,5 @@
     "image": "https://static.mydealz.de/threads/raw/yfudF/2901567_1/re/768x768/qt/55/2901567_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-25T11:28:39.121Z"
-  },
-  {
-    "id": "auto-b0dj3grss9",
-    "asin": "B0DJ3GRSS9",
-    "title": "Teddy Swims – I've Tried Everything But Therapy (Part 2) [prime]",
-    "category": "Tech",
-    "price": 12.99,
-    "checkedAt": "2026-12-25T10:59:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DJ3GRSS9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T11:13:53.170Z"
-  },
-  {
-    "id": "auto-b0dyjycqn2",
-    "asin": "B0DYJYCQN2",
-    "title": "Minecraft-Creeper-LED-Glitzerkugel / Schneekugel / Gaming Merchandise …",
-    "category": "Gaming",
-    "price": 29.99,
-    "checkedAt": "2026-12-25T11:10:36.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DYJYCQN2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T11:13:47.372Z"
   }
 ]
