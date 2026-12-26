@@ -1,5 +1,25 @@
 [
   {
+    "id": "auto-b0dm61gv44",
+    "asin": "B0DM61GV44",
+    "title": "ROBOTIME 3D Puzzle MR01X - Doppelset zum Preis von einem",
+    "category": "Spielzeug & LEGO",
+    "price": 61.74,
+    "checkedAt": "2026-12-25T22:46:31.000Z",
+    "image": "https://static.mydealz.de/threads/raw/dx6Wy/2901792_1/re/768x768/qt/55/2901792_1.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0dk4vr9wc",
+    "asin": "B0DK4VR9WC",
+    "title": "6er-Pack adidas Unisex Linear gepolsterte Crew Socken gemischt 11,99€ …",
+    "category": "Audio",
+    "price": 11.99,
+    "checkedAt": "2026-12-26T00:03:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DK4VR9WC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b09md8dby6",
     "asin": "B09MD8DBY6",
     "title": "KÄRCHER Nass-/Trockensauger WD 3 S V-17/4/20, 1.000 Watt",
@@ -987,16 +1007,5 @@
     "image": "https://m.media-amazon.com/images/P/B0BGXN63ZS.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-25T06:18:03.007Z"
-  },
-  {
-    "id": "auto-b0c815wy3z",
-    "asin": "B0C815WY3Z",
-    "title": "PHILIPS OneBlade 360 Face - elektrischer Rasierer & Trimmer, 2x 360 …",
-    "category": "Beauty & Pflege",
-    "price": 29.99,
-    "checkedAt": "2026-12-25T00:13:45.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C815WY3Z.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T06:18:07.416Z"
   }
 ]
