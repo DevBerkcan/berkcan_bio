@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0cjw8td33",
+    "asin": "B0CJW8TD33",
+    "title": "Under Armour Herren Boxed Sports Updated Shirt Gr S bis XXL auch in …",
+    "category": "Tech",
+    "price": 13.97,
+    "checkedAt": "2026-12-26T08:28:03.000Z",
+    "image": "https://static.mydealz.de/threads/raw/LANh0/2901911_1/re/768x768/qt/55/2901911_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T08:43:15.095Z"
+  },
+  {
     "id": "auto-b0f1wyxfz6",
     "asin": "B0F1WYXFZ6",
     "title": "adidas Predator Club Fold-Over Tongue FG/MG Fußballschuhe",
@@ -318,7 +329,8 @@
     "price": 63.99,
     "checkedAt": "2026-12-25T23:51:08.000Z",
     "image": "https://m.media-amazon.com/images/P/B09MD8DBY6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-26T08:43:19.612Z"
   },
   {
     "id": "auto-b0cytc7fg5",
@@ -1131,16 +1143,5 @@
     "image": "https://m.media-amazon.com/images/P/B099QBJYB9.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-25T09:14:53.169Z"
-  },
-  {
-    "id": "auto-b07rl8h55z",
-    "asin": "B07RL8H55Z",
-    "title": "Elgato Stream Deck XL, erweiterter Studio-Controller, 32 Tasten",
-    "category": "Gaming",
-    "price": 187.99,
-    "checkedAt": "2026-12-25T08:34:49.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07RL8H55Z.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-25T08:45:26.628Z"
   }
 ]
