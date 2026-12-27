@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0bt8bhpcq",
+    "asin": "B0BT8BHPCQ",
+    "title": "PLAYMOBIL Cars 71343 Magnum, p.i. Ferrari 308 GTS Quattrovalvole …",
+    "category": "Spielzeug & LEGO",
+    "price": 39.99,
+    "checkedAt": "2026-12-27T09:12:56.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BT8BHPCQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T10:23:27.093Z"
+  },
+  {
     "id": "auto-b0gc193kxb",
     "asin": "B0GC193KXB",
     "title": "Mattel KPop Demon Hunters 10 cm Sammelfigur",
@@ -907,17 +918,6 @@
     "telegramPostedAt": "2026-12-26T11:12:07.605Z"
   },
   {
-    "id": "auto-b00mfehqj2",
-    "asin": "B00MFEHQJ2",
-    "title": "Rowenta Instant Comfort Aqua, Heizlüfter mit zwei Heizstufen",
-    "category": "Haushalt",
-    "price": 47.49,
-    "checkedAt": "2026-12-26T10:20:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00MFEHQJ2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T10:27:53.664Z"
-  },
-  {
     "id": "auto-b0758kwmz9",
     "asin": "B0758KWMZ9",
     "title": "Homematic IP Temperatur-/Luftfeuchtigkeitssensor außen",
@@ -927,16 +927,5 @@
     "image": "https://m.media-amazon.com/images/P/B0758KWMZ9.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-26T10:27:44.418Z"
-  },
-  {
-    "id": "auto-b0gf2x951x",
-    "asin": "B0GF2X951X",
-    "title": "Calvin Klein Herren Runner Sneaker Eva Mesh mit Logo Größe 40",
-    "category": "Mode & Reise",
-    "price": 23.85,
-    "checkedAt": "2026-12-26T10:08:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GF2X951X.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T10:12:53.445Z"
   }
 ]
