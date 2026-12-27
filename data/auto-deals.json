@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0fp4dntgy",
+    "asin": "B0FP4DNTGY",
+    "title": "Masters of the Universe Power Sword Slash He-Man Feature Figur mit …",
+    "category": "Spielzeug & LEGO",
+    "price": 5.35,
+    "checkedAt": "2026-12-27T02:24:55.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FP4DNTGY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T07:54:26.743Z"
+  },
+  {
+    "id": "auto-b08jqygmgx",
+    "asin": "B08JQYGMGX",
+    "title": "deuter Futura Pro 36 Wanderrucksack (Black-graphite)",
+    "category": "Sport & Outdoor",
+    "price": 104.98,
+    "checkedAt": "2026-12-27T07:44:21.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08JQYGMGX.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T07:54:21.457Z"
+  },
+  {
     "id": "auto-b08dl21ngz",
     "asin": "B08DL21NGZ",
     "title": "Russell Hobbs Wasserkocher Glas, 1,7 l, 2400 Watt, Trasparente und …",
@@ -873,29 +895,5 @@
     "image": "https://m.media-amazon.com/images/P/B01HMZLR1G.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-26T08:28:19.032Z"
-  },
-  {
-    "id": "auto-b0f6vy9ckp",
-    "asin": "B0F6VY9CKP",
-    "title": "BOSS Herren Pio 1 10256488 01 Poloshirt",
-    "category": "Tech",
-    "price": 25.34,
-    "oldPrice": 89.95,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-26T07:50:06.000Z",
-    "image": "https://static.mydealz.de/threads/raw/B32g6/2901896_1/re/768x768/qt/55/2901896_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T07:57:57.813Z"
-  },
-  {
-    "id": "auto-b00k3lhvv2",
-    "asin": "B00K3LHVV2",
-    "title": "VICTORINOX Evolution 18",
-    "category": "Tech",
-    "price": 36.28,
-    "checkedAt": "2026-12-26T07:41:25.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00K3LHVV2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T07:43:01.142Z"
   }
 ]
