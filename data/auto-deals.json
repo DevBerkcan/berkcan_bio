@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b00we3ue2u",
+    "asin": "B00WE3UE2U",
+    "title": "Bodum Canteen 0.1 Espresso 6er Pack",
+    "category": "Küche",
+    "price": 16.07,
+    "checkedAt": "2026-12-27T22:17:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00WE3UE2U.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T22:31:36.612Z"
+  },
+  {
     "id": "auto-b0g4nf3qgt",
     "asin": "B0G4NF3QGT",
     "title": "Hasbro Beyblade X Clip & Rip Starter-Set mit Blast Pegasus A Tr …",
@@ -882,16 +893,5 @@
     "image": "https://m.media-amazon.com/images/P/B0BSLS6YRG.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-26T23:02:39.933Z"
-  },
-  {
-    "id": "auto-b07cw2q3k3",
-    "asin": "B07CW2Q3K3",
-    "title": "ONLY & SONS Herren Jeans Onsloom Dark Blue Jog Pk 3631 Noos",
-    "category": "Mode & Reise",
-    "price": 15.96,
-    "checkedAt": "2026-12-26T22:23:12.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07CW2Q3K3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T22:33:00.864Z"
   }
 ]
