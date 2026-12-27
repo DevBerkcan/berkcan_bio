@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b000vjc99u",
+    "asin": "B000VJC99U",
+    "title": "Hailo K70 Alu-Klapptritt 2-stufig",
+    "category": "Tech",
+    "price": 37.54,
+    "checkedAt": "2026-12-27T18:37:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000VJC99U.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T18:48:36.759Z"
+  },
+  {
+    "id": "auto-b0czllmcwq",
+    "asin": "B0CZLLMCWQ",
+    "title": "Adidas Unisex Classic Daily Backpack, Rucksack, schwarz und grau, …",
+    "category": "Sport & Outdoor",
+    "price": 9.86,
+    "checkedAt": "2026-12-27T18:40:53.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CZLLMCWQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T18:48:31.238Z"
+  },
+  {
     "id": "auto-b07ml9y955",
     "asin": "B07ML9Y955",
     "title": "Dark Souls Trilogy",
@@ -838,17 +860,6 @@
     "telegramPostedAt": "2026-12-26T20:19:20.556Z"
   },
   {
-    "id": "auto-b0cptcqd2w",
-    "asin": "B0CPTCQD2W",
-    "title": "Mattel Games UNO House Rules Kartenspiel",
-    "category": "Spielzeug & LEGO",
-    "price": 5.34,
-    "checkedAt": "2026-12-26T18:40:23.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CPTCQD2W.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T20:04:21.687Z"
-  },
-  {
     "id": "auto-b09wrhzwnl",
     "asin": "B09WRHZWNL",
     "title": "EMSA CLIP & CLOSE 0,7 l, Edelstahl-Frischhaltedose N1150200",
@@ -904,16 +915,5 @@
     "image": "https://m.media-amazon.com/images/P/B0BGPK4482.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-26T19:05:13.336Z"
-  },
-  {
-    "id": "auto-b0cbptxjjm",
-    "asin": "B0CBPTXJJM",
-    "title": "Doppelherz Omega-3 1000 vegan - 120 Kapseln Hochdosierte Omega-3",
-    "category": "Tech",
-    "price": 15.03,
-    "checkedAt": "2026-12-26T18:46:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CBPTXJJM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T18:50:27.019Z"
   }
 ]
