@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0gc193kxb",
+    "asin": "B0GC193KXB",
+    "title": "Mattel KPop Demon Hunters 10 cm Sammelfigur",
+    "category": "Spielzeug & LEGO",
+    "price": 9.99,
+    "checkedAt": "2026-12-27T08:44:18.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GC193KXB.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T09:53:58.888Z"
+  },
+  {
+    "id": "auto-b0h6xpb6g3",
+    "asin": "B0H6XPB6G3",
+    "title": "Poco F9 Ultra, Smartphone 12+256 GB, Black, 8050mAh Akku, 100W Laden",
+    "category": "Smartphone & Tablet",
+    "price": 675.29,
+    "checkedAt": "2026-12-27T09:50:19.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H6XPB6G3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T09:53:53.507Z"
+  },
+  {
     "id": "auto-b0fpxhbqsm",
     "asin": "B0FPXHBQSM",
     "title": "LEGO Ninjago - Kais und Coles Kombi-Flitzer 71864",
@@ -927,49 +949,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GF2X951X.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-26T10:12:53.445Z"
-  },
-  {
-    "id": "auto-b0czpmcl12",
-    "asin": "B0CZPMCL12",
-    "title": "adidas Unisex Kids Essentials Kids Leggings diverse Kinder Größen",
-    "category": "Tech",
-    "price": 12.49,
-    "checkedAt": "2026-12-26T09:42:36.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CZPMCL12.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T09:57:51.693Z"
-  },
-  {
-    "id": "auto-b09z27whj1",
-    "asin": "B09Z27WHJ1",
-    "title": "Bosch Professional Trockenbauschleifer GTR 55-225",
-    "category": "Werkzeug",
-    "price": 219.99,
-    "checkedAt": "2026-12-26T09:44:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09Z27WHJ1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T09:57:46.302Z"
-  },
-  {
-    "id": "auto-b0hczhkzck",
-    "asin": "B0HCZHKZCK",
-    "title": "Bosch Serie 4 Wärmepumpentrockner 8 kg Weiß WQA233MAX",
-    "category": "Haushalt",
-    "price": 460.39,
-    "checkedAt": "2026-12-26T09:48:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HCZHKZCK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T09:57:41.145Z"
-  },
-  {
-    "id": "auto-b0hd1kymwn",
-    "asin": "B0HD1KYMWN",
-    "title": "Homematic IP",
-    "category": "Tech",
-    "price": 39.97,
-    "checkedAt": "2026-12-26T09:40:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HD1KYMWN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T09:42:52.627Z"
   }
 ]
