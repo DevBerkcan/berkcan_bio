@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b01kxqbqpi",
+    "asin": "B01KXQBQPI",
+    "title": "R.E.M. - Out Of Time (25th Anniversary Edition) (Vinyl)",
+    "category": "Tech",
+    "price": 14.99,
+    "checkedAt": "2026-12-27T10:21:24.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01KXQBQPI.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T10:38:14.587Z"
+  },
+  {
     "id": "auto-b0bt8bhpcq",
     "asin": "B0BT8BHPCQ",
     "title": "PLAYMOBIL Cars 71343 Magnum, p.i. Ferrari 308 GTS Quattrovalvole …",
@@ -826,17 +837,6 @@
     "telegramPostedAt": "2026-12-26T11:56:51.338Z"
   },
   {
-    "id": "auto-b01elg5yeu",
-    "asin": "B01ELG5YEU",
-    "title": "Risiko - Das Strategiespiel, Brettspiel für die ganze Familie, …",
-    "category": "Spielzeug & LEGO",
-    "price": 29.99,
-    "checkedAt": "2026-12-26T10:28:56.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01ELG5YEU.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T11:41:58.725Z"
-  },
-  {
     "id": "auto-b015yp7788",
     "asin": "B015YP7788",
     "title": "Beurer PO 60 Pulsoximeter mit Bluetooth & App – Sauerstoffsättigung …",
@@ -916,16 +916,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CPQ7RF6Z.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-26T11:12:07.605Z"
-  },
-  {
-    "id": "auto-b0758kwmz9",
-    "asin": "B0758KWMZ9",
-    "title": "Homematic IP Temperatur-/Luftfeuchtigkeitssensor außen",
-    "category": "Tech",
-    "price": 41.76,
-    "checkedAt": "2026-12-26T10:23:52.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0758KWMZ9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T10:27:44.418Z"
   }
 ]
