@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b07dy2m7vr",
+    "asin": "B07DY2M7VR",
+    "title": "Balisto Yoberry Schokoriegel, Joghurt-Beeren Getreide, 20 x 37g (740g) …",
+    "category": "Lebensmittel & Drinks",
+    "price": 7.66,
+    "checkedAt": "2026-12-27T13:19:40.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07DY2M7VR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T13:21:33.322Z"
+  },
+  {
     "id": "auto-b09798h49f",
     "asin": "B09798H49F",
     "title": "ROTTO Fahrrad-Satteltasche in Schwarz",
@@ -821,18 +832,5 @@
     "image": "https://m.media-amazon.com/images/P/B07XH591BH.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-26T14:24:49.946Z"
-  },
-  {
-    "id": "auto-b07hcvx5wq",
-    "asin": "B07HCVX5WQ",
-    "title": "BLANCO FONTAS II Filter Küchenarmatur Anthrazit",
-    "category": "Tech",
-    "price": 145,
-    "oldPrice": 230.6,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-26T13:13:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07HCVX5WQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T13:25:50.958Z"
   }
 ]
