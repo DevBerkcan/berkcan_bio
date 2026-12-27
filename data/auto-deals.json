@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0cqtcpws1",
+    "asin": "B0CQTCPWS1",
+    "title": "Die Quacksalber von Quedlinburg Das Duell - Brettspiel, Familienspiel …",
+    "category": "Spielzeug & LEGO",
+    "price": 11.71,
+    "checkedAt": "2026-12-27T10:17:21.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CQTCPWS1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T11:52:54.577Z"
+  },
+  {
+    "id": "auto-b07hbm5b41",
+    "asin": "B07HBM5B41",
+    "title": "Melitta Barista Crema, Kaffeebohnen, Stärke 3/5, 1KG",
+    "category": "Lebensmittel & Drinks",
+    "price": 11.69,
+    "checkedAt": "2026-12-27T11:47:34.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07HBM5B41.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T11:52:49.254Z"
+  },
+  {
     "id": "auto-b0bgl9zgpb",
     "asin": "B0BGL9ZGPB",
     "title": "Pegasus Spiele Dorfromantik – Das Brettspiel, Spiel des Jahres 2023",
@@ -851,42 +873,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CZXXVKS7.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-26T12:26:28.221Z"
-  },
-  {
-    "id": "auto-b0fs24gd12",
-    "asin": "B0FS24GD12",
-    "title": "Turtle Beach PlayTrek Hartschalen-Reiseetui",
-    "subtitle": "🔥 190° bei mydealz",
-    "category": "Tech",
-    "price": 14.99,
-    "checkedAt": "2026-12-26T11:45:31.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FS24GD12.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 190,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T11:56:56.915Z"
-  },
-  {
-    "id": "auto-b0gzztg9vs",
-    "asin": "B0GZZTG9VS",
-    "title": "Roborock Qrevo 2 Pro (Weiß) mit All-in-One-Station",
-    "category": "Tech",
-    "price": 399.98,
-    "oldPrice": 509,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-26T11:46:44.000Z",
-    "image": "https://static.mydealz.de/threads/raw/3B42i/2902032_1/re/768x768/qt/55/2902032_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T11:56:51.338Z"
-  },
-  {
-    "id": "auto-b08cbdyplz",
-    "asin": "B08CBDYPLZ",
-    "title": "Tommy Hilfiger Herren Cap TH Established Basecamp Schwarz black",
-    "category": "Tech",
-    "price": 26.5,
-    "checkedAt": "2026-12-26T11:39:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08CBDYPLZ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T11:41:43.031Z"
   }
 ]
