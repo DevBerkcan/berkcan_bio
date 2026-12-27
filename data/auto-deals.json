@@ -792,19 +792,6 @@
     "telegramPostedAt": "2026-12-26T22:17:52.293Z"
   },
   {
-    "id": "auto-b0fpxgs8z3",
-    "asin": "B0FPXGS8Z3",
-    "title": "LEGO City 60498 Traktor",
-    "category": "Spielzeug & LEGO",
-    "price": 12.99,
-    "oldPrice": 19.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-26T18:53:37.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPXGS8Z3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T22:02:55.499Z"
-  },
-  {
     "id": "auto-b016b5z70u",
     "asin": "B016B5Z70U",
     "title": "Milka Feine Kugeln Alpenmilch, Ideal für die Festtage, 900 g",
@@ -849,17 +836,6 @@
     "telegramPostedAt": "2026-12-26T20:34:16.854Z"
   },
   {
-    "id": "auto-b0fk1bmrqt",
-    "asin": "B0FK1BMRQT",
-    "title": "Mattel Brick Shop Masters of the Universe – Schlacht um Schloss …",
-    "category": "Spielzeug & LEGO",
-    "price": 20.79,
-    "checkedAt": "2026-12-26T18:55:45.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FK1BMRQT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T20:19:20.556Z"
-  },
-  {
     "id": "auto-b09wrhzwnl",
     "asin": "B09WRHZWNL",
     "title": "EMSA CLIP & CLOSE 0,7 l, Edelstahl-Frischhaltedose N1150200",
@@ -880,40 +856,5 @@
     "image": "https://m.media-amazon.com/images/P/B09B8X9RGM.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-26T20:04:07.439Z"
-  },
-  {
-    "id": "auto-b0ftftdtgr",
-    "asin": "B0FTFTDTGR",
-    "title": "LEGO Editions 43018 Lionel Messi – Torjubel",
-    "category": "Spielzeug & LEGO",
-    "price": 79.9,
-    "oldPrice": 179.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-26T18:52:47.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FTFTDTGR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T20:04:00.481Z"
-  },
-  {
-    "id": "auto-b0dl7rc3cs",
-    "asin": "B0DL7RC3CS",
-    "title": "adidas Herren Adizero SL2 Laufschuhe",
-    "category": "Mode & Reise",
-    "price": 62.93,
-    "checkedAt": "2026-12-26T18:58:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DL7RC3CS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T19:05:20.661Z"
-  },
-  {
-    "id": "auto-b0bgpk4482",
-    "asin": "B0BGPK4482",
-    "title": "Dead Space | PS5 | MM/Saturn/Prime",
-    "category": "Gaming",
-    "price": 19.99,
-    "checkedAt": "2026-12-26T19:00:12.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BGPK4482.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T19:05:13.336Z"
   }
 ]
