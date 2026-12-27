@@ -1,5 +1,31 @@
 [
   {
+    "id": "auto-b0fpxgtwzt",
+    "asin": "B0FPXGTWZT",
+    "title": "LEGO Pokémon Bisaflor, Glurak und Turtok (72153) erstmalig unter …",
+    "category": "Spielzeug & LEGO",
+    "price": 494.92,
+    "oldPrice": 649.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-27T17:52:46.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXGTWZT.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T20:32:15.640Z"
+  },
+  {
+    "id": "auto-b0fpxg53k5",
+    "asin": "B0FPXG53K5",
+    "title": "LEGO DC Batman – The Batman Batmobile (76332)",
+    "category": "Spielzeug & LEGO",
+    "price": 18.99,
+    "oldPrice": 29.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-27T19:10:34.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXG53K5.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T20:32:09.847Z"
+  },
+  {
     "id": "auto-b0f9ppn7jf",
     "asin": "B0F9PPN7JF",
     "title": "PELONIS Keramik Heizlüfter Mini 2000W mit Fernbedienung",
@@ -834,16 +860,5 @@
     "image": "https://static.mydealz.de/threads/raw/FM1Xd/2902251_1/re/768x768/qt/55/2902251_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-26T21:18:44.787Z"
-  },
-  {
-    "id": "auto-b0f9sxqt75",
-    "asin": "B0F9SXQT75",
-    "title": "Homematic IP Bewässerungsaktor",
-    "category": "Tech",
-    "price": 78.13,
-    "checkedAt": "2026-12-26T20:19:02.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F9SXQT75.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T20:34:16.854Z"
   }
 ]
