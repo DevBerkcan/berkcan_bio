@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0fpd2rgh3",
+    "asin": "B0FPD2RGH3",
+    "title": "by Amazon Classic Toilettenpapier, 3-lagig, 20 Rollen im Sparabo",
+    "category": "Tech",
+    "price": 7.18,
+    "checkedAt": "2026-12-27T14:38:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPD2RGH3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T14:50:18.963Z"
+  },
+  {
+    "id": "auto-b083dpctqs",
+    "asin": "B083DPCTQS",
+    "title": "Bosch 45x Extra Hard Schrauberbit-Set, 44+1‑tlg.",
+    "category": "Werkzeug",
+    "price": 25.1,
+    "checkedAt": "2026-12-27T14:43:54.000Z",
+    "image": "https://m.media-amazon.com/images/P/B083DPCTQS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T14:50:13.190Z"
+  },
+  {
     "id": "auto-b0gw9j99nl",
     "asin": "B0GW9J99NL",
     "title": "Lenovo Yoga Pen 2 mit Pen Case in Luna Grau",
@@ -790,17 +812,6 @@
     "telegramPostedAt": "2026-12-26T16:37:43.362Z"
   },
   {
-    "id": "auto-b0cp429hch",
-    "asin": "B0CP429HCH",
-    "title": "Play-Doh Werkbank Spielset, 5 x 56 g Dosen Modelliermasse in bunten …",
-    "category": "Spielzeug & LEGO",
-    "price": 10.99,
-    "checkedAt": "2026-12-26T14:38:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CP429HCH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T16:22:57.426Z"
-  },
-  {
     "id": "auto-b0cd2fv43p",
     "asin": "B0CD2FV43P",
     "title": "Tesori d'Oriente EDT Byzantium",
@@ -821,18 +832,5 @@
     "image": "https://static.mydealz.de/threads/raw/aCIrp/2902132_1/re/768x768/qt/55/2902132_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-26T15:53:07.344Z"
-  },
-  {
-    "id": "auto-b0cnrnfmmt",
-    "asin": "B0CNRNFMMT",
-    "title": "Aulos Elite 302B Sopran-Blockflöte",
-    "category": "Tech",
-    "price": 7.91,
-    "oldPrice": 14.89,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-26T14:37:28.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CNRNFMMT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T14:39:35.106Z"
   }
 ]
