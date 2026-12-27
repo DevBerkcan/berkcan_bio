@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b08dl21ngz",
+    "asin": "B08DL21NGZ",
+    "title": "Russell Hobbs Wasserkocher Glas, 1,7 l, 2400 Watt, Trasparente und …",
+    "category": "Küche",
+    "price": 16.7,
+    "checkedAt": "2026-12-27T07:29:14.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08DL21NGZ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T07:39:28.525Z"
+  },
+  {
+    "id": "auto-b0hfjg3h15",
+    "asin": "B0HFJG3H15",
+    "title": "Oppo Find X10 5G Smartphone",
+    "category": "Smartphone & Tablet",
+    "price": 1052.19,
+    "checkedAt": "2026-12-27T07:31:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HFJG3H15.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T07:39:23.368Z"
+  },
+  {
     "id": "auto-b08sk6nppc",
     "asin": "B08SK6NPPC",
     "title": "PUMA Damen Essentials No. 1 Logo Hoodie Größe L",
@@ -866,39 +888,6 @@
     "telegramPostedAt": "2026-12-26T07:57:57.813Z"
   },
   {
-    "id": "auto-b0fvy8hfcx",
-    "asin": "B0FVY8HFCX",
-    "title": "Calvin Klein Herren Retro Runner weiß Größe 43",
-    "category": "Tech",
-    "price": 28.2,
-    "checkedAt": "2026-12-26T07:28:57.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FVY8HFCX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T07:58:06.630Z"
-  },
-  {
-    "id": "auto-b07nw1zh9c",
-    "asin": "B07NW1ZH9C",
-    "title": "ONLY Onlroyal High Waist Skinny Fit Größe L",
-    "category": "Tech",
-    "price": 15.96,
-    "checkedAt": "2026-12-26T07:31:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07NW1ZH9C.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T07:58:02.271Z"
-  },
-  {
-    "id": "auto-b07k769cy2",
-    "asin": "B07K769CY2",
-    "title": "Brennenstuhl Steckdosenleiste Ecolor 4-Fach mit USB",
-    "category": "Smart Home",
-    "price": 10.23,
-    "checkedAt": "2026-12-26T07:33:08.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07K769CY2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T07:43:07.587Z"
-  },
-  {
     "id": "auto-b00k3lhvv2",
     "asin": "B00K3LHVV2",
     "title": "VICTORINOX Evolution 18",
@@ -908,18 +897,5 @@
     "image": "https://m.media-amazon.com/images/P/B00K3LHVV2.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-26T07:43:01.142Z"
-  },
-  {
-    "id": "auto-b0cvxsk4d3",
-    "asin": "B0CVXSK4D3",
-    "title": "Philips OneBlade Original 360-Klingen, passend für alle OneBlade und …",
-    "subtitle": "🔥 270° bei mydealz",
-    "category": "Tech",
-    "price": 27.42,
-    "checkedAt": "2026-12-26T07:34:49.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CVXSK4D3.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 270,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T07:42:55.633Z"
   }
 ]
