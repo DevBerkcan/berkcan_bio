@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0fpxhbqsm",
+    "asin": "B0FPXHBQSM",
+    "title": "LEGO Ninjago - Kais und Coles Kombi-Flitzer 71864",
+    "category": "Spielzeug & LEGO",
+    "price": 17.3,
+    "checkedAt": "2026-12-27T09:37:42.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXHBQSM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T09:39:06.295Z"
+  },
+  {
+    "id": "auto-b0c61h6ryc",
+    "asin": "B0C61H6RYC",
+    "title": "Denon PerL True Wireless Bluetooth In-Ear-Kopfhörer mit ANC",
+    "subtitle": "🔥 173° bei mydealz",
+    "category": "Audio",
+    "price": 49.97,
+    "checkedAt": "2026-12-27T09:23:43.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C61H6RYC.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 173,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T09:39:00.277Z"
+  },
+  {
     "id": "auto-b0dppmrcfc",
     "asin": "B0DPPMRCFC",
     "title": "„Bierkasten-Abstellbrett“",
@@ -938,17 +962,6 @@
     "telegramPostedAt": "2026-12-26T09:57:41.145Z"
   },
   {
-    "id": "auto-b0173f8tr0",
-    "asin": "B0173F8TR0",
-    "title": "Antizyklisch 5kg Rasensamen mit Dünger Semillas Batlle Rasenreparatur …",
-    "category": "Tech",
-    "price": 12.37,
-    "checkedAt": "2026-12-26T09:29:13.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0173F8TR0.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T09:42:59.273Z"
-  },
-  {
     "id": "auto-b0hd1kymwn",
     "asin": "B0HD1KYMWN",
     "title": "Homematic IP",
@@ -958,16 +971,5 @@
     "image": "https://m.media-amazon.com/images/P/B0HD1KYMWN.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-26T09:42:52.627Z"
-  },
-  {
-    "id": "auto-b01ajyqwcg",
-    "asin": "B01AJYQWCG",
-    "title": "David Bowie – David Bowie (Vinyl) [prime]",
-    "category": "Tech",
-    "price": 17.99,
-    "checkedAt": "2026-12-26T09:24:40.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01AJYQWCG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T09:27:51.813Z"
   }
 ]
