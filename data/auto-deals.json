@@ -947,17 +947,6 @@
     "telegramPostedAt": "2026-12-26T06:57:44.648Z"
   },
   {
-    "id": "auto-b000lfshy0",
-    "asin": "B000LFSHY0",
-    "title": "Tamiya 24281 Subaru Impreza WRC Monte Carlo 2005 - Modellbau, …",
-    "category": "Spielzeug & LEGO",
-    "price": 25.47,
-    "checkedAt": "2026-12-26T00:10:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000LFSHY0.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T08:13:15.542Z"
-  },
-  {
     "id": "auto-b0czs3std8",
     "asin": "B0CZS3STD8",
     "title": "Star Wars Outlaws - Standard Edition - [PlayStation 5]",
@@ -1077,16 +1066,5 @@
     "image": "https://m.media-amazon.com/images/P/B0D37H1T6H.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-26T06:57:40.073Z"
-  },
-  {
-    "id": "auto-b0dk4vr9wc",
-    "asin": "B0DK4VR9WC",
-    "title": "6er-Pack adidas Unisex Linear gepolsterte Crew Socken gemischt 11,99€ …",
-    "category": "Audio",
-    "price": 11.99,
-    "checkedAt": "2026-12-26T00:03:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DK4VR9WC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T10:12:44.382Z"
   }
 ]
