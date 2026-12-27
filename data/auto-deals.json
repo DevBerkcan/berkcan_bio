@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0bmb5wfhw",
+    "asin": "B0BMB5WFHW",
+    "title": "Corsair T3 Rush gaming Stuhl",
+    "category": "Gaming",
+    "price": 238.83,
+    "checkedAt": "2026-12-27T10:49:11.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BMB5WFHW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T11:08:20.657Z"
+  },
+  {
+    "id": "auto-b0f334tzrf",
+    "asin": "B0F334TZRF",
+    "title": "adidas Women's Supernova Glide Running Schuh - Grau",
+    "category": "Tech",
+    "price": 65,
+    "checkedAt": "2026-12-27T11:03:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F334TZRF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T11:08:15.486Z"
+  },
+  {
     "id": "auto-b01kxqbqpi",
     "asin": "B01KXQBQPI",
     "title": "R.E.M. - Out Of Time (25th Anniversary Edition) (Vinyl)",
@@ -870,17 +892,6 @@
     "telegramPostedAt": "2026-12-26T11:41:43.031Z"
   },
   {
-    "id": "auto-b0fpnv7h69",
-    "asin": "B0FPNV7H69",
-    "title": "Beats Powerbeats Fit – Kabellose Workout In-Ear Kopfhörer mit …",
-    "category": "Audio",
-    "price": 109,
-    "checkedAt": "2026-12-26T10:59:23.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPNV7H69.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T11:12:24.074Z"
-  },
-  {
     "id": "auto-b0frspwp2l",
     "asin": "B0FRSPWP2L",
     "title": "KS Tools Mini-Wasserpumpenzange",
@@ -890,31 +901,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FRSPWP2L.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-26T11:12:18.808Z"
-  },
-  {
-    "id": "auto-b01h6kxgdy",
-    "asin": "B01H6KXGDY",
-    "title": "Thrustmaster T16000M FCS HOTAS Flugsimulator-Set",
-    "category": "Tech",
-    "price": 102.14,
-    "oldPrice": 120.71,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-26T11:01:07.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01H6KXGDY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T11:12:12.909Z"
-  },
-  {
-    "id": "auto-b0cpq7rf6z",
-    "asin": "B0CPQ7RF6Z",
-    "title": "Turtle Beach VelocityOne Flightdeck",
-    "category": "Tech",
-    "price": 249,
-    "oldPrice": 372.89,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-26T11:05:50.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CPQ7RF6Z.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T11:12:07.605Z"
   }
 ]
