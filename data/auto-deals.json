@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b09798h49f",
+    "asin": "B09798H49F",
+    "title": "ROTTO Fahrrad-Satteltasche in Schwarz",
+    "category": "Sport & Outdoor",
+    "price": 14.39,
+    "checkedAt": "2026-12-27T12:56:59.000Z",
+    "image": "https://static.mydealz.de/threads/raw/5dTJq/2902486_1/re/768x768/qt/55/2902486_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T13:06:50.128Z"
+  },
+  {
     "id": "auto-b0gbyq4mx5",
     "asin": "B0GBYQ4MX5",
     "title": "Adidas Herren Boxer Brief (3 Pack) - Active Micro Flex - Boxershorts …",
@@ -823,29 +834,5 @@
     "image": "https://m.media-amazon.com/images/P/B07HCVX5WQ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-26T13:25:50.958Z"
-  },
-  {
-    "id": "auto-b0dh59qtr6",
-    "asin": "B0DH59QTR6",
-    "title": "34 Zoll OLED Monitor AOC AGON PRO AG346UCDAM",
-    "category": "Computer",
-    "price": 464.76,
-    "checkedAt": "2026-12-26T13:01:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DH59QTR6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T13:11:03.119Z"
-  },
-  {
-    "id": "auto-b0fq42tbhk",
-    "asin": "B0FQ42TBHK",
-    "title": "AEG 9000 GI9200X2TC Geschirrspüler vollintegriert |",
-    "category": "Küche",
-    "price": 719,
-    "oldPrice": 829,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-26T12:59:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FQ42TBHK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T13:10:57.412Z"
   }
 ]
