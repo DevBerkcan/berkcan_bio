@@ -1,5 +1,62 @@
 [
   {
+    "id": "auto-b07tmrrq8m",
+    "asin": "B07TMRRQ8M",
+    "title": "Die Verurteilten (1995) IMDb 9,3/10 * Tim Robbins & Morgan Freeman",
+    "category": "Tech",
+    "price": 7.64,
+    "checkedAt": "2026-12-27T08:10:43.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07TMRRQ8M.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T08:24:57.004Z"
+  },
+  {
+    "id": "auto-b092fgvn1d",
+    "asin": "B092FGVN1D",
+    "title": "Victorinox Schweizer Taschenmesser, Klein, Classic SD, 7 Funktionen",
+    "category": "Küche",
+    "price": 17.49,
+    "checkedAt": "2026-12-27T08:13:07.000Z",
+    "image": "https://m.media-amazon.com/images/P/B092FGVN1D.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T08:24:48.002Z"
+  },
+  {
+    "id": "auto-b0dblsct4y",
+    "asin": "B0DBLSCT4Y",
+    "title": "Geschichten aus der Gruft",
+    "category": "Tech",
+    "price": 28.5,
+    "checkedAt": "2026-12-27T08:20:49.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DBLSCT4Y.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T08:24:42.911Z"
+  },
+  {
+    "id": "auto-b0ghy9wb4f",
+    "asin": "B0GHY9WB4F",
+    "title": "SanDisk Optimus GX PRO 8100 4TB, M.2 2280 / M-Key / PCIe 5.0 x4 + …",
+    "category": "Computer",
+    "price": 805.71,
+    "checkedAt": "2026-12-27T08:21:58.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GHY9WB4F.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T08:24:37.891Z"
+  },
+  {
+    "id": "auto-b071kbx7cm",
+    "asin": "B071KBX7CM",
+    "title": "Metroid Prime 4 Beyond für die Nintendo Switch auf",
+    "subtitle": "🔥 388° bei mydealz",
+    "category": "Gaming",
+    "price": 22.28,
+    "checkedAt": "2026-12-27T08:11:13.000Z",
+    "image": "https://m.media-amazon.com/images/P/B071KBX7CM.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 388,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T08:24:32.700Z"
+  },
+  {
     "id": "auto-b0fh51pytx",
     "asin": "B0FH51PYTX",
     "title": "NAME IT Girl 3 T-Shirts Regular Fit T-Shirt Größe 116",
@@ -919,27 +976,5 @@
     "image": "https://static.mydealz.de/threads/raw/LANh0/2901911_1/re/768x768/qt/55/2901911_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-26T08:43:15.095Z"
-  },
-  {
-    "id": "auto-b0f1wyxfz6",
-    "asin": "B0F1WYXFZ6",
-    "title": "adidas Predator Club Fold-Over Tongue FG/MG Fußballschuhe",
-    "category": "Mode & Reise",
-    "price": 22.8,
-    "checkedAt": "2026-12-26T08:15:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F1WYXFZ6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T08:28:24.422Z"
-  },
-  {
-    "id": "auto-b01hmzlr1g",
-    "asin": "B01HMZLR1G",
-    "title": "Einhell Akku-Kettensäge GE-LC 18/25 Li-Solo, X-Change, 23cm …",
-    "category": "Werkzeug",
-    "price": 56,
-    "checkedAt": "2026-12-26T08:18:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01HMZLR1G.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T08:28:19.032Z"
   }
 ]
