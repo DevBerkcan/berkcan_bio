@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0bn25x1gm",
+    "asin": "B0BN25X1GM",
+    "title": "deuter Utilion 30 Roll-Top Rucksack mit Schuhfach",
+    "category": "Sport & Outdoor",
+    "price": 67.98,
+    "checkedAt": "2026-12-27T08:31:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BN25X1GM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T08:39:54.066Z"
+  },
+  {
+    "id": "auto-b07f1tpspr",
+    "asin": "B07F1TPSPR",
+    "title": "Harry Potter: The Complete 8 Movie Collection",
+    "category": "Tech",
+    "price": 29.74,
+    "checkedAt": "2026-12-27T08:34:58.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07F1TPSPR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T08:39:45.087Z"
+  },
+  {
     "id": "auto-b07tmrrq8m",
     "asin": "B07TMRRQ8M",
     "title": "Die Verurteilten (1995) IMDb 9,3/10 * Tim Robbins & Morgan Freeman",
@@ -965,16 +987,5 @@
     "image": "https://m.media-amazon.com/images/P/B000XE6C2I.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-26T09:13:08.076Z"
-  },
-  {
-    "id": "auto-b0cjw8td33",
-    "asin": "B0CJW8TD33",
-    "title": "Under Armour Herren Boxed Sports Updated Shirt Gr S bis XXL auch in …",
-    "category": "Tech",
-    "price": 13.97,
-    "checkedAt": "2026-12-26T08:28:03.000Z",
-    "image": "https://static.mydealz.de/threads/raw/LANh0/2901911_1/re/768x768/qt/55/2901911_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T08:43:15.095Z"
   }
 ]
