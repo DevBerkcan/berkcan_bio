@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b001u4y4q6",
+    "asin": "B001U4Y4Q6",
+    "title": "Victorinox Schweizer Taschenmesser Spartan, Swiss Army Knife mit 12 …",
+    "category": "Küche",
+    "price": 17.73,
+    "checkedAt": "2026-12-27T23:19:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B001U4Y4Q6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-27T23:31:00.866Z"
+  },
+  {
     "id": "auto-b0fc2sy56k",
     "asin": "B0FC2SY56K",
     "title": "Final Fantasy Tactics: Ivalice Chronicles [Nintendo Switch]",
@@ -884,16 +895,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GGBMFR6J.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T06:25:32.704Z"
-  },
-  {
-    "id": "auto-b0fxmtbw6m",
-    "asin": "B0FXMTBW6M",
-    "title": "Under Armour Herren Edge Suede Trainer/Sneaker, auch in Schwarz, Gr …",
-    "category": "Mode & Reise",
-    "price": 34.97,
-    "checkedAt": "2026-12-26T23:28:13.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FXMTBW6M.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-26T23:32:22.982Z"
   }
 ]
