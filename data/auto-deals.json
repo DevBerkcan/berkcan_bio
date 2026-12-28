@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b003szc200",
+    "asin": "B003SZC200",
+    "title": "BESSEY Erdi Figurenschere D16",
+    "category": "Tech",
+    "price": 16.87,
+    "checkedAt": "2026-12-28T21:31:16.000Z",
+    "image": "https://m.media-amazon.com/images/P/B003SZC200.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T21:47:53.584Z"
+  },
+  {
     "id": "auto-b08jr1ppqh",
     "asin": "B08JR1PPQH",
     "title": "Deuter Streamer 2.0 Trinksystem zum Bestpreis - 30 Tage kostenlose …",
@@ -1225,17 +1236,6 @@
     "telegramPostedAt": "2026-12-27T22:31:36.612Z"
   },
   {
-    "id": "auto-b0dk1tpx5z",
-    "asin": "B0DK1TPX5Z",
-    "title": "Tommy Hilfiger Herren Rucksack Repreve mit Laptopfach, Beige, …",
-    "category": "Computer",
-    "price": 29.84,
-    "checkedAt": "2026-12-27T21:45:41.000Z",
-    "image": "https://static.mydealz.de/threads/raw/QJj31/2902684_1/re/768x768/qt/55/2902684_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T22:01:42.010Z"
-  },
-  {
     "id": "auto-b0bd8w9nhp",
     "asin": "B0BD8W9NHP",
     "title": "RÖSLE Edelstahl 18/10 Topf-Set 4-tlg., mit Glasdeckel und Schüttrand",
@@ -1256,16 +1256,5 @@
     "image": "https://m.media-amazon.com/images/P/B0BN94WF76.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T22:01:26.112Z"
-  },
-  {
-    "id": "auto-b0gfmtbk6n",
-    "asin": "B0GFMTBK6N",
-    "title": "Calvin Klein 3er Pack T-Shirts mehrere Farben Größe L",
-    "category": "Mode & Reise",
-    "price": 15.5,
-    "checkedAt": "2026-12-27T21:44:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GFMTBK6N.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T21:46:29.748Z"
   }
 ]
