@@ -1,5 +1,31 @@
 [
   {
+    "id": "auto-b0bwflxz9d",
+    "asin": "B0BWFLXZ9D",
+    "title": "LORENZ ErdnußLocken Jumbos",
+    "category": "Tech",
+    "price": 9.8,
+    "checkedAt": "2026-12-28T08:15:16.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BWFLXZ9D.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T08:23:30.013Z"
+  },
+  {
+    "id": "auto-b0czlmyn8m",
+    "asin": "B0CZLMYN8M",
+    "title": "Prime adidas Unisex Classic 3Bars Backpack, Black/White",
+    "subtitle": "🔥 186° bei mydealz",
+    "category": "Tech",
+    "price": 11.6,
+    "oldPrice": 25,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-28T08:20:27.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CZLMYN8M.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 186,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T08:23:24.829Z"
+  },
+  {
     "id": "auto-b0gy8hxs1d",
     "asin": "B0GY8HXS1D",
     "title": "EcoFlow Power Bank 10000 mAh 45W LED mit 70cm ausziehbarem USB-C Kabel …",
@@ -964,73 +990,5 @@
     "image": "https://m.media-amazon.com/images/P/B07F1TPSPR.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T08:39:45.087Z"
-  },
-  {
-    "id": "auto-b07tmrrq8m",
-    "asin": "B07TMRRQ8M",
-    "title": "Die Verurteilten (1995) IMDb 9,3/10 * Tim Robbins & Morgan Freeman",
-    "category": "Tech",
-    "price": 7.64,
-    "checkedAt": "2026-12-27T08:10:43.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07TMRRQ8M.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T08:24:57.004Z"
-  },
-  {
-    "id": "auto-b092fgvn1d",
-    "asin": "B092FGVN1D",
-    "title": "Victorinox Schweizer Taschenmesser, Klein, Classic SD, 7 Funktionen",
-    "category": "Küche",
-    "price": 17.49,
-    "checkedAt": "2026-12-27T08:13:07.000Z",
-    "image": "https://m.media-amazon.com/images/P/B092FGVN1D.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T08:24:48.002Z"
-  },
-  {
-    "id": "auto-b0dblsct4y",
-    "asin": "B0DBLSCT4Y",
-    "title": "Geschichten aus der Gruft",
-    "category": "Tech",
-    "price": 28.5,
-    "checkedAt": "2026-12-27T08:20:49.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DBLSCT4Y.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T08:24:42.911Z"
-  },
-  {
-    "id": "auto-b0ghy9wb4f",
-    "asin": "B0GHY9WB4F",
-    "title": "SanDisk Optimus GX PRO 8100 4TB, M.2 2280 / M-Key / PCIe 5.0 x4 + …",
-    "category": "Computer",
-    "price": 805.71,
-    "checkedAt": "2026-12-27T08:21:58.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GHY9WB4F.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T08:24:37.891Z"
-  },
-  {
-    "id": "auto-b071kbx7cm",
-    "asin": "B071KBX7CM",
-    "title": "Metroid Prime 4 Beyond für die Nintendo Switch auf",
-    "subtitle": "🔥 388° bei mydealz",
-    "category": "Gaming",
-    "price": 22.28,
-    "checkedAt": "2026-12-27T08:11:13.000Z",
-    "image": "https://m.media-amazon.com/images/P/B071KBX7CM.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 388,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T08:24:32.700Z"
-  },
-  {
-    "id": "auto-b0cz7ch6px",
-    "asin": "B0CZ7CH6PX",
-    "title": "BiFi Currywurst – 30er Pack (30 x 40g) – Salami Wurstsnack mit …",
-    "category": "Lebensmittel & Drinks",
-    "price": 16.28,
-    "checkedAt": "2026-12-27T08:09:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CZ7CH6PX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T08:09:37.729Z"
   }
 ]
