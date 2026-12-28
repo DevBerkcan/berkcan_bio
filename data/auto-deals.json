@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b08xjvygys",
+    "asin": "B08XJVYGYS",
+    "title": "Corsair K65 RGB MINI 60% Mechanische Gaming-Tastatur",
+    "category": "Computer",
+    "price": 55,
+    "checkedAt": "2026-12-28T16:04:37.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08XJVYGYS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T16:05:28.709Z"
+  },
+  {
+    "id": "auto-b0fcmrqwd1",
+    "asin": "B0FCMRQWD1",
+    "title": "PHILIPS Multigroom Series 5000 All-in-One 10-teiliger Barttrimmer & …",
+    "subtitle": "🔥 169° bei mydealz",
+    "category": "Tech",
+    "price": 34.99,
+    "checkedAt": "2026-12-28T15:50:53.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FCMRQWD1.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 169,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T16:05:23.188Z"
+  },
+  {
     "id": "auto-b0gbzfqg6z",
     "asin": "B0GBZFQG6Z",
     "title": "Sony LinkBuds Clip Open-Ear-Kopfhörer (Grün)",
@@ -1143,31 +1167,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GXZBB87V.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T16:19:38.141Z"
-  },
-  {
-    "id": "auto-b07z5jh8tr",
-    "asin": "B07Z5JH8TR",
-    "title": "VICTORINOX Swiss Modern Santoku Messer",
-    "subtitle": "🔥 256° bei mydealz",
-    "category": "Küche",
-    "price": 22.45,
-    "checkedAt": "2026-12-27T16:00:06.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07Z5JH8TR.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 256,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T16:04:48.267Z"
-  },
-  {
-    "id": "auto-b0dtmx997y",
-    "asin": "B0DTMX997Y",
-    "title": "Skechers Slip-Ins Mokassins/Hausschuhe MURETTE SCOFIELD, warm …",
-    "subtitle": "🔥 774° bei mydealz",
-    "category": "Mode & Reise",
-    "price": 36.99,
-    "checkedAt": "2026-12-27T15:54:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DTMX997Y.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 774,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T16:04:38.782Z"
   }
 ]
