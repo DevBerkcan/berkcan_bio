@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b09fc5zsjm",
+    "asin": "B09FC5ZSJM",
+    "title": "Chip & Chap: Ritter des Rechts",
+    "category": "Tech",
+    "price": 11.07,
+    "checkedAt": "2026-12-28T18:43:53.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09FC5ZSJM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T18:48:14.189Z"
+  },
+  {
     "id": "auto-b0fxgrkgbw",
     "asin": "B0FXGRKGBW",
     "title": "UGREEN Zapix Qi2 15W magnetisches Ladepad mit 1,5 m USB-C-Kabel",
@@ -1219,27 +1230,5 @@
     "image": "https://m.media-amazon.com/images/P/B075XLK3QY.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T19:47:56.860Z"
-  },
-  {
-    "id": "auto-b000vjc99u",
-    "asin": "B000VJC99U",
-    "title": "Hailo K70 Alu-Klapptritt 2-stufig",
-    "category": "Tech",
-    "price": 37.54,
-    "checkedAt": "2026-12-27T18:37:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B000VJC99U.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T18:48:36.759Z"
-  },
-  {
-    "id": "auto-b0czllmcwq",
-    "asin": "B0CZLLMCWQ",
-    "title": "Adidas Unisex Classic Daily Backpack, Rucksack, schwarz und grau, …",
-    "category": "Sport & Outdoor",
-    "price": 9.86,
-    "checkedAt": "2026-12-27T18:40:53.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CZLLMCWQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T18:48:31.238Z"
   }
 ]
