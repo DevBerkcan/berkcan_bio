@@ -1,5 +1,31 @@
 [
   {
+    "id": "auto-b007vkvzkg",
+    "asin": "B007VKVZKG",
+    "title": "Amazon Prime: Mad Mission Komplett Box 1-5; DVD;",
+    "subtitle": "🔥 100° bei mydealz",
+    "category": "Bücher & Filme",
+    "price": 13.97,
+    "checkedAt": "2026-12-28T20:26:19.000Z",
+    "image": "https://m.media-amazon.com/images/P/B007VKVZKG.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 100,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T20:33:18.859Z"
+  },
+  {
+    "id": "auto-b0bbrzzsmd",
+    "asin": "B0BBRZZSMD",
+    "title": "LEGO Creator 3-in-1 Magisches Einhorn (31140) aka \"Hornie das …",
+    "category": "Spielzeug & LEGO",
+    "price": 5.91,
+    "oldPrice": 9.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-28T18:28:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BBRZZSMD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T20:33:13.332Z"
+  },
+  {
     "id": "auto-b07cz3hx1v",
     "asin": "B07CZ3HX1V",
     "title": "Puma Unisex Icra Trainer Schuhe Sneaker - Größe 37",
@@ -1164,17 +1190,6 @@
     "image": "https://m.media-amazon.com/images/P/B00WE3UE2U.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T22:31:36.612Z"
-  },
-  {
-    "id": "auto-b0g4nf3qgt",
-    "asin": "B0G4NF3QGT",
-    "title": "Hasbro Beyblade X Clip & Rip Starter-Set mit Blast Pegasus A Tr …",
-    "category": "Spielzeug & LEGO",
-    "price": 19.99,
-    "checkedAt": "2026-12-27T20:18:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G4NF3QGT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T22:01:49.057Z"
   },
   {
     "id": "auto-b0dk1tpx5z",
