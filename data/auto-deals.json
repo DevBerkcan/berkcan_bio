@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b09s3x3kjl",
+    "asin": "B09S3X3KJL",
+    "title": "schleich Horse Club Sofia & Blossom",
+    "category": "Spielzeug & LEGO",
+    "price": 15.6,
+    "checkedAt": "2026-12-28T12:56:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09S3X3KJL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T14:06:38.643Z"
+  },
+  {
+    "id": "auto-b0h8zf4x5l",
+    "asin": "B0H8ZF4X5L",
+    "title": "Thermaltake Dockpower FI Snow 850W, ATX 3.1, White Build, Cybernetics …",
+    "category": "Tech",
+    "price": 103.76,
+    "checkedAt": "2026-12-28T13:59:37.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H8ZF4X5L.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T14:06:32.582Z"
+  },
+  {
     "id": "auto-b09qv55l2v",
     "asin": "B09QV55L2V",
     "title": "PLAYMOBIL | Cars | Ferrari SF90 Stradale mit Lichteffekten | 71020",
@@ -1187,18 +1209,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GW9J99NL.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T14:20:40.650Z"
-  },
-  {
-    "id": "auto-b0fjfn9csf",
-    "asin": "B0FJFN9CSF",
-    "title": "Sharkoon Skiller SGP50 Black XXL Gaming-Mauspad",
-    "category": "Gaming",
-    "price": 14.99,
-    "oldPrice": 22.98,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-27T13:59:20.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FJFN9CSF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T14:05:38.144Z"
   }
 ]
