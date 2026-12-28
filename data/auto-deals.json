@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b003dtluyk",
+    "asin": "B003DTLUYK",
+    "title": "EUFAB Poker-F Fahrradträger für die Anhängerkupplung",
+    "category": "Sport & Outdoor",
+    "price": 186.85,
+    "oldPrice": 252.51,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-28T10:40:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B003DTLUYK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T10:51:24.242Z"
+  },
+  {
     "id": "auto-b0gf9mprz4",
     "asin": "B0GF9MPRZ4",
     "title": "Amazon Prime - GIGABYTE A520M H ARGB - A520, PCIe 3.0, AM4, DDR4, …",
@@ -898,17 +911,6 @@
     "image": "https://m.media-amazon.com/images/P/B0983LY69M.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T11:37:51.573Z"
-  },
-  {
-    "id": "auto-b0bmb5wfhw",
-    "asin": "B0BMB5WFHW",
-    "title": "Corsair T3 Rush gaming Stuhl",
-    "category": "Gaming",
-    "price": 238.83,
-    "checkedAt": "2026-12-27T10:49:11.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BMB5WFHW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T11:08:20.657Z"
   },
   {
     "id": "auto-b0f334tzrf",
