@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0bq1crq3l",
+    "asin": "B0BQ1CRQ3L",
+    "title": "Cecotec Zubehörset für 5 Bis 6,5L Heißluftfritteuse Cecofry Pack …",
+    "category": "Küche",
+    "price": 10.99,
+    "checkedAt": "2026-12-28T11:02:47.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BQ1CRQ3L.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T11:06:11.337Z"
+  },
+  {
+    "id": "auto-b0d87q157s",
+    "asin": "B0D87Q157S",
+    "title": "Play-Doh Bunter Blumenspaß Knetset",
+    "category": "Spielzeug & LEGO",
+    "price": 10.49,
+    "checkedAt": "2026-12-28T11:04:55.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D87Q157S.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T11:06:05.908Z"
+  },
+  {
     "id": "auto-b003dtluyk",
     "asin": "B003DTLUYK",
     "title": "EUFAB Poker-F Fahrradträger für die Anhängerkupplung",
@@ -911,16 +933,5 @@
     "image": "https://m.media-amazon.com/images/P/B0983LY69M.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T11:37:51.573Z"
-  },
-  {
-    "id": "auto-b0f334tzrf",
-    "asin": "B0F334TZRF",
-    "title": "adidas Women's Supernova Glide Running Schuh - Grau",
-    "category": "Tech",
-    "price": 65,
-    "checkedAt": "2026-12-27T11:03:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F334TZRF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T11:08:15.486Z"
   }
 ]
