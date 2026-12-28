@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0fc2nbscd",
+    "asin": "B0FC2NBSCD",
+    "title": "OSRAM LED Base Classic A 100, 5er-Pack",
+    "category": "Tech",
+    "price": 7.2,
+    "checkedAt": "2026-12-28T12:16:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FC2NBSCD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T12:21:40.984Z"
+  },
+  {
+    "id": "auto-b0cb11rg7r",
+    "asin": "B0CB11RG7R",
+    "title": "VEHHE Duschkopf Wassersparend, 7 Strahlarten Duschkopf Regendusche mit …",
+    "category": "Tech",
+    "price": 11.99,
+    "checkedAt": "2026-12-28T12:17:04.000Z",
+    "image": "https://static.mydealz.de/threads/raw/t1AN5/2902937_1/re/768x768/qt/55/2902937_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T12:21:35.291Z"
+  },
+  {
+    "id": "auto-b0fhbgtlth",
+    "asin": "B0FHBGTLTH",
+    "title": "OSRAM SMART+ Zigbee flexible Outdoor-LED-Strips RGBW",
+    "category": "Licht & Garten",
+    "price": 26.99,
+    "oldPrice": 85.95,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-28T12:21:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FHBGTLTH.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T12:21:27.993Z"
+  },
+  {
     "id": "auto-b0g26r9vgt",
     "asin": "B0G26R9VGT",
     "title": "Reebok Nano Gym 2.0 Trainingsschuh Gymschuh Sneaker",
@@ -1023,16 +1058,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GBYQ4MX5.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T12:51:47.921Z"
-  },
-  {
-    "id": "auto-b0076tagzc",
-    "asin": "B0076TAGZC",
-    "title": "Die Gremlins 1+2 Collection (2 Blu-rays)",
-    "category": "Bücher & Filme",
-    "price": 7.99,
-    "checkedAt": "2026-12-27T12:15:13.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0076TAGZC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T12:22:27.256Z"
   }
 ]
