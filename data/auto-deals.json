@@ -1,5 +1,31 @@
 [
   {
+    "id": "auto-b082l5zphl",
+    "asin": "B082L5ZPHL",
+    "title": "Philips D1602B/01 Duo DECT-Telefon",
+    "category": "Tech",
+    "price": 41.99,
+    "oldPrice": 56.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-28T12:57:53.000Z",
+    "image": "https://m.media-amazon.com/images/P/B082L5ZPHL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T13:06:29.870Z"
+  },
+  {
+    "id": "auto-b0dfd55569",
+    "asin": "B0DFD55569",
+    "title": "Panasonic KX-TGU410EXB DECT-Schnurlostelefon",
+    "category": "Tech",
+    "price": 38,
+    "oldPrice": 51.06,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-28T13:02:46.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DFD55569.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T13:06:24.272Z"
+  },
+  {
     "id": "auto-b0dpqv18th",
     "asin": "B0DPQV18TH",
     "title": "Mattel Disney Princess Ultimate Princess Collection, 13 Puppen",
@@ -1080,16 +1106,5 @@
     "image": "https://m.media-amazon.com/images/P/B07DY2M7VR.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T13:21:33.322Z"
-  },
-  {
-    "id": "auto-b09798h49f",
-    "asin": "B09798H49F",
-    "title": "ROTTO Fahrrad-Satteltasche in Schwarz",
-    "category": "Sport & Outdoor",
-    "price": 14.39,
-    "checkedAt": "2026-12-27T12:56:59.000Z",
-    "image": "https://static.mydealz.de/threads/raw/5dTJq/2902486_1/re/768x768/qt/55/2902486_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T13:06:50.128Z"
   }
 ]
