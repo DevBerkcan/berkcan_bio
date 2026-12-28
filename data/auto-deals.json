@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b00hy7lv6e",
+    "asin": "B00HY7LV6E",
+    "title": "Bosch Schrauberbit- und Ratschen-Set 26-tlg",
+    "category": "Werkzeug",
+    "price": 14.03,
+    "oldPrice": 18.42,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-28T07:33:42.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00HY7LV6E.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T07:38:44.339Z"
+  },
+  {
     "id": "auto-b0cntt6qnp",
     "asin": "B0CNTT6QNP",
     "title": "Stanley 1913 Quencher H2.0 FlowState Trinkbecher 1.18L - Shale",
@@ -154,7 +167,8 @@
     "price": 66.84,
     "checkedAt": "2026-12-27T23:51:48.000Z",
     "image": "https://m.media-amazon.com/images/P/B0HKPVD6VB.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T07:38:48.729Z"
   },
   {
     "id": "auto-b0d94l16x6",
@@ -999,27 +1013,5 @@
     "image": "https://m.media-amazon.com/images/P/B08JQYGMGX.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T07:54:21.457Z"
-  },
-  {
-    "id": "auto-b08dl21ngz",
-    "asin": "B08DL21NGZ",
-    "title": "Russell Hobbs Wasserkocher Glas, 1,7 l, 2400 Watt, Trasparente und …",
-    "category": "Küche",
-    "price": 16.7,
-    "checkedAt": "2026-12-27T07:29:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08DL21NGZ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T07:39:28.525Z"
-  },
-  {
-    "id": "auto-b0hfjg3h15",
-    "asin": "B0HFJG3H15",
-    "title": "Oppo Find X10 5G Smartphone",
-    "category": "Smartphone & Tablet",
-    "price": 1052.19,
-    "checkedAt": "2026-12-27T07:31:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HFJG3H15.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T07:39:23.368Z"
   }
 ]
