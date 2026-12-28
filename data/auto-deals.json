@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0fqk15x83",
+    "asin": "B0FQK15X83",
+    "title": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Violet Blossom",
+    "category": "Haushalt",
+    "price": 22.5,
+    "checkedAt": "2026-12-28T09:21:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FQK15X83.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T09:37:36.893Z"
+  },
+  {
+    "id": "auto-b09stdry3v",
+    "asin": "B09STDRY3V",
+    "title": "SPTA Auto Poliermaschine (DA502), 780W Exzenterpolierer",
+    "category": "Tech",
+    "price": 84.15,
+    "checkedAt": "2026-12-28T09:24:49.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09STDRY3V.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T09:37:31.625Z"
+  },
+  {
     "id": "auto-b0cr925jz3",
     "asin": "B0CR925JZ3",
     "title": "Eastpak BENCHMARK Single Federmäppchen (Blue Downtown)",
@@ -942,18 +964,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FPXHBQSM.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T09:39:06.295Z"
-  },
-  {
-    "id": "auto-b0c61h6ryc",
-    "asin": "B0C61H6RYC",
-    "title": "Denon PerL True Wireless Bluetooth In-Ear-Kopfhörer mit ANC",
-    "subtitle": "🔥 173° bei mydealz",
-    "category": "Audio",
-    "price": 49.97,
-    "checkedAt": "2026-12-27T09:23:43.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C61H6RYC.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 173,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T09:39:00.277Z"
   }
 ]
