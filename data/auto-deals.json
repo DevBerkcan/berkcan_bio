@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0h7634btg",
+    "asin": "B0H7634BTG",
+    "title": "WAGO VDE-Kabelschere 206-1342, 160 mm für Kupfer- und Aluminiumkabel, …",
+    "category": "Tech",
+    "price": 37.39,
+    "checkedAt": "2026-12-28T19:47:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H7634BTG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T19:48:36.309Z"
+  },
+  {
+    "id": "auto-b08qrtc4d6",
+    "asin": "B08QRTC4D6",
+    "title": "Tommy Hilfiger Kaschmir Strickmütze in Rot",
+    "category": "Tech",
+    "price": 24.1,
+    "oldPrice": 34.48,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-28T19:40:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08QRTC4D6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T19:48:28.580Z"
+  },
+  {
     "id": "auto-b003h7bca0",
     "asin": "B003H7BCA0",
     "title": "Rapesco Klebebandspender",
@@ -1153,17 +1177,6 @@
     "telegramPostedAt": "2026-12-27T22:01:26.112Z"
   },
   {
-    "id": "auto-b0gbzy9qs1",
-    "asin": "B0GBZY9QS1",
-    "title": "Total hässliche Messi Barbie Signature Leo Lionel Messi Kenbassador …",
-    "category": "Spielzeug & LEGO",
-    "price": 58.33,
-    "checkedAt": "2026-12-27T19:42:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GBZY9QS1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T21:46:38.041Z"
-  },
-  {
     "id": "auto-b0gfmtbk6n",
     "asin": "B0GFMTBK6N",
     "title": "Calvin Klein 3er Pack T-Shirts mehrere Farben Größe L",
@@ -1219,27 +1232,5 @@
     "image": "https://m.media-amazon.com/images/P/B002NXFFDY.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T20:47:09.896Z"
-  },
-  {
-    "id": "auto-b0f9ppn7jf",
-    "asin": "B0F9PPN7JF",
-    "title": "PELONIS Keramik Heizlüfter Mini 2000W mit Fernbedienung",
-    "category": "Haushalt",
-    "price": 16.35,
-    "checkedAt": "2026-12-27T19:34:15.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F9PPN7JF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T19:48:04.251Z"
-  },
-  {
-    "id": "auto-b075xlk3qy",
-    "asin": "B075XLK3QY",
-    "title": "Der gezähmte Widerspenstige (Blu-Ray) Adriano Celentano & Ornella Muti",
-    "category": "Bücher & Filme",
-    "price": 7.13,
-    "checkedAt": "2026-12-27T19:38:13.000Z",
-    "image": "https://m.media-amazon.com/images/P/B075XLK3QY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T19:47:56.860Z"
   }
 ]
