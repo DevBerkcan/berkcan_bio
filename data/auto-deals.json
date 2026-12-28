@@ -922,17 +922,6 @@
     "telegramPostedAt": "2026-12-27T10:38:14.587Z"
   },
   {
-    "id": "auto-b0bt8bhpcq",
-    "asin": "B0BT8BHPCQ",
-    "title": "PLAYMOBIL Cars 71343 Magnum, p.i. Ferrari 308 GTS Quattrovalvole …",
-    "category": "Spielzeug & LEGO",
-    "price": 39.99,
-    "checkedAt": "2026-12-27T09:12:56.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BT8BHPCQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T10:23:27.093Z"
-  },
-  {
     "id": "auto-b0h6xpb6g3",
     "asin": "B0H6XPB6G3",
     "title": "Poco F9 Ultra, Smartphone 12+256 GB, Black, 8050mAh Akku, 100W Laden",
@@ -966,42 +955,5 @@
     "temperature": 173,
     "source": "auto",
     "telegramPostedAt": "2026-12-27T09:39:00.277Z"
-  },
-  {
-    "id": "auto-b0dppmrcfc",
-    "asin": "B0DPPMRCFC",
-    "title": "„Bierkasten-Abstellbrett“",
-    "category": "Tech",
-    "price": 19.94,
-    "checkedAt": "2026-12-27T09:20:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DPPMRCFC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T09:24:11.139Z"
-  },
-  {
-    "id": "auto-b0g6cz9mft",
-    "asin": "B0G6CZ9MFT",
-    "title": "UGREEN Nexode Air 45W Mini USB-C GaN-Ladegerät (X840)",
-    "subtitle": "🔥 105° bei mydealz",
-    "category": "Zubehör & Laden",
-    "price": 15.99,
-    "checkedAt": "2026-12-27T09:12:52.000Z",
-    "image": "https://static.mydealz.de/threads/raw/gP6Rs/2883948_1/re/768x768/qt/55/2883948_1.jpg",
-    "temperature": 105,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T09:24:05.721Z"
-  },
-  {
-    "id": "auto-b09bvhy9vm",
-    "asin": "B09BVHY9VM",
-    "title": "Proraso Aftershave Balsam Rote Linie",
-    "category": "Tech",
-    "price": 5.66,
-    "oldPrice": 9.94,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-27T09:17:03.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09BVHY9VM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T09:23:59.496Z"
   }
 ]
