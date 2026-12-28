@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0gmkj31qc",
+    "asin": "B0GMKJ31QC",
+    "title": "Amazon Echo Dot (neueste Generation), Graphit",
+    "category": "Amazon-Geräte",
+    "price": 54.99,
+    "checkedAt": "2026-12-28T23:23:19.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GMKJ31QC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T23:31:22.962Z"
+  },
+  {
     "id": "auto-b0f9fp9hj6",
     "asin": "B0F9FP9HJ6",
     "title": "VAUDE Avox 75+10 Trekkingrucksack",
@@ -1201,16 +1212,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FGDMBPYN.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T23:45:48.999Z"
-  },
-  {
-    "id": "auto-b001u4y4q6",
-    "asin": "B001U4Y4Q6",
-    "title": "Victorinox Schweizer Taschenmesser Spartan, Swiss Army Knife mit 12 …",
-    "category": "Küche",
-    "price": 17.73,
-    "checkedAt": "2026-12-27T23:19:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B001U4Y4Q6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T23:31:00.866Z"
   }
 ]
