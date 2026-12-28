@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0f9fp9hj6",
+    "asin": "B0F9FP9HJ6",
+    "title": "VAUDE Avox 75+10 Trekkingrucksack",
+    "category": "Sport & Outdoor",
+    "price": 170.9,
+    "oldPrice": 211.16,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-28T23:08:58.000Z",
+    "image": "https://static.mydealz.de/threads/raw/VgxK1/2903234_1/re/768x768/qt/55/2903234_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T23:16:30.301Z"
+  },
+  {
     "id": "auto-b0cq3l2szh",
     "asin": "B0CQ3L2SZH",
     "title": "Play-Doh Marvel Spider-Man Netz-Action Set, 2 Spielfiguren und vielen …",
@@ -1199,40 +1212,5 @@
     "image": "https://m.media-amazon.com/images/P/B001U4Y4Q6.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T23:31:00.866Z"
-  },
-  {
-    "id": "auto-b0fc2sy56k",
-    "asin": "B0FC2SY56K",
-    "title": "Final Fantasy Tactics: Ivalice Chronicles [Nintendo Switch]",
-    "category": "Gaming",
-    "price": 23.99,
-    "checkedAt": "2026-12-27T23:09:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FC2SY56K.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T23:16:20.095Z"
-  },
-  {
-    "id": "auto-b085h17mms",
-    "asin": "B085H17MMS",
-    "title": "2x JACK & JONES Male Chino Marco Doppelpack",
-    "category": "Tech",
-    "price": 21.3,
-    "checkedAt": "2026-12-27T23:14:09.000Z",
-    "image": "https://m.media-amazon.com/images/P/B085H17MMS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T23:16:15.001Z"
-  },
-  {
-    "id": "auto-b0g92pgjm9",
-    "asin": "B0G92PGJM9",
-    "title": "UGREEN 6 Stück Magnetische Kabelhalter bis 7,5mm Selbstklebend …",
-    "subtitle": "🔥 224° bei mydealz",
-    "category": "Tech",
-    "price": 11.72,
-    "checkedAt": "2026-12-27T23:13:53.000Z",
-    "image": "https://static.mydealz.de/threads/raw/FxPUX/2891405_1/re/768x768/qt/55/2891405_1.jpg",
-    "temperature": 224,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T23:16:09.657Z"
   }
 ]
