@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b08jr1ppqh",
+    "asin": "B08JR1PPQH",
+    "title": "Deuter Streamer 2.0 Trinksystem zum Bestpreis - 30 Tage kostenlose …",
+    "category": "Tech",
+    "price": 28.1,
+    "checkedAt": "2026-12-28T21:20:48.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08JR1PPQH.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T21:33:01.373Z"
+  },
+  {
     "id": "auto-b0dhsdddz6",
     "asin": "B0DHSDDDZ6",
     "title": "LEGO Creator 3in1 Graue Katze (31163) [Prime]",
@@ -1256,16 +1267,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GFMTBK6N.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T21:46:29.748Z"
-  },
-  {
-    "id": "auto-b0gf78pgc5",
-    "asin": "B0GF78PGC5",
-    "title": "Calvin Klein Herren Jeans Slim Taper Everest Jean Lv04rh730g",
-    "category": "Mode & Reise",
-    "price": 44.99,
-    "checkedAt": "2026-12-27T21:24:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GF78PGC5.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T21:31:38.785Z"
   }
 ]
