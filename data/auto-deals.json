@@ -40,7 +40,8 @@
     "price": 6.79,
     "checkedAt": "2026-12-28T05:11:27.000Z",
     "image": "https://m.media-amazon.com/images/P/B00HUMI6LQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T07:09:08.238Z"
   },
   {
     "id": "auto-b09g9lqh8f",
@@ -50,7 +51,8 @@
     "price": 16.99,
     "checkedAt": "2026-12-28T05:14:39.000Z",
     "image": "https://m.media-amazon.com/images/P/B09G9LQH8F.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T07:09:03.627Z"
   },
   {
     "id": "auto-b097937rh1",
@@ -71,7 +73,8 @@
     "price": 47.99,
     "checkedAt": "2026-12-28T05:23:33.000Z",
     "image": "https://m.media-amazon.com/images/P/B01MT8ERQW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T07:08:59.154Z"
   },
   {
     "id": "auto-b0fg7jfdn8",
@@ -1005,27 +1008,5 @@
     "image": "https://m.media-amazon.com/images/P/B0HFJG3H15.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T07:39:23.368Z"
-  },
-  {
-    "id": "auto-b08sk6nppc",
-    "asin": "B08SK6NPPC",
-    "title": "PUMA Damen Essentials No. 1 Logo Hoodie Größe L",
-    "category": "Mode & Reise",
-    "price": 16.4,
-    "checkedAt": "2026-12-27T07:03:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08SK6NPPC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T07:09:52.792Z"
-  },
-  {
-    "id": "auto-b0gh7jsjtn",
-    "asin": "B0GH7JSJTN",
-    "title": "NAME IT Girl Leggings Paw Patrol Leggings Größe 92",
-    "category": "Tech",
-    "price": 9.27,
-    "checkedAt": "2026-12-27T07:07:42.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GH7JSJTN.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T07:09:47.215Z"
   }
 ]
