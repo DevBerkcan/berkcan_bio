@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0cntt6qnp",
+    "asin": "B0CNTT6QNP",
+    "title": "Stanley 1913 Quencher H2.0 FlowState Trinkbecher 1.18L - Shale",
+    "category": "Tech",
+    "price": 25,
+    "checkedAt": "2026-12-28T07:13:23.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CNTT6QNP.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T07:23:50.291Z"
+  },
+  {
     "id": "auto-b0f3d2v46j",
     "asin": "B0F3D2V46J",
     "title": "Nanoleaf Pegboard Gaming Dock 3-in-1 RGBIC Tischlampe, Controller- & …",
@@ -97,7 +108,8 @@
     "price": 14.25,
     "checkedAt": "2026-12-28T04:59:59.000Z",
     "image": "https://m.media-amazon.com/images/P/B0CT3PY2NJ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T07:23:54.801Z"
   },
   {
     "id": "auto-b08f65s523",
@@ -107,7 +119,8 @@
     "price": 10.23,
     "checkedAt": "2026-12-28T03:54:11.000Z",
     "image": "https://m.media-amazon.com/images/P/B08F65S523.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T07:23:59.240Z"
   },
   {
     "id": "auto-b007p3el3c",
