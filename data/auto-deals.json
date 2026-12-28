@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0gbzfqg6z",
+    "asin": "B0GBZFQG6Z",
+    "title": "Sony LinkBuds Clip Open-Ear-Kopfhörer (Grün)",
+    "subtitle": "🔥 100° bei mydealz",
+    "category": "Audio",
+    "price": 94.9,
+    "checkedAt": "2026-12-28T15:18:09.000Z",
+    "image": "https://static.mydealz.de/threads/raw/CGJFA/2897066_1/re/768x768/qt/55/2897066_1.jpg",
+    "temperature": 100,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T15:20:44.564Z"
+  },
+  {
     "id": "auto-b0016kw97u",
     "asin": "B0016KW97U",
     "title": "High Peak Nevada 3 Kuppelzelt für 3 Personen",
@@ -1167,49 +1180,5 @@
     "image": "https://static.mydealz.de/threads/raw/6crnV/2902553_1/re/768x768/qt/55/2902553_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T15:49:53.096Z"
-  },
-  {
-    "id": "auto-b06xcp8y8s",
-    "asin": "B06XCP8Y8S",
-    "title": "Kryptonite Evolution Standard Bügelschloss – Sicherheitslevel 8/10, 14 …",
-    "category": "Tech",
-    "price": 46.17,
-    "checkedAt": "2026-12-27T15:05:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B06XCP8Y8S.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T15:20:10.603Z"
-  },
-  {
-    "id": "auto-b0bsnx9tbp",
-    "asin": "B0BSNX9TBP",
-    "title": "MSI Radix AXE6600 WiFi 6E Tri-Band Gaming-Router",
-    "category": "Computer",
-    "price": 79.99,
-    "checkedAt": "2026-12-27T15:06:42.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BSNX9TBP.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T15:20:01.541Z"
-  },
-  {
-    "id": "auto-b09zlb24jd",
-    "asin": "B09ZLB24JD",
-    "title": "Panasonic eneloop pro AAA/Micro Akkus – 4er-Pack, 930 mAh, bis zu 500 …",
-    "category": "Tech",
-    "price": 14.18,
-    "checkedAt": "2026-12-27T15:15:58.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09ZLB24JD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T15:19:56.114Z"
-  },
-  {
-    "id": "auto-b0007oeg7m",
-    "asin": "B0007OEG7M",
-    "title": "Leitz NeXXt 5008 Bürolocher aus Metall für bis zu 30 Blatt, schwarz",
-    "category": "Tech",
-    "price": 7,
-    "checkedAt": "2026-12-27T15:17:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0007OEG7M.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T15:19:50.404Z"
   }
 ]
