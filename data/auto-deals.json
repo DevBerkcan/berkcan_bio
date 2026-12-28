@@ -1,5 +1,51 @@
 [
   {
+    "id": "auto-b09z1klj7l",
+    "asin": "B09Z1KLJ7L",
+    "title": "Razer Barracuda Pro",
+    "category": "Tech",
+    "price": 99.99,
+    "checkedAt": "2026-12-28T13:22:27.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09Z1KLJ7L.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T13:36:24.775Z"
+  },
+  {
+    "id": "auto-b0861cdgtv",
+    "asin": "B0861CDGTV",
+    "title": "Uniprodo Elektro-Saunaofen",
+    "category": "Tech",
+    "price": 137,
+    "checkedAt": "2026-12-28T13:32:55.000Z",
+    "image": "https://static.mydealz.de/threads/raw/9SoDm/2902989_1/re/768x768/qt/55/2902989_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T13:36:18.688Z"
+  },
+  {
+    "id": "auto-b0h1sk386j",
+    "asin": "B0H1SK386J",
+    "title": "100W Usb C Mehrfachstecker",
+    "category": "Tech",
+    "price": 29.25,
+    "checkedAt": "2026-12-28T13:33:18.000Z",
+    "image": "https://static.mydealz.de/threads/raw/jQCSO/2902990_1/re/768x768/qt/55/2902990_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T13:36:12.258Z"
+  },
+  {
+    "id": "auto-b0dnfpbqkk",
+    "asin": "B0DNFPBQKK",
+    "title": "Hasbro Beyblade X Victory Grip Starter-Set",
+    "category": "Spielzeug & LEGO",
+    "price": 18.49,
+    "oldPrice": 23.48,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-28T12:42:13.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DNFPBQKK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T13:36:04.632Z"
+  },
+  {
     "id": "auto-b0991t68mf",
     "asin": "B0991T68MF",
     "title": "Carson 500608222 7,2-V-NiMH-Race-Akku mit 2500 mAh",
