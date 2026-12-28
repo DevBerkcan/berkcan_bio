@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0g26r9vgt",
+    "asin": "B0G26R9VGT",
+    "title": "Reebok Nano Gym 2.0 Trainingsschuh Gymschuh Sneaker",
+    "category": "Mode & Reise",
+    "price": 40,
+    "checkedAt": "2026-12-28T11:58:52.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G26R9VGT.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T12:06:37.062Z"
+  },
+  {
     "id": "auto-b0fdh2bvxh",
     "asin": "B0FDH2BVXH",
     "title": "Monster High Frankie Stein Puppe mit Hund |",
@@ -1023,16 +1034,5 @@
     "image": "https://m.media-amazon.com/images/P/B0076TAGZC.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T12:22:27.256Z"
-  },
-  {
-    "id": "auto-b0fnkls6dc",
-    "asin": "B0FNKLS6DC",
-    "title": "Michael Jackson - Bad [Vinyl LP] inkl MP3 Autorip",
-    "category": "Tech",
-    "price": 18.05,
-    "checkedAt": "2026-12-27T11:59:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FNKLS6DC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T12:07:42.673Z"
   }
 ]
