@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0g6cmbf4q",
+    "asin": "B0G6CMBF4Q",
+    "title": "UGREEN Nexode Air 100W USB-C-Ladegerät + Gratis 100W USB-C Kabel",
+    "category": "Zubehör & Laden",
+    "price": 41.99,
+    "checkedAt": "2026-12-28T11:28:15.000Z",
+    "image": "https://static.mydealz.de/threads/raw/CfLIr/2902901_1/re/768x768/qt/55/2902901_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T11:36:34.140Z"
+  },
+  {
+    "id": "auto-b0gg9ps1f6",
+    "asin": "B0GG9PS1F6",
+    "title": "UGREEN 80Gbps M.2 NVMe SSD Gehäuse mit passivem Kühlsystem",
+    "category": "Computer",
+    "price": 147.88,
+    "checkedAt": "2026-12-28T11:35:21.000Z",
+    "image": "https://static.mydealz.de/threads/raw/FxUxI/2863333_1/re/768x768/qt/55/2863333_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T11:36:27.867Z"
+  },
+  {
+    "id": "auto-b0dt48m297",
+    "asin": "B0DT48M297",
+    "title": "Gillette Fusion5 Rasierklingen, 28 Stück",
+    "category": "Beauty & Pflege",
+    "price": 55.99,
+    "checkedAt": "2026-12-28T11:36:00.000Z",
+    "image": "https://static.mydealz.de/threads/raw/voJ7O/2902898_1/re/768x768/qt/55/2902898_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T11:36:21.194Z"
+  },
+  {
     "id": "auto-b0bnvjvwkf",
     "asin": "B0BNVJVWKF",
     "title": "Astra Schmutzfangmatte für die Haustür / Fußmatte / Türmatte / Matte …",
@@ -988,27 +1021,5 @@
     "image": "https://m.media-amazon.com/images/P/B07HBM5B41.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T11:52:49.254Z"
-  },
-  {
-    "id": "auto-b0g4hb1c7j",
-    "asin": "B0G4HB1C7J",
-    "title": "Levi‘s Herren Jeans 559 Relaxed Strt bequem gerades Bein 99% Baumwolle …",
-    "category": "Mode & Reise",
-    "price": 42.35,
-    "checkedAt": "2026-12-27T11:27:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G4HB1C7J.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T11:37:57.443Z"
-  },
-  {
-    "id": "auto-b0983ly69m",
-    "asin": "B0983LY69M",
-    "title": "Nike Herren Freizeitschuhe",
-    "category": "Mode & Reise",
-    "price": 49.75,
-    "checkedAt": "2026-12-27T11:33:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0983LY69M.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T11:37:51.573Z"
   }
 ]
