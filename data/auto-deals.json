@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b00029d0b0",
+    "asin": "B00029D0B0",
+    "title": "Revell 05078 Deutsches U-Boot Typ XXI mit Interieur",
+    "category": "Spielzeug & LEGO",
+    "price": 9.5,
+    "checkedAt": "2026-12-28T07:28:46.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00029D0B0.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T08:53:12.410Z"
+  },
+  {
+    "id": "auto-b07zqd3hbx",
+    "asin": "B07ZQD3HBX",
+    "title": "Adidas Aqua Adilette – 2 Farben",
+    "category": "Tech",
+    "price": 11.5,
+    "checkedAt": "2026-12-28T08:44:26.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07ZQD3HBX.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T08:53:07.164Z"
+  },
+  {
+    "id": "auto-b0h9sjyxvh",
+    "asin": "B0H9SJYXVH",
+    "title": "SodaStream FRESH Wassersprudler Starter-Set",
+    "category": "Tech",
+    "price": 65.61,
+    "oldPrice": 72.96,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-28T08:40:06.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H9SJYXVH.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T08:53:01.087Z"
+  },
+  {
     "id": "auto-b0bwflxz9d",
     "asin": "B0BWFLXZ9D",
     "title": "LORENZ ErdnußLocken Jumbos",
@@ -885,17 +920,6 @@
     "image": "https://m.media-amazon.com/images/P/B0BT8BHPCQ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T10:23:27.093Z"
-  },
-  {
-    "id": "auto-b0gc193kxb",
-    "asin": "B0GC193KXB",
-    "title": "Mattel KPop Demon Hunters 10 cm Sammelfigur",
-    "category": "Spielzeug & LEGO",
-    "price": 9.99,
-    "checkedAt": "2026-12-27T08:44:18.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GC193KXB.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T09:53:58.888Z"
   },
   {
     "id": "auto-b0h6xpb6g3",
