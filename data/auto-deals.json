@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0dpqv18th",
+    "asin": "B0DPQV18TH",
+    "title": "Mattel Disney Princess Ultimate Princess Collection, 13 Puppen",
+    "category": "Spielzeug & LEGO",
+    "price": 115.99,
+    "checkedAt": "2026-12-28T12:02:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DPQV18TH.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T12:51:33.690Z"
+  },
+  {
+    "id": "auto-b0dhzqkjys",
+    "asin": "B0DHZQKJYS",
+    "title": "Philips Sonicare W2 Optimal White Aufsteckbürsten, 4er-Pack, weiß",
+    "category": "Beauty & Pflege",
+    "price": 17.13,
+    "checkedAt": "2026-12-28T12:40:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DHZQKJYS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T12:51:28.270Z"
+  },
+  {
     "id": "auto-b0grbyb2d4",
     "asin": "B0GRBYB2D4",
     "title": "Brennenstuhl LED Vorzeltleuchte VL 500",
@@ -1069,16 +1091,5 @@
     "image": "https://static.mydealz.de/threads/raw/5dTJq/2902486_1/re/768x768/qt/55/2902486_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T13:06:50.128Z"
-  },
-  {
-    "id": "auto-b0gbyq4mx5",
-    "asin": "B0GBYQ4MX5",
-    "title": "Adidas Herren Boxer Brief (3 Pack) - Active Micro Flex - Boxershorts …",
-    "category": "Tech",
-    "price": 15.35,
-    "checkedAt": "2026-12-27T12:41:16.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GBYQ4MX5.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T12:51:47.921Z"
   }
 ]
