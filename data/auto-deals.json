@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0gkpfdq11",
+    "asin": "B0GKPFDQ11",
+    "title": "Comfee' 204L kühlschrank mit gefrierfach(-24℃), 39dB, 143 cm Höhe",
+    "subtitle": "🔥 102° bei mydealz",
+    "category": "Tech",
+    "price": 248.89,
+    "checkedAt": "2026-12-28T16:49:03.000Z",
+    "image": "https://static.mydealz.de/threads/raw/eJvYP/2876814_1/re/768x768/qt/55/2876814_1.jpg",
+    "temperature": 102,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T16:50:10.172Z"
+  },
+  {
     "id": "auto-b0dhsclfyg",
     "asin": "B0DHSCLFYG",
     "title": "LEGO City 60464",
@@ -1169,27 +1182,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FGDQ9Y4K.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T18:18:46.827Z"
-  },
-  {
-    "id": "auto-b0c342jssr",
-    "asin": "B0C342JSSR",
-    "title": "Puma Damen Softride Remi Slip-on Knit Wn'sStraßen-Laufschuh Grösse 38 …",
-    "category": "Tech",
-    "price": 29.99,
-    "checkedAt": "2026-12-27T16:46:23.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C342JSSR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T16:49:38.340Z"
-  },
-  {
-    "id": "auto-b0h294wyy1",
-    "asin": "B0H294WYY1",
-    "title": "Philips OneBlade Original 360-Klingen, passend für alle OneBlade & Pro …",
-    "category": "Beauty & Pflege",
-    "price": 33.09,
-    "checkedAt": "2026-12-27T16:48:57.000Z",
-    "image": "https://static.mydealz.de/threads/raw/sqGfD/2902582_1/re/768x768/qt/55/2902582_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T16:49:32.308Z"
   }
 ]
