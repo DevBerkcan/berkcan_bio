@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0991t68mf",
+    "asin": "B0991T68MF",
+    "title": "Carson 500608222 7,2-V-NiMH-Race-Akku mit 2500 mAh",
+    "category": "Tech",
+    "price": 16.63,
+    "checkedAt": "2026-12-28T13:10:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0991T68MF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T13:21:22.610Z"
+  },
+  {
+    "id": "auto-b0gydbqn6z",
+    "asin": "B0GYDBQN6Z",
+    "title": "EcoFlow Rapid Powerbank 20000mAh 45W LED mit 25cm integriertem Kabel …",
+    "category": "Zubehör & Laden",
+    "price": 21.24,
+    "checkedAt": "2026-12-28T13:20:34.000Z",
+    "image": "https://static.mydealz.de/threads/raw/ESWOa/2891554_1/re/768x768/qt/55/2891554_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T13:21:14.901Z"
+  },
+  {
     "id": "auto-b082l5zphl",
     "asin": "B082L5ZPHL",
     "title": "Philips D1602B/01 Duo DECT-Telefon",
@@ -1095,16 +1117,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FJFN9CSF.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T14:05:38.144Z"
-  },
-  {
-    "id": "auto-b07dy2m7vr",
-    "asin": "B07DY2M7VR",
-    "title": "Balisto Yoberry Schokoriegel, Joghurt-Beeren Getreide, 20 x 37g (740g) …",
-    "category": "Lebensmittel & Drinks",
-    "price": 7.66,
-    "checkedAt": "2026-12-27T13:19:40.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07DY2M7VR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T13:21:33.322Z"
   }
 ]
