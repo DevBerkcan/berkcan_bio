@@ -1,5 +1,70 @@
 [
   {
+    "id": "auto-b0gy8hxs1d",
+    "asin": "B0GY8HXS1D",
+    "title": "EcoFlow Power Bank 10000 mAh 45W LED mit 70cm ausziehbarem USB-C Kabel …",
+    "subtitle": "🔥 279° bei mydealz",
+    "category": "Tech",
+    "price": 18.85,
+    "checkedAt": "2026-12-28T07:58:23.000Z",
+    "image": "https://static.mydealz.de/threads/raw/M8CX0/2891511_1/re/768x768/qt/55/2891511_1.jpg",
+    "temperature": 279,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T08:08:37.734Z"
+  },
+  {
+    "id": "auto-b0f8vj43d3",
+    "asin": "B0F8VJ43D3",
+    "title": "EcoFlow Powerbank 20000mAh 230W MAX PD3.0 QC mit 60cm ausziehbarem …",
+    "subtitle": "🔥 292° bei mydealz",
+    "category": "Zubehör & Laden",
+    "price": 45.99,
+    "checkedAt": "2026-12-28T07:57:31.000Z",
+    "image": "https://static.mydealz.de/threads/raw/OBBqL/2891782_1/re/768x768/qt/55/2891782_1.jpg",
+    "temperature": 292,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T08:08:31.813Z"
+  },
+  {
+    "id": "auto-b0f5pz6m6x",
+    "asin": "B0F5PZ6M6X",
+    "title": "OKYUK Luftentfeuchter 10L",
+    "category": "Haushalt",
+    "price": 79.99,
+    "oldPrice": 99.78,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-28T08:06:28.000Z",
+    "image": "https://static.mydealz.de/threads/raw/l4Lcz/2902787_1/re/768x768/qt/55/2902787_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T08:08:25.507Z"
+  },
+  {
+    "id": "auto-b0fxgsdnl4",
+    "asin": "B0FXGSDNL4",
+    "title": "UGREEN Zapix 2-in-1 Qi2 25W Magnetisches Kabelloses Ladegerät inkl …",
+    "subtitle": "🔥 340° bei mydealz",
+    "category": "Zubehör & Laden",
+    "price": 28.49,
+    "checkedAt": "2026-12-28T07:56:11.000Z",
+    "image": "https://static.mydealz.de/threads/raw/6Gmqw/2872406_1/re/768x768/qt/55/2872406_1.jpg",
+    "temperature": 340,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T08:08:18.952Z"
+  },
+  {
+    "id": "auto-b0g2c2lhf3",
+    "asin": "B0G2C2LHF3",
+    "title": "UGREEN Hi-Res Bluetooth 6.0 Adapter/ Empfänger LDAC 3,5mm AUX 10m für …",
+    "subtitle": "🔥 384° bei mydealz",
+    "category": "Tech",
+    "price": 16.61,
+    "checkedAt": "2026-12-28T07:56:48.000Z",
+    "image": "https://static.mydealz.de/threads/raw/aY8uj/2849318_1/re/768x768/qt/55/2849318_1.jpg",
+    "temperature": 384,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T08:08:12.289Z"
+  },
+  {
     "id": "auto-b00hy7lv6e",
     "asin": "B00HY7LV6E",
     "title": "Bosch Schrauberbit- und Ratschen-Set 26-tlg",
@@ -958,28 +1023,6 @@
     "telegramPostedAt": "2026-12-27T08:24:32.700Z"
   },
   {
-    "id": "auto-b0fh51pytx",
-    "asin": "B0FH51PYTX",
-    "title": "NAME IT Girl 3 T-Shirts Regular Fit T-Shirt Größe 116",
-    "category": "Mode & Reise",
-    "price": 11.58,
-    "checkedAt": "2026-12-27T08:02:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FH51PYTX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T08:09:48.351Z"
-  },
-  {
-    "id": "auto-b07f83g3hk",
-    "asin": "B07F83G3HK",
-    "title": "Calvin Klein Herren 3er Pack Boxershorts Trunks - Größe L",
-    "category": "Tech",
-    "price": 25.45,
-    "checkedAt": "2026-12-27T08:06:58.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07F83G3HK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T08:09:43.014Z"
-  },
-  {
     "id": "auto-b0cz7ch6px",
     "asin": "B0CZ7CH6PX",
     "title": "BiFi Currywurst – 30er Pack (30 x 40g) – Salami Wurstsnack mit …",
@@ -989,18 +1032,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CZ7CH6PX.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T08:09:37.729Z"
-  },
-  {
-    "id": "auto-b0f5wvjz82",
-    "asin": "B0F5WVJZ82",
-    "title": "Stanley 1913 Isolierflaschen im Angebot – z. B. Aerolight Transit 0,6L",
-    "category": "Tech",
-    "price": 22,
-    "oldPrice": 44,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-27T08:03:15.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F5WVJZ82.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T08:09:32.268Z"
   }
 ]
