@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b004wi730g",
+    "asin": "B004WI730G",
+    "title": "Chupa Chups Zungenmaler Lutscher, Dose mit 100 Lollis in 3 Sorten",
+    "category": "Tech",
+    "price": 12.81,
+    "checkedAt": "2026-12-28T06:05:39.000Z",
+    "image": "https://m.media-amazon.com/images/P/B004WI730G.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0djb2v9lr",
     "asin": "B0DJB2V9LR",
     "title": "John Wick - Kapitel 1-4 - 4 Filme als Set - Blu-ray",
@@ -101,7 +111,8 @@
     "checkedAt": "2026-12-28T01:43:58.000Z",
     "image": "https://static.mydealz.de/threads/raw/ofz5z/2878073_1/re/768x768/qt/55/2878073_1.jpg",
     "temperature": 550,
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T06:09:40.709Z"
   },
   {
     "id": "auto-b0hkpvd6vb",
