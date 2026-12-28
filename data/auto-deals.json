@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0hryzhnw4",
+    "asin": "B0HRYZHNW4",
+    "title": "PLAYBOY Kalender 2027 + Girls Kalender 2027",
+    "category": "Tech",
+    "price": 13.47,
+    "oldPrice": 21.98,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-28T18:14:48.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HRYZHNW4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T18:18:51.278Z"
+  },
+  {
     "id": "auto-b0c1swk3hs",
     "asin": "B0C1SWK3HS",
     "title": "LEGO 42140 Technic App-gesteuertes Transformationsfahrzeug",
@@ -1215,27 +1228,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CZLLMCWQ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T18:48:31.238Z"
-  },
-  {
-    "id": "auto-b07ml9y955",
-    "asin": "B07ML9Y955",
-    "title": "Dark Souls Trilogy",
-    "category": "Tech",
-    "price": 34.79,
-    "checkedAt": "2026-12-27T18:06:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07ML9Y955.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T18:18:52.329Z"
-  },
-  {
-    "id": "auto-b0fgdq9y4k",
-    "asin": "B0FGDQ9Y4K",
-    "title": "Victorinox Swiss Classic Gemüsemesser & Sparschäler Set, Schwarz",
-    "category": "Küche",
-    "price": 7.91,
-    "checkedAt": "2026-12-27T18:14:58.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FGDQ9Y4K.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T18:18:46.827Z"
   }
 ]
