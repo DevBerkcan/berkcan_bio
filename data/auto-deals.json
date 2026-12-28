@@ -1,5 +1,44 @@
 [
   {
+    "id": "auto-b00ezexcbg",
+    "asin": "B00EZEXCBG",
+    "title": "Adventure Medical Kits SOL Escape Lite Bivvy",
+    "category": "Tech",
+    "price": 39.24,
+    "oldPrice": 53.85,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-28T14:09:51.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00EZEXCBG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T14:21:34.314Z"
+  },
+  {
+    "id": "auto-b09jgmr4m9",
+    "asin": "B09JGMR4M9",
+    "title": "Ledlenser P5 Core LED-Taschenlampe",
+    "category": "Tech",
+    "price": 27.73,
+    "oldPrice": 41.62,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-28T14:18:40.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09JGMR4M9.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T14:21:27.729Z"
+  },
+  {
+    "id": "auto-b084rm8w8h",
+    "asin": "B084RM8W8H",
+    "title": "GRAND CANYON Topaz Bed Cover L Feldbett-Auflage",
+    "category": "Tech",
+    "price": 18.41,
+    "oldPrice": 28.94,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-28T14:14:34.000Z",
+    "image": "https://m.media-amazon.com/images/P/B084RM8W8H.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-28T14:21:21.349Z"
+  },
+  {
     "id": "auto-b09s3x3kjl",
     "asin": "B09S3X3KJL",
     "title": "schleich Horse Club Sofia & Blossom",
@@ -1196,18 +1235,5 @@
     "image": "https://m.media-amazon.com/images/P/B083DPCTQS.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-27T14:50:13.190Z"
-  },
-  {
-    "id": "auto-b0gw9j99nl",
-    "asin": "B0GW9J99NL",
-    "title": "Lenovo Yoga Pen 2 mit Pen Case in Luna Grau",
-    "category": "Sport & Outdoor",
-    "price": 26,
-    "oldPrice": 45.94,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-27T14:17:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GW9J99NL.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-27T14:20:40.650Z"
   }
 ]
