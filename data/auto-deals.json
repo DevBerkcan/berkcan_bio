@@ -18,7 +18,8 @@
     "price": 59.99,
     "checkedAt": "2026-12-29T05:21:38.000Z",
     "image": "https://m.media-amazon.com/images/P/B0D3X3YKVF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T06:48:30.907Z"
   },
   {
     "id": "auto-b0bnlzr8tv",
@@ -28,7 +29,8 @@
     "price": 22.37,
     "checkedAt": "2026-12-29T05:23:58.000Z",
     "image": "https://m.media-amazon.com/images/P/B0BNLZR8TV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T06:48:26.446Z"
   },
   {
     "id": "auto-b0000dc1gl",
@@ -38,7 +40,8 @@
     "price": 5.53,
     "checkedAt": "2026-12-29T05:26:39.000Z",
     "image": "https://m.media-amazon.com/images/P/B0000DC1GL.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T06:48:22.143Z"
   },
   {
     "id": "auto-b016jh8v3a",
@@ -1192,16 +1195,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CNTT6QNP.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-28T07:23:50.291Z"
-  },
-  {
-    "id": "auto-b0f3d2v46j",
-    "asin": "B0F3D2V46J",
-    "title": "Nanoleaf Pegboard Gaming Dock 3-in-1 RGBIC Tischlampe, Controller- & …",
-    "category": "Gaming",
-    "price": 34.99,
-    "checkedAt": "2026-12-28T06:36:46.000Z",
-    "image": "https://static.mydealz.de/threads/raw/vZgYU/2902765_1/re/768x768/qt/55/2902765_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T06:39:24.336Z"
   }
 ]
