@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-0671520989",
+    "asin": "0671520989",
+    "title": "Make It So: Leadership Lessons from Star Trek: The Next Generation: …",
+    "category": "Tech",
+    "price": 9.95,
+    "checkedAt": "2026-12-29T15:13:43.000Z",
+    "image": "https://m.media-amazon.com/images/P/0671520989.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T15:30:17.758Z"
+  },
+  {
+    "id": "auto-b003cgqjbs",
+    "asin": "B003CGQJBS",
+    "title": "VAUDE Überschuhe Bike Gaiter Short, wasserdicht –Regen- & Beinschutz, …",
+    "category": "Mode & Reise",
+    "price": 16.9,
+    "checkedAt": "2026-12-29T15:27:47.000Z",
+    "image": "https://m.media-amazon.com/images/P/B003CGQJBS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T15:30:11.449Z"
+  },
+  {
     "id": "auto-b0g3bp93ys",
     "asin": "B0G3BP93YS",
     "title": "Only & Sons Herren Jeans Blue Denim verschied. Größen & Farben Onswarp …",
@@ -932,17 +954,6 @@
     "telegramPostedAt": "2026-12-28T16:50:10.172Z"
   },
   {
-    "id": "auto-b0dhsclfyg",
-    "asin": "B0DHSCLFYG",
-    "title": "LEGO City 60464",
-    "category": "Spielzeug & LEGO",
-    "price": 12.99,
-    "checkedAt": "2026-12-28T15:16:06.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DHSCLFYG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T16:35:16.939Z"
-  },
-  {
     "id": "auto-b0cr13hfmv",
     "asin": "B0CR13HFMV",
     "title": "SUNLU Rapid PLA 3D Druck Filament Schwarz 1 kg",
@@ -987,18 +998,5 @@
     "temperature": 169,
     "source": "auto",
     "telegramPostedAt": "2026-12-28T16:05:23.188Z"
-  },
-  {
-    "id": "auto-b0gbzfqg6z",
-    "asin": "B0GBZFQG6Z",
-    "title": "Sony LinkBuds Clip Open-Ear-Kopfhörer (Grün)",
-    "subtitle": "🔥 100° bei mydealz",
-    "category": "Audio",
-    "price": 94.9,
-    "checkedAt": "2026-12-28T15:18:09.000Z",
-    "image": "https://static.mydealz.de/threads/raw/CGJFA/2897066_1/re/768x768/qt/55/2897066_1.jpg",
-    "temperature": 100,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T15:20:44.564Z"
   }
 ]
