@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0gj6dx2n7",
+    "asin": "B0GJ6DX2N7",
+    "title": "Bubsy 4D - Pawsome Edition - Nintendo Switch 2",
+    "category": "Gaming",
+    "price": 32.79,
+    "checkedAt": "2026-12-29T16:01:48.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GJ6DX2N7.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T16:15:43.595Z"
+  },
+  {
+    "id": "auto-b0hdyqxq2q",
+    "asin": "B0HDYQXQ2Q",
+    "title": "UGREEN MagSafe Auto-Handyhalterung – Vakuum-Saugnapf, 360° drehbar, …",
+    "category": "Zubehör & Laden",
+    "price": 16.13,
+    "checkedAt": "2026-12-29T16:04:34.000Z",
+    "image": "https://static.mydealz.de/threads/raw/aF78H/2903577_1/re/768x768/qt/55/2903577_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T16:15:36.638Z"
+  },
+  {
+    "id": "auto-b0dxq27x44",
+    "asin": "B0DXQ27X44",
+    "title": "TCL 65Q6C 65 Zoll QD-Mini LED Fernseher, 4K HDR Amazon",
+    "category": "TV & Heimkino",
+    "price": 679,
+    "checkedAt": "2026-12-29T16:07:52.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DXQ27X44.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T16:15:27.544Z"
+  },
+  {
     "id": "auto-b0grz33hz8",
     "asin": "B0GRZ33HZ8",
     "title": "Inateck ultradünne Bluetooth-Tastatur mit Touchpad, QWERTZ, für iPad, …",
@@ -996,27 +1029,5 @@
     "image": "https://static.mydealz.de/threads/raw/VNAAn/2903070_1/re/768x768/qt/55/2903070_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-28T16:35:11.514Z"
-  },
-  {
-    "id": "auto-b0h8nxp1ym",
-    "asin": "B0H8NXP1YM",
-    "title": "SUNLU 3D Druck Filament 1 kg PA6-GF (25 % Glasfaser) Wert 35,14 € - …",
-    "category": "Tech",
-    "price": 26.58,
-    "checkedAt": "2026-12-28T16:08:02.000Z",
-    "image": "https://static.mydealz.de/threads/raw/OLhGW/2903063_1/re/768x768/qt/55/2903063_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T16:20:13.778Z"
-  },
-  {
-    "id": "auto-b08xjvygys",
-    "asin": "B08XJVYGYS",
-    "title": "Corsair K65 RGB MINI 60% Mechanische Gaming-Tastatur",
-    "category": "Computer",
-    "price": 55,
-    "checkedAt": "2026-12-28T16:04:37.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08XJVYGYS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T16:05:28.709Z"
   }
 ]
