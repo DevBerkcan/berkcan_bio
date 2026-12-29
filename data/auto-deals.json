@@ -1,5 +1,62 @@
 [
   {
+    "id": "auto-b0gz4wm9bw",
+    "asin": "B0GZ4WM9BW",
+    "title": "Prime? Mobile Split Klimaanlage TROTEC PAC-S 3510 SH. WIFI, …",
+    "category": "Tech",
+    "price": 836.99,
+    "checkedAt": "2026-12-29T18:42:48.000Z",
+    "image": "https://static.mydealz.de/threads/raw/MdJyK/2903655_1/re/768x768/qt/55/2903655_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T18:58:35.611Z"
+  },
+  {
+    "id": "auto-b07kmzxybg",
+    "asin": "B07KMZXYBG",
+    "title": "fischer DuoPower Universaldübel in der Runddose – z. B. 80x 8x40",
+    "category": "Tech",
+    "price": 6.37,
+    "checkedAt": "2026-12-29T18:43:07.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07KMZXYBG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T18:58:28.922Z"
+  },
+  {
+    "id": "auto-b0b4sg34qp",
+    "asin": "B0B4SG34QP",
+    "title": "Oral-B Vitality Pro Elektrische Zahnbürste Violett oder Schwarz mit …",
+    "category": "Beauty & Pflege",
+    "price": 18.86,
+    "checkedAt": "2026-12-29T18:46:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0B4SG34QP.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T18:58:23.603Z"
+  },
+  {
+    "id": "auto-b0g3c1f3nf",
+    "asin": "B0G3C1F3NF",
+    "title": "Only & Sons Herren Jeans Onswarp Skinny Box Dia DNM",
+    "category": "Mode & Reise",
+    "price": 16.3,
+    "checkedAt": "2026-12-29T18:47:46.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G3C1F3NF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T18:58:14.336Z"
+  },
+  {
+    "id": "auto-b0fxxkcwr4",
+    "asin": "B0FXXKCWR4",
+    "title": "Rokid AI Glasses Style KI-Brille ohne Display",
+    "category": "Tech",
+    "price": 199,
+    "oldPrice": 349,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-29T18:42:50.000Z",
+    "image": "https://static.mydealz.de/threads/raw/lXVdj/2903658_1/re/768x768/qt/55/2903658_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T18:58:07.590Z"
+  },
+  {
     "id": "auto-b0bkrx8kfz",
     "asin": "B0BKRX8KFZ",
     "title": "Die Biene Maja (Klassik) - TV-Serien Komplettbox [16 DVDs]",
@@ -955,16 +1012,5 @@
     "temperature": 113,
     "source": "auto",
     "telegramPostedAt": "2026-12-28T19:17:36.701Z"
-  },
-  {
-    "id": "auto-b09fc5zsjm",
-    "asin": "B09FC5ZSJM",
-    "title": "Chip & Chap: Ritter des Rechts",
-    "category": "Tech",
-    "price": 11.07,
-    "checkedAt": "2026-12-28T18:43:53.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09FC5ZSJM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T18:48:14.189Z"
   }
 ]
