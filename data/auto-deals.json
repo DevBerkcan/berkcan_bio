@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0gzw2vk3b",
+    "asin": "B0GZW2VK3B",
+    "title": "Nothing Ear (3a) Noise-Cancelling-Buds, 45 dB Hybrid ANC Hi-Res Audio …",
+    "category": "Tech",
+    "price": 63.2,
+    "checkedAt": "2026-12-29T19:43:10.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GZW2VK3B.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T19:57:41.093Z"
+  },
+  {
     "id": "auto-b0gz4wm9bw",
     "asin": "B0GZ4WM9BW",
     "title": "Prime? Mobile Split Klimaanlage TROTEC PAC-S 3510 SH. WIFI, …",
@@ -931,27 +942,5 @@
     "image": "https://m.media-amazon.com/images/P/B0HGG7DN72.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-28T20:18:18.079Z"
-  },
-  {
-    "id": "auto-b0fb6nwcxf",
-    "asin": "B0FB6NWCXF",
-    "title": "Amazon Fire TV Stick 4K Plus - Zertifiziert und generalüberholt",
-    "category": "Amazon-Geräte",
-    "price": 35.99,
-    "checkedAt": "2026-12-28T19:52:35.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FB6NWCXF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T20:03:23.652Z"
-  },
-  {
-    "id": "auto-b0h7634btg",
-    "asin": "B0H7634BTG",
-    "title": "WAGO VDE-Kabelschere 206-1342, 160 mm für Kupfer- und Aluminiumkabel, …",
-    "category": "Tech",
-    "price": 37.39,
-    "checkedAt": "2026-12-28T19:47:25.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H7634BTG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T19:48:36.309Z"
   }
 ]
