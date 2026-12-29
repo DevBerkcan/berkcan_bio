@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0d8745kf7",
+    "asin": "B0D8745KF7",
+    "title": "SUNLU Bundle: 2x 0,5 kg PA6-CF GRATIS + 1x 1 kg PC Naturweiß Filament",
+    "category": "Tech",
+    "price": 27.99,
+    "checkedAt": "2026-12-29T10:39:18.000Z",
+    "image": "https://static.mydealz.de/threads/raw/JhGTu/2903397_1/re/768x768/qt/55/2903397_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T10:46:46.938Z"
+  },
+  {
+    "id": "auto-b00c24y4ls",
+    "asin": "B00C24Y4LS",
+    "title": "Brennenstuhl Secure-Tec Steckdosenleiste 8-Fach mit …",
+    "category": "Smart Home",
+    "price": 21.99,
+    "checkedAt": "2026-12-29T10:44:11.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00C24Y4LS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T10:46:40.384Z"
+  },
+  {
     "id": "auto-b0gtqd6yps",
     "asin": "B0GTQD6YPS",
     "title": "MOUSE: P.I. For Hire - Nintendo Switch 2",
@@ -1225,18 +1247,5 @@
     "image": "https://m.media-amazon.com/images/P/B0D87Q157S.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-28T11:06:05.908Z"
-  },
-  {
-    "id": "auto-b003dtluyk",
-    "asin": "B003DTLUYK",
-    "title": "EUFAB Poker-F Fahrradträger für die Anhängerkupplung",
-    "category": "Sport & Outdoor",
-    "price": 186.85,
-    "oldPrice": 252.51,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-28T10:40:33.000Z",
-    "image": "https://m.media-amazon.com/images/P/B003DTLUYK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T10:51:24.242Z"
   }
 ]
