@@ -1,5 +1,67 @@
 [
   {
+    "id": "auto-b0d3x3ykvf",
+    "asin": "B0D3X3YKVF",
+    "title": "Ultimate Ears WONDERBOOM 4 – mobiler, wasserdichter …",
+    "category": "Tech",
+    "price": 59.99,
+    "checkedAt": "2026-12-29T05:21:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D3X3YKVF.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0bnlzr8tv",
+    "asin": "B0BNLZR8TV",
+    "title": "LEDVANCE SMART+ WIFI LED Stehleuchte, klein, schwarz, 2x 2,5W, 2x …",
+    "category": "Tech",
+    "price": 22.37,
+    "checkedAt": "2026-12-29T05:23:58.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BNLZR8TV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0000dc1gl",
+    "asin": "B0000DC1GL",
+    "title": "Schöne Bescherung - DVD ~5,53€ / Blu-ray ~8,49€ - Chevy Chase",
+    "category": "Bücher & Filme",
+    "price": 5.53,
+    "checkedAt": "2026-12-29T05:26:39.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0000DC1GL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b016jh8v3a",
+    "asin": "B016JH8V3A",
+    "title": "Watership Down - Unten am Fluss [Blu-ray] >",
+    "category": "Bücher & Filme",
+    "price": 8.07,
+    "checkedAt": "2026-12-29T05:31:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B016JH8V3A.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b0flyg9c4n",
+    "asin": "B0FLYG9C4N",
+    "title": "Bose QuietComfort Kabellose Kopfhörer mit Mikrofon und …",
+    "category": "Audio",
+    "price": 174.99,
+    "checkedAt": "2026-12-29T05:37:36.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FLYG9C4N.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T06:18:45.382Z"
+  },
+  {
+    "id": "auto-b07j3h1f4k",
+    "asin": "B07J3H1F4K",
+    "title": "Braveheart (4K Ultra-HD) (+ Blu-ray 2D)",
+    "category": "Bücher & Filme",
+    "price": 17.07,
+    "checkedAt": "2026-12-29T05:46:40.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07J3H1F4K.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T06:18:39.663Z"
+  },
+  {
     "id": "auto-b09fc3p56d",
     "asin": "B09FC3P56D",
     "title": "Käpt'n Balu und seine tollkühne Crew - Collection 2 ~10,7€ / Teil 3 …",
@@ -39,7 +101,8 @@
     "oldPriceLabel": "Vergleichspreis",
     "checkedAt": "2026-12-29T01:13:26.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DC72VG9Q.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T06:18:33.638Z"
   },
   {
     "id": "auto-b07jz75vkg",
@@ -1128,38 +1191,5 @@
     "image": "https://static.mydealz.de/threads/raw/vZgYU/2902765_1/re/768x768/qt/55/2902765_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-28T06:39:24.336Z"
-  },
-  {
-    "id": "auto-b004wi730g",
-    "asin": "B004WI730G",
-    "title": "Chupa Chups Zungenmaler Lutscher, Dose mit 100 Lollis in 3 Sorten",
-    "category": "Tech",
-    "price": 12.81,
-    "checkedAt": "2026-12-28T06:05:39.000Z",
-    "image": "https://m.media-amazon.com/images/P/B004WI730G.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T06:54:10.871Z"
-  },
-  {
-    "id": "auto-b0djb2v9lr",
-    "asin": "B0DJB2V9LR",
-    "title": "John Wick - Kapitel 1-4 - 4 Filme als Set - Blu-ray",
-    "category": "Bücher & Filme",
-    "price": 26.07,
-    "checkedAt": "2026-12-28T05:44:50.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DJB2V9LR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T06:54:15.324Z"
-  },
-  {
-    "id": "auto-b01mt8erqw",
-    "asin": "B01MT8ERQW",
-    "title": "The Legend of Zelda: Breath of the Wild / Tears of the Kingdom je …",
-    "category": "Gaming",
-    "price": 47.99,
-    "checkedAt": "2026-12-28T05:23:33.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01MT8ERQW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T07:08:59.154Z"
   }
 ]
