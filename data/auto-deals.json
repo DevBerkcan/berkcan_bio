@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0fy6bcfb9",
+    "asin": "B0FY6BCFB9",
+    "title": "X-Sense SMA51 Smart-Briefkastensensor",
+    "category": "Tech",
+    "price": 25.62,
+    "checkedAt": "2026-12-29T12:17:47.000Z",
+    "image": "https://static.mydealz.de/threads/raw/cPQQV/2903455_1/re/768x768/qt/55/2903455_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T12:31:09.981Z"
+  },
+  {
     "id": "auto-b0dl59zsbb",
     "asin": "B0DL59ZSBB",
     "title": "UGREEN 16K Displayport Kabel 2.1 16K 10K 60Hz 8K 120Hz 4K 240Hz 165Hz",
@@ -1091,17 +1102,6 @@
     "telegramPostedAt": "2026-12-28T12:51:28.270Z"
   },
   {
-    "id": "auto-b0grbyb2d4",
-    "asin": "B0GRBYB2D4",
-    "title": "Brennenstuhl LED Vorzeltleuchte VL 500",
-    "category": "Sport & Outdoor",
-    "price": 25.3,
-    "checkedAt": "2026-12-28T12:28:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GRBYB2D4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T12:36:34.194Z"
-  },
-  {
     "id": "auto-b0d926wg2l",
     "asin": "B0D926WG2L",
     "title": "OSRAM LED Strahler GU10 PAR16",
@@ -1111,29 +1111,5 @@
     "image": "https://m.media-amazon.com/images/P/B0D926WG2L.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-28T12:36:27.905Z"
-  },
-  {
-    "id": "auto-b0cb11rg7r",
-    "asin": "B0CB11RG7R",
-    "title": "VEHHE Duschkopf Wassersparend, 7 Strahlarten Duschkopf Regendusche mit …",
-    "category": "Tech",
-    "price": 11.99,
-    "checkedAt": "2026-12-28T12:17:04.000Z",
-    "image": "https://static.mydealz.de/threads/raw/t1AN5/2902937_1/re/768x768/qt/55/2902937_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T12:21:35.291Z"
-  },
-  {
-    "id": "auto-b0fhbgtlth",
-    "asin": "B0FHBGTLTH",
-    "title": "OSRAM SMART+ Zigbee flexible Outdoor-LED-Strips RGBW",
-    "category": "Licht & Garten",
-    "price": 26.99,
-    "oldPrice": 85.95,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-28T12:21:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FHBGTLTH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T12:21:27.993Z"
   }
 ]
