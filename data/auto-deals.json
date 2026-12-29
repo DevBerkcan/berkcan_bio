@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b07jz75vkg",
+    "asin": "B07JZ75VKG",
+    "title": "Gardena Akku-Heckenschere EasyCut Li: Strauchschere mit …",
+    "category": "Licht & Garten",
+    "price": 44.7,
+    "checkedAt": "2026-12-29T00:02:53.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07JZ75VKG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0glhw1qcd",
     "asin": "B0GLHW1QCD",
     "title": "STANLEY 1913 Quencher H2.0 FlowState Trinkbecher 0.89L - Cranberry",
@@ -1201,29 +1211,5 @@
     "temperature": 550,
     "source": "auto",
     "telegramPostedAt": "2026-12-28T06:09:40.709Z"
-  },
-  {
-    "id": "auto-b0hkpvd6vb",
-    "asin": "B0HKPVD6VB",
-    "title": "Rammstein - Live in Mexico",
-    "category": "Tech",
-    "price": 66.84,
-    "checkedAt": "2026-12-27T23:51:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HKPVD6VB.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T07:38:48.729Z"
-  },
-  {
-    "id": "auto-b0d94l16x6",
-    "asin": "B0D94L16X6",
-    "title": "20er Pack Philips Ultra 9V Alkali-Batterien",
-    "category": "Tech",
-    "price": 13.24,
-    "oldPrice": 18.35,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-27T23:56:55.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D94L16X6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T06:24:25.918Z"
   }
 ]
