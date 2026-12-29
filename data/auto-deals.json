@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0cqn1mc42",
+    "asin": "B0CQN1MC42",
+    "title": "UGREEN Nexode USB C Ladegerät 100W Mini für Handy Laptop Smartphone …",
+    "category": "Computer",
+    "price": 33.97,
+    "checkedAt": "2026-12-29T08:09:19.000Z",
+    "image": "https://static.mydealz.de/threads/raw/xkfQY/2903318_1/re/768x768/qt/55/2903318_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T08:17:22.486Z"
+  },
+  {
     "id": "auto-b0ck2b4s96",
     "asin": "B0CK2B4S96",
     "title": "Amazon Prime | LECHUZA CLASSICO Color ECO 18 Pflanzgefäß mit …",
@@ -1119,17 +1130,6 @@
     "telegramPostedAt": "2026-12-28T08:53:01.087Z"
   },
   {
-    "id": "auto-b0bwflxz9d",
-    "asin": "B0BWFLXZ9D",
-    "title": "LORENZ ErdnußLocken Jumbos",
-    "category": "Tech",
-    "price": 9.8,
-    "checkedAt": "2026-12-28T08:15:16.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BWFLXZ9D.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T08:23:30.013Z"
-  },
-  {
     "id": "auto-b0czlmyn8m",
     "asin": "B0CZLMYN8M",
     "title": "Prime adidas Unisex Classic 3Bars Backpack, Black/White",
@@ -1143,18 +1143,5 @@
     "temperature": 186,
     "source": "auto",
     "telegramPostedAt": "2026-12-28T08:23:24.829Z"
-  },
-  {
-    "id": "auto-b0f5pz6m6x",
-    "asin": "B0F5PZ6M6X",
-    "title": "OKYUK Luftentfeuchter 10L",
-    "category": "Haushalt",
-    "price": 79.99,
-    "oldPrice": 99.78,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-28T08:06:28.000Z",
-    "image": "https://static.mydealz.de/threads/raw/l4Lcz/2902787_1/re/768x768/qt/55/2902787_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T08:08:25.507Z"
   }
 ]
