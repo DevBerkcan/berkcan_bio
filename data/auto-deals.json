@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0grz33hz8",
+    "asin": "B0GRZ33HZ8",
+    "title": "Inateck ultradünne Bluetooth-Tastatur mit Touchpad, QWERTZ, für iPad, …",
+    "category": "Computer",
+    "price": 19.99,
+    "checkedAt": "2026-12-29T15:46:11.000Z",
+    "image": "https://static.mydealz.de/threads/raw/h5lt6/2903561_1/re/768x768/qt/55/2903561_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T16:00:21.734Z"
+  },
+  {
+    "id": "auto-b0hcthccby",
+    "asin": "B0HCTHCCBY",
+    "title": "SUNLU Optimiert PP 2.0 Filament und weiter",
+    "category": "Tech",
+    "price": 18.23,
+    "checkedAt": "2026-12-29T15:48:54.000Z",
+    "image": "https://static.mydealz.de/threads/raw/Kg3C1/2903566_1/re/768x768/qt/55/2903566_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T16:00:11.936Z"
+  },
+  {
+    "id": "auto-b0fr451ffz",
+    "asin": "B0FR451FFZ",
+    "title": "Super Mario Galaxy + Super Mario Galaxy 2 - [Nintendo Switch]",
+    "category": "Gaming",
+    "price": 47.99,
+    "checkedAt": "2026-12-29T15:59:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FR451FFZ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T15:59:58.533Z"
+  },
+  {
     "id": "auto-0671520989",
     "asin": "0671520989",
     "title": "Make It So: Leadership Lessons from Star Trek: The Next Generation: …",
@@ -985,18 +1018,5 @@
     "image": "https://m.media-amazon.com/images/P/B08XJVYGYS.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-28T16:05:28.709Z"
-  },
-  {
-    "id": "auto-b0fcmrqwd1",
-    "asin": "B0FCMRQWD1",
-    "title": "PHILIPS Multigroom Series 5000 All-in-One 10-teiliger Barttrimmer & …",
-    "subtitle": "🔥 169° bei mydealz",
-    "category": "Tech",
-    "price": 34.99,
-    "checkedAt": "2026-12-28T15:50:53.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FCMRQWD1.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 169,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T16:05:23.188Z"
   }
 ]
