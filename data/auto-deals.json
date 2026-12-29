@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b09fc3p56d",
+    "asin": "B09FC3P56D",
+    "title": "Käpt'n Balu und seine tollkühne Crew - Collection 2 ~10,7€ / Teil 3 …",
+    "category": "Tech",
+    "price": 10.07,
+    "checkedAt": "2026-12-29T05:13:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09FC3P56D.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b09pz4h9ym",
     "asin": "B09PZ4H9YM",
     "title": "100er Pack Gr L, Spontex Extra Black Einmalhandschuhe aus Vinyl, …",
@@ -1142,39 +1152,6 @@
     "telegramPostedAt": "2026-12-28T06:54:15.324Z"
   },
   {
-    "id": "auto-b00humi6lq",
-    "asin": "B00HUMI6LQ",
-    "title": "The Wolf of Wall Street ~6,79€ / The Big Lebowski ~6,99€",
-    "category": "Tech",
-    "price": 6.79,
-    "checkedAt": "2026-12-28T05:11:27.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00HUMI6LQ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T07:09:08.238Z"
-  },
-  {
-    "id": "auto-b09g9lqh8f",
-    "asin": "B09G9LQH8F",
-    "title": "Dune (2021) ~16,99€ / Blade Runner 2049 ~15,50€ / Mad Max: Fury Road …",
-    "category": "Tech",
-    "price": 16.99,
-    "checkedAt": "2026-12-28T05:14:39.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09G9LQH8F.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T07:09:03.627Z"
-  },
-  {
-    "id": "auto-b097937rh1",
-    "asin": "B097937RH1",
-    "title": "Die Maus - Jubiläumsedition: Eine Zeitreise durch 50 Jahre mit der …",
-    "category": "Computer",
-    "price": 15.47,
-    "checkedAt": "2026-12-28T05:15:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B097937RH1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T06:54:06.550Z"
-  },
-  {
     "id": "auto-b01mt8erqw",
     "asin": "B01MT8ERQW",
     "title": "The Legend of Zelda: Breath of the Wild / Tears of the Kingdom je …",
@@ -1184,18 +1161,5 @@
     "image": "https://m.media-amazon.com/images/P/B01MT8ERQW.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-28T07:08:59.154Z"
-  },
-  {
-    "id": "auto-b0fg7jfdn8",
-    "asin": "B0FG7JFDN8",
-    "title": "UGREEN Bluetooth 5.4 Transmitter – Flugzeug-Adapter, 2 …",
-    "subtitle": "🔥 221° bei mydealz",
-    "category": "Tech",
-    "price": 16.98,
-    "checkedAt": "2026-12-28T05:13:04.000Z",
-    "image": "https://static.mydealz.de/threads/raw/yBId9/2890864_1/re/768x768/qt/55/2890864_1.jpg",
-    "temperature": 221,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T06:24:31.088Z"
   }
 ]
