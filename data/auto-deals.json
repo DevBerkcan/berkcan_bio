@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b09pz4h9ym",
+    "asin": "B09PZ4H9YM",
+    "title": "100er Pack Gr L, Spontex Extra Black Einmalhandschuhe aus Vinyl, …",
+    "category": "Mode & Reise",
+    "price": 5.63,
+    "checkedAt": "2026-12-29T03:48:32.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09PZ4H9YM.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b083t4xjdy",
     "asin": "B083T4XJDY",
     "title": "Sennheiser HD 450BT Bluetooth-Kopfhörer mit ANC| AmZon/Sennheiser",
@@ -1198,16 +1208,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CT3PY2NJ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-28T07:23:54.801Z"
-  },
-  {
-    "id": "auto-b08f65s523",
-    "asin": "B08F65S523",
-    "title": "The Equalizer Teil 1+2 - 2-Movie Collection",
-    "category": "Tech",
-    "price": 10.23,
-    "checkedAt": "2026-12-28T03:54:11.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08F65S523.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T07:23:59.240Z"
   }
 ]
