@@ -1045,17 +1045,6 @@
     "telegramPostedAt": "2026-12-28T13:51:37.476Z"
   },
   {
-    "id": "auto-b09z1klj7l",
-    "asin": "B09Z1KLJ7L",
-    "title": "Razer Barracuda Pro",
-    "category": "Tech",
-    "price": 99.99,
-    "checkedAt": "2026-12-28T13:22:27.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09Z1KLJ7L.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T13:36:24.775Z"
-  },
-  {
     "id": "auto-b0861cdgtv",
     "asin": "B0861CDGTV",
     "title": "Uniprodo Elektro-Saunaofen",
@@ -1076,16 +1065,5 @@
     "image": "https://static.mydealz.de/threads/raw/jQCSO/2902990_1/re/768x768/qt/55/2902990_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-28T13:36:12.258Z"
-  },
-  {
-    "id": "auto-b0gydbqn6z",
-    "asin": "B0GYDBQN6Z",
-    "title": "EcoFlow Rapid Powerbank 20000mAh 45W LED mit 25cm integriertem Kabel …",
-    "category": "Zubehör & Laden",
-    "price": 21.24,
-    "checkedAt": "2026-12-28T13:20:34.000Z",
-    "image": "https://static.mydealz.de/threads/raw/ESWOa/2891554_1/re/768x768/qt/55/2891554_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T13:21:14.901Z"
   }
 ]
