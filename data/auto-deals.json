@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0f2n8548q",
+    "asin": "B0F2N8548Q",
+    "title": "Philips AIO LED-Deckenleuchte mit Fernbedienung, Ø 30 cm, schwarz",
+    "category": "Licht & Garten",
+    "price": 11.05,
+    "checkedAt": "2026-12-29T13:51:37.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F2N8548Q.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T14:01:16.492Z"
+  },
+  {
     "id": "auto-b0dmt21nlb",
     "asin": "B0DMT21NLB",
     "title": "TOSY Magnet Pyramid Stone – 2er-Pack",
@@ -1017,16 +1028,5 @@
     "image": "https://m.media-amazon.com/images/P/B084RM8W8H.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-28T14:21:21.349Z"
-  },
-  {
-    "id": "auto-b0h8zf4x5l",
-    "asin": "B0H8ZF4X5L",
-    "title": "Thermaltake Dockpower FI Snow 850W, ATX 3.1, White Build, Cybernetics …",
-    "category": "Tech",
-    "price": 103.76,
-    "checkedAt": "2026-12-28T13:59:37.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H8ZF4X5L.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T14:06:32.582Z"
   }
 ]
