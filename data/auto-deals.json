@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0f9qz71jx",
+    "asin": "B0F9QZ71JX",
+    "title": "Cuisinart 6-in-1 Grill, Griddle & Waffeleisen",
+    "category": "Küche",
+    "price": 129.9,
+    "checkedAt": "2026-12-29T12:32:05.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F9QZ71JX.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T12:46:41.972Z"
+  },
+  {
+    "id": "auto-b0fldpdzjp",
+    "asin": "B0FLDPDZJP",
+    "title": "STANLEY 1913 IceFlow Bottle Twist Flip 0,47 L Isolierflasche",
+    "category": "Tech",
+    "price": 20,
+    "checkedAt": "2026-12-29T12:33:58.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FLDPDZJP.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T12:46:32.607Z"
+  },
+  {
+    "id": "auto-b0gxvs9w3b",
+    "asin": "B0GXVS9W3B",
+    "title": "Jacobs Icepresso Eiskaffee To-Go",
+    "category": "Tech",
+    "price": 13.22,
+    "oldPrice": 21.48,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-29T12:37:24.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GXVS9W3B.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T12:45:54.536Z"
+  },
+  {
     "id": "auto-b0fy6bcfb9",
     "asin": "B0FY6BCFB9",
     "title": "X-Sense SMA51 Smart-Briefkastensensor",
@@ -960,17 +995,6 @@
     "telegramPostedAt": "2026-12-28T14:06:32.582Z"
   },
   {
-    "id": "auto-b09qv55l2v",
-    "asin": "B09QV55L2V",
-    "title": "PLAYMOBIL | Cars | Ferrari SF90 Stradale mit Lichteffekten | 71020",
-    "category": "Spielzeug & LEGO",
-    "price": 34.99,
-    "checkedAt": "2026-12-28T12:44:56.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09QV55L2V.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T13:51:51.174Z"
-  },
-  {
     "id": "auto-b01ajrrb1e",
     "asin": "B01AJRRB1E",
     "title": "Scheppach TIGER2500 Nass-Schleifsystem",
@@ -1030,19 +1054,6 @@
     "telegramPostedAt": "2026-12-28T13:36:12.258Z"
   },
   {
-    "id": "auto-b0dnfpbqkk",
-    "asin": "B0DNFPBQKK",
-    "title": "Hasbro Beyblade X Victory Grip Starter-Set",
-    "category": "Spielzeug & LEGO",
-    "price": 18.49,
-    "oldPrice": 23.48,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-28T12:42:13.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DNFPBQKK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T13:36:04.632Z"
-  },
-  {
     "id": "auto-b0991t68mf",
     "asin": "B0991T68MF",
     "title": "Carson 500608222 7,2-V-NiMH-Race-Akku mit 2500 mAh",
@@ -1089,27 +1100,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DFD55569.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-28T13:06:24.272Z"
-  },
-  {
-    "id": "auto-b0dhzqkjys",
-    "asin": "B0DHZQKJYS",
-    "title": "Philips Sonicare W2 Optimal White Aufsteckbürsten, 4er-Pack, weiß",
-    "category": "Beauty & Pflege",
-    "price": 17.13,
-    "checkedAt": "2026-12-28T12:40:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DHZQKJYS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T12:51:28.270Z"
-  },
-  {
-    "id": "auto-b0d926wg2l",
-    "asin": "B0D926WG2L",
-    "title": "OSRAM LED Strahler GU10 PAR16",
-    "category": "Tech",
-    "price": 8.49,
-    "checkedAt": "2026-12-28T12:34:00.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D926WG2L.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T12:36:27.905Z"
   }
 ]
