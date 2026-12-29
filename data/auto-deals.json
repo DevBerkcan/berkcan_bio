@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0h2hrq58t",
+    "asin": "B0H2HRQ58T",
+    "title": "Pantasy 85049 - Bavarian Beer Hall",
+    "category": "Spielzeug & LEGO",
+    "price": 127.15,
+    "checkedAt": "2026-12-29T13:05:19.000Z",
+    "image": "https://static.mydealz.de/threads/raw/ytv88/2903480_1/re/768x768/qt/55/2903480_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T14:16:14.679Z"
+  },
+  {
     "id": "auto-b0f2n8548q",
     "asin": "B0F2N8548Q",
     "title": "Philips AIO LED-Deckenleuchte mit Fernbedienung, Ø 30 cm, schwarz",
@@ -991,19 +1002,6 @@
     "telegramPostedAt": "2026-12-28T14:36:22.637Z"
   },
   {
-    "id": "auto-b00ezexcbg",
-    "asin": "B00EZEXCBG",
-    "title": "Adventure Medical Kits SOL Escape Lite Bivvy",
-    "category": "Tech",
-    "price": 39.24,
-    "oldPrice": 53.85,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-28T14:09:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00EZEXCBG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T14:21:34.314Z"
-  },
-  {
     "id": "auto-b09jgmr4m9",
     "asin": "B09JGMR4M9",
     "title": "Ledlenser P5 Core LED-Taschenlampe",
@@ -1015,18 +1013,5 @@
     "image": "https://m.media-amazon.com/images/P/B09JGMR4M9.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-28T14:21:27.729Z"
-  },
-  {
-    "id": "auto-b084rm8w8h",
-    "asin": "B084RM8W8H",
-    "title": "GRAND CANYON Topaz Bed Cover L Feldbett-Auflage",
-    "category": "Tech",
-    "price": 18.41,
-    "oldPrice": 28.94,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-28T14:14:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B084RM8W8H.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T14:21:21.349Z"
   }
 ]
