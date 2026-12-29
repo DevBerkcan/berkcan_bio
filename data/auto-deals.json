@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0fdl7l7kr",
+    "asin": "B0FDL7L7KR",
+    "title": "Tommy Hilfiger Herren Seersucker Solid Kurzarmhemd",
+    "category": "Tech",
+    "price": 24.3,
+    "checkedAt": "2026-12-29T13:13:21.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FDL7L7KR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T13:16:28.535Z"
+  },
+  {
+    "id": "auto-b0gnmx1dlk",
+    "asin": "B0GNMX1DLK",
+    "title": "Panasonic SC-BMAX30 Partybox mit Karaoke-Funktion",
+    "category": "Tech",
+    "price": 299,
+    "oldPrice": 404.92,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-29T13:12:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GNMX1DLK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T13:16:23.044Z"
+  },
+  {
     "id": "auto-b0ggsvdk17",
     "asin": "B0GGSVDK17",
     "title": "LEGO Pokémon Pokéball mit Beeindruckenden Trainermomenten 72154",
@@ -1054,17 +1078,6 @@
     "telegramPostedAt": "2026-12-28T13:36:12.258Z"
   },
   {
-    "id": "auto-b0991t68mf",
-    "asin": "B0991T68MF",
-    "title": "Carson 500608222 7,2-V-NiMH-Race-Akku mit 2500 mAh",
-    "category": "Tech",
-    "price": 16.63,
-    "checkedAt": "2026-12-28T13:10:15.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0991T68MF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T13:21:22.610Z"
-  },
-  {
     "id": "auto-b0gydbqn6z",
     "asin": "B0GYDBQN6Z",
     "title": "EcoFlow Rapid Powerbank 20000mAh 45W LED mit 25cm integriertem Kabel …",
@@ -1074,18 +1087,5 @@
     "image": "https://static.mydealz.de/threads/raw/ESWOa/2891554_1/re/768x768/qt/55/2891554_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-28T13:21:14.901Z"
-  },
-  {
-    "id": "auto-b0dfd55569",
-    "asin": "B0DFD55569",
-    "title": "Panasonic KX-TGU410EXB DECT-Schnurlostelefon",
-    "category": "Tech",
-    "price": 38,
-    "oldPrice": 51.06,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-28T13:02:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DFD55569.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T13:06:24.272Z"
   }
 ]
