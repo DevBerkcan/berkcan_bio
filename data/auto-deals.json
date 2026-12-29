@@ -930,19 +930,6 @@
     "telegramPostedAt": "2026-12-28T16:35:11.514Z"
   },
   {
-    "id": "auto-b098f95r3l",
-    "asin": "B098F95R3L",
-    "title": "Osram LEDIL404 HEADTORCH250 Akku-Stirnlampe",
-    "category": "Sport & Outdoor",
-    "price": 25.01,
-    "oldPrice": 37.95,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-28T14:24:02.000Z",
-    "image": "https://m.media-amazon.com/images/P/B098F95R3L.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T16:34:58.059Z"
-  },
-  {
     "id": "auto-b0h8nxp1ym",
     "asin": "B0H8NXP1YM",
     "title": "SUNLU 3D Druck Filament 1 kg PA6-GF (25 % Glasfaser) Wert 35,14 € - …",
@@ -1000,18 +987,5 @@
     "image": "https://m.media-amazon.com/images/P/B0016KW97U.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-28T14:36:22.637Z"
-  },
-  {
-    "id": "auto-b09jgmr4m9",
-    "asin": "B09JGMR4M9",
-    "title": "Ledlenser P5 Core LED-Taschenlampe",
-    "category": "Tech",
-    "price": 27.73,
-    "oldPrice": 41.62,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-28T14:18:40.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09JGMR4M9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T14:21:27.729Z"
   }
 ]
