@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0fh72j5lk",
+    "asin": "B0FH72J5LK",
+    "title": "camel active Herren-Sneaker 58CRA02 braun",
+    "category": "Mode & Reise",
+    "price": 30.61,
+    "checkedAt": "2026-12-29T23:19:16.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FH72J5LK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T23:23:57.673Z"
+  },
+  {
+    "id": "auto-b0h8y8h7rl",
+    "asin": "B0H8Y8H7RL",
+    "title": "Severin Solo-Mikrowelle 9278 (17 l, 600 W, mintgrün)",
+    "category": "Tech",
+    "price": 55,
+    "checkedAt": "2026-12-29T23:21:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H8Y8H7RL.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T23:23:52.562Z"
+  },
+  {
     "id": "auto-b0btj85mfr",
     "asin": "B0BTJ85MFR",
     "title": "RoboCop: Rogue City",
@@ -894,29 +916,5 @@
     "image": "https://m.media-amazon.com/images/P/B082PQD1SW.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-28T23:49:20.011Z"
-  },
-  {
-    "id": "auto-b0gmkj31qc",
-    "asin": "B0GMKJ31QC",
-    "title": "Amazon Echo Dot (neueste Generation), Graphit",
-    "category": "Amazon-Geräte",
-    "price": 54.99,
-    "checkedAt": "2026-12-28T23:23:19.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GMKJ31QC.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T23:31:22.962Z"
-  },
-  {
-    "id": "auto-b0f9fp9hj6",
-    "asin": "B0F9FP9HJ6",
-    "title": "VAUDE Avox 75+10 Trekkingrucksack",
-    "category": "Sport & Outdoor",
-    "price": 170.9,
-    "oldPrice": 211.16,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-28T23:08:58.000Z",
-    "image": "https://static.mydealz.de/threads/raw/VgxK1/2903234_1/re/768x768/qt/55/2903234_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T23:16:30.301Z"
   }
 ]
