@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0dmt21nlb",
+    "asin": "B0DMT21NLB",
+    "title": "TOSY Magnet Pyramid Stone – 2er-Pack",
+    "category": "Spielzeug & LEGO",
+    "price": 23.74,
+    "checkedAt": "2026-12-29T12:35:26.000Z",
+    "image": "https://static.mydealz.de/threads/raw/c0KMj/2903465_1/re/768x768/qt/55/2903465_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T13:46:07.438Z"
+  },
+  {
     "id": "auto-b0fdl7l7kr",
     "asin": "B0FDL7L7KR",
     "title": "Tommy Hilfiger Herren Seersucker Solid Kurzarmhemd",
@@ -1017,53 +1028,5 @@
     "image": "https://m.media-amazon.com/images/P/B0H8ZF4X5L.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-28T14:06:32.582Z"
-  },
-  {
-    "id": "auto-b01ajrrb1e",
-    "asin": "B01AJRRB1E",
-    "title": "Scheppach TIGER2500 Nass-Schleifsystem",
-    "category": "Tech",
-    "price": 117.49,
-    "oldPrice": 139.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-28T13:39:02.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01AJRRB1E.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T13:51:44.870Z"
-  },
-  {
-    "id": "auto-b0ds66lkyp",
-    "asin": "B0DS66LKYP",
-    "title": "Cecotec PerfectSurface 1000 Tischschleifer",
-    "category": "Tech",
-    "price": 34.99,
-    "oldPrice": 49.9,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-28T13:43:42.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DS66LKYP.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T13:51:37.476Z"
-  },
-  {
-    "id": "auto-b0861cdgtv",
-    "asin": "B0861CDGTV",
-    "title": "Uniprodo Elektro-Saunaofen",
-    "category": "Tech",
-    "price": 137,
-    "checkedAt": "2026-12-28T13:32:55.000Z",
-    "image": "https://static.mydealz.de/threads/raw/9SoDm/2902989_1/re/768x768/qt/55/2902989_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T13:36:18.688Z"
-  },
-  {
-    "id": "auto-b0h1sk386j",
-    "asin": "B0H1SK386J",
-    "title": "100W Usb C Mehrfachstecker",
-    "category": "Tech",
-    "price": 29.25,
-    "checkedAt": "2026-12-28T13:33:18.000Z",
-    "image": "https://static.mydealz.de/threads/raw/jQCSO/2902990_1/re/768x768/qt/55/2902990_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T13:36:12.258Z"
   }
 ]
