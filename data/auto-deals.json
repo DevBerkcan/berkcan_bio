@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0d3qtllw1",
+    "asin": "B0D3QTLLW1",
+    "title": "Oclean Elektrische Zahnbürste X Series Pro Elite Premium 75,89€ / X …",
+    "subtitle": "🔥 284° bei mydealz",
+    "category": "Beauty & Pflege",
+    "price": 75.89,
+    "checkedAt": "2026-12-29T23:29:43.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D3QTLLW1.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 284,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T23:38:45.912Z"
+  },
+  {
     "id": "auto-b0fh72j5lk",
     "asin": "B0FH72J5LK",
     "title": "camel active Herren-Sneaker 58CRA02 braun",
@@ -892,29 +905,5 @@
     "image": "https://m.media-amazon.com/images/P/B07JZ75VKG.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-29T07:18:13.792Z"
-  },
-  {
-    "id": "auto-b0glhw1qcd",
-    "asin": "B0GLHW1QCD",
-    "title": "STANLEY 1913 Quencher H2.0 FlowState Trinkbecher 0.89L - Cranberry",
-    "category": "Tech",
-    "price": 31.49,
-    "checkedAt": "2026-12-28T23:31:43.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GLHW1QCD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T23:49:25.357Z"
-  },
-  {
-    "id": "auto-b082pqd1sw",
-    "asin": "B082PQD1SW",
-    "title": "Die Mumie Trilogie",
-    "category": "Tech",
-    "price": 29.74,
-    "oldPrice": 34.46,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-28T23:32:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B082PQD1SW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T23:49:20.011Z"
   }
 ]
