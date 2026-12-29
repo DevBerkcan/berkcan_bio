@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0g64ywgjn",
+    "asin": "B0G64YWGJN",
+    "title": "UGREEN Find My Stift für iPad",
+    "category": "Smartphone & Tablet",
+    "price": 28.63,
+    "checkedAt": "2026-12-29T11:35:19.000Z",
+    "image": "https://static.mydealz.de/threads/raw/TQTng/2903426_1/re/768x768/qt/55/2903426_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T11:46:08.631Z"
+  },
+  {
+    "id": "auto-b0gswv6bly",
+    "asin": "B0GSWV6BLY",
+    "title": "MONOPOLY: Star Wars Heroes vs Villains",
+    "category": "Spielzeug & LEGO",
+    "price": 15.99,
+    "checkedAt": "2026-12-29T11:45:32.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GSWV6BLY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-29T11:46:01.926Z"
+  },
+  {
     "id": "auto-b07pmng6tf",
     "asin": "B07PMNG6TF",
     "title": "kwb 10-tlg. Trennscheiben-Set, Ø 125 mm - inkl. Gehörschutzstöpsel",
@@ -1113,40 +1135,5 @@
     "image": "https://m.media-amazon.com/images/P/B0G26R9VGT.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-28T12:06:37.062Z"
-  },
-  {
-    "id": "auto-b0cmqtw6mh",
-    "asin": "B0CMQTW6MH",
-    "title": "Severin AS 3912 Allesschneider",
-    "subtitle": "🔥 118° bei mydealz",
-    "category": "Tech",
-    "price": 32.99,
-    "checkedAt": "2026-12-28T11:36:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CMQTW6MH.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 118,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T11:51:21.989Z"
-  },
-  {
-    "id": "auto-b0gg9ps1f6",
-    "asin": "B0GG9PS1F6",
-    "title": "UGREEN 80Gbps M.2 NVMe SSD Gehäuse mit passivem Kühlsystem",
-    "category": "Computer",
-    "price": 147.88,
-    "checkedAt": "2026-12-28T11:35:21.000Z",
-    "image": "https://static.mydealz.de/threads/raw/FxUxI/2863333_1/re/768x768/qt/55/2863333_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T11:36:27.867Z"
-  },
-  {
-    "id": "auto-b0dt48m297",
-    "asin": "B0DT48M297",
-    "title": "Gillette Fusion5 Rasierklingen, 28 Stück",
-    "category": "Beauty & Pflege",
-    "price": 55.99,
-    "checkedAt": "2026-12-28T11:36:00.000Z",
-    "image": "https://static.mydealz.de/threads/raw/voJ7O/2902898_1/re/768x768/qt/55/2902898_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-28T11:36:21.194Z"
   }
 ]
