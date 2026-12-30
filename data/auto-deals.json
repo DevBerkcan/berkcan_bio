@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0fg88w3lg",
+    "asin": "B0FG88W3LG",
+    "title": "BOSS Herren Ledergürtel „Syhr-BB_Sz35“ – Dark Brown 202 (Gr. 85) & …",
+    "category": "Tech",
+    "price": 27.91,
+    "oldPrice": 85,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-30T07:44:39.000Z",
+    "image": "https://static.mydealz.de/threads/raw/aWjbO/2903844_1/re/768x768/qt/55/2903844_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T07:45:49.570Z"
+  },
+  {
     "id": "auto-b0fs23ts7l",
     "asin": "B0FS23TS7L",
     "title": "Turtle Beach Afterglow Wave kabelloser RGB-Controller Nintendo Switch …",
@@ -875,27 +888,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CK2B4S96.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-29T08:02:43.567Z"
-  },
-  {
-    "id": "auto-b07vgs3qvb",
-    "asin": "B07VGS3QVB",
-    "title": "Philips DryCare Pro Haartrockner BHD274/00, mit Diffusor",
-    "category": "Haushalt",
-    "price": 33.99,
-    "checkedAt": "2026-12-29T07:35:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07VGS3QVB.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T07:47:55.563Z"
-  },
-  {
-    "id": "auto-b07hcfw728",
-    "asin": "B07HCFW728",
-    "title": "Citizen Herren Analog Eco-Drive Armbanduhr / Saphireglas / Solar / 180 …",
-    "category": "Mode & Reise",
-    "price": 154.94,
-    "checkedAt": "2026-12-29T07:37:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07HCFW728.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T07:47:50.432Z"
   }
 ]
