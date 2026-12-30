@@ -1,5 +1,64 @@
 [
   {
+    "id": "auto-b0fpxhdnx6",
+    "asin": "B0FPXHDNX6",
+    "title": "LEGO Friends Pizzawagen 42694",
+    "category": "Spielzeug & LEGO",
+    "price": 8.99,
+    "checkedAt": "2026-12-30T14:39:59.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXHDNX6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T15:57:28.942Z"
+  },
+  {
+    "id": "auto-b0drprzmk2",
+    "asin": "B0DRPRZMK2",
+    "title": "Sapphire Radeon RX 9070 XT Pulse 16gb",
+    "category": "Computer",
+    "price": 1025.22,
+    "checkedAt": "2026-12-30T15:43:21.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DRPRZMK2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T15:57:22.239Z"
+  },
+  {
+    "id": "auto-b0fpxdxxyr",
+    "asin": "B0FPXDXXYR",
+    "title": "LEGO Speed Champions 77256 Delorean Zeitmaschine aus Zurück in die …",
+    "category": "Spielzeug & LEGO",
+    "price": 18.99,
+    "checkedAt": "2026-12-30T15:55:50.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXDXXYR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T15:57:14.932Z"
+  },
+  {
+    "id": "auto-b0bswpwlt8",
+    "asin": "B0BSWPWLT8",
+    "title": "BERING Arctic Sailing Quarzuhr I Herrenuhren",
+    "subtitle": "🔥 107° bei mydealz",
+    "category": "Tech",
+    "price": 80.39,
+    "checkedAt": "2026-12-30T15:53:17.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BSWPWLT8.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 107,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T15:57:06.603Z"
+  },
+  {
+    "id": "auto-b093lc5xnv",
+    "asin": "B093LC5XNV",
+    "title": "Big Potato Lass Dich Nicht Erwischen – Partyspiel mit geheimen …",
+    "category": "Spielzeug & LEGO",
+    "price": 14.99,
+    "oldPrice": 20.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-30T15:55:47.000Z",
+    "image": "https://static.mydealz.de/threads/raw/AUJVb/2904120_1/re/768x768/qt/55/2904120_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T15:56:59.745Z"
+  },
+  {
     "id": "auto-b0cws6wv23",
     "asin": "B0CWS6WV23",
     "title": "Turtle Beach Recon 70 Gaming-Headset in Schwarz",
@@ -755,17 +814,6 @@
     "telegramPostedAt": "2026-12-29T17:14:39.479Z"
   },
   {
-    "id": "auto-b0d4r7zn9f",
-    "asin": "B0D4R7ZN9F",
-    "title": "Sagrotan Kids No-Touch Nachfüller Wildbeeren",
-    "category": "Spielzeug & LEGO",
-    "price": 11.4,
-    "checkedAt": "2026-12-29T15:51:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D4R7ZN9F.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T16:45:12.385Z"
-  },
-  {
     "id": "auto-b0gj6dx2n7",
     "asin": "B0GJ6DX2N7",
     "title": "Bubsy 4D - Pawsome Edition - Nintendo Switch 2",
@@ -797,28 +845,6 @@
     "image": "https://m.media-amazon.com/images/P/B0DXQ27X44.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-29T16:15:27.544Z"
-  },
-  {
-    "id": "auto-b0grz33hz8",
-    "asin": "B0GRZ33HZ8",
-    "title": "Inateck ultradünne Bluetooth-Tastatur mit Touchpad, QWERTZ, für iPad, …",
-    "category": "Computer",
-    "price": 19.99,
-    "checkedAt": "2026-12-29T15:46:11.000Z",
-    "image": "https://static.mydealz.de/threads/raw/h5lt6/2903561_1/re/768x768/qt/55/2903561_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T16:00:21.734Z"
-  },
-  {
-    "id": "auto-b0hcthccby",
-    "asin": "B0HCTHCCBY",
-    "title": "SUNLU Optimiert PP 2.0 Filament und weiter",
-    "category": "Tech",
-    "price": 18.23,
-    "checkedAt": "2026-12-29T15:48:54.000Z",
-    "image": "https://static.mydealz.de/threads/raw/Kg3C1/2903566_1/re/768x768/qt/55/2903566_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T16:00:11.936Z"
   },
   {
     "id": "auto-b0fr451ffz",
