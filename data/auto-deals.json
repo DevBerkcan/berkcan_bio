@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b01g42h456",
+    "asin": "B01G42H456",
+    "title": "LEGO 40811 - Opferaltar (Totenkopf)",
+    "category": "Spielzeug & LEGO",
+    "price": 8.99,
+    "checkedAt": "2026-12-30T19:26:30.000Z",
+    "image": "https://m.media-amazon.com/images/P/B01G42H456.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T20:40:25.614Z"
+  },
+  {
+    "id": "auto-b0dhsdlw37",
+    "asin": "B0DHSDLW37",
+    "title": "LEGO Creator 31172 - 3in1 Plattenspieler mit Blumen",
+    "category": "Audio",
+    "price": 20.99,
+    "checkedAt": "2026-12-30T19:33:04.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DHSDLW37.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T20:40:14.962Z"
+  },
+  {
     "id": "auto-b0038onihw",
     "asin": "B0038ONIHW",
     "title": "Le Creuset 3-ply Edelstahl-Kochgeschirrset 4-teilig",
