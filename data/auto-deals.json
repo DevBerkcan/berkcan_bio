@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b07hgbxs8g",
+    "asin": "B07HGBXS8G",
+    "title": "HABA Schutzengel Frido – Stoffpuppe für Babys, 20 cm",
+    "category": "Spielzeug & LEGO",
+    "price": 9.71,
+    "checkedAt": "2026-12-30T11:31:54.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07HGBXS8G.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T12:43:52.383Z"
+  },
+  {
+    "id": "auto-b07sr4r8k1",
+    "asin": "B07SR4R8K1",
+    "title": "Microsoft Xbox Elite Wireless Controller Series 2 Schwarz, inkl. …",
+    "subtitle": "🔥 127° bei mydealz",
+    "category": "Gaming",
+    "price": 129.99,
+    "checkedAt": "2026-12-30T12:34:20.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07SR4R8K1.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 127,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T12:43:47.094Z"
+  },
+  {
     "id": "auto-b099zzb775",
     "asin": "B099ZZB775",
     "title": "Play-Doh Kneten mit Bluey Spielset",
@@ -734,17 +758,6 @@
     "telegramPostedAt": "2026-12-29T14:01:16.492Z"
   },
   {
-    "id": "auto-b0dmt21nlb",
-    "asin": "B0DMT21NLB",
-    "title": "TOSY Magnet Pyramid Stone – 2er-Pack",
-    "category": "Spielzeug & LEGO",
-    "price": 23.74,
-    "checkedAt": "2026-12-29T12:35:26.000Z",
-    "image": "https://static.mydealz.de/threads/raw/c0KMj/2903465_1/re/768x768/qt/55/2903465_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T13:46:07.438Z"
-  },
-  {
     "id": "auto-b0fdl7l7kr",
     "asin": "B0FDL7L7KR",
     "title": "Tommy Hilfiger Herren Seersucker Solid Kurzarmhemd",
@@ -767,40 +780,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GNMX1DLK.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-29T13:16:23.044Z"
-  },
-  {
-    "id": "auto-b0f9qz71jx",
-    "asin": "B0F9QZ71JX",
-    "title": "Cuisinart 6-in-1 Grill, Griddle & Waffeleisen",
-    "category": "Küche",
-    "price": 129.9,
-    "checkedAt": "2026-12-29T12:32:05.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F9QZ71JX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T12:46:41.972Z"
-  },
-  {
-    "id": "auto-b0fldpdzjp",
-    "asin": "B0FLDPDZJP",
-    "title": "STANLEY 1913 IceFlow Bottle Twist Flip 0,47 L Isolierflasche",
-    "category": "Tech",
-    "price": 20,
-    "checkedAt": "2026-12-29T12:33:58.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FLDPDZJP.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T12:46:32.607Z"
-  },
-  {
-    "id": "auto-b0gxvs9w3b",
-    "asin": "B0GXVS9W3B",
-    "title": "Jacobs Icepresso Eiskaffee To-Go",
-    "category": "Tech",
-    "price": 13.22,
-    "oldPrice": 21.48,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-29T12:37:24.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GXVS9W3B.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T12:45:54.536Z"
   }
 ]
