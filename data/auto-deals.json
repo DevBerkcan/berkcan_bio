@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0cws6wv23",
+    "asin": "B0CWS6WV23",
+    "title": "Turtle Beach Recon 70 Gaming-Headset in Schwarz",
+    "category": "Gaming",
+    "price": 18.99,
+    "checkedAt": "2026-12-30T15:41:47.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CWS6WV23.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T15:42:06.981Z"
+  },
+  {
     "id": "auto-b0gxzmw88y",
     "asin": "B0GXZMW88Y",
     "title": "Samsung OLED S85H 55\" Modell 2026",
@@ -819,16 +830,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FR451FFZ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-29T15:59:58.533Z"
-  },
-  {
-    "id": "auto-b003cgqjbs",
-    "asin": "B003CGQJBS",
-    "title": "VAUDE Überschuhe Bike Gaiter Short, wasserdicht –Regen- & Beinschutz, …",
-    "category": "Mode & Reise",
-    "price": 16.9,
-    "checkedAt": "2026-12-29T15:27:47.000Z",
-    "image": "https://m.media-amazon.com/images/P/B003CGQJBS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T15:30:11.449Z"
   }
 ]
