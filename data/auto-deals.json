@@ -1,5 +1,55 @@
 [
   {
+    "id": "auto-b0f4kntf26",
+    "asin": "B0F4KNTF26",
+    "title": "phoenix group Original Minecraft Gamingstuhl",
+    "category": "Gaming",
+    "price": 124.84,
+    "checkedAt": "2026-12-30T16:09:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F4KNTF26.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T16:12:39.169Z"
+  },
+  {
+    "id": "auto-b0czdqhg2s",
+    "asin": "B0CZDQHG2S",
+    "title": "GardePro E8P Wildkamera mit WLAN & App",
+    "category": "Foto & Video",
+    "price": 75.7,
+    "oldPrice": 88,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-30T16:02:34.000Z",
+    "image": "https://static.mydealz.de/threads/raw/ZYSSg/2904127_1/re/768x768/qt/55/2904127_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T16:12:30.427Z"
+  },
+  {
+    "id": "auto-b0c2p8sqk4",
+    "asin": "B0C2P8SQK4",
+    "title": "2x Metallregal, 40 x 80 x 160 cm, 520 kg Belastbarkeit, für Keller, …",
+    "subtitle": "🔥 115° bei mydealz",
+    "category": "Tech",
+    "price": 35.92,
+    "checkedAt": "2026-12-30T15:54:39.000Z",
+    "image": "https://static.mydealz.de/threads/raw/Q75bg/2875459_1/re/768x768/qt/55/2875459_1.jpg",
+    "temperature": 115,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T16:12:22.959Z"
+  },
+  {
+    "id": "auto-b0fpxdx74v",
+    "asin": "B0FPXDX74V",
+    "title": "LEGO Harry Potter (76460) Schloss Hogwarts: Auswahlzeremonie mit …",
+    "category": "Spielzeug & LEGO",
+    "price": 9.99,
+    "oldPrice": 15.38,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-30T15:01:23.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXDX74V.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T16:12:14.628Z"
+  },
+  {
     "id": "auto-b0fpxhdnx6",
     "asin": "B0FPXHDNX6",
     "title": "LEGO Friends Pizzawagen 42694",
@@ -812,49 +862,5 @@
     "image": "https://m.media-amazon.com/images/P/B07PZX7FDV.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-29T17:14:39.479Z"
-  },
-  {
-    "id": "auto-b0gj6dx2n7",
-    "asin": "B0GJ6DX2N7",
-    "title": "Bubsy 4D - Pawsome Edition - Nintendo Switch 2",
-    "category": "Gaming",
-    "price": 32.79,
-    "checkedAt": "2026-12-29T16:01:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GJ6DX2N7.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T16:15:43.595Z"
-  },
-  {
-    "id": "auto-b0hdyqxq2q",
-    "asin": "B0HDYQXQ2Q",
-    "title": "UGREEN MagSafe Auto-Handyhalterung – Vakuum-Saugnapf, 360° drehbar, …",
-    "category": "Zubehör & Laden",
-    "price": 16.13,
-    "checkedAt": "2026-12-29T16:04:34.000Z",
-    "image": "https://static.mydealz.de/threads/raw/aF78H/2903577_1/re/768x768/qt/55/2903577_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T16:15:36.638Z"
-  },
-  {
-    "id": "auto-b0dxq27x44",
-    "asin": "B0DXQ27X44",
-    "title": "TCL 65Q6C 65 Zoll QD-Mini LED Fernseher, 4K HDR Amazon",
-    "category": "TV & Heimkino",
-    "price": 679,
-    "checkedAt": "2026-12-29T16:07:52.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DXQ27X44.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T16:15:27.544Z"
-  },
-  {
-    "id": "auto-b0fr451ffz",
-    "asin": "B0FR451FFZ",
-    "title": "Super Mario Galaxy + Super Mario Galaxy 2 - [Nintendo Switch]",
-    "category": "Gaming",
-    "price": 47.99,
-    "checkedAt": "2026-12-29T15:59:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FR451FFZ.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T15:59:58.533Z"
   }
 ]
