@@ -1,5 +1,64 @@
 [
   {
+    "id": "auto-b084sdxvbd",
+    "asin": "B084SDXVBD",
+    "title": "Polaroid Color I-Type Film (2x8 Stück)",
+    "category": "Tech",
+    "price": 13.46,
+    "checkedAt": "2026-12-30T13:28:26.000Z",
+    "image": "https://m.media-amazon.com/images/P/B084SDXVBD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T13:43:39.008Z"
+  },
+  {
+    "id": "auto-b0c1hjc7jp",
+    "asin": "B0C1HJC7JP",
+    "title": "6x 225ml Duschdas 3-in-1 Duschgel & Shampoo Sport",
+    "category": "Beauty & Pflege",
+    "price": 5.06,
+    "checkedAt": "2026-12-30T13:33:23.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C1HJC7JP.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T13:43:32.727Z"
+  },
+  {
+    "id": "auto-b09lcd3mmf",
+    "asin": "B09LCD3MMF",
+    "title": "Syntrox Germany RAC-1350W-Oberwil Multifunktionelles Raclette mit …",
+    "category": "Tech",
+    "price": 66.99,
+    "checkedAt": "2026-12-30T13:35:51.000Z",
+    "image": "https://static.mydealz.de/threads/raw/wxpM0/2904046_1/re/768x768/qt/55/2904046_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T13:43:25.206Z"
+  },
+  {
+    "id": "auto-b0ghxzcsbc",
+    "asin": "B0GHXZCSBC",
+    "title": "Life is Strange Reunion [PS5] Physisch",
+    "subtitle": "🔥 201° bei mydealz",
+    "category": "Gaming",
+    "price": 29.45,
+    "checkedAt": "2026-12-30T13:31:24.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GHXZCSBC.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 201,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T13:43:19.958Z"
+  },
+  {
+    "id": "auto-b09crsnrhp",
+    "asin": "B09CRSNRHP",
+    "title": "Pulp Fiction (1994) * by Quentin Tarantino * 1 Oscar * IMDb 8,8/10 * …",
+    "subtitle": "🔥 208° bei mydealz",
+    "category": "Tech",
+    "price": 8.07,
+    "checkedAt": "2026-12-30T13:29:57.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09CRSNRHP.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 208,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T13:43:08.859Z"
+  },
+  {
     "id": "auto-b0hl999513",
     "asin": "B0HL999513",
     "title": "Meross IR Lesekopf Stromzähler auslesen WLAN mit Home Assistant, App",
