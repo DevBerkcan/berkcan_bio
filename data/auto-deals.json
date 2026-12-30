@@ -747,17 +747,6 @@
     "telegramPostedAt": "2026-12-29T15:00:29.500Z"
   },
   {
-    "id": "auto-b0h2hrq58t",
-    "asin": "B0H2HRQ58T",
-    "title": "Pantasy 85049 - Bavarian Beer Hall",
-    "category": "Spielzeug & LEGO",
-    "price": 127.15,
-    "checkedAt": "2026-12-29T13:05:19.000Z",
-    "image": "https://static.mydealz.de/threads/raw/ytv88/2903480_1/re/768x768/qt/55/2903480_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T14:16:14.679Z"
-  },
-  {
     "id": "auto-b0f2n8548q",
     "asin": "B0F2N8548Q",
     "title": "Philips AIO LED-Deckenleuchte mit Fernbedienung, Ø 30 cm, schwarz",
@@ -767,29 +756,5 @@
     "image": "https://m.media-amazon.com/images/P/B0F2N8548Q.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-29T14:01:16.492Z"
-  },
-  {
-    "id": "auto-b0fdl7l7kr",
-    "asin": "B0FDL7L7KR",
-    "title": "Tommy Hilfiger Herren Seersucker Solid Kurzarmhemd",
-    "category": "Tech",
-    "price": 24.3,
-    "checkedAt": "2026-12-29T13:13:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FDL7L7KR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T13:16:28.535Z"
-  },
-  {
-    "id": "auto-b0gnmx1dlk",
-    "asin": "B0GNMX1DLK",
-    "title": "Panasonic SC-BMAX30 Partybox mit Karaoke-Funktion",
-    "category": "Tech",
-    "price": 299,
-    "oldPrice": 404.92,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-29T13:12:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GNMX1DLK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T13:16:23.044Z"
   }
 ]
