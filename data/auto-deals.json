@@ -1,5 +1,17 @@
 [
   {
+    "id": "auto-b0hkw5hr9g",
+    "asin": "B0HKW5HR9G",
+    "title": "4er-Set MALOL Esszimmerstühle",
+    "category": "Tech",
+    "price": 152.99,
+    "oldPrice": 279.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-30T01:51:50.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HKW5HR9G.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0h6jwm5mg",
     "asin": "B0H6JWM5MG",
     "title": "Samsung WF90H09C4ST2 Bespoke AI Waschmaschine",
@@ -890,16 +902,5 @@
     "image": "https://m.media-amazon.com/images/P/B09PZ4H9YM.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-29T07:03:21.215Z"
-  },
-  {
-    "id": "auto-b083t4xjdy",
-    "asin": "B083T4XJDY",
-    "title": "Sennheiser HD 450BT Bluetooth-Kopfhörer mit ANC| AmZon/Sennheiser",
-    "category": "Audio",
-    "price": 69,
-    "checkedAt": "2026-12-29T02:00:47.000Z",
-    "image": "https://m.media-amazon.com/images/P/B083T4XJDY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T07:03:25.549Z"
   }
 ]
