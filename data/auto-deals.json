@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0dhsft1v1",
+    "asin": "B0DHSFT1V1",
+    "title": "LEGO City F1 Rennfahrer mit McLaren Rennauto 60442",
+    "category": "Spielzeug & LEGO",
+    "price": 9.82,
+    "checkedAt": "2026-12-30T16:43:02.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DHSFT1V1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T17:42:09.860Z"
+  },
+  {
+    "id": "auto-b09wyx3fpn",
+    "asin": "B09WYX3FPN",
+    "title": "VAUDE Helm-Unterziehmütze Bike Warm Cap, winddicht Gr M",
+    "subtitle": "🔥 331° bei mydealz",
+    "category": "Tech",
+    "price": 11.9,
+    "checkedAt": "2026-12-30T17:27:21.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09WYX3FPN.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 331,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T17:42:03.122Z"
+  },
+  {
     "id": "auto-b0dtjrxtc9",
     "asin": "B0DTJRXTC9",
     "title": "AstroAI Elektrische Fahrradpumpe 150 PSI – Akku, 5 Modi, LED-Display, …",
@@ -947,16 +971,5 @@
     "image": "https://m.media-amazon.com/images/P/B099MF5RY7.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-29T18:13:24.356Z"
-  },
-  {
-    "id": "auto-b0gmr9ms14",
-    "asin": "B0GMR9MS14",
-    "title": "Samsung T9 microSD-Karte mit USB-Kartenleser, 256 GB, MB-MH256TB/WW",
-    "category": "Computer",
-    "price": 54.88,
-    "checkedAt": "2026-12-29T17:32:01.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GMR9MS14.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T17:44:00.598Z"
   }
 ]
