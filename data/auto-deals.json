@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0fwdczm33",
+    "asin": "B0FWDCZM33",
+    "title": "adidas Herren Cloudfoam Flex Laces Sneaker",
+    "category": "Mode & Reise",
+    "price": 23.09,
+    "checkedAt": "2026-12-30T11:57:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FWDCZM33.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T11:59:09.524Z"
+  },
+  {
     "id": "auto-b06xrdtqfp",
     "asin": "B06XRDTQFP",
     "title": "Bosch Hochdruckreiniger UniversalAquatak 135",
@@ -789,38 +800,5 @@
     "image": "https://static.mydealz.de/threads/raw/nPhAE/2903446_1/re/768x768/qt/55/2903446_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-29T12:16:26.200Z"
-  },
-  {
-    "id": "auto-b074sp552z",
-    "asin": "B074SP552Z",
-    "title": "Fallout 4 GOTY Disc PS4 PS5 (lange Lieferzeit)",
-    "category": "Gaming",
-    "price": 25.66,
-    "checkedAt": "2026-12-29T11:46:58.000Z",
-    "image": "https://m.media-amazon.com/images/P/B074SP552Z.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T12:01:16.917Z"
-  },
-  {
-    "id": "auto-b0hf4jvhdn",
-    "asin": "B0HF4JVHDN",
-    "title": "UGREEN Nano Bluetooth 6.0 Adapter für Windows, USB Dongle für bis zu 5 …",
-    "category": "Tech",
-    "price": 8.16,
-    "checkedAt": "2026-12-29T11:49:08.000Z",
-    "image": "https://static.mydealz.de/threads/raw/wexPb/2903433_1/re/768x768/qt/55/2903433_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T12:01:10.328Z"
-  },
-  {
-    "id": "auto-b0gswv6bly",
-    "asin": "B0GSWV6BLY",
-    "title": "MONOPOLY: Star Wars Heroes vs Villains",
-    "category": "Spielzeug & LEGO",
-    "price": 15.99,
-    "checkedAt": "2026-12-29T11:45:32.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GSWV6BLY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T11:46:01.926Z"
   }
 ]
