@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b099zzb775",
+    "asin": "B099ZZB775",
+    "title": "Play-Doh Kneten mit Bluey Spielset",
+    "category": "Spielzeug & LEGO",
+    "price": 8.99,
+    "checkedAt": "2026-12-30T11:22:19.000Z",
+    "image": "https://m.media-amazon.com/images/P/B099ZZB775.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T12:14:17.521Z"
+  },
+  {
+    "id": "auto-b0g26sg4jt",
+    "asin": "B0G26SG4JT",
+    "title": "Reebok Nano X5 Edge Unisex Trainingsschuhe in Off White",
+    "category": "Mode & Reise",
+    "price": 60,
+    "oldPrice": 150,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-30T12:02:23.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G26SG4JT.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T12:14:11.551Z"
+  },
+  {
     "id": "auto-b0fwdczm33",
     "asin": "B0FWDCZM33",
     "title": "adidas Herren Cloudfoam Flex Laces Sneaker",
@@ -789,16 +813,5 @@
     "image": "https://static.mydealz.de/threads/raw/cPQQV/2903455_1/re/768x768/qt/55/2903455_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-29T12:31:09.981Z"
-  },
-  {
-    "id": "auto-b0dl59zsbb",
-    "asin": "B0DL59ZSBB",
-    "title": "UGREEN 16K Displayport Kabel 2.1 16K 10K 60Hz 8K 120Hz 4K 240Hz 165Hz",
-    "category": "Tech",
-    "price": 8.53,
-    "checkedAt": "2026-12-29T12:05:49.000Z",
-    "image": "https://static.mydealz.de/threads/raw/nPhAE/2903446_1/re/768x768/qt/55/2903446_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T12:16:26.200Z"
   }
 ]
