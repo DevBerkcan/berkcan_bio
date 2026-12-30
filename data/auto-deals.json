@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b00516woha",
+    "asin": "B00516WOHA",
+    "title": "Prime | American History X (1998) | IMDB 8,5 | Edward Norton | …",
+    "category": "Tech",
+    "price": 6.99,
+    "checkedAt": "2026-12-30T05:33:46.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00516WOHA.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b07nr8v44d",
     "asin": "B07NR8V44D",
     "title": "Die Simpsons - Der Film ~8,07€ / Feivel der Mauswanderer ~8,49€ …",
@@ -878,27 +888,5 @@
     "image": "https://m.media-amazon.com/images/P/B07GSYLYSM.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-29T06:33:33.979Z"
-  },
-  {
-    "id": "auto-b0flyg9c4n",
-    "asin": "B0FLYG9C4N",
-    "title": "Bose QuietComfort Kabellose Kopfhörer mit Mikrofon und …",
-    "category": "Audio",
-    "price": 174.99,
-    "checkedAt": "2026-12-29T05:37:36.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FLYG9C4N.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T06:18:45.382Z"
-  },
-  {
-    "id": "auto-b07j3h1f4k",
-    "asin": "B07J3H1F4K",
-    "title": "Braveheart (4K Ultra-HD) (+ Blu-ray 2D)",
-    "category": "Bücher & Filme",
-    "price": 17.07,
-    "checkedAt": "2026-12-29T05:46:40.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07J3H1F4K.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T06:18:39.663Z"
   }
 ]
