@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b09zh233xg",
+    "asin": "B09ZH233XG",
+    "title": "BABY born Storybook Cottage Puppenhaus (833803)",
+    "category": "Spielzeug & LEGO",
+    "price": 19.8,
+    "checkedAt": "2026-12-30T09:39:35.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09ZH233XG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T10:44:03.324Z"
+  },
+  {
     "id": "auto-b0gk95nsbf",
     "asin": "B0GK95NSBF",
     "title": "Epson EcoTank ET-2959 A4-Multifunktionsdrucker",
@@ -767,17 +778,6 @@
     "telegramPostedAt": "2026-12-29T11:01:38.479Z"
   },
   {
-    "id": "auto-b0d8745kf7",
-    "asin": "B0D8745KF7",
-    "title": "SUNLU Bundle: 2x 0,5 kg PA6-CF GRATIS + 1x 1 kg PC Naturweiß Filament",
-    "category": "Tech",
-    "price": 27.99,
-    "checkedAt": "2026-12-29T10:39:18.000Z",
-    "image": "https://static.mydealz.de/threads/raw/JhGTu/2903397_1/re/768x768/qt/55/2903397_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T10:46:46.938Z"
-  },
-  {
     "id": "auto-b00c24y4ls",
     "asin": "B00C24Y4LS",
     "title": "Brennenstuhl Secure-Tec Steckdosenleiste 8-Fach mit …",
@@ -787,16 +787,5 @@
     "image": "https://m.media-amazon.com/images/P/B00C24Y4LS.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-29T10:46:40.384Z"
-  },
-  {
-    "id": "auto-b0gy91p8zt",
-    "asin": "B0GY91P8ZT",
-    "title": "UGREEN MagSafe Magnetischer Handy-Ring, Fingerhalter und Ständer …",
-    "category": "Smartphone & Tablet",
-    "price": 12.26,
-    "checkedAt": "2026-12-29T10:29:18.000Z",
-    "image": "https://static.mydealz.de/threads/raw/ucm3S/2890906_1/re/768x768/qt/55/2890906_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T10:31:40.039Z"
   }
 ]
