@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0gswjzcd1",
+    "asin": "B0GSWJZCD1",
+    "title": "MONOPOLY: Star Wars Heroes vs Villains - [Nintendo Switch 2 - Key …",
+    "category": "Gaming",
+    "price": 15.99,
+    "checkedAt": "2026-12-30T21:41:58.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GSWJZCD1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T23:39:32.902Z"
+  },
+  {
+    "id": "auto-b09dv2sbm8",
+    "asin": "B09DV2SBM8",
+    "title": "Tommy Hilfiger Herren Ledergürtel New Denton 3.5",
+    "category": "Tech",
+    "price": 22,
+    "checkedAt": "2026-12-30T23:30:50.000Z",
+    "image": "https://static.mydealz.de/threads/raw/e23Ps/2904351_1/re/768x768/qt/55/2904351_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T23:39:26.671Z"
+  },
+  {
+    "id": "auto-b0cz9jv82j",
+    "asin": "B0CZ9JV82J",
+    "title": "Adidas Herren Terrex Multi Climacool Half Zip Long Sleeve in 5 Farben …",
+    "category": "Tech",
+    "price": 26.99,
+    "checkedAt": "2026-12-30T23:31:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CZ9JV82J.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-30T23:39:20.211Z"
+  },
+  {
     "id": "auto-b00xilahx8",
     "asin": "B00XILAHX8",
     "title": "Prime/Mediamarkt: Joy Division - Closer Vinyl LP",
@@ -1035,18 +1068,5 @@
     "image": "https://m.media-amazon.com/images/P/B0H6JWM5MG.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-30T06:46:48.259Z"
-  },
-  {
-    "id": "auto-b0d3qtllw1",
-    "asin": "B0D3QTLLW1",
-    "title": "Oclean Elektrische Zahnbürste X Series Pro Elite Premium 75,89€ / X …",
-    "subtitle": "🔥 284° bei mydealz",
-    "category": "Beauty & Pflege",
-    "price": 75.89,
-    "checkedAt": "2026-12-29T23:29:43.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D3QTLLW1.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 284,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T23:38:45.912Z"
   }
 ]
