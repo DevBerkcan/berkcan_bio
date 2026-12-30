@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b0f2mr4zyg",
+    "asin": "B0F2MR4ZYG",
+    "title": "Playmobil Sky Trails: Starter Kit (71969)",
+    "category": "Spielzeug & LEGO",
+    "price": 23.15,
+    "checkedAt": "2026-12-29T22:40:30.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F2MR4ZYG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0d3qtllw1",
     "asin": "B0D3QTLLW1",
     "title": "Oclean Elektrische Zahnbürste X Series Pro Elite Premium 75,89€ / X …",
@@ -881,18 +891,5 @@
     "image": "https://m.media-amazon.com/images/P/B083T4XJDY.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-29T07:03:25.549Z"
-  },
-  {
-    "id": "auto-b0dc72vg9q",
-    "asin": "B0DC72VG9Q",
-    "title": "Philips OneBlade Pro 360 Face+Body",
-    "category": "Tech",
-    "price": 41.99,
-    "oldPrice": 57.89,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-29T01:13:26.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DC72VG9Q.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T06:18:33.638Z"
   }
 ]
