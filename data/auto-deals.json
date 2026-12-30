@@ -1,5 +1,25 @@
 [
   {
+    "id": "auto-b0dkfgdsy9",
+    "asin": "B0DKFGDSY9",
+    "title": "INIU 30W USB C Ladegerät, Dual-Port GaN Schnellladegerät mit 1,5m 60W …",
+    "category": "Zubehör & Laden",
+    "price": 7.96,
+    "checkedAt": "2026-12-30T05:09:20.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DKFGDSY9.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b09bd4l6bp",
+    "asin": "B09BD4L6BP",
+    "title": "CHERRY DW 9100 SLIM Tastatur-Maus-Set",
+    "category": "Computer",
+    "price": 69.99,
+    "checkedAt": "2026-12-30T05:13:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09BD4L6BP.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b083qnlm87",
     "asin": "B083QNLM87",
     "title": "Pirelli Cinturato Gravel M Faltreifen",
@@ -890,16 +910,5 @@
     "image": "https://m.media-amazon.com/images/P/B07J3H1F4K.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-29T06:18:39.663Z"
-  },
-  {
-    "id": "auto-b09fc3p56d",
-    "asin": "B09FC3P56D",
-    "title": "Käpt'n Balu und seine tollkühne Crew - Collection 2 ~10,7€ / Teil 3 …",
-    "category": "Tech",
-    "price": 10.07,
-    "checkedAt": "2026-12-29T05:13:33.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09FC3P56D.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-29T07:03:12.954Z"
   }
 ]
