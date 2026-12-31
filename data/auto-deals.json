@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0f6sfyj3f",
+    "asin": "B0F6SFYJ3F",
+    "title": "JOREST Brillen Reparaturset – Schrauben, Nasenpads, Pinzette & …",
+    "category": "Werkzeug",
+    "price": 9.94,
+    "checkedAt": "2026-12-31T14:53:57.000Z",
+    "image": "https://static.mydealz.de/threads/raw/iqZgw/2904645_1/re/768x768/qt/55/2904645_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T14:55:46.858Z"
+  },
+  {
+    "id": "auto-b0fjxwlv4p",
+    "asin": "B0FJXWLV4P",
+    "title": "Battlefield 6",
+    "category": "Tech",
+    "price": 15.99,
+    "oldPrice": 109.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-31T14:46:49.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FJXWLV4P.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T14:55:39.580Z"
+  },
+  {
     "id": "auto-b01myan95g",
     "asin": "B01MYAN95G",
     "title": "JACK & JONES JJIGLENN JJFELIX GE 046 50SPS NOOS Slim Fit Jeans - je …",
@@ -1030,31 +1054,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CWS6WV23.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-30T15:42:06.981Z"
-  },
-  {
-    "id": "auto-b0gxzmw88y",
-    "asin": "B0GXZMW88Y",
-    "title": "Samsung OLED S85H 55\" Modell 2026",
-    "category": "Tech",
-    "price": 843.2,
-    "oldPrice": 953.55,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-30T14:52:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GXZMW88Y.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T14:57:50.312Z"
-  },
-  {
-    "id": "auto-b0dyvh9tkn",
-    "asin": "B0DYVH9TKN",
-    "title": "GUOOTU Fahrrad Gepäckträgertaschen",
-    "category": "Sport & Outdoor",
-    "price": 42.99,
-    "oldPrice": 59.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-30T14:46:17.000Z",
-    "image": "https://static.mydealz.de/threads/raw/xQlgl/2904078_1/re/768x768/qt/55/2904078_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T14:57:44.657Z"
   }
 ]
