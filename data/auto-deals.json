@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0fv6nx29f",
+    "asin": "B0FV6NX29F",
+    "title": "Emporio Armani HERREN UHR AR11732 -27€ an der KASSE",
+    "category": "Tech",
+    "price": 122.59,
+    "checkedAt": "2026-12-31T09:48:26.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FV6NX29F.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T09:58:25.921Z"
+  },
+  {
+    "id": "auto-b0dhvvftq2",
+    "asin": "B0DHVVFTQ2",
+    "title": "Adidas Terrex Anylander CLIMAWARM+ Wanderschuhe",
+    "category": "Sport & Outdoor",
+    "price": 60,
+    "checkedAt": "2026-12-31T09:51:30.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DHVVFTQ2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T09:58:20.404Z"
+  },
+  {
     "id": "auto-b0gvmzzsfk",
     "asin": "B0GVMZZSFK",
     "title": "NovorikX 20V Akku-Teleskopheckenschere, 42,5 cm Schnittlänge, 4,0 Ah …",
@@ -1073,27 +1095,5 @@
     "image": "https://m.media-amazon.com/images/P/B0D6BZSSFT.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-30T10:13:50.359Z"
-  },
-  {
-    "id": "auto-b0gx93kpx4",
-    "asin": "B0GX93KPX4",
-    "title": "UGREEN Nexode 150W Kfz-Ladegerät mit 2 ausziehbaren USB-C-Kabeln (100 …",
-    "category": "Zubehör & Laden",
-    "price": 32.38,
-    "checkedAt": "2026-12-30T09:46:00.000Z",
-    "image": "https://static.mydealz.de/threads/raw/1LAJ7/2903920_1/re/768x768/qt/55/2903920_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T09:59:02.343Z"
-  },
-  {
-    "id": "auto-b0823bz6s5",
-    "asin": "B0823BZ6S5",
-    "title": "Boxershorts Jack & Jones S,M,L,XL",
-    "category": "Tech",
-    "price": 21.99,
-    "checkedAt": "2026-12-30T09:50:13.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0823BZ6S5.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T09:58:56.000Z"
   }
 ]
