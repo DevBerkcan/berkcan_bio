@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0c1t7mdz8",
+    "asin": "B0C1T7MDZ8",
+    "title": "Tommy Hilfiger Herren Cupsole Sneaker Essential Leather Low Top - …",
+    "category": "Mode & Reise",
+    "price": 47.7,
+    "checkedAt": "2026-12-31T10:46:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0C1T7MDZ8.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T10:58:19.522Z"
+  },
+  {
+    "id": "auto-b0fgxxwbty",
+    "asin": "B0FGXXWBTY",
+    "title": "Osprey Hikelite Unisex-Wanderrucksack, 18L, Tungsten-Yellow",
+    "category": "Sport & Outdoor",
+    "price": 69.99,
+    "checkedAt": "2026-12-31T10:54:06.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FGXXWBTY.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T10:58:14.083Z"
+  },
+  {
     "id": "auto-b0f19cjy84",
     "asin": "B0F19CJY84",
     "title": "Schleich ELDRADOR",
@@ -196,19 +218,6 @@
     "image": "https://m.media-amazon.com/images/P/B07Q51768J.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-31T06:30:56.029Z"
-  },
-  {
-    "id": "auto-b0h7k5t17c",
-    "asin": "B0H7K5T17C",
-    "title": "EA Sports FC 27 (FC27) für Nintendo Switch 1 – Standard Edition, …",
-    "category": "Gaming",
-    "price": 25.89,
-    "oldPrice": 36.98,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-30T10:50:07.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H7K5T17C.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-31T06:30:50.678Z"
   },
   {
     "id": "auto-b0cssxzkjb",
@@ -1084,27 +1093,5 @@
     "image": "https://static.mydealz.de/threads/raw/CxWqx/2903973_1/re/768x768/qt/55/2903973_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-30T11:13:43.714Z"
-  },
-  {
-    "id": "auto-b0h9rms9wv",
-    "asin": "B0H9RMS9WV",
-    "title": "ECOVACS T90S PRO Omni Black Care kit Saugroboter mit Wischfunktion …",
-    "category": "Haushalt",
-    "price": 498.99,
-    "checkedAt": "2026-12-30T10:52:20.000Z",
-    "image": "https://static.mydealz.de/threads/raw/fKq6L/2903962_1/re/768x768/qt/55/2903962_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T10:58:53.059Z"
-  },
-  {
-    "id": "auto-b0hnsbw3zl",
-    "asin": "B0HNSBW3ZL",
-    "title": "USB Leselampe August LEC101 USB flexiblem Schwanenhals, 8 LEDs",
-    "category": "Tech",
-    "price": 7.46,
-    "checkedAt": "2026-12-30T10:53:43.000Z",
-    "image": "https://static.mydealz.de/threads/raw/NYvqw/2903963_1/re/768x768/qt/55/2903963_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T10:58:46.832Z"
   }
 ]
