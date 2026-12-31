@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0dk14gtr2",
+    "asin": "B0DK14GTR2",
+    "title": "UGREEN AX900 WLAN-Stick 35264B",
+    "category": "Tech",
+    "price": 8.1,
+    "checkedAt": "2026-12-31T08:00:00.000Z",
+    "image": "https://static.mydealz.de/threads/raw/iGPuR/2904431_1/re/768x768/qt/55/2904431_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T08:14:33.318Z"
+  },
+  {
     "id": "auto-b0fb3z5pgt",
     "asin": "B0FB3Z5PGT",
     "title": "Brother DCP-J1460DW 3-in-1 Tinten-Multifunktionsdrucker für effektiv …",
@@ -1073,16 +1084,5 @@
     "image": "https://m.media-amazon.com/images/P/B0H4WKDQYR.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-30T08:59:40.317Z"
-  },
-  {
-    "id": "auto-b0gffk7rsg",
-    "asin": "B0GFFK7RSG",
-    "title": "WD Red Plus 4TB NAS 5400U/Min CMR 128MB Cache Version 2026",
-    "category": "Computer",
-    "price": 150.99,
-    "checkedAt": "2026-12-30T08:03:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GFFK7RSG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T08:15:13.757Z"
   }
 ]
