@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b07hc7t67c",
+    "asin": "B07HC7T67C",
+    "title": "Citizen Herren Analog Eco-Drive Armbanduhr / Solar / Saphireglas / 180 …",
+    "category": "Mode & Reise",
+    "price": 148.1,
+    "checkedAt": "2026-12-31T11:28:03.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07HC7T67C.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T11:42:46.572Z"
+  },
+  {
     "id": "auto-b09tw31snd",
     "asin": "B09TW31SND",
     "title": "Rowenta x Karl Lagerfeld Powerline Haartrockner, 2100 Watt, …",
@@ -1012,17 +1023,6 @@
     "telegramPostedAt": "2026-12-30T12:58:57.817Z"
   },
   {
-    "id": "auto-b07hgbxs8g",
-    "asin": "B07HGBXS8G",
-    "title": "HABA Schutzengel Frido – Stoffpuppe für Babys, 20 cm",
-    "category": "Spielzeug & LEGO",
-    "price": 9.71,
-    "checkedAt": "2026-12-30T11:31:54.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07HGBXS8G.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T12:43:52.383Z"
-  },
-  {
     "id": "auto-b07sr4r8k1",
     "asin": "B07SR4R8K1",
     "title": "Microsoft Xbox Elite Wireless Controller Series 2 Schwarz, inkl. …",
@@ -1058,16 +1058,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FWDCZM33.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-30T11:59:09.524Z"
-  },
-  {
-    "id": "auto-b06xrdtqfp",
-    "asin": "B06XRDTQFP",
-    "title": "Bosch Hochdruckreiniger UniversalAquatak 135",
-    "category": "Licht & Garten",
-    "price": 102.72,
-    "checkedAt": "2026-12-30T11:31:10.000Z",
-    "image": "https://m.media-amazon.com/images/P/B06XRDTQFP.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T11:44:12.336Z"
   }
 ]
