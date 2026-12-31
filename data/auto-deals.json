@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b001c9zris",
+    "asin": "B001C9ZRIS",
+    "title": "HAZET Autoventil-Dreher 666-1 Made in Germany 650340 - Empfehlung fürs …",
+    "category": "Werkzeug",
+    "price": 7.02,
+    "checkedAt": "2026-12-31T17:23:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B001C9ZRIS.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T19:35:59.677Z"
+  },
+  {
     "id": "auto-b0h9s7wnk3",
     "asin": "B0H9S7WNK3",
     "title": "Breville Prima Latte AutoLuxe Espressomaschine, Weiß",
@@ -875,28 +886,6 @@
     "telegramPostedAt": "2026-12-30T20:55:18.580Z"
   },
   {
-    "id": "auto-b01g42h456",
-    "asin": "B01G42H456",
-    "title": "LEGO 40811 - Opferaltar (Totenkopf)",
-    "category": "Spielzeug & LEGO",
-    "price": 8.99,
-    "checkedAt": "2026-12-30T19:26:30.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01G42H456.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T20:40:25.614Z"
-  },
-  {
-    "id": "auto-b0dhsdlw37",
-    "asin": "B0DHSDLW37",
-    "title": "LEGO Creator 31172 - 3in1 Plattenspieler mit Blumen",
-    "category": "Audio",
-    "price": 20.99,
-    "checkedAt": "2026-12-30T19:33:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DHSDLW37.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T20:40:14.962Z"
-  },
-  {
     "id": "auto-b0038onihw",
     "asin": "B0038ONIHW",
     "title": "Le Creuset 3-ply Edelstahl-Kochgeschirrset 4-teilig",
@@ -906,17 +895,6 @@
     "image": "https://m.media-amazon.com/images/P/B0038ONIHW.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-30T20:25:17.999Z"
-  },
-  {
-    "id": "auto-b0dgpvrsbp",
-    "asin": "B0DGPVRSBP",
-    "title": "Dead Island 2 | Ultimate Edition (PlayStation 5)",
-    "category": "Gaming",
-    "price": 16.49,
-    "checkedAt": "2026-12-30T19:29:47.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DGPVRSBP.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T19:41:03.881Z"
   },
   {
     "id": "auto-b09bzzcgc8",
