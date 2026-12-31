@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b00562jvji",
+    "asin": "B00562JVJI",
+    "title": "Royal Thai Klebereis - Thailändischer Sticky Rice, 4,5 kg",
+    "category": "Tech",
+    "price": 8.9,
+    "checkedAt": "2026-12-31T05:41:58.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00562JVJI.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0dfj9pkk4",
     "asin": "B0DFJ9PKK4",
     "title": "Corsair FRAME 4000D RS ARGB Midi-Tower PC-Gehäuse weiß",
@@ -995,16 +1005,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FL2JGPYH.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-30T07:01:32.100Z"
-  },
-  {
-    "id": "auto-b00516woha",
-    "asin": "B00516WOHA",
-    "title": "Prime | American History X (1998) | IMDB 8,5 | Edward Norton | …",
-    "category": "Tech",
-    "price": 6.99,
-    "checkedAt": "2026-12-30T05:33:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B00516WOHA.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T06:16:51.621Z"
   }
 ]
