@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0fpxchldx",
+    "asin": "B0FPXCHLDX",
+    "title": "LEGO Creator 3-in-1 Niedliche Tiere: Der spielende Welpe",
+    "category": "Spielzeug & LEGO",
+    "price": 17.99,
+    "checkedAt": "2026-12-31T13:58:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXCHLDX.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T15:10:41.809Z"
+  },
+  {
+    "id": "auto-b0gdqy4jgp",
+    "asin": "B0GDQY4JGP",
+    "title": "ESN Omega 3 - 300 Stk (Sparabo) Tiefpreis!",
+    "category": "Tech",
+    "price": 30.41,
+    "checkedAt": "2026-12-31T15:01:24.000Z",
+    "image": "https://static.mydealz.de/threads/raw/91iFC/2904649_1/re/768x768/qt/55/2904649_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T15:10:36.139Z"
+  },
+  {
+    "id": "auto-b0dhlv4p1b",
+    "asin": "B0DHLV4P1B",
+    "title": "Blink Outdoor 4 1-Kamera-System mit Sync Module Core",
+    "category": "Amazon-Geräte",
+    "price": 24.99,
+    "oldPrice": 38.95,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-31T15:05:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DHLV4P1B.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T15:10:29.460Z"
+  },
+  {
     "id": "auto-b0f6sfyj3f",
     "asin": "B0F6SFYJ3F",
     "title": "JOREST Brillen Reparaturset – Schrauben, Nasenpads, Pinzette & …",
@@ -982,19 +1017,6 @@
     "temperature": 115,
     "source": "auto",
     "telegramPostedAt": "2026-12-30T16:12:22.959Z"
-  },
-  {
-    "id": "auto-b0fpxdx74v",
-    "asin": "B0FPXDX74V",
-    "title": "LEGO Harry Potter (76460) Schloss Hogwarts: Auswahlzeremonie mit …",
-    "category": "Spielzeug & LEGO",
-    "price": 9.99,
-    "oldPrice": 15.38,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-30T15:01:23.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FPXDX74V.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T16:12:14.628Z"
   },
   {
     "id": "auto-b0drprzmk2",
