@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0g4cgbywj",
+    "asin": "B0G4CGBYWJ",
+    "title": "Amazon Basics Mikrofaser-Reinigungstücher, Saugfähig, Fusselfrei, …",
+    "category": "Tech",
+    "price": 6.67,
+    "checkedAt": "2026-12-31T10:57:25.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0G4CGBYWJ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T11:13:05.782Z"
+  },
+  {
     "id": "auto-b0c1t7mdz8",
     "asin": "B0C1T7MDZ8",
     "title": "Tommy Hilfiger Herren Cupsole Sneaker Essential Leather Low Top - …",
@@ -1071,27 +1082,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GF78LFSP.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-30T11:28:43.415Z"
-  },
-  {
-    "id": "auto-b0f2g7vkt5",
-    "asin": "B0F2G7VKT5",
-    "title": "adidas Herren Terrex Skychaser AX5 Mid GORE-TEX Wanderschuhe – viele …",
-    "category": "Sport & Outdoor",
-    "price": 70,
-    "checkedAt": "2026-12-30T11:00:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F2G7VKT5.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T11:13:48.976Z"
-  },
-  {
-    "id": "auto-b0f7pqf9wv",
-    "asin": "B0F7PQF9WV",
-    "title": "OLIGHT Oclip Pro Mini EDC Taschenlampe mit Wiederaufladbare",
-    "category": "Sport & Outdoor",
-    "price": 19.99,
-    "checkedAt": "2026-12-30T11:12:31.000Z",
-    "image": "https://static.mydealz.de/threads/raw/CxWqx/2903973_1/re/768x768/qt/55/2903973_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T11:13:43.714Z"
   }
 ]
