@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0f2g499mh",
+    "asin": "B0F2G499MH",
+    "title": "adidas Men's Terrex Eastrail 3 Climaproof Wanderschuh / verschiede …",
+    "subtitle": "🔥 834° bei mydealz",
+    "category": "Sport & Outdoor",
+    "price": 45,
+    "checkedAt": "2026-12-31T12:42:29.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F2G499MH.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 834,
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T12:56:37.955Z"
+  },
+  {
     "id": "auto-b0999k5z56",
     "asin": "B0999K5Z56",
     "title": "ASUS ROG Swift PG27UCWM Gaming-Monitor",
@@ -1045,16 +1058,5 @@
     "temperature": 208,
     "source": "auto",
     "telegramPostedAt": "2026-12-30T13:43:08.859Z"
-  },
-  {
-    "id": "auto-b0hl999513",
-    "asin": "B0HL999513",
-    "title": "Meross IR Lesekopf Stromzähler auslesen WLAN mit Home Assistant, App",
-    "category": "Tech",
-    "price": 49.97,
-    "checkedAt": "2026-12-30T12:47:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HL999513.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T12:58:57.817Z"
   }
 ]
