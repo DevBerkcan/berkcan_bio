@@ -97,7 +97,8 @@
     "price": 8.9,
     "checkedAt": "2026-12-31T05:41:58.000Z",
     "image": "https://m.media-amazon.com/images/P/B00562JVJI.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T07:00:41.473Z"
   },
   {
     "id": "auto-b0dfj9pkk4",
@@ -107,7 +108,8 @@
     "price": 59.9,
     "checkedAt": "2026-12-31T05:15:15.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DFJ9PKK4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T07:00:46.081Z"
   },
   {
     "id": "auto-b0095fftpm",
@@ -1084,16 +1086,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FS23TS7L.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-30T07:16:25.338Z"
-  },
-  {
-    "id": "auto-b0fl2jgpyh",
-    "asin": "B0FL2JGPYH",
-    "title": "Cecotec Saugroboter mit Wischfunktion",
-    "category": "Haushalt",
-    "price": 68.99,
-    "checkedAt": "2026-12-30T06:46:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FL2JGPYH.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T07:01:32.100Z"
   }
 ]
