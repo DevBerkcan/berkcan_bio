@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0f5436428",
+    "asin": "B0F5436428",
+    "title": "Moritz & Moritz Steingut Geschirr Set 6 Personen – 18-tlg. Teller Set …",
+    "category": "Küche",
+    "price": 119.99,
+    "checkedAt": "2026-12-31T18:28:33.000Z",
+    "image": "https://static.mydealz.de/threads/raw/pSzwE/2904707_1/re/768x768/qt/55/2904707_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T18:36:51.710Z"
+  },
+  {
+    "id": "auto-b082vngfx1",
+    "asin": "B082VNGFX1",
+    "title": "Fuchs Professional - Wacholderbeeren ganz 500 g im großen Beutel / 730 …",
+    "category": "Tech",
+    "price": 9.97,
+    "checkedAt": "2026-12-31T18:30:05.000Z",
+    "image": "https://m.media-amazon.com/images/P/B082VNGFX1.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T18:36:45.015Z"
+  },
+  {
     "id": "auto-b0fgy7f621",
     "asin": "B0FGY7F621",
     "title": "Joumma Disney Playful 2-teiliges Hartschalen-Kofferset",
@@ -943,16 +965,5 @@
     "temperature": 427,
     "source": "auto",
     "telegramPostedAt": "2026-12-30T19:11:06.277Z"
-  },
-  {
-    "id": "auto-b0fbmbp2s5",
-    "asin": "B0FBMBP2S5",
-    "title": "Samsung Galaxy Watch8 Smartwatch mit Galaxy AI, Fitness-Uhr und …",
-    "category": "Smartphone & Tablet",
-    "price": 208.99,
-    "checkedAt": "2026-12-30T18:22:11.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FBMBP2S5.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T18:26:29.018Z"
   }
 ]
