@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b00i06fz2e",
+    "asin": "B00I06FZ2E",
+    "title": "Connex PKW Rettungsmesser (COXB897951) – Klappmesser mit Gurtschneider …",
+    "category": "Küche",
+    "price": 8.37,
+    "oldPrice": 11.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-31T17:37:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00I06FZ2E.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T17:38:00.869Z"
+  },
+  {
     "id": "auto-b004exvi8c",
     "asin": "B004EXVI8C",
     "title": "HAZET Magnet Schale, ⌀ 150 mm 197-3, Praktischer Helfer für die …",
@@ -939,18 +952,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FBMBP2S5.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-30T18:26:29.018Z"
-  },
-  {
-    "id": "auto-b09wyx3fpn",
-    "asin": "B09WYX3FPN",
-    "title": "VAUDE Helm-Unterziehmütze Bike Warm Cap, winddicht Gr M",
-    "subtitle": "🔥 331° bei mydealz",
-    "category": "Tech",
-    "price": 11.9,
-    "checkedAt": "2026-12-30T17:27:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09WYX3FPN.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 331,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T17:42:03.122Z"
   }
 ]
