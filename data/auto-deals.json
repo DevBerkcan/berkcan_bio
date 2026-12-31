@@ -976,44 +976,5 @@
     "image": "https://static.mydealz.de/threads/raw/DO4dV/2904163_1/re/768x768/qt/55/2904163_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-30T16:57:36.263Z"
-  },
-  {
-    "id": "auto-b0c6mhdbfl",
-    "asin": "B0C6MHDBFL",
-    "title": "Razer BlackWidow V4 X Gaming-Tastatur",
-    "category": "Computer",
-    "price": 65,
-    "oldPrice": 80.13,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-30T16:31:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0C6MHDBFL.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T16:42:37.665Z"
-  },
-  {
-    "id": "auto-b0bt28q873",
-    "asin": "B0BT28Q873",
-    "title": "RAZER Ornata V3 TKL Gaming-Tastatur -",
-    "subtitle": "🔥 242° bei mydealz",
-    "category": "Computer",
-    "price": 29,
-    "checkedAt": "2026-12-30T16:27:36.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BT28Q873.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 242,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T16:42:30.980Z"
-  },
-  {
-    "id": "auto-b0d877r59q",
-    "asin": "B0D877R59Q",
-    "title": "Sharkoon Skiller SGK50 S2 Gaming-Tastatur |",
-    "category": "Computer",
-    "price": 47.99,
-    "oldPrice": 89.9,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-30T16:23:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D877R59Q.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T16:27:30.516Z"
   }
 ]
