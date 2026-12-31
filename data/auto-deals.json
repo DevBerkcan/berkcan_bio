@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b0hrz52htd",
+    "asin": "B0HRZ52HTD",
+    "title": "FLEXISPOT Bürostuhl mit ausziehbarer Fußstütze, …",
+    "category": "Tech",
+    "price": 159.99,
+    "checkedAt": "2026-12-31T08:43:45.000Z",
+    "image": "https://static.mydealz.de/threads/raw/GmxQP/2904440_1/re/768x768/qt/55/2904440_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T08:59:18.762Z"
+  },
+  {
+    "id": "auto-b09sk8v823",
+    "asin": "B09SK8V823",
+    "title": "JDY Damen Lederimitathose Jdycatia New Ancle PANTS - Hose - Größe L …",
+    "category": "Tech",
+    "price": 9.96,
+    "checkedAt": "2026-12-31T08:55:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09SK8V823.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T08:59:10.114Z"
+  },
+  {
     "id": "auto-b0h9rzgyph",
     "asin": "B0H9RZGYPH",
     "title": "ECOVACS T90S Omni Saugroboter mit Wischfunktion OZMO Roller 3.0, …",
@@ -1073,27 +1095,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DP2Y83QH.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-30T09:14:54.276Z"
-  },
-  {
-    "id": "auto-b0f3x74wt9",
-    "asin": "B0F3X74WT9",
-    "title": "Fanttik S2 Pro Elektroschrauber-Set, 6 Nm, 7 Drehmomentstufen, 20 …",
-    "category": "Werkzeug",
-    "price": 53.5,
-    "checkedAt": "2026-12-30T08:48:03.000Z",
-    "image": "https://static.mydealz.de/threads/raw/glWyM/2903878_1/re/768x768/qt/55/2903878_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T08:59:46.281Z"
-  },
-  {
-    "id": "auto-b0h4wkdqyr",
-    "asin": "B0H4WKDQYR",
-    "title": "Worx WX838.9 Akku-Nagler bürstenlos 20V 18Ga (WX838.9), Solo",
-    "category": "Tech",
-    "price": 134.99,
-    "checkedAt": "2026-12-30T08:48:51.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H4WKDQYR.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T08:59:40.317Z"
   }
 ]
