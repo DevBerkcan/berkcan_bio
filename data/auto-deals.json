@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0h9s7wnk3",
+    "asin": "B0H9S7WNK3",
+    "title": "Breville Prima Latte AutoLuxe Espressomaschine, Weiß",
+    "category": "Küche",
+    "price": 338.8,
+    "checkedAt": "2026-12-31T18:53:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H9S7WNK3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T19:06:35.958Z"
+  },
+  {
     "id": "auto-b0f5436428",
     "asin": "B0F5436428",
     "title": "Moritz & Moritz Steingut Geschirr Set 6 Personen – 18-tlg. Teller Set …",
@@ -952,18 +963,5 @@
     "image": "https://m.media-amazon.com/images/P/B0CFB8WFK7.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-30T19:25:53.129Z"
-  },
-  {
-    "id": "auto-b0g35clxpr",
-    "asin": "B0G35CLXPR",
-    "title": "Levi‘s Herren Jeans 559 Relaxed Strt bequem gerades Bein 99% Baumwolle …",
-    "subtitle": "🔥 427° bei mydealz",
-    "category": "Mode & Reise",
-    "price": 42.18,
-    "checkedAt": "2026-12-30T19:01:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G35CLXPR.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 427,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T19:11:06.277Z"
   }
 ]
