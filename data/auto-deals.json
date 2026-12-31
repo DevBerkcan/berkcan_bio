@@ -1054,17 +1054,6 @@
     "telegramPostedAt": "2026-12-30T16:12:22.959Z"
   },
   {
-    "id": "auto-b0drprzmk2",
-    "asin": "B0DRPRZMK2",
-    "title": "Sapphire Radeon RX 9070 XT Pulse 16gb",
-    "category": "Computer",
-    "price": 1025.22,
-    "checkedAt": "2026-12-30T15:43:21.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DRPRZMK2.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T15:57:22.239Z"
-  },
-  {
     "id": "auto-b0fpxdxxyr",
     "asin": "B0FPXDXXYR",
     "title": "LEGO Speed Champions 77256 Delorean Zeitmaschine aus Zurück in die …",
@@ -1074,19 +1063,6 @@
     "image": "https://m.media-amazon.com/images/P/B0FPXDXXYR.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-30T15:57:14.932Z"
-  },
-  {
-    "id": "auto-b0bswpwlt8",
-    "asin": "B0BSWPWLT8",
-    "title": "BERING Arctic Sailing Quarzuhr I Herrenuhren",
-    "subtitle": "🔥 107° bei mydealz",
-    "category": "Tech",
-    "price": 80.39,
-    "checkedAt": "2026-12-30T15:53:17.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BSWPWLT8.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 107,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T15:57:06.603Z"
   },
   {
     "id": "auto-b093lc5xnv",
@@ -1100,16 +1076,5 @@
     "image": "https://static.mydealz.de/threads/raw/AUJVb/2904120_1/re/768x768/qt/55/2904120_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-30T15:56:59.745Z"
-  },
-  {
-    "id": "auto-b0cws6wv23",
-    "asin": "B0CWS6WV23",
-    "title": "Turtle Beach Recon 70 Gaming-Headset in Schwarz",
-    "category": "Gaming",
-    "price": 18.99,
-    "checkedAt": "2026-12-30T15:41:47.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CWS6WV23.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T15:42:06.981Z"
   }
 ]
