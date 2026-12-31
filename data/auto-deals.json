@@ -1056,29 +1056,5 @@
     "temperature": 127,
     "source": "auto",
     "telegramPostedAt": "2026-12-30T12:43:47.094Z"
-  },
-  {
-    "id": "auto-b0g26sg4jt",
-    "asin": "B0G26SG4JT",
-    "title": "Reebok Nano X5 Edge Unisex Trainingsschuhe in Off White",
-    "category": "Mode & Reise",
-    "price": 60,
-    "oldPrice": 150,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-30T12:02:23.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0G26SG4JT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T12:14:11.551Z"
-  },
-  {
-    "id": "auto-b0fwdczm33",
-    "asin": "B0FWDCZM33",
-    "title": "adidas Herren Cloudfoam Flex Laces Sneaker",
-    "category": "Mode & Reise",
-    "price": 23.09,
-    "checkedAt": "2026-12-30T11:57:25.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FWDCZM33.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T11:59:09.524Z"
   }
 ]
