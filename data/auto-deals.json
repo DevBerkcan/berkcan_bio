@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0f19cjy84",
+    "asin": "B0F19CJY84",
+    "title": "Schleich ELDRADOR",
+    "category": "Spielzeug & LEGO",
+    "price": 16.24,
+    "checkedAt": "2026-12-31T09:04:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0F19CJY84.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T10:28:41.372Z"
+  },
+  {
+    "id": "auto-b0d6nbhqf8",
+    "asin": "B0D6NBHQF8",
+    "title": "Dragon Ball: Sparking Zero - Xbox series X/S",
+    "category": "Gaming",
+    "price": 20.59,
+    "checkedAt": "2026-12-31T10:14:43.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D6NBHQF8.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T10:28:36.114Z"
+  },
+  {
+    "id": "auto-b0fk8b1mhb",
+    "asin": "B0FK8B1MHB",
+    "title": "Skechers Mädchen Contour Foam Slip-InTurnschuhe Größe 27,5",
+    "category": "Mode & Reise",
+    "price": 19.8,
+    "checkedAt": "2026-12-31T10:24:59.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FK8B1MHB.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T10:28:31.096Z"
+  },
+  {
     "id": "auto-b0f2g83ctg",
     "asin": "B0F2G83CTG",
     "title": "adidas Herren Terrex Anylander Mid Wanderschuhe auch in Braun 45€ / …",
@@ -1084,16 +1117,5 @@
     "image": "https://static.mydealz.de/threads/raw/NYvqw/2903963_1/re/768x768/qt/55/2903963_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-30T10:58:46.832Z"
-  },
-  {
-    "id": "auto-b0gk95nsbf",
-    "asin": "B0GK95NSBF",
-    "title": "Epson EcoTank ET-2959 A4-Multifunktionsdrucker",
-    "category": "Computer",
-    "price": 199.2,
-    "checkedAt": "2026-12-30T10:18:12.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GK95NSBF.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T10:28:48.178Z"
   }
 ]
