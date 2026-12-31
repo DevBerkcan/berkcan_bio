@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto-b09tw31snd",
+    "asin": "B09TW31SND",
+    "title": "Rowenta x Karl Lagerfeld Powerline Haartrockner, 2100 Watt, …",
+    "category": "Haushalt",
+    "price": 18.56,
+    "checkedAt": "2026-12-31T11:16:05.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09TW31SND.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T11:28:01.933Z"
+  },
+  {
+    "id": "auto-b0hkt97ntw",
+    "asin": "B0HKT97NTW",
+    "title": "Kampfjet-Piloten-Kostüm - Overall - Unisex",
+    "category": "Tech",
+    "price": 17.99,
+    "checkedAt": "2026-12-31T11:16:25.000Z",
+    "image": "https://static.mydealz.de/threads/raw/E8eOM/2904541_1/re/768x768/qt/55/2904541_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T11:27:52.399Z"
+  },
+  {
     "id": "auto-b0g4cgbywj",
     "asin": "B0G4CGBYWJ",
     "title": "Amazon Basics Mikrofaser-Reinigungstücher, Saugfähig, Fusselfrei, …",
@@ -1014,17 +1036,6 @@
     "telegramPostedAt": "2026-12-30T12:43:47.094Z"
   },
   {
-    "id": "auto-b099zzb775",
-    "asin": "B099ZZB775",
-    "title": "Play-Doh Kneten mit Bluey Spielset",
-    "category": "Spielzeug & LEGO",
-    "price": 8.99,
-    "checkedAt": "2026-12-30T11:22:19.000Z",
-    "image": "https://m.media-amazon.com/images/P/B099ZZB775.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T12:14:17.521Z"
-  },
-  {
     "id": "auto-b0g26sg4jt",
     "asin": "B0G26SG4JT",
     "title": "Reebok Nano X5 Edge Unisex Trainingsschuhe in Off White",
@@ -1058,29 +1069,5 @@
     "image": "https://m.media-amazon.com/images/P/B06XRDTQFP.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-30T11:44:12.336Z"
-  },
-  {
-    "id": "auto-b09kj12pl9",
-    "asin": "B09KJ12PL9",
-    "title": "Amazon Echo Show 5 Kids, Weltraum-Design",
-    "category": "Amazon-Geräte",
-    "price": 64.99,
-    "checkedAt": "2026-12-30T11:19:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09KJ12PL9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T11:28:48.934Z"
-  },
-  {
-    "id": "auto-b0gf78lfsp",
-    "asin": "B0GF78LFSP",
-    "title": "Calvin Klein Herren T-Shirt „Micro Monologo Graphic Tee“ (LV04RB866G) …",
-    "category": "Lebensmittel & Drinks",
-    "price": 14.97,
-    "oldPrice": 39.9,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-30T11:15:48.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GF78LFSP.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T11:28:43.415Z"
   }
 ]
