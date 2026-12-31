@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b0dfj9pkk4",
+    "asin": "B0DFJ9PKK4",
+    "title": "Corsair FRAME 4000D RS ARGB Midi-Tower PC-Gehäuse weiß",
+    "category": "Tech",
+    "price": 59.9,
+    "checkedAt": "2026-12-31T05:15:15.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DFJ9PKK4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0095fftpm",
     "asin": "B0095FFTPM",
     "title": "LEUCHTTURM1917 Notizbuch Medium A5",
@@ -1033,27 +1043,5 @@
     "temperature": 336,
     "source": "auto",
     "telegramPostedAt": "2026-12-30T06:02:11.598Z"
-  },
-  {
-    "id": "auto-b0dkfgdsy9",
-    "asin": "B0DKFGDSY9",
-    "title": "INIU 30W USB C Ladegerät, Dual-Port GaN Schnellladegerät mit 1,5m 60W …",
-    "category": "Zubehör & Laden",
-    "price": 7.96,
-    "checkedAt": "2026-12-30T05:09:20.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DKFGDSY9.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T06:46:39.280Z"
-  },
-  {
-    "id": "auto-b09bd4l6bp",
-    "asin": "B09BD4L6BP",
-    "title": "CHERRY DW 9100 SLIM Tastatur-Maus-Set",
-    "category": "Computer",
-    "price": 69.99,
-    "checkedAt": "2026-12-30T05:13:33.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09BD4L6BP.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T06:31:53.231Z"
   }
 ]
