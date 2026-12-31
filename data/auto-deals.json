@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0cpfmr5hw",
+    "asin": "B0CPFMR5HW",
+    "title": "Thermaltake Germanium Pro 1000W ATX 3.1 / PCIe 5.1 Netzteil – 80 PLUS …",
+    "category": "Zubehör & Laden",
+    "price": 90.68,
+    "checkedAt": "2026-12-31T14:25:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CPFMR5HW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2026-12-31T14:25:52.682Z"
+  },
+  {
     "id": "auto-b01lzmvjx1",
     "asin": "B01LZMVJX1",
     "title": "Amazon Prime Brennenstuhl Comfort-Line Plus Steckdosenleiste 6-fach",
@@ -1045,18 +1056,5 @@
     "image": "https://static.mydealz.de/threads/raw/xQlgl/2904078_1/re/768x768/qt/55/2904078_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-30T14:57:44.657Z"
-  },
-  {
-    "id": "auto-b09wyvy187",
-    "asin": "B09WYVY187",
-    "title": "VAUDE Unisex Bike Facemask – Fleece, atmungsaktiv & schnelltrocknend, …",
-    "subtitle": "🔥 1699° bei mydealz",
-    "category": "Tech",
-    "price": 14.99,
-    "checkedAt": "2026-12-30T14:15:39.000Z",
-    "image": "https://m.media-amazon.com/images/P/B09WYVY187.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 1699,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T14:28:18.242Z"
   }
 ]
