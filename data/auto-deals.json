@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0fdgwz1k4",
+    "asin": "B0FDGWZ1K4",
+    "title": "Calvin Klein Herren Umhängetasche Bold Camera Bag Elegant, Blau",
+    "category": "Tech",
+    "price": 28.04,
+    "checkedAt": "2027-01-01T12:16:27.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FDGWZ1K4.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-01T12:28:19.438Z"
+  },
+  {
     "id": "auto-b089nlggv1",
     "asin": "B089NLGGV1",
     "title": "JACK & JONES Male Strickpullover Einfarbig Strickpullover - Caviar - …",
@@ -741,18 +752,5 @@
     "temperature": 834,
     "source": "auto",
     "telegramPostedAt": "2026-12-31T12:56:37.955Z"
-  },
-  {
-    "id": "auto-b0999k5z56",
-    "asin": "B0999K5Z56",
-    "title": "ASUS ROG Swift PG27UCWM Gaming-Monitor",
-    "category": "Computer",
-    "price": 929,
-    "oldPrice": 1029,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-31T12:22:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0999K5Z56.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-31T12:26:54.117Z"
   }
 ]
