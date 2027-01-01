@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b08yhtqyqr",
+    "asin": "B08YHTQYQR",
+    "title": "Pepsi Cola Original, 24x0,33l – koffeinhaltige Cola in der Dose",
+    "category": "Tech",
+    "price": 11.01,
+    "checkedAt": "2027-01-01T18:59:01.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08YHTQYQR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-01T19:04:38.272Z"
+  },
+  {
     "id": "auto-b0fbwwpb7s",
     "asin": "B0FBWWPB7S",
     "title": "Razer Kraken Kitty V3 Pro - Kabelloses RGB-Kitty-Headset für Gaming - …",
@@ -715,16 +726,5 @@
     "image": "https://m.media-amazon.com/images/P/B07Z74ZZGJ.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-31T20:20:21.659Z"
-  },
-  {
-    "id": "auto-b0h9s7wnk3",
-    "asin": "B0H9S7WNK3",
-    "title": "Breville Prima Latte AutoLuxe Espressomaschine, Weiß",
-    "category": "Küche",
-    "price": 338.8,
-    "checkedAt": "2026-12-31T18:53:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H9S7WNK3.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-31T19:06:35.958Z"
   }
 ]
