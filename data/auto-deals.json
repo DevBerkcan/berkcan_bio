@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b08nk6cp4j",
+    "asin": "B08NK6CP4J",
+    "title": "Fiskars Amboss-Gartenschere für trockenes und hartes Holz",
+    "category": "Tech",
+    "price": 20.34,
+    "checkedAt": "2027-01-01T14:58:16.000Z",
+    "image": "https://m.media-amazon.com/images/P/B08NK6CP4J.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-01T15:09:45.229Z"
+  },
+  {
     "id": "auto-b0hcptnrzj",
     "asin": "B0HCPTNRZJ",
     "title": "Nintendo Switch 2 Konsole (2026) mit austauschbarem Akku",
@@ -654,29 +665,5 @@
     "image": "https://m.media-amazon.com/images/P/B0F8VWL1VY.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-31T15:25:17.912Z"
-  },
-  {
-    "id": "auto-b0gdqy4jgp",
-    "asin": "B0GDQY4JGP",
-    "title": "ESN Omega 3 - 300 Stk (Sparabo) Tiefpreis!",
-    "category": "Tech",
-    "price": 30.41,
-    "checkedAt": "2026-12-31T15:01:24.000Z",
-    "image": "https://static.mydealz.de/threads/raw/91iFC/2904649_1/re/768x768/qt/55/2904649_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-31T15:10:36.139Z"
-  },
-  {
-    "id": "auto-b0dhlv4p1b",
-    "asin": "B0DHLV4P1B",
-    "title": "Blink Outdoor 4 1-Kamera-System mit Sync Module Core",
-    "category": "Amazon-Geräte",
-    "price": 24.99,
-    "oldPrice": 38.95,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-31T15:05:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0DHLV4P1B.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-31T15:10:29.460Z"
   }
 ]
