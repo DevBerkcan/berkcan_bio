@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0001iww48",
+    "asin": "B0001IWW48",
+    "title": "KitchenCraft Universaleinsatz Dampfgarer mit Glasdeckel",
+    "category": "Tech",
+    "price": 19.4,
+    "checkedAt": "2027-01-01T19:58:47.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0001IWW48.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-01T20:04:22.945Z"
+  },
+  {
+    "id": "auto-b0fpxfb5xp",
+    "asin": "B0FPXFB5XP",
+    "title": "LEGO Creator 3-in-1 - Die Retro-Spielkonsole (31380)",
+    "category": "Spielzeug & LEGO",
+    "price": 11.39,
+    "oldPrice": 19.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2027-01-01T18:54:36.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FPXFB5XP.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-01T20:04:17.382Z"
+  },
+  {
     "id": "auto-b0gxzj32fc",
     "asin": "B0GXZJ32FC",
     "title": "Samsung Neo QLED QN80H 4K 50 Zoll (125 cm), UHD Fernseher, Smart TV, …",
