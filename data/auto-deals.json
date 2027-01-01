@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0h45pvmhg",
+    "asin": "B0H45PVMHG",
+    "title": "Blukar Taschenlampe LED Mini 7,0 Watt 1800 mAh EDC Torch mit …",
+    "category": "Tech",
+    "price": 9.99,
+    "checkedAt": "2027-01-01T09:05:47.000Z",
+    "image": "https://static.mydealz.de/threads/raw/h38OP/2904856_1/re/768x768/qt/55/2904856_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-01T09:16:46.407Z"
+  },
+  {
     "id": "auto-b0bgl7bykd",
     "asin": "B0BGL7BYKD",
     "title": "Razer Basilisk V3 Pro Mercury White, kabellose Gaming-Maus, 30.000 …",
@@ -633,17 +644,6 @@
     "telegramPostedAt": "2026-12-31T10:58:14.083Z"
   },
   {
-    "id": "auto-b0f19cjy84",
-    "asin": "B0F19CJY84",
-    "title": "Schleich ELDRADOR",
-    "category": "Spielzeug & LEGO",
-    "price": 16.24,
-    "checkedAt": "2026-12-31T09:04:15.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F19CJY84.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-31T10:28:41.372Z"
-  },
-  {
     "id": "auto-b0d6nbhqf8",
     "asin": "B0D6NBHQF8",
     "title": "Dragon Ball: Sparking Zero - Xbox series X/S",
@@ -697,27 +697,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DHVVFTQ2.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-31T09:58:20.404Z"
-  },
-  {
-    "id": "auto-b0gvmzzsfk",
-    "asin": "B0GVMZZSFK",
-    "title": "NovorikX 20V Akku-Teleskopheckenschere, 42,5 cm Schnittlänge, 4,0 Ah …",
-    "category": "Licht & Garten",
-    "price": 64.99,
-    "checkedAt": "2026-12-31T09:06:18.000Z",
-    "image": "https://static.mydealz.de/threads/raw/HSo55/2904482_1/re/768x768/qt/55/2904482_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-31T09:14:04.695Z"
-  },
-  {
-    "id": "auto-b0dh6qbnmk",
-    "asin": "B0DH6QBNMK",
-    "title": "Under Armour Herren Sportstyle Logo Update T-Shirt",
-    "category": "Mode & Reise",
-    "price": 14.97,
-    "checkedAt": "2026-12-31T09:06:59.000Z",
-    "image": "https://static.mydealz.de/threads/raw/DiV9P/2904484_1/re/768x768/qt/55/2904484_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-31T09:13:58.740Z"
   }
 ]
