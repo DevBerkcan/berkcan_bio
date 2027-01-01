@@ -621,17 +621,6 @@
     "telegramPostedAt": "2026-12-31T16:23:56.115Z"
   },
   {
-    "id": "auto-b0ggnz8rlx",
-    "asin": "B0GGNZ8RLX",
-    "title": "LEGO Technic Koenigsegg Sadairs Spear 42232",
-    "category": "Spielzeug & LEGO",
-    "price": 319.99,
-    "checkedAt": "2026-12-31T14:30:47.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GGNZ8RLX.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-31T15:40:09.503Z"
-  },
-  {
     "id": "auto-b0gtw73v7w",
     "asin": "B0GTW73V7W",
     "title": "Wago VDE-Schraubendreherset PH1, PH2, PZ1, 2,5mm, 3,5mm, 5,5mm …",
@@ -702,27 +691,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FJXWLV4P.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-31T14:55:39.580Z"
-  },
-  {
-    "id": "auto-b01myan95g",
-    "asin": "B01MYAN95G",
-    "title": "JACK & JONES JJIGLENN JJFELIX GE 046 50SPS NOOS Slim Fit Jeans - je …",
-    "category": "Mode & Reise",
-    "price": 31.3,
-    "checkedAt": "2026-12-31T14:27:46.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01MYAN95G.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-31T14:40:36.342Z"
-  },
-  {
-    "id": "auto-b0cpfmr5hw",
-    "asin": "B0CPFMR5HW",
-    "title": "Thermaltake Germanium Pro 1000W ATX 3.1 / PCIe 5.1 Netzteil – 80 PLUS …",
-    "category": "Zubehör & Laden",
-    "price": 90.68,
-    "checkedAt": "2026-12-31T14:25:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0CPFMR5HW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-31T14:25:52.682Z"
   }
 ]
