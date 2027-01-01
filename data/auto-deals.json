@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0hcptnrzj",
+    "asin": "B0HCPTNRZJ",
+    "title": "Nintendo Switch 2 Konsole (2026) mit austauschbarem Akku",
+    "category": "Gaming",
+    "price": 419.33,
+    "checkedAt": "2027-01-01T14:48:18.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HCPTNRZJ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-01T14:54:42.416Z"
+  },
+  {
     "id": "auto-b0dl36gltq",
     "asin": "B0DL36GLTQ",
     "title": "Dream Reach 3 St. Axt mit Carbon-Holzgriff, hochwertig & robust, …",
@@ -667,29 +678,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DHLV4P1B.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-31T15:10:29.460Z"
-  },
-  {
-    "id": "auto-b0f6sfyj3f",
-    "asin": "B0F6SFYJ3F",
-    "title": "JOREST Brillen Reparaturset – Schrauben, Nasenpads, Pinzette & …",
-    "category": "Werkzeug",
-    "price": 9.94,
-    "checkedAt": "2026-12-31T14:53:57.000Z",
-    "image": "https://static.mydealz.de/threads/raw/iqZgw/2904645_1/re/768x768/qt/55/2904645_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-31T14:55:46.858Z"
-  },
-  {
-    "id": "auto-b0fjxwlv4p",
-    "asin": "B0FJXWLV4P",
-    "title": "Battlefield 6",
-    "category": "Tech",
-    "price": 15.99,
-    "oldPrice": 109.99,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-31T14:46:49.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FJXWLV4P.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-31T14:55:39.580Z"
   }
 ]
