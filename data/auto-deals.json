@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b084jq1p6b",
+    "asin": "B084JQ1P6B",
+    "title": "Roe & Co Cask Strength Irish Whiskey, 0,7 l – Bourbonfassreifung",
+    "category": "Lebensmittel & Drinks",
+    "price": 35.04,
+    "oldPrice": 48.85,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2027-01-01T15:22:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B084JQ1P6B.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-01T15:24:24.914Z"
+  },
+  {
     "id": "auto-b08nk6cp4j",
     "asin": "B08NK6CP4J",
     "title": "Fiskars Amboss-Gartenschere für trockenes und hartes Holz",
@@ -652,18 +665,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GTW73V7W.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-31T15:40:03.035Z"
-  },
-  {
-    "id": "auto-b0f8vwl1vy",
-    "asin": "B0F8VWL1VY",
-    "title": "Jack Wolfskin Velocity Lite 10 Tagesrucksack",
-    "category": "Sport & Outdoor",
-    "price": 38,
-    "oldPrice": 54.95,
-    "oldPriceLabel": "Vergleichspreis",
-    "checkedAt": "2026-12-31T15:21:05.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F8VWL1VY.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-31T15:25:17.912Z"
   }
 ]
