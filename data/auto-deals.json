@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0fdkq2fg6",
+    "asin": "B0FDKQ2FG6",
+    "title": "Bose QuietComfort Ultra (2. Gen.) Noise-Cancelling Kopfhörer",
+    "category": "Audio",
+    "price": 264.69,
+    "checkedAt": "2027-01-01T10:03:22.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FDKQ2FG6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-01T10:16:27.868Z"
+  },
+  {
+    "id": "auto-b0gyfdfvzg",
+    "asin": "B0GYFDFVZG",
+    "title": "TOSY Picture Cube 6-in-1 magnetisches Bilderpuzzle – 5 Motive zur …",
+    "category": "Spielzeug & LEGO",
+    "price": 9.49,
+    "oldPrice": 29.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2027-01-01T08:57:40.000Z",
+    "image": "https://static.mydealz.de/threads/raw/YGER6/2904852_1/re/768x768/qt/55/2904852_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-01T10:16:22.430Z"
+  },
+  {
     "id": "auto-b0h4h3z817",
     "asin": "B0H4H3Z817",
     "title": "Xiaomi Redmi Note 17 Pro Max 5G (8+256 GB, Cloud Blush)",
@@ -721,17 +745,6 @@
     "telegramPostedAt": "2026-12-31T10:58:14.083Z"
   },
   {
-    "id": "auto-b0d6nbhqf8",
-    "asin": "B0D6NBHQF8",
-    "title": "Dragon Ball: Sparking Zero - Xbox series X/S",
-    "category": "Gaming",
-    "price": 20.59,
-    "checkedAt": "2026-12-31T10:14:43.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D6NBHQF8.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-31T10:28:36.114Z"
-  },
-  {
     "id": "auto-b0fk8b1mhb",
     "asin": "B0FK8B1MHB",
     "title": "Skechers Mädchen Contour Foam Slip-InTurnschuhe Größe 27,5",
@@ -741,16 +754,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FK8B1MHB.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-31T10:28:31.096Z"
-  },
-  {
-    "id": "auto-b0f2g83ctg",
-    "asin": "B0F2G83CTG",
-    "title": "adidas Herren Terrex Anylander Mid Wanderschuhe auch in Braun 45€ / …",
-    "category": "Sport & Outdoor",
-    "price": 45,
-    "checkedAt": "2026-12-31T10:12:27.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F2G83CTG.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-31T10:13:34.767Z"
   }
 ]
