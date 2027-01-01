@@ -1,5 +1,15 @@
 [
   {
+    "id": "auto-b0dvn2ff8j",
+    "asin": "B0DVN2FF8J",
+    "title": "by Amazon Energise Original, 24 x 250ml",
+    "category": "Tech",
+    "price": 8.7,
+    "checkedAt": "2027-01-01T04:26:00.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DVN2FF8J.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0c58z1nlk",
     "asin": "B0C58Z1NLK",
     "title": "HIGH5 Zero Brausetabletten, Elektrolyt-Sportgetränk mit Kalium, …",
@@ -834,15 +844,5 @@
     "image": "https://m.media-amazon.com/images/P/B0DFJ9PKK4.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-31T07:00:46.081Z"
-  },
-  {
-    "id": "auto-b0095fftpm",
-    "asin": "B0095FFTPM",
-    "title": "LEUCHTTURM1917 Notizbuch Medium A5",
-    "category": "Tech",
-    "price": 16.39,
-    "checkedAt": "2026-12-31T04:24:26.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0095FFTPM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
   }
 ]
