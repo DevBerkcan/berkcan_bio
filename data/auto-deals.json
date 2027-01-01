@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0ddjmmlq6",
+    "asin": "B0DDJMMLQ6",
+    "title": "Philips Smart Luftbefeuchter Weiß – bis 38 m², 250 ml/h, 3L …",
+    "category": "Tech",
+    "price": 49.99,
+    "checkedAt": "2027-01-01T18:21:43.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DDJMMLQ6.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-01T18:35:28.794Z"
+  },
+  {
     "id": "auto-b0h9558s91",
     "asin": "B0H9558S91",
     "title": "Ninja CRISPi 4-in-1 Glas-Airfryer (FN201EUBL1) in Cyberspace – 3,8 L & …",
@@ -704,27 +715,5 @@
     "image": "https://m.media-amazon.com/images/P/B0H9S7WNK3.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-31T19:06:35.958Z"
-  },
-  {
-    "id": "auto-b0f5436428",
-    "asin": "B0F5436428",
-    "title": "Moritz & Moritz Steingut Geschirr Set 6 Personen – 18-tlg. Teller Set …",
-    "category": "Küche",
-    "price": 119.99,
-    "checkedAt": "2026-12-31T18:28:33.000Z",
-    "image": "https://static.mydealz.de/threads/raw/pSzwE/2904707_1/re/768x768/qt/55/2904707_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-31T18:36:51.710Z"
-  },
-  {
-    "id": "auto-b082vngfx1",
-    "asin": "B082VNGFX1",
-    "title": "Fuchs Professional - Wacholderbeeren ganz 500 g im großen Beutel / 730 …",
-    "category": "Tech",
-    "price": 9.97,
-    "checkedAt": "2026-12-31T18:30:05.000Z",
-    "image": "https://m.media-amazon.com/images/P/B082VNGFX1.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-31T18:36:45.015Z"
   }
 ]
