@@ -1,5 +1,17 @@
 [
   {
+    "id": "auto-b0d2hgjfl2",
+    "asin": "B0D2HGJFL2",
+    "title": "JOREST 152 in 1 Feinmechaniker Schraubendreher Set, …",
+    "category": "Tech",
+    "price": 24.64,
+    "oldPrice": 28.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2026-12-31T23:57:59.000Z",
+    "image": "https://static.mydealz.de/threads/raw/fjrqm/2904763_1/re/768x768/qt/55/2904763_1.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0g3xb3gjf",
     "asin": "B0G3XB3GJF",
     "title": "Mattel Brick Shop Lamborghini Huracán Sterrato (JHG75) / 268 …",
@@ -802,16 +814,5 @@
     "checkedAt": "2026-12-31T04:24:26.000Z",
     "image": "https://m.media-amazon.com/images/P/B0095FFTPM.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto"
-  },
-  {
-    "id": "auto-b003iywrtm",
-    "asin": "B003IYWRTM",
-    "title": "Robin Hood - Director's Cut & Kinofassung (Blu-ray)",
-    "category": "Bücher & Filme",
-    "price": 6,
-    "checkedAt": "2026-12-30T23:47:24.000Z",
-    "image": "https://m.media-amazon.com/images/P/B003IYWRTM.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-30T23:54:18.024Z"
   }
 ]
