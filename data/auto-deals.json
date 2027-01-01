@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0fhl3kc13",
+    "asin": "B0FHL3KC13",
+    "title": "Lenovo Legion Pro 27UD-10 – 26,5\" 4K UHD QD-OLED Gaming Monitor",
+    "category": "Computer",
+    "price": 470.58,
+    "checkedAt": "2027-01-01T17:05:12.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FHL3KC13.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-01T17:06:39.101Z"
+  },
+  {
     "id": "auto-b0c5r9rkyl",
     "asin": "B0C5R9RKYL",
     "title": "2TB Netac NV7000-t, M.2 2280 / M-Key / PCIe 4.0 x4, 3D-NAND QLC, …",
@@ -667,16 +678,5 @@
     "image": "https://m.media-amazon.com/images/P/B094183BMV.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-31T17:23:05.480Z"
-  },
-  {
-    "id": "auto-b08fqsdz7d",
-    "asin": "B08FQSDZ7D",
-    "title": "KNIPEX Universalschlüssel JointKey Quadro, 00 11 06 V04 - kostenloser …",
-    "category": "Werkzeug",
-    "price": 16.31,
-    "checkedAt": "2026-12-31T17:01:02.000Z",
-    "image": "https://m.media-amazon.com/images/P/B08FQSDZ7D.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-31T17:08:04.587Z"
   }
 ]
