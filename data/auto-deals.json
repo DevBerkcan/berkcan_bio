@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0fl22f5rl",
+    "asin": "B0FL22F5RL",
+    "title": "Siemens iQ700 WR47B2C40 Wärmepumpentrockner",
+    "category": "Haushalt",
+    "price": 815.12,
+    "checkedAt": "2027-01-01T23:12:37.000Z",
+    "image": "https://static.mydealz.de/threads/raw/xdqul/2905425_1/re/768x768/qt/55/2905425_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-01T23:16:50.548Z"
+  },
+  {
     "id": "auto-b07sycm8xt",
     "asin": "B07SYCM8XT",
     "title": "Deichkind - Wer sagt denn das? (Ltd.Deluxe Edt.) 2 CD",
@@ -840,16 +851,5 @@
     "image": "https://static.mydealz.de/threads/raw/fjrqm/2904763_1/re/768x768/qt/55/2904763_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2027-01-01T06:06:03.714Z"
-  },
-  {
-    "id": "auto-b0hn993tq4",
-    "asin": "B0HN993TQ4",
-    "title": "Happy New Year - Abba [Vinyl]",
-    "category": "Tech",
-    "price": 15.99,
-    "checkedAt": "2026-12-31T23:09:19.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0HN993TQ4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-31T23:17:25.704Z"
   }
 ]
