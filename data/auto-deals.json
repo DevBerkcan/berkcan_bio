@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0hhl2hdkr",
+    "asin": "B0HHL2HDKR",
+    "title": "Pet Shop Boys - A Man From The Future - Vinyl LP",
+    "category": "Tech",
+    "price": 16.53,
+    "checkedAt": "2027-01-01T12:40:24.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HHL2HDKR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-01T12:42:57.826Z"
+  },
+  {
     "id": "auto-b0fdgwz1k4",
     "asin": "B0FDGWZ1K4",
     "title": "Calvin Klein Herren Umhängetasche Bold Camera Bag Elegant, Blau",
@@ -739,18 +750,5 @@
     "image": "https://m.media-amazon.com/images/P/B0HCZP5L3R.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-31T13:25:47.875Z"
-  },
-  {
-    "id": "auto-b0f2g499mh",
-    "asin": "B0F2G499MH",
-    "title": "adidas Men's Terrex Eastrail 3 Climaproof Wanderschuh / verschiede …",
-    "subtitle": "🔥 834° bei mydealz",
-    "category": "Sport & Outdoor",
-    "price": 45,
-    "checkedAt": "2026-12-31T12:42:29.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0F2G499MH.03._SCLZZZZZZZ_SX500_.jpg",
-    "temperature": 834,
-    "source": "auto",
-    "telegramPostedAt": "2026-12-31T12:56:37.955Z"
   }
 ]
