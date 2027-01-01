@@ -1,5 +1,53 @@
 [
   {
+    "id": "auto-b0fc2r6cfk",
+    "asin": "B0FC2R6CFK",
+    "title": "TCL 25G54 Mini-LED Gaming-Monitor",
+    "category": "Computer",
+    "price": 89.99,
+    "checkedAt": "2027-01-01T17:34:09.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FC2R6CFK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-01T17:36:20.664Z"
+  },
+  {
+    "id": "auto-b0cst4cyvh",
+    "asin": "B0CST4CYVH",
+    "title": "LISEN Tablet-Ständer aus Metall – 360° drehbar & faltbar, für iPad, …",
+    "category": "Smartphone & Tablet",
+    "price": 10.97,
+    "checkedAt": "2027-01-01T17:34:17.000Z",
+    "image": "https://static.mydealz.de/threads/raw/Dtc6B/2889774_1/re/768x768/qt/55/2889774_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-01T17:36:15.055Z"
+  },
+  {
+    "id": "auto-b0fskwfz13",
+    "asin": "B0FSKWFZ13",
+    "title": "Sharkoon Skiller SGM30W – Kabellose Gaming-Maus, 6.000 DPI, RGB, …",
+    "subtitle": "🔥 183° bei mydealz",
+    "category": "Computer",
+    "price": 19.99,
+    "checkedAt": "2027-01-01T17:27:50.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FSKWFZ13.03._SCLZZZZZZZ_SX500_.jpg",
+    "temperature": 183,
+    "source": "auto",
+    "telegramPostedAt": "2027-01-01T17:36:03.964Z"
+  },
+  {
+    "id": "auto-b00brc6qxa",
+    "asin": "B00BRC6QXA",
+    "title": "Der Prinz aus Zamunda (Blu-ray) IMDb 7,1",
+    "category": "Bücher & Filme",
+    "price": 7.07,
+    "oldPrice": 11.95,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2027-01-01T17:31:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B00BRC6QXA.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-01T17:35:58.507Z"
+  },
+  {
     "id": "auto-b08c179w19",
     "asin": "B08C179W19",
     "title": "Philips Sonicare For Kids, elektrische Schallzahnbürste mit App, für …",
@@ -577,17 +625,6 @@
     "telegramPostedAt": "2026-12-31T20:20:21.659Z"
   },
   {
-    "id": "auto-b001c9zris",
-    "asin": "B001C9ZRIS",
-    "title": "HAZET Autoventil-Dreher 666-1 Made in Germany 650340 - Empfehlung fürs …",
-    "category": "Werkzeug",
-    "price": 7.02,
-    "checkedAt": "2026-12-31T17:23:38.000Z",
-    "image": "https://m.media-amazon.com/images/P/B001C9ZRIS.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-31T19:35:59.677Z"
-  },
-  {
     "id": "auto-b0h9s7wnk3",
     "asin": "B0H9S7WNK3",
     "title": "Breville Prima Latte AutoLuxe Espressomaschine, Weiß",
@@ -656,16 +693,5 @@
     "image": "https://m.media-amazon.com/images/P/B00I06FZ2E.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-31T17:38:00.869Z"
-  },
-  {
-    "id": "auto-b094183bmv",
-    "asin": "B094183BMV",
-    "title": "Bosch Professional Expert SDS plus-7X Hammerbohrer-Set",
-    "category": "Werkzeug",
-    "price": 20.57,
-    "checkedAt": "2026-12-31T17:21:53.000Z",
-    "image": "https://m.media-amazon.com/images/P/B094183BMV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-31T17:23:05.480Z"
   }
 ]
