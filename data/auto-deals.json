@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b07kmnwqlq",
+    "asin": "B07KMNWQLQ",
+    "title": "Philips Hue Discover Flutlicht Schwarz – White & Colour Ambiance, …",
+    "category": "Smart Home",
+    "price": 119.35,
+    "checkedAt": "2027-01-01T17:51:49.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07KMNWQLQ.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-01T18:05:35.775Z"
+  },
+  {
+    "id": "auto-b000k7udzk",
+    "asin": "B000K7UDZK",
+    "title": "Schöne Bescherung (Blu-ray) (Chevy Chase) IMDb 7,5",
+    "category": "Bücher & Filme",
+    "price": 7.13,
+    "oldPrice": 9.76,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2027-01-01T17:52:55.000Z",
+    "image": "https://m.media-amazon.com/images/P/B000K7UDZK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-01T18:05:30.523Z"
+  },
+  {
     "id": "auto-b0fc2r6cfk",
     "asin": "B0FC2R6CFK",
     "title": "TCL 25G54 Mini-LED Gaming-Monitor",
@@ -656,16 +680,5 @@
     "image": "https://m.media-amazon.com/images/P/B082VNGFX1.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-31T18:36:45.015Z"
-  },
-  {
-    "id": "auto-b0fgy7f621",
-    "asin": "B0FGY7F621",
-    "title": "Joumma Disney Playful 2-teiliges Hartschalen-Kofferset",
-    "category": "Mode & Reise",
-    "price": 67.35,
-    "checkedAt": "2026-12-31T17:52:26.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FGY7F621.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-31T17:53:04.746Z"
   }
 ]
