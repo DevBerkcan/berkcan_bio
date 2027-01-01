@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0bgl7bykd",
+    "asin": "B0BGL7BYKD",
+    "title": "Razer Basilisk V3 Pro Mercury White, kabellose Gaming-Maus, 30.000 …",
+    "category": "Computer",
+    "price": 70,
+    "checkedAt": "2027-01-01T07:42:23.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0BGL7BYKD.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-01T07:49:25.404Z"
+  },
+  {
     "id": "auto-b0cllyl8q5",
     "asin": "B0CLLYL8Q5",
     "title": "ESN Daily Raspberry Iced Tea inkl. Collagen + Kreatin / Spare 29,68€ + …",
@@ -752,27 +763,5 @@
     "image": "https://static.mydealz.de/threads/raw/iGPuR/2904431_1/re/768x768/qt/55/2904431_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2026-12-31T08:14:33.318Z"
-  },
-  {
-    "id": "auto-b0fb3z5pgt",
-    "asin": "B0FB3Z5PGT",
-    "title": "Brother DCP-J1460DW 3-in-1 Tinten-Multifunktionsdrucker für effektiv …",
-    "category": "Computer",
-    "price": 125.62,
-    "checkedAt": "2026-12-31T07:35:02.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FB3Z5PGT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-31T07:45:02.977Z"
-  },
-  {
-    "id": "auto-b0bl5vk531",
-    "asin": "B0BL5VK531",
-    "title": "Fire HD 10 Tablet - 2023 – 13. Generation",
-    "category": "Amazon-Geräte",
-    "price": 76.99,
-    "checkedAt": "2026-12-31T07:37:02.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BL5VK531.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2026-12-31T07:44:57.627Z"
   }
 ]
