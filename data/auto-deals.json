@@ -18,7 +18,8 @@
     "price": 6.4,
     "checkedAt": "2027-01-01T03:56:53.000Z",
     "image": "https://m.media-amazon.com/images/P/B0C58Z1NLK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2027-01-01T06:21:00.454Z"
   },
   {
     "id": "auto-b0024lq7zu",
@@ -28,7 +29,8 @@
     "price": 182.2,
     "checkedAt": "2027-01-01T00:27:04.000Z",
     "image": "https://m.media-amazon.com/images/P/B0024LQ7ZU.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2027-01-01T06:21:09.186Z"
   },
   {
     "id": "auto-b0d3j2v3fw",
@@ -38,7 +40,8 @@
     "price": 223.93,
     "checkedAt": "2027-01-01T00:29:44.000Z",
     "image": "https://m.media-amazon.com/images/P/B0D3J2V3FW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2027-01-01T06:21:04.724Z"
   },
   {
     "id": "auto-b0d2hgjfl2",
