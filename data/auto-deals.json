@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b07r76375m",
+    "asin": "B07R76375M",
+    "title": "Ellesse Damen Pejo Regenjacke mit Kapuze, Übergangsjacke, Wasserdicht …",
+    "category": "Mode & Reise",
+    "price": 23.68,
+    "checkedAt": "2027-01-02T10:06:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07R76375M.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-02T10:17:38.860Z"
+  },
+  {
+    "id": "auto-b0cjchkv5z",
+    "asin": "B0CJCHKV5Z",
+    "title": "Fractal Design North XL Chalk White TG – E-ATX Gehäuse",
+    "category": "Tech",
+    "price": 139.9,
+    "oldPrice": 148.86,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2027-01-02T10:13:54.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CJCHKV5Z.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-02T10:17:33.456Z"
+  },
+  {
     "id": "auto-b0dwk393n8",
     "asin": "B0DWK393N8",
     "title": "Wurkkos TS10 V2 (alte Version) - EDC Mini-Taschenlampe orange/grün - …",
@@ -928,16 +952,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FP2G6D26.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2027-01-01T10:46:09.230Z"
-  },
-  {
-    "id": "auto-b0fdkq2fg6",
-    "asin": "B0FDKQ2FG6",
-    "title": "Bose QuietComfort Ultra (2. Gen.) Noise-Cancelling Kopfhörer",
-    "category": "Audio",
-    "price": 264.69,
-    "checkedAt": "2027-01-01T10:03:22.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FDKQ2FG6.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2027-01-01T10:16:27.868Z"
   }
 ]
