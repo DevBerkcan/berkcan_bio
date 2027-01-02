@@ -1,5 +1,29 @@
 [
   {
+    "id": "auto-b0d9npcht5",
+    "asin": "B0D9NPCHT5",
+    "title": "Bomb Busters - Brettspiel - Spiel des Jahres 2025",
+    "category": "Spielzeug & LEGO",
+    "price": 19.32,
+    "checkedAt": "2027-01-02T10:51:40.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0D9NPCHT5.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-02T11:31:57.623Z"
+  },
+  {
+    "id": "auto-b0gjsqsbrn",
+    "asin": "B0GJSQSBRN",
+    "title": "Cosori Iconic Dual 7-in-1 Airfryer mit zwei Garkörben CAF-SE901S-CEU …",
+    "category": "Küche",
+    "price": 294.11,
+    "oldPrice": 334.61,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2027-01-02T11:22:31.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GJSQSBRN.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-02T11:31:52.168Z"
+  },
+  {
     "id": "auto-b0030kn2q6",
     "asin": "B0030KN2Q6",
     "title": "Yankee Candle Duftkerze im Glas (groß) - Home Sweet Home - Brenndauer …",
@@ -980,16 +1004,5 @@
     "image": "https://m.media-amazon.com/images/P/B01N56LDBV.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2027-01-01T11:44:43.539Z"
-  },
-  {
-    "id": "auto-b006uaauoa",
-    "asin": "B006UAAUOA",
-    "title": "GOURMET Gold Feine Pastete mit Gemüse Katzenfutter (12 x 85 g) – 4 …",
-    "category": "Tech",
-    "price": 5.13,
-    "checkedAt": "2027-01-01T11:20:14.000Z",
-    "image": "https://m.media-amazon.com/images/P/B006UAAUOA.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2027-01-01T11:30:07.579Z"
   }
 ]
