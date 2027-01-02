@@ -1,5 +1,51 @@
 [
   {
+    "id": "auto-b0hf4cvvjg",
+    "asin": "B0HF4CVVJG",
+    "title": "Der Sechs Millionen Dollar Mann Kultiger 70er Sci-Fi-Klassiker mit Lee …",
+    "category": "Tech",
+    "price": 12.5,
+    "checkedAt": "2027-01-02T09:08:37.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0HF4CVVJG.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-02T09:18:42.393Z"
+  },
+  {
+    "id": "auto-b09vh6hsl5",
+    "asin": "B09VH6HSL5",
+    "title": "Brother ADS4700w",
+    "category": "Tech",
+    "price": 386.56,
+    "checkedAt": "2027-01-02T09:08:54.000Z",
+    "image": "https://m.media-amazon.com/images/P/B09VH6HSL5.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-02T09:18:33.405Z"
+  },
+  {
+    "id": "auto-b0bxljn2qc",
+    "asin": "B0BXLJN2QC",
+    "title": "Sonos Era 100 in Weiß mit Sprachsteuerung, WLAN und Bluetooth",
+    "category": "Audio",
+    "price": 165.95,
+    "checkedAt": "2027-01-02T09:12:26.000Z",
+    "image": "https://static.mydealz.de/threads/raw/0GJyX/2905558_1/re/768x768/qt/55/2905558_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-02T09:18:28.170Z"
+  },
+  {
+    "id": "auto-b0cpfmyrmh",
+    "asin": "B0CPFMYRMH",
+    "title": "Ravensburger Krypt Puzzle Silber",
+    "category": "Spielzeug & LEGO",
+    "price": 10.95,
+    "oldPrice": 15.59,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2027-01-02T08:27:28.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CPFMYRMH.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-02T09:18:22.324Z"
+  },
+  {
     "id": "auto-b084kh1w8g",
     "asin": "B084KH1W8G",
     "title": "D-Link DWR-933 LTE Kat.6 Mobile Hotspot |",
@@ -959,16 +1005,5 @@
     "image": "https://m.media-amazon.com/images/P/B0BS1CX1LR.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2027-01-01T09:31:24.405Z"
-  },
-  {
-    "id": "auto-b0h45pvmhg",
-    "asin": "B0H45PVMHG",
-    "title": "Blukar Taschenlampe LED Mini 7,0 Watt 1800 mAh EDC Torch mit …",
-    "category": "Tech",
-    "price": 9.99,
-    "checkedAt": "2027-01-01T09:05:47.000Z",
-    "image": "https://static.mydealz.de/threads/raw/h38OP/2904856_1/re/768x768/qt/55/2904856_1.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2027-01-01T09:16:46.407Z"
   }
 ]
