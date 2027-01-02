@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0dntk45lk",
+    "asin": "B0DNTK45LK",
+    "title": "Levoit Akku Sauger LVAC 300 und VortexIQ bis zu 31,93€ Werbeaktion …",
+    "category": "Haushalt",
+    "price": 168.06,
+    "checkedAt": "2027-01-02T07:41:38.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DNTK45LK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-02T07:49:49.691Z"
+  },
+  {
+    "id": "auto-b0h29yp1rw",
+    "asin": "B0H29YP1RW",
+    "title": "Wrigley's Extra Kaugummi Bubblemint zuckerfrei Großpackung 30x10 …",
+    "category": "Tech",
+    "price": 14.82,
+    "checkedAt": "2027-01-02T07:45:37.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0H29YP1RW.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-02T07:49:44.351Z"
+  },
+  {
+    "id": "auto-b07ms58hl2",
+    "asin": "B07MS58HL2",
+    "title": "Die Mumie - Teil 1 bis 3 als Set - auf Blu-ray",
+    "category": "Bücher & Filme",
+    "price": 8.4,
+    "checkedAt": "2027-01-02T07:47:20.000Z",
+    "image": "https://m.media-amazon.com/images/P/B07MS58HL2.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-02T07:49:38.948Z"
+  },
+  {
     "id": "auto-b003pamia2",
     "asin": "B003PAMIA2",
     "title": "Logitech K120 Kabelgebundene Tastatur für Windows - QWERTZ - Schwarz",
@@ -869,16 +902,5 @@
     "image": "https://static.mydealz.de/threads/raw/h38OP/2904856_1/re/768x768/qt/55/2904856_1.jpg",
     "source": "auto",
     "telegramPostedAt": "2027-01-01T09:16:46.407Z"
-  },
-  {
-    "id": "auto-b0bgl7bykd",
-    "asin": "B0BGL7BYKD",
-    "title": "Razer Basilisk V3 Pro Mercury White, kabellose Gaming-Maus, 30.000 …",
-    "category": "Computer",
-    "price": 70,
-    "checkedAt": "2027-01-01T07:42:23.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BGL7BYKD.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2027-01-01T07:49:25.404Z"
   }
 ]
