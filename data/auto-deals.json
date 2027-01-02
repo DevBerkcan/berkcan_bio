@@ -1,5 +1,40 @@
 [
   {
+    "id": "auto-b0czs531lr",
+    "asin": "B0CZS531LR",
+    "title": "adidas Unisex Essentials Linear Duffel Bag in XS, S & M",
+    "category": "Audio",
+    "price": 16.14,
+    "checkedAt": "2027-01-02T10:39:41.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CZS531LR.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-02T10:47:20.839Z"
+  },
+  {
+    "id": "auto-b078sjrbm3",
+    "asin": "B078SJRBM3",
+    "title": "Santa Teresa 1796 Triple Aged Dark Rum 0,7l 40%",
+    "category": "Tech",
+    "price": 32.95,
+    "checkedAt": "2027-01-02T10:42:48.000Z",
+    "image": "https://m.media-amazon.com/images/P/B078SJRBM3.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-02T10:47:15.750Z"
+  },
+  {
+    "id": "auto-389894784x",
+    "asin": "389894784X",
+    "title": "JOURIST ScanFellow DS130 – faltbarer Dokumentenscanner, 13 MP, …",
+    "category": "Tech",
+    "price": 100.28,
+    "oldPrice": 109,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2027-01-02T10:34:29.000Z",
+    "image": "https://static.mydealz.de/threads/raw/o082N/2905610_1/re/768x768/qt/55/2905610_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-02T10:47:10.451Z"
+  },
+  {
     "id": "auto-b0b4sc12zx",
     "asin": "B0B4SC12ZX",
     "title": "Braun Oral-B Vitality Pro D103 Duo black/violet",
@@ -908,38 +943,5 @@
     "image": "https://m.media-amazon.com/images/P/B006UAAUOA.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2027-01-01T11:30:07.579Z"
-  },
-  {
-    "id": "auto-b07m7wl41v",
-    "asin": "B07M7WL41V",
-    "title": "Sigg Total Color Trinkflasche (0,6 l, Anthrazit)",
-    "category": "Haushalt",
-    "price": 13.56,
-    "checkedAt": "2027-01-01T10:32:52.000Z",
-    "image": "https://m.media-amazon.com/images/P/B07M7WL41V.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2027-01-01T10:46:19.853Z"
-  },
-  {
-    "id": "auto-b0btt385nk",
-    "asin": "B0BTT385NK",
-    "title": "Mepal - Müslibecher Ellipse - 300 ml - Nordic sage Praktischer …",
-    "category": "Werkzeug",
-    "price": 9.89,
-    "checkedAt": "2027-01-01T10:32:58.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0BTT385NK.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2027-01-01T10:46:14.641Z"
-  },
-  {
-    "id": "auto-b0fp2g6d26",
-    "asin": "B0FP2G6D26",
-    "title": "Skechers Damen D'Lux Walker 3.0 Pure Flow Slip-In Turnschuhe",
-    "category": "Mode & Reise",
-    "price": 37.25,
-    "checkedAt": "2027-01-01T10:39:56.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FP2G6D26.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2027-01-01T10:46:09.230Z"
   }
 ]
