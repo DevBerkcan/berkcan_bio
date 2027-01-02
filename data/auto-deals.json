@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0dwk393n8",
+    "asin": "B0DWK393N8",
+    "title": "Wurkkos TS10 V2 (alte Version) - EDC Mini-Taschenlampe orange/grün - …",
+    "category": "Tech",
+    "price": 25.58,
+    "checkedAt": "2027-01-02T09:54:13.000Z",
+    "image": "https://static.mydealz.de/threads/raw/yRVEB/2905571_1/re/768x768/qt/55/2905571_1.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-02T10:02:36.294Z"
+  },
+  {
     "id": "auto-b0hf4cvvjg",
     "asin": "B0HF4CVVJG",
     "title": "Der Sechs Millionen Dollar Mann Kultiger 70er Sci-Fi-Klassiker mit Lee …",
@@ -928,27 +939,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FDKQ2FG6.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2027-01-01T10:16:27.868Z"
-  },
-  {
-    "id": "auto-b0h4h3z817",
-    "asin": "B0H4H3Z817",
-    "title": "Xiaomi Redmi Note 17 Pro Max 5G (8+256 GB, Cloud Blush)",
-    "category": "Smartphone & Tablet",
-    "price": 349.77,
-    "checkedAt": "2027-01-01T09:57:43.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0H4H3Z817.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2027-01-01T10:01:49.081Z"
-  },
-  {
-    "id": "auto-b0fktn1jq4",
-    "asin": "B0FKTN1JQ4",
-    "title": "Mortal Kombat: Legacy Kollection - Nintendo Switch 2 ~30,34€ PRIME USK …",
-    "category": "Gaming",
-    "price": 30.34,
-    "checkedAt": "2027-01-01T10:00:34.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0FKTN1JQ4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2027-01-01T10:01:37.881Z"
   }
 ]
