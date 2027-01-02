@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-b0dthr2gmc",
+    "asin": "B0DTHR2GMC",
+    "title": "Ravensburger Disney Villainous: Tückische Fluten - Brettspiel ab 10 …",
+    "category": "Spielzeug & LEGO",
+    "price": 14.43,
+    "checkedAt": "2027-01-02T11:21:44.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0DTHR2GMC.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-02T12:16:09.387Z"
+  },
+  {
+    "id": "auto-b0cj7x1799",
+    "asin": "B0CJ7X1799",
+    "title": "Nischiger Nischendeal: Arcade1Up TIME CRISIS Arcade Game Machine |",
+    "category": "Tech",
+    "price": 439.33,
+    "checkedAt": "2027-01-02T12:04:42.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CJ7X1799.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-02T12:16:04.270Z"
+  },
+  {
+    "id": "auto-b0csz2r3db",
+    "asin": "B0CSZ2R3DB",
+    "title": "GRUNDIG KVA 6230 Kaffeevollautomat, 5 Spezialitäten, 19 Bar …",
+    "category": "Küche",
+    "price": 199,
+    "checkedAt": "2027-01-02T12:04:42.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0CSZ2R3DB.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-02T12:15:58.595Z"
+  },
+  {
     "id": "auto-b0frj68mqf",
     "asin": "B0FRJ68MQF",
     "title": "Masters of the Universe Origins und Thundercats Panthor Man-Figur |",
@@ -1017,16 +1050,5 @@
     "image": "https://m.media-amazon.com/images/P/B0FDGWZ1K4.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2027-01-01T12:28:19.438Z"
-  },
-  {
-    "id": "auto-b0gyzq77ht",
-    "asin": "B0GYZQ77HT",
-    "title": "HORI Plüschtasche (Kirby) Tragetasche für Nintendo Switch 2 in Kirby …",
-    "category": "Gaming",
-    "price": 33.61,
-    "checkedAt": "2027-01-01T12:09:26.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0GYZQ77HT.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2027-01-01T12:13:42.661Z"
   }
 ]
