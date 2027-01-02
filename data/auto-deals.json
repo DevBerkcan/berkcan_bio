@@ -1,5 +1,18 @@
 [
   {
+    "id": "auto-b0gbxy2ykk",
+    "asin": "B0GBXY2YKK",
+    "title": "Cosori Dual Blaze Twinfry Compact Airfryer – 2026 mit zwei flexiblen …",
+    "category": "Küche",
+    "price": 149.99,
+    "oldPrice": 189.99,
+    "oldPriceLabel": "Vergleichspreis",
+    "checkedAt": "2027-01-02T11:31:16.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0GBXY2YKK.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-02T11:46:36.704Z"
+  },
+  {
     "id": "auto-b0d9npcht5",
     "asin": "B0D9NPCHT5",
     "title": "Bomb Busters - Brettspiel - Spiel des Jahres 2025",
@@ -993,16 +1006,5 @@
     "image": "https://m.media-amazon.com/images/P/B0GYZQ77HT.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2027-01-01T12:13:42.661Z"
-  },
-  {
-    "id": "auto-b01n56ldbv",
-    "asin": "B01N56LDBV",
-    "title": "STABILO point 88 Fineliner 40er Pack (40",
-    "category": "Tech",
-    "price": 23.56,
-    "checkedAt": "2027-01-01T11:39:41.000Z",
-    "image": "https://m.media-amazon.com/images/P/B01N56LDBV.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2027-01-01T11:44:43.539Z"
   }
 ]
