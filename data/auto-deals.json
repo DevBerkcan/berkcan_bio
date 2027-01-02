@@ -1,5 +1,25 @@
 [
   {
+    "id": "auto-b0fhj77n8y",
+    "asin": "B0FHJ77N8Y",
+    "title": "Hot Wheels Mattel Brick Shop",
+    "category": "Spielzeug & LEGO",
+    "price": 19.32,
+    "checkedAt": "2027-01-01T23:07:33.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0FHJ77N8Y.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto"
+  },
+  {
+    "id": "auto-b09zp4n98s",
+    "asin": "B09ZP4N98S",
+    "title": "Vacmaster 3-in-1 Waschsauger 1300W 30L Doppeltank für Hartboden & …",
+    "category": "Haushalt",
+    "price": 114.98,
+    "checkedAt": "2027-01-02T00:27:21.000Z",
+    "image": "https://static.mydealz.de/threads/raw/i5fmA/2905458_1/re/768x768/qt/55/2905458_1.jpg",
+    "source": "auto"
+  },
+  {
     "id": "auto-b0glqnf1nz",
     "asin": "B0GLQNF1NZ",
     "title": "Torabhaig Taigh Single Malt Scotch Whisky 0,7l 46%",
@@ -838,27 +858,5 @@
     "image": "https://m.media-amazon.com/images/P/B0C58Z1NLK.03._SCLZZZZZZZ_SX500_.jpg",
     "source": "auto",
     "telegramPostedAt": "2027-01-01T06:21:00.454Z"
-  },
-  {
-    "id": "auto-b0024lq7zu",
-    "asin": "B0024LQ7ZU",
-    "title": "Wera Zyklop Speed Knarrensatz 8100 SC 4, 1/2\"-Antrieb, zöllig, …",
-    "category": "Werkzeug",
-    "price": 182.2,
-    "checkedAt": "2027-01-01T00:27:04.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0024LQ7ZU.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2027-01-01T06:21:09.186Z"
-  },
-  {
-    "id": "auto-b0d3j2v3fw",
-    "asin": "B0D3J2V3FW",
-    "title": "Apple iPad Magic Keyboard Case für das 11'' iPad Pro (M4) - Schwarz",
-    "category": "Computer",
-    "price": 223.93,
-    "checkedAt": "2027-01-01T00:29:44.000Z",
-    "image": "https://m.media-amazon.com/images/P/B0D3J2V3FW.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto",
-    "telegramPostedAt": "2027-01-01T06:21:04.724Z"
   }
 ]
