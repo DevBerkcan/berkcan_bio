@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b0851fkfxv",
+    "asin": "B0851FKFXV",
+    "title": "Bestron AKC200 elektrischer Multi-Zerkleinerer",
+    "category": "Tech",
+    "price": 12.99,
+    "checkedAt": "2027-01-02T06:32:32.000Z",
+    "image": "https://m.media-amazon.com/images/P/B0851FKFXV.03._SCLZZZZZZZ_SX500_.jpg",
+    "source": "auto",
+    "telegramPostedAt": "2027-01-02T06:36:03.370Z"
+  },
+  {
     "id": "auto-b0cp31vpz1",
     "asin": "B0CP31VPZ1",
     "title": "Amazon Kindle (Version 2024), 16 GB, Matchagrün, Zustand \"gut\", in …",
@@ -40,7 +51,8 @@
     "price": 16.19,
     "checkedAt": "2027-01-01T23:26:48.000Z",
     "image": "https://m.media-amazon.com/images/P/B0DR3STKS4.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2027-01-02T06:36:07.696Z"
   },
   {
     "id": "auto-b0fhj77n8y",
@@ -50,7 +62,8 @@
     "price": 19.32,
     "checkedAt": "2027-01-01T23:07:33.000Z",
     "image": "https://m.media-amazon.com/images/P/B0FHJ77N8Y.03._SCLZZZZZZZ_SX500_.jpg",
-    "source": "auto"
+    "source": "auto",
+    "telegramPostedAt": "2027-01-02T06:36:12.047Z"
   },
   {
     "id": "auto-b09zp4n98s",
